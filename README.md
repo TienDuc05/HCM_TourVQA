@@ -19,6 +19,20 @@ Cho điện thoại hoặc máy khác cùng Wi-Fi dùng: đặt `WEB_HOST=0.0.0.
 - `requirements_lock.txt`: các phiên bản thư viện đã dùng khi đo số liệu.
 - `requirements_web.txt`: phiên bản tối thiểu. `requirements_ocr.txt`: tuỳ chọn đọc chữ trên biển hiệu.
 
+## Chạy công khai trên mạng (link https cho người khác)
+
+Máy chủ AI cần Python + PyTorch (~2 GB RAM) nên không chạy được trên GitHub Pages; Hugging Face Spaces loại Docker
+từ 10/2026 cần gói PRO. Cách miễn phí đang dùng: chạy web trên máy này rồi mở đường hầm Cloudflare:
+
+```powershell
+$env:LOG_UNKNOWN_UPLOADS = "0"; python start_ai.py          # cửa sổ 1: máy chủ (không lưu câu hỏi/GPS của khách)
+cloudflared tunnel --url http://127.0.0.1:5000               # cửa sổ 2: in ra link https://<ngẫu nhiên>.trycloudflare.com
+```
+
+Link chỉ sống khi máy bật và cả hai cửa sổ đang chạy; mỗi lần chạy lại `cloudflared` link đổi (muốn link cố định cần
+tài khoản Cloudflare + tên miền). Cài `cloudflared`: `winget install Cloudflare.cloudflared`. Có máy chủ / gói trả phí
+thì dùng `Dockerfile` (cổng 7860, không cần ảnh dataset): `docker build -t hcm-tourvqa . && docker run -p 7860:7860 hcm-tourvqa`.
+
 ## Chạy từ bản nộp (ZIP)
 
 ZIP tạo bằng `scripts/make_submission.py` (`../project_WEB_50_LANDMARKS_V5_6_FIXED.zip`, phiên bản ở file `VERSION` và
