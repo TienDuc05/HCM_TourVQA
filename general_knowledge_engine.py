@@ -6,25 +6,41 @@ import re
 import threading
 import time
 import unicodedata
+from collections.abc import Iterable, Sequence
 from difflib import SequenceMatcher
 from functools import lru_cache
+from pathlib import Path
+from typing import Any, cast
 from urllib.parse import unquote, urlparse
 
 import requests
+
+Place = dict[str, Any]  # một địa danh trong landmarks.json
 
 UA = "HCM-TourVQA-AcademicProject/5.2"
 SESSION = requests.Session()
 SESSION.headers.update({"User-Agent": UA})
 
-from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 PRACTICAL_INFO_PATH = ROOT / "vqa_dataset" / "data" / "metadata" / "practical_info.json"
-try:
-    PRACTICAL_INFO = json.loads(PRACTICAL_INFO_PATH.read_text(encoding="utf-8"))
-except Exception:
-    PRACTICAL_INFO = {}
 
-_ALL_WIKIS = {
+
+def _load_practical_info() -> dict[str, Any]:
+    try:
+        return json.loads(PRACTICAL_INFO_PATH.read_text(encoding="utf-8"))
+    except Exception:
+        return {}
+
+
+PRACTICAL_INFO = _load_practical_info()
+
+
+def _sub(d: Any, key: str) -> dict[str, Any]:
+    """d[key] nếu là dict (JSON của API / file thông tin thực tế), ngược lại dict rỗng."""
+    v: Any = cast(dict[str, Any], d).get(key) if isinstance(d, dict) else None
+    return cast(dict[str, Any], v) if isinstance(v, dict) else {}
+
+_ALL_WIKIS: dict[str, str] = {
     "viwiki": "https://vi.wikipedia.org/w/api.php",
     "enwiki": "https://en.wikipedia.org/w/api.php",
     "enwikivoyage": "https://en.wikivoyage.org/w/api.php",
@@ -34,7 +50,7 @@ _ALL_WIKIS = {
 WIKIS = [(k, _ALL_WIKIS[k]) for k in (s.strip() for s in os.getenv("WIKI_SOURCES", "viwiki").split(","))
          if k in _ALL_WIKIS]
 
-PRACTICAL_INTENTS = {
+PRACTICAL_INTENTS: dict[str, list[str]] = {
     "access": [
         "len tren", "len day", "len do", "di len", "lam sao de len", "cach len",
         "vao trong", "vao ben trong", "cach vao", "co the vao", "co the vao ben trong", "tham quan ben trong", "di vao"
@@ -85,7 +101,7 @@ PRACTICAL_INTENTS = {
     ],
 }
 
-INTENT_SEARCH_TERMS = {
+INTENT_SEARCH_TERMS: dict[str, list[str]] = {
     "access": ["access", "observation deck", "entrance", "elevator", "visit"],
     "ticket": ["ticket", "admission", "entrance fee", "price"],
     "opening_hours": ["opening hours", "hours", "open"],
@@ -98,7 +114,7 @@ INTENT_SEARCH_TERMS = {
     "services": ["hotel", "accommodation", "restaurant"],
 }
 
-INTENT_SENTENCE_HINTS = {
+INTENT_SENTENCE_HINTS: dict[str, list[str]] = {
     "access": ["access", "entrance", "elevator", "lift", "deck", "floor", "visit", "vào", "lên", "thang máy"],
     "ticket": ["ticket", "admission", "fee", "price", "vé", "giá"],
     "opening_hours": ["open", "hours", "daily", "close", "giờ", "mở cửa"],
@@ -113,7 +129,7 @@ INTENT_SENTENCE_HINTS = {
 }
 
 
-def norm(s):
+def norm(s: str | None) -> str:
     s = (s or "").lower().replace("đ", "d")
     s = unicodedata.normalize("NFD", s)
     s = "".join(c for c in s if unicodedata.category(c) != "Mn")
@@ -137,7 +153,7 @@ _REALTIME_RE = re.compile(
 )
 
 
-def is_realtime_question(question):
+def is_realtime_question(question: str) -> bool:
     return bool(_REALTIME_RE.search(norm(question)))
 
 
@@ -149,7 +165,7 @@ _SERVICES_RE = re.compile(
     r"|an uong gan)\b")
 
 
-def detect_practical_intent(question):
+def detect_practical_intent(question: str) -> str | None:
     from fast_qa_engine import vetoed  # V5.16: "mở cửa lần đầu ngày nào" không phải giờ mở cửa
 
     q = norm(question)
@@ -163,7 +179,7 @@ def detect_practical_intent(question):
     return None
 
 
-def should_external_fallback(question, qa_result):
+def should_external_fallback(question: str, qa_result: dict[str, Any] | None) -> tuple[bool, str]:
     """
     Trigger external retrieval when:
     - the question is a practical visitor question not represented in local QA;
@@ -174,9 +190,10 @@ def should_external_fallback(question, qa_result):
     if practical:
         return True, practical
 
-    source = (qa_result or {}).get("answer_source", "")
-    score = (qa_result or {}).get("retrieval_score")
-    intent = (qa_result or {}).get("intent", "general")
+    res: dict[str, Any] = qa_result or {}
+    source = res.get("answer_source", "")
+    score = res.get("retrieval_score")
+    intent = res.get("intent", "general")
 
     if source in {"fast_no_matching_fact", "fast_focus_summary"}:
         return True, intent or "general"
@@ -193,13 +210,14 @@ WIKI_CACHE_PATH = ROOT / "artifacts" / "wiki_cache.json"
 WIKI_CACHE_TTL = 7 * 24 * 3600
 _wiki_lock = threading.Lock()
 _wiki_dirty = False
+_wiki_cache: dict[str, list[Any]]  # khoá truy vấn -> [thời điểm, JSON trả về]
 try:
     _wiki_cache = json.loads(WIKI_CACHE_PATH.read_text(encoding="utf-8"))
 except Exception:
     _wiki_cache = {}
 
 
-def _save_wiki_cache():
+def _save_wiki_cache() -> None:
     global _wiki_dirty
     # V5.39: ghi file TRONG khoá và file tạm riêng mỗi tiến trình — trước đây nhiều luồng web / nhiều
     # script chạy song song cùng ghi một "wiki_cache.tmp", có thể làm hỏng file cache.
@@ -221,7 +239,7 @@ def _save_wiki_cache():
                 pass
 
 
-def _api(api, params, timeout=9):
+def _api(api: str, params: dict[str, Any], timeout: float = 9) -> dict[str, Any]:
     global _wiki_dirty
     key = api + "?" + "&".join(f"{k}={params[k]}" for k in sorted(params))
     hit = _wiki_cache.get(key)
@@ -229,14 +247,14 @@ def _api(api, params, timeout=9):
         return hit[1]
     r = SESSION.get(api, params=params, timeout=timeout)
     r.raise_for_status()
-    data = r.json()
+    data: dict[str, Any] = r.json()
     with _wiki_lock:
         _wiki_cache[key] = [time.time(), data]
         _wiki_dirty = True
     return data
 
 
-def _search(api, query, limit=4):
+def _search(api: str, query: str, limit: int = 4) -> list[str]:
     data = _api(api, {
         "action": "query",
         "list": "search",
@@ -245,10 +263,11 @@ def _search(api, query, limit=4):
         "format": "json",
         "utf8": 1,
     })
-    return [x.get("title", "") for x in data.get("query", {}).get("search", []) if x.get("title")]
+    hits: list[dict[str, Any]] = _sub(data, "query").get("search") or []
+    return [x.get("title", "") for x in hits if x.get("title")]
 
 
-def _extract(api, title):
+def _extract(api: str, title: str) -> str:
     data = _api(api, {
         "action": "query",
         "prop": "extracts",
@@ -258,11 +277,11 @@ def _extract(api, title):
         "format": "json",
         "utf8": 1,
     }, timeout=10)
-    pages = data.get("query", {}).get("pages", {})
+    pages = _sub(_sub(data, "query"), "pages")
     if not pages:
         return ""
-    page = next(iter(pages.values()))
-    text = (page.get("extract") or "").strip()
+    page: dict[str, Any] = next(iter(pages.values()))
+    text: str = (page.get("extract") or "").strip()
     # Bỏ các mục cuối bài: "Xem thêm" liệt kê địa danh KHÁC (25/9: hỏi số tầng
     # Bitexco nhận câu về tháp đôi 81 tầng ở quận 8 trong mục Xem thêm)
     tail = _TAIL_SECTIONS.search(text)
@@ -277,7 +296,7 @@ _TAIL_SECTIONS = re.compile(
     re.M | re.I)
 
 
-def _sentences(text):
+def _sentences(text: str | None) -> list[str]:
     text = html.unescape(re.sub(r"\s+", " ", text or "")).strip()
     if not text:
         return []
@@ -304,29 +323,29 @@ _TITLE_TYPE_PHRASES = (
 )
 
 
-def _remove_title_phrases(text, phrases):
+def _remove_title_phrases(text: str, phrases: Iterable[str]) -> str:
     for phrase in phrases:
         text = re.sub(rf"\b{re.escape(phrase)}\b", " ", text)
     return " ".join(text.split())
 
 
-def _title_core(title):
+def _title_core(title: str) -> frozenset[str]:
     text = _remove_title_phrases(norm(title), _TITLE_CONTEXT_PHRASES)
     return frozenset(_remove_title_phrases(text, _TITLE_TYPE_PHRASES).split())
 
 
-def _full_title_key(title):
+def _full_title_key(title: str) -> str:
     # Wikipedia also uses the shorter "Bưu điện Sài Gòn". Retain its city
     # here: a type-only name must never match the post office in another city.
     return _remove_title_phrases(norm(title), ("trung tam", "central"))
 
 
 @lru_cache(maxsize=256)
-def _place_title_forms(names):
+def _place_title_forms(names: tuple[str, ...]) -> tuple[tuple[str, frozenset[str]], ...]:
     return tuple((_full_title_key(name), _title_core(name)) for name in names if name)
 
 
-def _is_about_place(place, title):
+def is_about_place(place: Place, title: str) -> bool:
     """Accept a declared alias or the same complete distinguishing name.
 
     Partial name overlap is unsafe (Giác Lâm vs Giác Viên, Đức Bà vs Tân
@@ -335,7 +354,7 @@ def _is_about_place(place, title):
     """
     if not title:
         return False
-    names = [place.get("landmark", ""), place.get("english_alias", "")]
+    names: list[str] = [place.get("landmark", ""), place.get("english_alias", "")]
     source = urlparse(str(place.get("source") or ""))
     if source.hostname and source.hostname.endswith(".wikipedia.org") and source.path.startswith("/wiki/"):
         names.append(unquote(source.path.removeprefix("/wiki/")).replace("_", " "))
@@ -348,10 +367,10 @@ def _is_about_place(place, title):
     return False
 
 
-def _candidate_queries(place, question, intent):
-    name = place.get("landmark", "")
-    alias = place.get("english_alias") or name
-    terms = INTENT_SEARCH_TERMS.get(intent, [])
+def _candidate_queries(place: Place, question: str, intent: str) -> list[str]:
+    name: str = place.get("landmark", "")
+    alias: str = place.get("english_alias") or name
+    terms = INTENT_SEARCH_TERMS.get(intent) or []
 
     queries = [
         name,
@@ -365,8 +384,8 @@ def _candidate_queries(place, question, intent):
     if len(norm(question).split()) >= 3:
         queries.append(f'"{alias}" {question}')
 
-    seen = set()
-    out = []
+    seen: set[str] = set()
+    out: list[str] = []
     for q in queries:
         nq = norm(q)
         if nq and nq not in seen:
@@ -375,14 +394,14 @@ def _candidate_queries(place, question, intent):
     return out
 
 
-def _sentence_score(sentence, question, intent, place):
+def _sentence_score(sentence: str, question: str, intent: str, place: Place) -> float:
     ns = norm(sentence)
     nq = norm(question)
     qwords = {x for x in nq.split() if len(x) >= 3}
     swords = set(ns.split())
 
     overlap = len(qwords & swords)
-    hints = INTENT_SENTENCE_HINTS.get(intent, [])
+    hints = INTENT_SENTENCE_HINTS.get(intent) or []
     hint_score = sum(1 for h in hints if norm(h) in ns)
 
     names = [
@@ -399,7 +418,7 @@ _HOURS_RE = re.compile(r"\b\d{1,2}\s*(?:h\d{0,2}\b|:\d{2}|giờ|gio\b|am\b|pm\b|
 _PRICE_RE = re.compile(r"\d[\d.,]*\s*(?:đ\b|đồng|vnđ|vnd|usd|\$|dong\b)|(?:\$|usd|vnd)\s*\d", re.I)
 
 
-def _answers_time_sensitive(sentence, intent):
+def _answers_time_sensitive(sentence: str, intent: str) -> bool:
     """Câu về vé/giờ phải chứa MẪU giờ (7h30, 8:00, 8 giờ, 9 am) hoặc MẪU giá
     (40.000đ, 5 USD) — không thì chỉ là câu cùng bài chứ không trả lời câu hỏi
     (25/9: hỏi giờ mở cửa Bưu điện nhận câu "...người Sài Gòn bấy giờ... năm 1864")."""
@@ -419,11 +438,11 @@ làm như nhất rất nhiều ít bị hỏi biết muốn cần nên phải �
 """.split())
 
 
-def _tokens(text):
+def _tokens(text: str | None) -> list[str]:
     return re.findall(r"\w+", unicodedata.normalize("NFC", (text or "").lower()))
 
 
-def _relevant_to_question(sentence, question, intent, place, source):
+def _relevant_to_question(sentence: str, question: str, intent: str, place: Place, source: str) -> bool:
     """V5.10: câu Wikipedia phải thực sự nói về điều được hỏi. Trước đây chỉ
     cần chứa tên địa danh là đạt ngưỡng (name_score = 2 > 1,2), nên 25/9: "Có
     wifi miễn phí không?" nhận câu lịch sử; "Mấy giờ mở cửa?" (Nhà thờ Đức Bà)
@@ -433,7 +452,7 @@ def _relevant_to_question(sentence, question, intent, place, source):
     hư từ và tên địa danh; so có dấu để "cửa" khác "của"). Câu tiếng Anh (enwiki,
     wikivoyage): không so được từ tiếng Việt -> phải khớp gợi ý của ý định."""
     lower = unicodedata.normalize("NFC", sentence.lower())
-    hints = INTENT_SENTENCE_HINTS.get(intent, [])
+    hints = INTENT_SENTENCE_HINTS.get(intent) or []
     if source != "viwiki":
         return any(h in lower for h in hints)
     # Câu hỏi thực tế (tiện ích, đường đi, quy định...): câu tiếng Việt cũng phải chứa gợi ý
@@ -449,7 +468,8 @@ def _relevant_to_question(sentence, question, intent, place, source):
     return hit >= min(2, len(content))
 
 
-def _compose_answer(place, question, intent, docs):
+def _compose_answer(place: Place, question: str, intent: str,
+                    docs: Sequence[tuple[str, str, str]]) -> dict[str, Any] | None:
     from fast_qa_engine import answer_matches_type, expected_answer_type, fact_matches_question
 
     # V5.10: câu hỏi số lượng ("bao nhiêu phòng", "cao mấy mét") chỉ nhận câu có
@@ -459,13 +479,13 @@ def _compose_answer(place, question, intent, docs):
     needs_number = bool(_QUANTITY_Q_RE.search(q_lower))
     # "bao nhiêu phòng" -> phải có "<số> phòng" (không thì "Văn phòng Chính phủ" +
     # "số 709" cũng lọt); "cao bao nhiêu?" (không có danh từ) -> chỉ cần có số.
-    unit = re.search(r"(?:bao nhiêu|mấy)\s+(\w+)", q_lower)
-    unit = unit.group(1) if unit and unit.group(1) not in _Q_STOP else None
+    unit_m = re.search(r"(?:bao nhiêu|mấy)\s+(\w+)", q_lower)
+    unit = unit_m.group(1) if unit_m and unit_m.group(1) not in _Q_STOP else None
     number_re = re.compile(rf"\d[\d.,]*\s*{re.escape(unit)}\b" if unit else r"\d")
     answer_type = expected_answer_type(question)
-    ranked = []
+    ranked: list[tuple[float, str, str, int, str]] = []
     for source, title, text in docs:
-        if not _is_about_place(place, title):
+        if not is_about_place(place, title):
             continue
         for i, sent in enumerate(_sentences(text)):
             if not answer_matches_type(sent, answer_type) or not fact_matches_question(question, "", sent, place):
@@ -483,12 +503,12 @@ def _compose_answer(place, question, intent, docs):
     if not ranked or ranked[0][0] < 1.2:
         return None
 
-    chosen = []
-    seen = set()
-    sources = []
+    chosen: list[str] = []
+    seen: set[str] = set()
+    sources: list[tuple[str, str]] = []
 
     # Relevant sentence first, then at most two other strong sentences.
-    for score, source, title, idx, sent in ranked:
+    for score, source, title, _idx, sent in ranked:
         key = norm(sent)
         if not key or key in seen:
             continue
@@ -531,15 +551,15 @@ def _compose_answer(place, question, intent, docs):
 
 
 
-def answer_practical_local(place, question, intent=None):
+def answer_practical_local(place: Place, question: str, intent: str | None = None) -> dict[str, Any] | None:
     """Use manually verified, time-sensitive practical facts before generic RAG."""
     intent = intent or detect_practical_intent(question)
     if not intent:
         return None
 
-    lid = place.get("id", "")
-    item = PRACTICAL_INFO.get(lid) or {}
-    facts = item.get("facts") or {}
+    lid: str = place.get("id", "")
+    item = _sub(PRACTICAL_INFO, lid)
+    facts = _sub(item, "facts")
 
     # "Can I enter/go inside/go up?" maps to access.
     lookup_intent = intent
@@ -548,7 +568,7 @@ def answer_practical_local(place, question, intent=None):
         if any(x in q for x in ["vao", "ben trong", "len tren", "len day", "cach len"]):
             lookup_intent = "access"
 
-    fact = facts.get(lookup_intent)
+    fact: dict[str, Any] | None = facts.get(lookup_intent)
     if not fact and lookup_intent == "construction_date" and re.search(
             r"\b(trung tu|tu bo|sua chua|phuc che|cai tao)\b", norm(question)):
         from fast_qa_engine import answer_matches_type, fact_matches_question
@@ -574,7 +594,8 @@ def answer_practical_local(place, question, intent=None):
 
 
 
-def answer_external_landmark(place, question, intent=None, allow_external=None):
+def answer_external_landmark(place: Place, question: str, intent: str | None = None,
+                             allow_external: bool | None = None) -> dict[str, Any] | None:
     from fast_qa_engine import detect_intent
     intent = intent or detect_practical_intent(question) or detect_intent(question)
 
@@ -590,10 +611,10 @@ def answer_external_landmark(place, question, intent=None, allow_external=None):
     queries = _candidate_queries(place, question, intent)
 
     # V5.10: lọc theo TIÊU ĐỀ trước khi tải bài (trước đây tải tới ~40 bài rồi
-    # mới để _is_about_place loại), mỗi wiki dừng khi đã có 2 bài đúng địa danh,
+    # mới để is_about_place loại), mỗi wiki dừng khi đã có 2 bài đúng địa danh,
     # và có cache. Gọi TUẦN TỰ: Wikimedia trả 429 khi gọi API song song (đã thử).
-    docs = []
-    seen_pages = set()
+    docs: list[tuple[str, str, str]] = []
+    seen_pages: set[tuple[str, str]] = set()
     for source, api in WIKIS:
         found = 0
         for qi, query in enumerate(queries):
@@ -604,7 +625,7 @@ def answer_external_landmark(place, question, intent=None, allow_external=None):
             except Exception:
                 continue
             for title in hits[:2]:
-                if (source, title) in seen_pages or not _is_about_place(place, title):
+                if (source, title) in seen_pages or not is_about_place(place, title):
                     continue
                 seen_pages.add((source, title))
                 try:
@@ -623,7 +644,7 @@ def answer_external_landmark(place, question, intent=None, allow_external=None):
     return _compose_answer(place, question, intent, docs)
 
 
-def is_obviously_off_domain(question):
+def is_obviously_off_domain(question: str) -> bool:
     """
     The project can answer questions outside the hand-authored QA set as long as
     they are still about the recognized place/travel experience. It should not

@@ -1,14 +1,20 @@
 
+import importlib
 import json
 import os
 import re
 import threading
 import unicodedata
+from typing import Any
 
 import requests
 from PIL import Image
 
-from fast_qa_engine import LANDMARKS, answer_matches_type, detect_intent, expected_answer_type, fact_matches_question
+from fast_qa_engine import (LANDMARKS, Place, answer_matches_type, detect_intent, expected_answer_type,
+                            fact_matches_question)
+
+# (mô hình, processor, torch, tên mô hình, chế độ) — torch/transformers nạp động nên để Any
+VLMPack = tuple[Any, Any, Any, str, str]
 
 OPEN_WORLD_ENABLED = os.getenv("OPEN_WORLD_ENABLED", "1") == "1"
 OPEN_WORLD_MODE = os.getenv("OPEN_WORLD_MODE", "auto").strip().lower()
@@ -26,11 +32,11 @@ WIKI_LANGS = tuple(s.strip() for s in os.getenv("WIKI_LANGS", "vi").split(",") i
 LIGHT_PROMPT = ("Describe the place in this photo in one short sentence: the type of "
                 "building or place, its style and notable features.")
 
-_model_cache = {}
+_model_cache: dict[tuple[str, str], VLMPack] = {}
 _model_lock = threading.Lock()  # web nạp trước VLM ở luồng nền
 
 
-def _norm(s):
+def _norm(s: str | None) -> str:
     s = (s or "").lower().replace("đ", "d")
     s = unicodedata.normalize("NFD", s)
     s = "".join(c for c in s if unicodedata.category(c) != "Mn")
@@ -38,8 +44,8 @@ def _norm(s):
     return re.sub(r"\s+", " ", s).strip()
 
 
-def _choose_model():
-    import torch
+def _choose_model() -> tuple[str | None, str]:
+    torch: Any = importlib.import_module("torch")
     if OPEN_WORLD_MODE == "off":
         return None, "off"
     if OPEN_WORLD_MODE == "strong":
@@ -52,7 +58,7 @@ def _choose_model():
     return OPEN_WORLD_CPU_MODEL, "light"
 
 
-def vlm_can_answer_questions():
+def vlm_can_answer_questions() -> bool:
     """VLM đang dùng có trả lời được câu hỏi tự nhiên không (chế độ strong/GPU)."""
     if not OPEN_WORLD_ENABLED:
         return False
@@ -62,7 +68,7 @@ def vlm_can_answer_questions():
         return False
 
 
-def _load_model():
+def _load_model() -> VLMPack | None:
     with _model_lock:
         return _load_model_unlocked()
 
@@ -75,9 +81,9 @@ def preload_model() -> None:
         print(f"[OPEN-WORLD] chưa nạp trước được VLM: {exc}")
 
 
-def _load_model_unlocked():
-    import torch
-    from transformers import AutoProcessor
+def _load_model_unlocked() -> VLMPack | None:
+    torch: Any = importlib.import_module("torch")
+    transformers: Any = importlib.import_module("transformers")
 
     model_name, mode = _choose_model()
     if not model_name:
@@ -88,14 +94,14 @@ def _load_model_unlocked():
         return _model_cache[key]
 
     print(f"[OPEN-WORLD] loading {model_name} ({mode}) ...")
-    processor = AutoProcessor.from_pretrained(model_name)
+    processor = transformers.AutoProcessor.from_pretrained(model_name)
 
     # Transformers has used several compatible auto classes across versions.
     # Try the model-specific/current class first and then compatible fallbacks.
-    model_cls = None
-    errors = []
+    model_cls: Any = None
+    errors: list[str] = []
 
-    candidates = []
+    candidates: list[str]
     if "SmolVLM" in model_name:
         candidates = [
             "SmolVLMForConditionalGeneration",
@@ -116,7 +122,6 @@ def _load_model_unlocked():
             "AutoModelForVision2Seq",
         ]
 
-    import transformers
     for cls_name in candidates:
         try:
             cls = getattr(transformers, cls_name)
@@ -131,7 +136,7 @@ def _load_model_unlocked():
             + " | ".join(errors[-3:])
         )
 
-    kwargs = {"low_cpu_mem_usage": True}
+    kwargs: dict[str, Any] = {"low_cpu_mem_usage": True}
     if torch.cuda.is_available():
         kwargs.update({
             "torch_dtype": "auto",
@@ -158,11 +163,12 @@ def _load_model_unlocked():
     if mode == "light" and hasattr(getattr(processor, "image_processor", None), "do_image_splitting"):
         processor.image_processor.do_image_splitting = False
     print(f"[OPEN-WORLD] model class: {model.__class__.__name__}")
-    pack = (model, processor, torch, model_name, mode)
+    pack: VLMPack = (model, processor, torch, model_name, mode)
     _model_cache[key] = pack
     return pack
 
-def _json_from_text(text):
+
+def _json_from_text(text: str | None) -> dict[str, Any]:
     text = (text or "").strip()
     # Remove markdown fences if model ignored "JSON only".
     text = re.sub(r"^```(?:json)?\s*", "", text, flags=re.I)
@@ -176,7 +182,7 @@ def _json_from_text(text):
         return {}
 
 
-def _run_vlm(image: Image.Image, question: str):
+def _run_vlm(image: Image.Image, question: str) -> dict[str, Any]:
     if not OPEN_WORLD_ENABLED:
         return {"available": False, "reason": "disabled"}
 
@@ -210,7 +216,7 @@ answer_to_question: answer in Vietnamese in 3 to 5 concise sentences. The first 
 Do not invent a precise name when the image is generic.
 """.strip()
 
-        messages = [{
+        messages: list[dict[str, Any]] = [{
             "role": "user",
             "content": [
                 {"type": "image", "image": img},
@@ -229,7 +235,7 @@ Do not invent a precise name when the image is generic.
                 return_tensors="pt",
             )
         except Exception:
-            messages2 = [{
+            messages2: list[dict[str, Any]] = [{
                 "role": "user",
                 "content": [
                     {"type": "image"},
@@ -272,7 +278,7 @@ Do not invent a precise name when the image is generic.
                 generated.unsqueeze(0),
                 skip_special_tokens=True,
             )[0].strip()
-        data = _json_from_text(text)
+        data: dict[str, Any] = _json_from_text(text)
         if light:
             # Chỉ lấy mô tả; tên riêng từ mô hình 500M không đủ tin cậy.
             data = {"visual_description": text.strip().splitlines()[0].strip() if text.strip() else "",
@@ -304,11 +310,11 @@ Do not invent a precise name when the image is generic.
         }
 
 
-def _wiki_api(lang):
+def _wiki_api(lang: str) -> str:
     return f"https://{lang}.wikipedia.org/w/api.php"
 
 
-def _wiki_search(query, lang="vi", limit=5):
+def _wiki_search(query: str | None, lang: str = "vi", limit: int = 5) -> list[str]:
     query = re.sub(r"\s+", " ", (query or "")).strip()[:140]
     if len(query) < 3:
         return []
@@ -327,12 +333,13 @@ def _wiki_search(query, lang="vi", limit=5):
             timeout=10,
         )
         r.raise_for_status()
-        return [x.get("title", "") for x in r.json().get("query", {}).get("search", []) if x.get("title")]
+        hits: list[dict[str, Any]] = r.json().get("query", {}).get("search", [])
+        return [x.get("title", "") for x in hits if x.get("title")]
     except Exception:
         return []
 
 
-def _wiki_extract(title, lang="vi"):
+def _wiki_extract(title: str, lang: str = "vi") -> dict[str, str] | None:
     if not title:
         return None
     try:
@@ -351,9 +358,9 @@ def _wiki_extract(title, lang="vi"):
             timeout=10,
         )
         r.raise_for_status()
-        pages = r.json().get("query", {}).get("pages", {})
-        info = next(iter(pages.values())) if pages else {}
-        extract = (info.get("extract") or "").strip()
+        pages: dict[str, dict[str, Any]] = r.json().get("query", {}).get("pages", {})
+        info: dict[str, Any] = next(iter(pages.values())) if pages else {}
+        extract: str = (info.get("extract") or "").strip()
         if not extract:
             return None
         return {"title": info.get("title") or title, "extract": extract[:3000], "lang": lang}
@@ -361,16 +368,16 @@ def _wiki_extract(title, lang="vi"):
         return None
 
 
-def _wiki_matches_candidate(candidate, page, city=""):
+def _wiki_matches_candidate(candidate: str, page: dict[str, Any] | None, city: str = "") -> bool:
     """A search result needs a matching name; search rank is not evidence."""
     if not candidate or not page:
         return False
-    from general_knowledge_engine import _is_about_place
+    from general_knowledge_engine import is_about_place
 
     nc = _norm(candidate)
-    title = page.get("title", "")
+    title: str = page.get("title", "")
     nt = _norm(title)
-    location_names = {
+    location_names: dict[str, tuple[str, ...]] = {
         "hcm": ("saigon", "sai gon", "ho chi minh"),
         "hanoi": ("hanoi", "ha noi"),
         "paris": ("paris",),
@@ -386,12 +393,14 @@ def _wiki_matches_candidate(candidate, page, city=""):
     for place in LANDMARKS:
         names = (place.get("landmark", ""), place.get("english_alias", ""))
         if any(_norm(name) == nc for name in names if name):
-            return _is_about_place(place, title)
-    return _is_about_place({"landmark": candidate}, title)
+            return is_about_place(place, title)
+    unlisted: Place = {"landmark": candidate}
+    return is_about_place(unlisted, title)
 
 
-def _find_wikipedia(candidate, city="", country="", fallback_query=""):
-    queries = []
+def _find_wikipedia(candidate: str, city: str = "", country: str = "",
+                    fallback_query: str = "") -> dict[str, str] | None:
+    queries: list[str] = []
     if candidate:
         queries.extend([
             " ".join(x for x in [candidate, city, country] if x),
@@ -400,7 +409,7 @@ def _find_wikipedia(candidate, city="", country="", fallback_query=""):
     if fallback_query:
         queries.append(fallback_query)
 
-    seen = set()
+    seen: set[str] = set()
     for query in queries:
         nq = _norm(query)
         if not nq or nq in seen:
@@ -418,7 +427,7 @@ def _find_wikipedia(candidate, city="", country="", fallback_query=""):
     return None
 
 
-INTENT_HINTS = {
+INTENT_HINTS: dict[str, list[str]] = {
     "location": ["located", "location", "city", "district", "country", "nằm", "tọa lạc", "quận", "thành phố"],
     "construction_date": ["built", "constructed", "completed", "opened", "founded", "year", "xây", "khởi công", "hoàn thành", "năm"],
     "architecture_style": ["architecture", "architectural", "style", "gothic", "roman", "baroque", "kiến trúc", "phong cách"],
@@ -430,11 +439,11 @@ INTENT_HINTS = {
 }
 
 
-def _sentences(text):
+def _sentences(text: str | None) -> list[str]:
     return [x.strip() for x in re.split(r"(?<=[.!?])\s+", text or "") if len(x.strip()) > 20]
 
 
-def _answer_from_wiki(page, question, candidate):
+def _answer_from_wiki(page: dict[str, str] | None, question: str, candidate: str) -> str | None:
     if not page:
         return None
 
@@ -450,8 +459,8 @@ def _answer_from_wiki(page, question, candidate):
 
     # Identity: identify first, then give two grounded intro sentences.
     if intent == "identity":
-        context = " ".join(sents[:2])
-        return (f"Khả năng cao đây là {title}. " + context)[:1400]
+        intro = " ".join(sents[:2])
+        return (f"Khả năng cao đây là {title}. " + intro)[:1400]
 
     # Broad questions can use a short coherent paragraph from the intro.
     if intent in {"description", "general", "history"}:
@@ -461,7 +470,7 @@ def _answer_from_wiki(page, question, candidate):
     nq = _norm(question)
     qwords = set(nq.split())
 
-    ranked = []
+    ranked: list[tuple[int, int, str]] = []
     for idx, sent in enumerate(sents):
         ns = _norm(sent)
         hint_score = sum(1 for h in hints if _norm(h) in ns)
@@ -475,7 +484,7 @@ def _answer_from_wiki(page, question, candidate):
 
         # Put the most relevant sentence first. Then use nearby Wikipedia
         # sentences as context, instead of drifting to unrelated sections.
-        context = []
+        context: list[str] = []
         for idx in [best_idx + 1, best_idx - 1, best_idx + 2]:
             if 0 <= idx < len(sents):
                 sent = sents[idx]
@@ -488,13 +497,14 @@ def _answer_from_wiki(page, question, candidate):
     return None
 
 
-def run_open_world(image: Image.Image, question: str, ocr_text="", geo=None, allow_external=True, allow_vlm=True):
-    vlm = (_run_vlm(image, question) if allow_vlm else
-           {"available": False, "reason": "disabled", "confidence": "low"})
+def run_open_world(image: Image.Image, question: str, ocr_text: str = "", geo: dict[str, Any] | None = None,
+                   allow_external: bool = True, allow_vlm: bool = True) -> dict[str, Any]:
+    vlm: dict[str, Any] = (_run_vlm(image, question) if allow_vlm else
+                           {"available": False, "reason": "disabled", "confidence": "low"})
 
-    candidate = vlm.get("candidate_name", "") if vlm else ""
-    city = vlm.get("city", "") if vlm else ""
-    country = vlm.get("country", "") if vlm else ""
+    candidate: str = vlm.get("candidate_name", "") if vlm else ""
+    city: str = vlm.get("city", "") if vlm else ""
+    country: str = vlm.get("country", "") if vlm else ""
     confidence = str((vlm or {}).get("confidence", "low")).strip().lower()
     trusted_candidate = bool(candidate and confidence in {"medium", "high"})
     trusted_vlm_answer = trusted_candidate
@@ -520,7 +530,7 @@ def run_open_world(image: Image.Image, question: str, ocr_text="", geo=None, all
 
     wiki = _find_wikipedia(candidate, city, country, fallback_query) if allow_external else None
 
-    resolved_name = wiki["title"] if wiki else candidate
+    resolved_name: str = wiki["title"] if wiki else candidate
     answer = _answer_from_wiki(wiki, question, resolved_name) if wiki else None
     source = "open_world_vlm_wikipedia" if wiki else "open_world_vlm"
 

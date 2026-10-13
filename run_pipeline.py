@@ -30,20 +30,24 @@ dataset hiện tại (ảnh nằm trong images/<id>/, các script đã đổi th
 """
 
 import argparse
+import io
 import json
 import os
 import re
 import subprocess
 import sys
 import time
+from collections.abc import Sequence
 from datetime import datetime
 from pathlib import Path
+from typing import Any, cast
 
 for _stream in (sys.stdout, sys.stderr):  # Windows cp1252 không in được tiếng Việt
-    try:
-        _stream.reconfigure(encoding="utf-8", errors="replace")
-    except Exception:
-        pass
+    if isinstance(_stream, io.TextIOWrapper):  # None khi chạy bằng pythonw; chỉ TextIOWrapper có reconfigure
+        try:
+            _stream.reconfigure(encoding="utf-8", errors="replace")
+        except (OSError, ValueError):
+            pass
 
 ROOT = Path(__file__).resolve().parent
 ART = ROOT / "artifacts"
@@ -53,7 +57,7 @@ PY = sys.executable
 VENV_GPU = ROOT / ".venv_gpu" / "Scripts" / "python.exe"
 
 
-def child_env(extra=None, online=False):
+def child_env(extra: dict[str, str] | None = None, online: bool = False) -> dict[str, str]:
     env = {**os.environ, "PYTHONUTF8": "1", "PYTHONIOENCODING": "utf-8",
            "HF_HOME": str(ROOT / ".hf_home"), "HF_HUB_DISABLE_SYMLINKS_WARNING": "1"}
     if not online:
@@ -62,7 +66,8 @@ def child_env(extra=None, online=False):
     return env
 
 
-def run_step(n, name, cmd, env, allow_fail=False):
+def run_step(n: int | str, name: str, cmd: Sequence[str | Path], env: dict[str, str],
+             allow_fail: bool = False) -> tuple[int, Path]:
     LOGS.mkdir(parents=True, exist_ok=True)
     log = LOGS / f"{n}_{name}.log"
     print(f"[{n}] {name} ...", end=" ", flush=True)
@@ -78,19 +83,25 @@ def run_step(n, name, cmd, env, allow_fail=False):
     return code, log
 
 
-def load(path):
+def sub(d: dict[str, Any], key: str) -> dict[str, Any]:
+    """d[key] nếu là dict, ngược lại dict rỗng (kết quả JSON có thể thiếu mục)."""
+    return d.get(key) or {}
+
+
+def load(path: str) -> dict[str, Any]:
+    """Kết quả JSON trong artifacts/ (rỗng nếu chưa có)."""
     p = ART / path
-    return json.loads(p.read_text(encoding="utf-8")) if p.exists() else None
+    return json.loads(p.read_text(encoding="utf-8")) if p.exists() else {}
 
 
-def evaluation_coverage():
+def evaluation_coverage() -> dict[str, dict[str, Any]]:
     """Đếm phạm vi từ metadata, không chạy mô hình hoặc sửa bộ đánh giá."""
-    def read_meta(name):
+    def read_meta(name: str) -> Any:
         path = META / name
         return json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
 
-    landmarks = read_meta("landmarks.json")
-    class_ids = {x["id"] for x in landmarks} if isinstance(landmarks, list) else set()
+    landmarks: list[dict[str, Any]] = read_meta("landmarks.json") or []
+    class_ids = {str(x["id"]) for x in landmarks}
     split = read_meta("split_manifest.json").get("classes", {})
     heldout = read_meta("qa_eval_heldout_v516.json")
     heldout_items = heldout.get("items", [])
@@ -117,7 +128,7 @@ def evaluation_coverage():
     }
 
 
-def main():
+def main() -> None:
     ap = argparse.ArgumentParser(description="Tái lập toàn bộ số liệu hiện hành (offline).")
     ap.add_argument("--with-blip", action="store_true", help="thêm đo baseline BLIP bằng .venv_gpu (cần GPU)")
     ap.add_argument("--online", action="store_true", help="cho phép tải mô hình từ Hugging Face nếu thiếu")
@@ -145,7 +156,7 @@ def main():
                 "Web vẫn chạy đúng vì index đã chứa đặc trưng của chúng; tái lập ĐÚNG số liệu cần bộ ảnh đầy đủ. "
                 "Thêm --allow-missing-images để vẫn chạy trên phần còn lại (số sẽ khác báo cáo).")
 
-    qa_runs = {
+    qa_runs: dict[str, tuple[dict[str, str], str]] = {
         "212": ({}, "benchmark_qa_retrieval.json"),
         "dev": ({"QA_EVAL_FILE": "vqa_dataset/data/metadata/qa_dev_v521.json",
                  "QA_EVAL_OUT": "artifacts/benchmark_qa_dev_current.json"}, "benchmark_qa_dev_current.json"),
@@ -156,7 +167,7 @@ def main():
         # 1. Dữ liệu sạch trước đã: ảnh trùng khác nhãn / rò rỉ giữa các tập làm mọi số liệu sai.
         run_step(1, "audit_duplicates", [PY, "scripts/audit_duplicates.py"], env)
         audit = load("duplicate_audit.json") or {}
-        problems = {k: len(audit.get(k, [])) for k in ("cross_class", "cross_split_same_class", "cross_set")}
+        problems = {k: len(audit.get(k) or ()) for k in ("cross_class", "cross_split_same_class", "cross_set")}
         if any(problems.values()):
             raise SystemExit(f"[DỪNG] Kiểm tra ảnh trùng phát hiện vấn đề {problems} — xem "
                              "artifacts/duplicate_audit.json, xử lý (audit_duplicates.py --quarantine) rồi chạy lại.")
@@ -195,10 +206,10 @@ def main():
         # V5.39: bản nộp không kèm artifacts/pipeline_logs/ -> giữ kết quả hồi quy đã ghi, không ghi đè "chưa chạy"
         tests = previous_summary.get("regression_tests") or tests
 
-    def d_hit(r):
-        return ((r.get("overall") or {}).get("deployed") or {}).get("hit@1")
+    def d_hit(r: dict[str, Any]) -> Any:
+        return sub(sub(r, "overall"), "deployed").get("hit@1")
 
-    s = {
+    s: dict[str, Any] = {
         "version": version,
         "metrics_version": recorded_version if args.summary_only else version,
         "metrics_recomputed": not args.summary_only,
@@ -220,30 +231,31 @@ def main():
             "unknown_false_positive_rate", "unknown_false_positive_rate_ci95", "auroc_score", "auroc_margin",
             "auto_or_suggest_top3", "auto_or_suggest_top5")},
         "thresholds": cal.get("decision"),
-        "question_mention": {"known_with_correct_name": (men.get("known_accuracy") or {}).get("question_with_correct_name"),
-                             "unknown_with_random_name": (men.get("unknown_false_accept") or {}).get("question_names_random_landmark")},
+        "question_mention": {"known_with_correct_name": sub(men, "known_accuracy").get("question_with_correct_name"),
+                             "unknown_with_random_name": sub(men, "unknown_false_accept").get("question_names_random_landmark")},
         "qa_deployed_hit1": {k: d_hit(v) for k, v in qa.items()},
-        "qa_out_of_kb_false_rate": (qa["212"].get("out_of_kb") or {}).get("false_answer_rate"),
+        "qa_out_of_kb_false_rate": sub(qa["212"], "out_of_kb").get("false_answer_rate"),
         "regression_tests": tests,
         "end_to_end": {
-            "pairs": (e2e.get("known") or {}).get("n"),
-            "correct": (e2e.get("known") or {}).get("contains_gold"),
-            "answered_wrong": (e2e.get("known") or {}).get("answered_wrong"),
-            "not_answered": (e2e.get("known") or {}).get("abstained"),
-            "unknown_images_answered": (e2e.get("unknown") or {}).get("answered"),
-            "out_of_kb_answered_from_kb": (e2e.get("out_of_kb") or {}).get("answered_from_kb"),
+            "pairs": sub(e2e, "known").get("n"),
+            "correct": sub(e2e, "known").get("contains_gold"),
+            "answered_wrong": sub(e2e, "known").get("answered_wrong"),
+            "not_answered": sub(e2e, "known").get("abstained"),
+            "unknown_images_answered": sub(e2e, "unknown").get("answered"),
+            "out_of_kb_answered_from_kb": sub(e2e, "out_of_kb").get("answered_from_kb"),
         },
-        "blip_baseline_test_correct": (blip.get("finetuned_known") or {}).get("contains_gold"),
+        "blip_baseline_test_correct": sub(blip, "finetuned_known").get("contains_gold"),
         "independent_qa": {"measured_version": independent.get("version"),
                            "answerable": independent.get("answerable"), "abstain": independent.get("abstain")},
     }
     (ART / "pipeline_summary.json").write_text(json.dumps(s, ensure_ascii=False, indent=1), encoding="utf-8")
 
-    def f(x, nd=3):
+    def f(x: Any, nd: int = 3) -> str:
         if x is None:
             return "–"
         if isinstance(x, (list, tuple)):  # khoảng tin cậy
-            return "[" + "–".join(f"{v:.2f}" for v in x) + "]"
+            vals = cast("Sequence[Any]", x)
+            return "[" + "–".join(f"{v:.2f}" for v in vals) + "]"
         return f"{x:.{nd}f}" if isinstance(x, float) else str(x)
 
     r, e = s["recognition_test"], s["end_to_end"]

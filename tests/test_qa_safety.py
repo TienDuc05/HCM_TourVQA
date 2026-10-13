@@ -131,7 +131,7 @@ class WikipediaQaSafetyTests(unittest.TestCase):
         )
         for landmark_id, title in cases:
             with self.subTest(title=title):
-                self.assertFalse(knowledge._is_about_place(fast.LANDMARK_BY_ID[landmark_id], title))
+                self.assertFalse(knowledge.is_about_place(fast.LANDMARK_BY_ID[landmark_id], title))
 
     def test_declared_and_shortened_titles_remain_supported(self):
         cases = (
@@ -144,7 +144,7 @@ class WikipediaQaSafetyTests(unittest.TestCase):
         )
         for landmark_id, title in cases:
             with self.subTest(title=title):
-                self.assertTrue(knowledge._is_about_place(fast.LANDMARK_BY_ID[landmark_id], title))
+                self.assertTrue(knowledge.is_about_place(fast.LANDMARK_BY_ID[landmark_id], title))
 
     def test_wrong_article_is_rejected_before_extract(self):
         place = fast.LANDMARK_BY_ID["chuagiaclam"]

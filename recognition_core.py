@@ -48,11 +48,21 @@ import json
 import math
 import os
 import time
-from collections.abc import Mapping
+from collections.abc import Callable, Iterable, Mapping, Sequence
 from pathlib import Path
-from typing import Any
+from typing import Any, cast
 
 import numpy as np
+import numpy.typing as npt
+
+# R, Z, S… là ký hiệu toán học trong docstring ở trên (ma trận điểm truy hồi / zero-shot), được chuẩn hoá lại
+# ngay trong hàm — giữ tên cho dễ đối chiếu công thức, nên tắt quy tắc "hằng số viết hoa bị gán lại" cho file này.
+# pyright: reportConstantRedefinition=false
+
+FloatArray = npt.NDArray[np.float64]
+IntArray = npt.NDArray[np.int64]
+BoolArray = npt.NDArray[np.bool_]
+PathLike = str | os.PathLike[str]
 
 CALIBRATION_VERSION = "5.7"
 
@@ -65,7 +75,7 @@ AGG_MAX_WEIGHT = 0.58
 # trên 331 embedding Reference thật (điểm cân bằng cao nhất ở T≈0.71,
 # M≈0.04 khi chỉ dùng truy hồi ảnh). Chỉ là điểm khởi đầu — số liệu đưa vào
 # báo cáo phải chạy với ngưỡng đã hiệu chỉnh.
-DEFAULT_THRESHOLDS = {
+DEFAULT_THRESHOLDS: dict[str, Any] = {
     "fusion_weight": 0.0,
     "accept_score": 0.72,
     "accept_margin": 0.040,
@@ -77,7 +87,7 @@ DEFAULT_THRESHOLDS = {
     "background_margin": None,
 }
 
-ENV_OVERRIDES = {
+ENV_OVERRIDES: dict[str, tuple[str, Callable[[str], Any]]] = {
     "fusion_weight": ("RECOG_FUSION_WEIGHT", float),
     "accept_score": ("RECOG_ACCEPT_SCORE", float),
     "accept_margin": ("RECOG_ACCEPT_MARGIN", float),
@@ -94,7 +104,8 @@ FUSION_WEIGHT_GRID = (0.0, 0.5, 1.0, 1.5, 2.0, 3.0)
 # Điểm truy hồi theo lớp
 # ---------------------------------------------------------------------------
 
-def retrieval_class_scores(sims, ref_labels, n_classes, topk=AGG_TOPK):
+def retrieval_class_scores(sims: npt.ArrayLike, ref_labels: npt.ArrayLike, n_classes: int,
+                           topk: int = AGG_TOPK) -> tuple[FloatArray, IntArray, FloatArray]:
     """Gộp độ tương đồng với từng ảnh Reference thành điểm theo lớp.
 
     sims:       (N_ref,) cosine giữa ảnh truy vấn và từng ảnh Reference
@@ -102,20 +113,20 @@ def retrieval_class_scores(sims, ref_labels, n_classes, topk=AGG_TOPK):
     Trả về (scores, support, best), mỗi mảng dài n_classes. Lớp không có ảnh
     Reference nào nhận NaN.
     """
-    sims = np.asarray(sims, dtype=np.float64)
-    ref_labels = np.asarray(ref_labels, dtype=np.int64)
+    sims_a = np.asarray(sims, dtype=np.float64)
+    labels_a = np.asarray(ref_labels, dtype=np.int64)
     scores = np.full(n_classes, np.nan)
     support = np.zeros(n_classes, dtype=np.int64)
     best = np.full(n_classes, np.nan)
-    if sims.size == 0:
+    if sims_a.size == 0:
         return scores, support, best
 
-    order = np.argsort(-sims, kind="stable")
-    buckets = [[] for _ in range(n_classes)]
+    order = np.argsort(-sims_a, kind="stable")
+    buckets: list[list[float]] = [[] for _ in range(n_classes)]
     for i in order:
-        c = ref_labels[i]
+        c = int(labels_a[i])
         if len(buckets[c]) < topk:
-            buckets[c].append(sims[i])
+            buckets[c].append(float(sims_a[i]))
     for c, vals in enumerate(buckets):
         if vals:
             v = np.asarray(vals)
@@ -125,15 +136,16 @@ def retrieval_class_scores(sims, ref_labels, n_classes, topk=AGG_TOPK):
     return scores, support, best
 
 
-def retrieval_matrix(sims_matrix, ref_labels, n_classes):
+def retrieval_matrix(sims_matrix: npt.ArrayLike, ref_labels: npt.ArrayLike,
+                     n_classes: int) -> tuple[FloatArray, IntArray, FloatArray]:
     """Áp retrieval_class_scores cho từng hàng. Trả về (R, SUPPORT, BEST)."""
-    sims_matrix = np.atleast_2d(np.asarray(sims_matrix, dtype=np.float64))
-    n = sims_matrix.shape[0]
+    sims_m = np.atleast_2d(np.asarray(sims_matrix, dtype=np.float64))
+    n = sims_m.shape[0]
     R = np.full((n, n_classes), np.nan)
     SUP = np.zeros((n, n_classes), dtype=np.int64)
     BEST = np.full((n, n_classes), np.nan)
     for i in range(n):
-        R[i], SUP[i], BEST[i] = retrieval_class_scores(sims_matrix[i], ref_labels, n_classes)
+        R[i], SUP[i], BEST[i] = retrieval_class_scores(sims_m[i], ref_labels, n_classes)
     return R, SUP, BEST
 
 
@@ -141,7 +153,7 @@ def retrieval_matrix(sims_matrix, ref_labels, n_classes):
 # Hàm quyết định dùng chung
 # ---------------------------------------------------------------------------
 
-def _fill_missing(R):
+def _fill_missing(R: npt.ArrayLike) -> FloatArray:
     """Lớp chưa có ảnh Reference: lấy điểm thấp nhất của hàng đó, để lớp này
     vẫn có thể thắng nhờ zero-shot nhưng không được ưu tiên vô cớ."""
     R = np.array(R, dtype=np.float64, copy=True)
@@ -154,29 +166,29 @@ def _fill_missing(R):
     return R
 
 
-def fused_scores(R, Z, weight):
+def fused_scores(R: npt.ArrayLike | None, Z: npt.ArrayLike, weight: float) -> tuple[FloatArray, BoolArray]:
     """Điểm hợp nhất s = r + w*z cho cả lô. R có thể là None (không có index)."""
     Z = np.atleast_2d(np.asarray(Z, dtype=np.float64))
     if R is None:
-        return Z.copy(), np.ones(Z.shape[0], dtype=bool)
+        return Z.copy(), np.ones(int(Z.shape[0]), dtype=np.bool_)
     R = np.atleast_2d(np.asarray(R, dtype=np.float64))
-    no_index = np.isnan(R).all(axis=1)
+    no_index: BoolArray = np.asarray(np.isnan(R).all(axis=1), dtype=np.bool_)
     S = _fill_missing(R) + weight * Z
     S[no_index] = Z[no_index]
     return S, no_index
 
 
-def top2(S):
+def top2(S: FloatArray) -> tuple[IntArray, FloatArray, FloatArray, IntArray]:
     """Chỉ số lớp đứng đầu, điểm đứng đầu và khoảng cách với lớp thứ hai."""
     order = np.argsort(-S, axis=1, kind="stable")
     pred = order[:, 0]
-    rows = np.arange(S.shape[0])
+    rows: IntArray = np.arange(int(S.shape[0]))
     score = S[rows, pred]
     second = S[rows, order[:, 1]] if S.shape[1] > 1 else np.zeros_like(score)
     return pred, score, score - second, order
 
 
-def split_background(R, n_classes):
+def split_background(R: npt.ArrayLike | None, n_classes: int) -> tuple[FloatArray | None, FloatArray | None]:
     """Tách cột điểm lớp nền (nếu R có n_classes + 1 cột). Trả về (R, bg)."""
     if R is None:
         return None, None
@@ -186,7 +198,7 @@ def split_background(R, n_classes):
     return R, None
 
 
-def decide_batch(R, Z, th):
+def decide_batch(R: npt.ArrayLike | None, Z: npt.ArrayLike, th: Mapping[str, Any] | None) -> dict[str, Any]:
     """Luật quyết định V5.7 (+ lớp nền V5.11) cho cả lô ảnh.
 
     Trả về dict các mảng: pred, known, score (điểm hợp nhất), margin,
@@ -200,28 +212,29 @@ def decide_batch(R, Z, th):
     pred, score, margin, order = top2(S)
 
     z_top = np.argmax(Z, axis=1)
+    agree: BoolArray
     if R is None:
-        agree = np.ones(Z.shape[0], dtype=bool)
+        agree = np.ones(int(Z.shape[0]), dtype=np.bool_)
     else:
         Rf = _fill_missing(np.atleast_2d(np.asarray(R, dtype=np.float64)))
-        r_top = np.where(no_index, z_top, np.argmax(np.nan_to_num(Rf, nan=-np.inf), axis=1))
+        r_top = cast(IntArray, np.where(no_index, z_top, np.argmax(np.nan_to_num(Rf, nan=-np.inf), axis=1)))
         agree = r_top == z_top
 
-    T = np.where(no_index, th["zero_shot_score"], th["accept_score"])
-    M = np.where(no_index, th["zero_shot_margin"], th["accept_margin"])
-    ok_score = score >= T
-    ok_margin = margin >= M
-    ok_agree = agree | (not bool(th["require_agreement"])) | no_index
+    T = cast(FloatArray, np.where(no_index, th["zero_shot_score"], th["accept_score"]))
+    M = cast(FloatArray, np.where(no_index, th["zero_shot_margin"], th["accept_margin"]))
+    ok_score: BoolArray = score >= T
+    ok_margin: BoolArray = margin >= M
+    ok_agree: BoolArray = agree | (not bool(th["require_agreement"])) | no_index
 
-    rows = np.arange(Z.shape[0])
+    rows: IntArray = np.arange(int(Z.shape[0]))
     if bg is None:
-        bg_gap = np.full(Z.shape[0], np.inf)
+        bg_gap = np.full(int(Z.shape[0]), np.inf)
     else:
-        r_pred = _fill_missing(R)[rows, pred]
+        r_pred = _fill_missing(R if R is not None else Z)[rows, pred]
         bg_gap = np.where(np.isnan(bg), np.inf, r_pred - bg)
     B = th.get("background_margin")
-    ok_bg = np.ones(Z.shape[0], dtype=bool) if B is None else ((bg_gap >= float(B)) | no_index)
-    known = ok_score & ok_margin & ok_agree & ok_bg
+    ok_bg = np.ones(int(Z.shape[0]), dtype=np.bool_) if B is None else ((bg_gap >= float(B)) | no_index)
+    known: BoolArray = ok_score & ok_margin & ok_agree & ok_bg
 
     reason = np.where(
         known, "accepted",
@@ -240,7 +253,7 @@ def decide_batch(R, Z, th):
 # Luật V5.6 (tái hiện CHÍNH XÁC để làm ablation trước/sau trên cùng tập Test)
 # ---------------------------------------------------------------------------
 
-V56 = {
+V56: dict[str, float] = {
     "RETRIEVAL_STRONG": 0.72, "RETRIEVAL_MIN": 0.60, "RETRIEVAL_MARGIN": 0.035,
     "ZERO_SHOT_MIN": 0.245, "ZERO_SHOT_MARGIN": 0.010,
     "BOOTSTRAP_DIRECT_ACCEPT": 0.80, "BOOTSTRAP_AGREEMENT_ACCEPT": 0.58,
@@ -248,33 +261,35 @@ V56 = {
 }
 
 
-def legacy_v56_decide(sims, z, ref_labels, n_classes, p=V56, class_ids=None):
+def legacy_v56_decide(sims: npt.ArrayLike, z: npt.ArrayLike, ref_labels: npt.ArrayLike, n_classes: int,
+                      p: Mapping[str, float] = V56,
+                      class_ids: Sequence[str] | None = None) -> tuple[int, bool, list[int]]:
     """Tái hiện nguyên văn recognize_open_set() của V5.6 (kể cả việc chỉ xét
     100 ảnh gần nhất). CHỈ dùng để đo đối chứng, không dùng khi vận hành.
     Trả về (pred, known, top5_ids)."""
-    sims = np.asarray(sims, dtype=np.float64)
-    z = np.asarray(z, dtype=np.float64)
-    ref_labels = np.asarray(ref_labels, dtype=np.int64)
+    sims_a = np.asarray(sims, dtype=np.float64)
+    z_a = np.asarray(z, dtype=np.float64)
+    labels_a = np.asarray(ref_labels, dtype=np.int64)
 
-    z_order = np.argsort(-z, kind="stable")[:5]
-    z_score = z[z_order[0]]
-    z_margin = z_score - z[z_order[1]]
+    z_order = np.argsort(-z_a, kind="stable")[:5]
+    z_score = z_a[z_order[0]]
+    z_margin = z_score - z_a[z_order[1]]
     z_known = z_score >= p["ZERO_SHOT_MIN"] and z_margin >= p["ZERO_SHOT_MARGIN"]
     zid = int(z_order[0])
 
-    if sims.size == 0:
+    if sims_a.size == 0:
         return zid, bool(z_known), [int(x) for x in z_order]
 
-    indexed_counts = np.bincount(ref_labels, minlength=n_classes)
+    indexed_counts = np.bincount(labels_a, minlength=n_classes)
     coverage = (indexed_counts > 0).sum() / max(1, n_classes)
 
     # Giữ đúng kiểu argsort mặc định như V5.6: khi có ảnh trùng (điểm hoà ở
     # ranh giới 100 ảnh), kiểu sắp khác sẽ chọn tập 100 ảnh khác.
-    order = np.argsort(-sims.astype(np.float32))[: min(100, sims.size)]
-    per = {}
+    order = np.argsort(-sims_a.astype(np.float32))[: min(100, sims_a.size)]
+    per: dict[int, list[float]] = {}
     for i in order:
-        per.setdefault(int(ref_labels[i]), []).append(float(sims[i]))
-    places = []
+        per.setdefault(int(labels_a[i]), []).append(float(sims_a[i]))
+    places: list[tuple[float, int, float, int]] = []
     for lid, vals in per.items():
         b = sorted(vals, reverse=True)[:5]
         agg = 0.58 * max(b) + 0.42 * (sum(b) / len(b))
@@ -319,18 +334,20 @@ def legacy_v56_decide(sims, z, ref_labels, n_classes, p=V56, class_ids=None):
 # Hiệu chỉnh (dò lưới) — dùng decide_batch() nên khớp tuyệt đối với vận hành
 # ---------------------------------------------------------------------------
 
-def _grid(values, n, lo_q=0.0, hi_q=1.0):
-    values = np.asarray(values, dtype=np.float64)
-    values = values[np.isfinite(values)]
-    if values.size == 0:
+def _grid(values: npt.ArrayLike, n: int, lo_q: float = 0.0, hi_q: float = 1.0) -> FloatArray:
+    vals = np.asarray(values, dtype=np.float64)
+    vals = vals[np.isfinite(vals)]
+    if vals.size == 0:
         return np.array([0.0])
-    qs = np.quantile(values, np.linspace(lo_q, hi_q, n))
+    qs = np.quantile(vals, np.linspace(lo_q, hi_q, n))
     return np.unique(np.round(qs, 6))
 
 
-def sweep(R_known, Z_known, y_known, R_unknown, Z_unknown,
-          weights=FUSION_WEIGHT_GRID, n_score=41, n_margin=25, max_fpr=None,
-          base=None, n_bg=15):
+def sweep(R_known: npt.ArrayLike | None, Z_known: npt.ArrayLike, y_known: npt.ArrayLike,
+          R_unknown: npt.ArrayLike | None, Z_unknown: npt.ArrayLike | None,
+          weights: Iterable[float] = FUSION_WEIGHT_GRID, n_score: int = 41, n_margin: int = 25,
+          max_fpr: float | None = None, base: Mapping[str, Any] | None = None,
+          n_bg: int = 15) -> tuple[dict[str, Any], list[dict[str, Any]]]:
     """Dò (w, T, M, require_agreement) để tối đa điểm cân bằng
         balanced = ( known_acc + unknown_reject ) / 2
     trong đó known_acc = tỉ lệ ảnh đã biết được CHẤP NHẬN VÀ đúng lớp.
@@ -340,36 +357,36 @@ def sweep(R_known, Z_known, y_known, R_unknown, Z_unknown,
     đồng thuận (mô hình đơn giản hơn ít rủi ro quá khớp tập Validation nhỏ).
     """
     base = {**DEFAULT_THRESHOLDS, **(base or {})}
-    y_known = np.asarray(y_known)
-    n_k = len(y_known)
+    y_k = np.asarray(y_known)
+    n_k = len(y_k)
     n_u = 0 if Z_unknown is None else np.atleast_2d(Z_unknown).shape[0]
     if n_k == 0:
         raise ValueError("Không có ảnh Validation đã biết để hiệu chỉnh.")
 
-    candidates = []
+    candidates: list[dict[str, Any]] = []
     for w in weights:
         for req in (False, True):
-            th = {**base, "fusion_weight": w, "require_agreement": req,
+            th: dict[str, Any] = {**base, "fusion_weight": w, "require_agreement": req,
                   "accept_score": -np.inf, "accept_margin": -np.inf, "background_margin": None}
             dk = decide_batch(R_known, Z_known, th)
-            du = decide_batch(R_unknown, Z_unknown, th) if n_u else None
-            all_scores = np.concatenate([dk["score"], du["score"]]) if n_u else dk["score"]
-            all_margins = np.concatenate([dk["margin"], du["margin"]]) if n_u else dk["margin"]
+            du = decide_batch(R_unknown, Z_unknown, th) if Z_unknown is not None and n_u else None
+            all_scores = np.concatenate([dk["score"], du["score"]]) if du is not None else dk["score"]
+            all_margins = np.concatenate([dk["margin"], du["margin"]]) if du is not None else dk["margin"]
             T_grid = _grid(all_scores, n_score)
             M_grid = np.unique(np.concatenate([[0.0], _grid(all_margins, n_margin, 0.0, 0.95)]))
             # V5.11: lưới cho background_margin; -inf = tắt (lưu là None)
-            all_gaps = np.concatenate([dk["bg_gap"], du["bg_gap"]]) if n_u else dk["bg_gap"]
+            all_gaps = np.concatenate([dk["bg_gap"], du["bg_gap"]]) if du is not None else dk["bg_gap"]
             finite = all_gaps[np.isfinite(all_gaps)]
             B_grid = np.concatenate([[-np.inf], _grid(finite, n_bg, 0.0, 0.9) if finite.size else []])
 
-            k_correct = dk["pred"] == y_known
+            k_correct = dk["pred"] == y_k
             k_agree = dk["agree"] | (not req)
             # (n, |T|, |M|, |B|)
             k_acc = ((dk["score"][:, None, None, None] >= T_grid[None, :, None, None])
                      & (dk["margin"][:, None, None, None] >= M_grid[None, None, :, None])
                      & (dk["bg_gap"][:, None, None, None] >= B_grid[None, None, None, :])
                      & (k_correct & k_agree)[:, None, None, None]).mean(axis=0)
-            if n_u:
+            if du is not None:
                 u_agree = du["agree"] | (not req)
                 u_accept = ((du["score"][:, None, None, None] >= T_grid[None, :, None, None])
                             & (du["margin"][:, None, None, None] >= M_grid[None, None, :, None])
@@ -396,7 +413,7 @@ def sweep(R_known, Z_known, y_known, R_unknown, Z_unknown,
     if max_fpr is not None and n_u:
         pool = [c for c in candidates if c["fpr"] <= max_fpr + 1e-12] or candidates
 
-    def key(c):
+    def key(c: dict[str, Any]) -> tuple[Any, ...]:
         main = c["known_acc"] if (max_fpr is not None and n_u) else c["balanced"]
         return (round(main, 12), round(c["unknown_reject"], 12), -c["fusion_weight"],
                 not c["require_agreement"], c["background_margin"] is None)
@@ -416,9 +433,9 @@ def sweep(R_known, Z_known, y_known, R_unknown, Z_unknown,
     t_c, m_c = float(np.median(t_vals)), float(np.median(m_vals))
     t_span = max(1e-9, float(t_vals.max() - t_vals.min()))
     m_span = max(1e-9, float(m_vals.max() - m_vals.min()))
-    best = min(plateau, key=lambda c: ((c["accept_score"] - t_c) / t_span) ** 2
-               + ((c["accept_margin"] - m_c) / m_span) ** 2)
-    best = {**best, "plateau_size": len(plateau)}
+    closest = min(plateau, key=lambda c: ((c["accept_score"] - t_c) / t_span) ** 2
+                  + ((c["accept_margin"] - m_c) / m_span) ** 2)
+    best: dict[str, Any] = {**closest, "plateau_size": len(plateau)}
     ranked = sorted(pool, key=key, reverse=True)
     return best, ranked
 
@@ -427,7 +444,7 @@ def sweep(R_known, Z_known, y_known, R_unknown, Z_unknown,
 # Độ đo
 # ---------------------------------------------------------------------------
 
-def wilson_ci(k, n, z=1.96):
+def wilson_ci(k: float, n: int, z: float = 1.96) -> tuple[float | None, float | None]:
     """Khoảng tin cậy 95% Wilson cho tỉ lệ k/n (ổn định hơn xấp xỉ chuẩn khi n nhỏ)."""
     if n == 0:
         return (None, None)
@@ -438,15 +455,15 @@ def wilson_ci(k, n, z=1.96):
     return (max(0.0, c - h), min(1.0, c + h))
 
 
-def auroc(pos, neg):
+def auroc(pos: npt.ArrayLike, neg: npt.ArrayLike) -> float | None:
     """AUROC: xác suất một ảnh đã biết có điểm cao hơn một ảnh lạ (hoà tính 0,5).
     Độ đo KHÔNG phụ thuộc ngưỡng — phản ánh khả năng tách hai nhóm của điểm số."""
-    pos = np.asarray(pos, dtype=np.float64)
-    neg = np.asarray(neg, dtype=np.float64)
-    if pos.size == 0 or neg.size == 0:
+    pos_a = np.asarray(pos, dtype=np.float64)
+    neg_a = np.asarray(neg, dtype=np.float64)
+    if pos_a.size == 0 or neg_a.size == 0:
         return None
-    gt = (pos[:, None] > neg[None, :]).mean()
-    eq = (pos[:, None] == neg[None, :]).mean()
+    gt = (pos_a[:, None] > neg_a[None, :]).mean()
+    eq = (pos_a[:, None] == neg_a[None, :]).mean()
     return float(gt + 0.5 * eq)
 
 
@@ -454,14 +471,14 @@ def auroc(pos, neg):
 # Nạp / ghi ngưỡng
 # ---------------------------------------------------------------------------
 
-def index_fingerprint(meta_path):
+def index_fingerprint(meta_path: PathLike) -> str | None:
     """Dấu vân tay của image index = hash danh sách ảnh Reference. Dùng để
     phát hiện ngưỡng được hiệu chỉnh cho một index KHÁC index đang chạy."""
-    meta_path = Path(meta_path)
-    if not meta_path.exists():
+    mp = Path(meta_path)
+    if not mp.exists():
         return None
     try:
-        meta = json.loads(meta_path.read_text(encoding="utf-8"))
+        meta: list[dict[str, Any]] = json.loads(mp.read_text(encoding="utf-8"))
         files = sorted(f"{m.get('landmark_id')}|{m.get('file')}" for m in meta)
     except Exception:
         return None
@@ -474,25 +491,29 @@ def load_thresholds(calib_path: str | os.PathLike[str], index_meta_path: str | o
     """Trả về (thresholds, info). info['source'] ∈ {'default','calibrated'};
     info['warnings'] liệt kê lý do nếu file hiệu chỉnh bị bỏ qua/không khớp."""
     environ = os.environ if environ is None else environ
-    th = dict(DEFAULT_THRESHOLDS)
-    info = {"source": "default", "warnings": [], "env_overrides": [], "path": str(calib_path)}
+    th: dict[str, Any] = dict(DEFAULT_THRESHOLDS)
+    warnings: list[str] = []
+    overrides: list[str] = []
+    info: dict[str, Any] = {"source": "default", "warnings": warnings, "env_overrides": overrides,
+                            "path": str(calib_path)}
 
     p = Path(calib_path)
     if p.exists():
+        data: dict[str, Any] | None
         try:
             data = json.loads(p.read_text(encoding="utf-8"))
         except Exception as exc:
             data = None
-            info["warnings"].append(f"Không đọc được {p.name}: {exc}")
+            warnings.append(f"Không đọc được {p.name}: {exc}")
         if data is not None:
             if str(data.get("version")) != CALIBRATION_VERSION or "decision" not in data:
-                info["warnings"].append(
+                warnings.append(
                     f"{p.name} là định dạng cũ (V5.6) — bỏ qua. Chạy lại "
                     "scripts/calibrate_recognition_thresholds.py.")
             elif model_id and data.get("clip_model") and data["clip_model"] != model_id:
                 # Ngưỡng của model khác (vd CLIP-only V5.9 khi web chạy CLIP+DINOv2):
                 # thang điểm khác hẳn -> dùng ngưỡng mặc định thay vì ngưỡng sai.
-                info["warnings"].append(
+                warnings.append(
                     f"{p.name} được hiệu chỉnh cho model {data['clip_model']}, còn index "
                     f"dùng {model_id} — bỏ qua. Chạy python scripts/prepare_experiment.py.")
             else:
@@ -503,29 +524,31 @@ def load_thresholds(calib_path: str | os.PathLike[str], index_meta_path: str | o
                 info["calibrated_at"] = data.get("created_at")
                 info["unknown_validation"] = data.get("counts", {}).get("unknown_validation")
                 if not info["unknown_validation"]:
-                    info["warnings"].append(
+                    warnings.append(
                         "Ngưỡng được hiệu chỉnh KHÔNG có ảnh ngoài phạm vi — khả năng "
                         "từ chối ảnh lạ chưa được kiểm soát.")
                 fp_now = index_fingerprint(index_meta_path) if index_meta_path else None
                 fp_cal = data.get("index_fingerprint")
                 if fp_now and fp_cal and fp_now != fp_cal:
-                    info["warnings"].append(
+                    warnings.append(
                         "Image index đã được build lại sau khi hiệu chỉnh — nên chạy lại "
                         "calibrate để ngưỡng khớp với index hiện tại.")
 
-    for key, (env, cast) in ENV_OVERRIDES.items():
+    for key, (env, convert) in ENV_OVERRIDES.items():
         raw = environ.get(env)
         if raw not in (None, ""):
             try:
-                th[key] = cast(raw)
-                info["env_overrides"].append(env)
+                th[key] = convert(raw)
+                overrides.append(env)
             except Exception:
-                info["warnings"].append(f"Bỏ qua {env}={raw!r}: không đúng định dạng.")
+                warnings.append(f"Bỏ qua {env}={raw!r}: không đúng định dạng.")
     return th, info
 
 
-def save_calibration(path, decision, metrics, counts, index_fp, clip_model, extra=None):
-    payload = {
+def save_calibration(path: PathLike, decision: Mapping[str, Any], metrics: Mapping[str, Any],
+                     counts: Mapping[str, Any], index_fp: str | None, clip_model: str,
+                     extra: Mapping[str, Any] | None = None) -> dict[str, Any]:
+    payload: dict[str, Any] = {
         "version": CALIBRATION_VERSION,
         "created_at": time.strftime("%Y-%m-%d %H:%M:%S"),
         "decision": {k: decision[k] for k in DEFAULT_THRESHOLDS if k in decision},
@@ -536,11 +559,11 @@ def save_calibration(path, decision, metrics, counts, index_fp, clip_model, extr
     }
     if extra:
         payload.update(extra)
-    path = Path(path)
-    path.parent.mkdir(parents=True, exist_ok=True)
-    tmp = path.with_suffix(".tmp")
+    out = Path(path)
+    out.parent.mkdir(parents=True, exist_ok=True)
+    tmp = out.with_suffix(".tmp")
     tmp.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
-    tmp.replace(path)
+    tmp.replace(out)
     return payload
 
 
@@ -551,20 +574,20 @@ def save_calibration(path, decision, metrics, counts, index_fp, clip_model, extr
 IMAGE_EXT = {".jpg", ".jpeg", ".png", ".webp", ".bmp"}
 
 
-def unknown_files(folder):
-    folder = Path(folder)
-    if not folder.exists():
+def unknown_files(folder: PathLike) -> list[Path]:
+    root = Path(folder)
+    if not root.exists():
         return []
-    return sorted(p for p in folder.rglob("*") if p.is_file() and p.suffix.lower() in IMAGE_EXT)
+    return sorted(p for p in root.rglob("*") if p.is_file() and p.suffix.lower() in IMAGE_EXT)
 
 
-def unknown_group(path):
+def unknown_group(path: PathLike) -> str:
     """Ảnh unknown đặt tên <uid>_<số>.<đuôi> — uid là địa danh gốc."""
     stem = Path(path).stem
     return stem.rsplit("_", 1)[0] if "_" in stem else stem
 
 
-def unknown_overlap(val_dir, test_dir):
+def unknown_overlap(val_dir: PathLike, test_dir: PathLike) -> list[str]:
     """Địa danh nằm ở CẢ hai tập unknown (phải rỗng, nếu không là rò rỉ)."""
     a = {unknown_group(p) for p in unknown_files(val_dir)}
     b = {unknown_group(p) for p in unknown_files(test_dir)}

@@ -577,6 +577,19 @@ gọi hàm riêng `_load_model` từ web_app; visual_qa nạp torch/transformers
 transformers chưa đủ). LỖI THẬT tìm được khi đọc visual_qa: bỏ dấu làm "tường" (wall) và "tượng" (statue) cùng thành
 "tuong" -> "Bức tường màu gì?" bị hỏi BLIP "the statue"; nay câu còn dấu quyết định (9/9 câu thử đúng; câu không dấu giữ
 cách đoán cũ). 62 + 5 + 15 kiểm thử qua; máy chủ thật chạy đúng (health, trang chủ, hỏi ảnh Landmark 81).
+(13/10) `run_pipeline.py`: 181 lỗi Pylance strict (180 kiểu + `reconfigure`) -> 0. Hàm `sub(d, key)` có kiểu thay cho
+`(d.get(k) or {})` (12 chỗ), `load()` luôn trả dict (mọi chỗ gọi đã `or {}`), kiểu cho 7 hàm, `Sequence` cho danh sách lệnh.
+Không có lỗi logic; bảng `--summary-only` in ra và `pipeline_summary.json` giống hệt trước khi sửa (trừ thời điểm tạo).
+(13/10) Pylance strict -> 0 lỗi ở ba file còn lại, chỉ thêm kiểu, không đổi hành vi: `recognition_core.py` 336 lỗi
+(bí danh `FloatArray` / `IntArray` / `BoolArray`; tham số bị gán lại kiểu khác đổi tên; R, Z… là ký hiệu toán nên tắt
+quy tắc "hằng số viết hoa bị gán lại" cho riêng file này) — so với bản gốc trên đặc trưng thật (decide_batch, sweep,
+legacy V5.6 từng ảnh Test, ngưỡng, độ đo): giống hệt ở 500/500 phép so. `general_knowledge_engine.py` 312 lỗi (hàm `_sub`
+có kiểu cho JSON của Wikipedia / practical_info; `_is_about_place` thành hàm công khai `is_about_place` vì
+open_world_engine dùng nó) — trả lời 1.903 câu (kho 605 câu + giữ riêng + phát triển + độc lập + 14 câu ngoài kho × 62
+địa danh; chặn mạng, chỉ dùng cache Wikipedia) trước và sau khi sửa: giống hệt từng câu. `open_world_engine.py` 216 lỗi
+(torch / transformers nạp qua importlib như visual_qa) — so với bản gốc: giống hệt ở 27.699 phép so (kiểm tên bài Wikipedia 130 ứng viên × 52 tiêu đề,
+trích câu trả lời từ 17 bài × 305 câu hỏi, run_open_world với VLM giả lập) và khi nạp THẬT SmolVLM mô tả 2 ảnh lạ.
+62 + 15 + 5 kiểm thử qua.
 
 **V5.37 (11/10) — sửa hỏi đáp trả sai, đo bộ độc lập, đóng gói bản nộp có số phiên bản.** Người dùng: "sửa QA
 trả sai, hoàn thiện đánh giá độc lập và đóng gói bản nộp đúng phiên bản".
