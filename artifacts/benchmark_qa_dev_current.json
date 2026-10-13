@@ -1,0 +1,1936 @@
+{
+  "test_set": "vqa_dataset\\data\\metadata\\qa_dev_v521.json",
+  "num_questions": 134,
+  "num_landmarks": 50,
+  "overall": {
+    "lexical": {
+      "hit@1": 0.5075,
+      "hit@3": 0.7388,
+      "mrr": 0.6475,
+      "n": 134
+    },
+    "semantic": {
+      "hit@1": 0.3507,
+      "hit@3": 0.5821,
+      "mrr": 0.5207,
+      "n": 134
+    },
+    "hybrid": {
+      "hit@1": 0.4254,
+      "hit@3": 0.7313,
+      "mrr": 0.5954,
+      "n": 134
+    },
+    "deployed": {
+      "hit@1": 0.8731,
+      "hit@3": null,
+      "mrr": null,
+      "n": 134
+    }
+  },
+  "by_category": {
+    "lexical": {
+      "kien_thuc_nen": {
+        "hit@1": 0.5926,
+        "hit@3": 0.8519,
+        "mrr": 0.7342,
+        "n": 54
+      },
+      "nhan_dien": {
+        "hit@1": 0.3182,
+        "hit@3": 0.5227,
+        "mrr": 0.4733,
+        "n": 44
+      },
+      "mo_ta": {
+        "hit@1": 0.6111,
+        "hit@3": 0.8333,
+        "mrr": 0.7306,
+        "n": 36
+      }
+    },
+    "semantic": {
+      "kien_thuc_nen": {
+        "hit@1": 0.3148,
+        "hit@3": 0.537,
+        "mrr": 0.4888,
+        "n": 54
+      },
+      "nhan_dien": {
+        "hit@1": 0.25,
+        "hit@3": 0.5,
+        "mrr": 0.4384,
+        "n": 44
+      },
+      "mo_ta": {
+        "hit@1": 0.5278,
+        "hit@3": 0.75,
+        "mrr": 0.6691,
+        "n": 36
+      }
+    },
+    "hybrid": {
+      "kien_thuc_nen": {
+        "hit@1": 0.4074,
+        "hit@3": 0.8333,
+        "mrr": 0.6086,
+        "n": 54
+      },
+      "nhan_dien": {
+        "hit@1": 0.3182,
+        "hit@3": 0.5,
+        "mrr": 0.4789,
+        "n": 44
+      },
+      "mo_ta": {
+        "hit@1": 0.5833,
+        "hit@3": 0.8611,
+        "mrr": 0.7177,
+        "n": 36
+      }
+    },
+    "deployed": {
+      "kien_thuc_nen": {
+        "hit@1": 0.8889,
+        "hit@3": null,
+        "mrr": null,
+        "n": 54
+      },
+      "nhan_dien": {
+        "hit@1": 0.8864,
+        "hit@3": null,
+        "mrr": null,
+        "n": 44
+      },
+      "mo_ta": {
+        "hit@1": 0.8333,
+        "hit@3": null,
+        "mrr": null,
+        "n": 36
+      }
+    }
+  },
+  "per_item": [
+    {
+      "id": "d001",
+      "question": "bao tang ao dai khai truong nam nao",
+      "gold": [
+        "baotangaodai_kien_thuc_nen_2"
+      ],
+      "rank_lexical": 1,
+      "rank_semantic": 4,
+      "rank_hybrid": 3,
+      "deployed_source": "fast_intent_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Bảo tàng khai trương khi nào?"
+    },
+    {
+      "id": "d002",
+      "question": "Bảo tàng trưng bày áo dài ở Thủ Đức là bảo tàng gì?",
+      "gold": [
+        "baotangaodai_nhan_dien_1"
+      ],
+      "rank_lexical": 3,
+      "rank_semantic": 2,
+      "rank_hybrid": 3,
+      "deployed_source": "fast_direct_fact",
+      "deployed_correct": true,
+      "deployed_matched_question": null
+    },
+    {
+      "id": "d003",
+      "question": "Khách nước ngoài có hay đến bảo tàng này không?",
+      "gold": [
+        "baotangchungtich_kien_thuc_nen_2"
+      ],
+      "rank_lexical": 2,
+      "rank_semantic": 1,
+      "rank_hybrid": 1,
+      "deployed_source": "fast_lexical_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Bảo tàng này thu hút chủ yếu đối tượng khách nào?"
+    },
+    {
+      "id": "d004",
+      "question": "Có phòng trưng bày nào nói về di chứng chiến tranh đặc biệt không?",
+      "gold": [
+        "baotangchungtich_mo_ta_2"
+      ],
+      "rank_lexical": 2,
+      "rank_semantic": 3,
+      "rank_hybrid": 3,
+      "deployed_source": "semantic_rag_local",
+      "deployed_correct": false,
+      "deployed_matched_question": "Bảo tàng Chứng tích Chiến tranh ở địa chỉ nào?"
+    },
+    {
+      "id": "d005",
+      "question": "Bảo tàng về chiến tranh này tên đầy đủ là gì?",
+      "gold": [
+        "baotangchungtich_nhan_dien_1"
+      ],
+      "rank_lexical": 11,
+      "rank_semantic": 10,
+      "rank_hybrid": 11,
+      "deployed_source": "fast_lexical_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Đây là địa danh nào?"
+    },
+    {
+      "id": "d006",
+      "question": "bao tang chung tich chien tranh nam o quan nao",
+      "gold": [
+        "baotangchungtich_nhan_dien_2"
+      ],
+      "rank_lexical": 2,
+      "rank_semantic": 7,
+      "rank_hybrid": 1,
+      "deployed_source": "fast_intent_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Bảo tàng nằm ở quận nào?"
+    },
+    {
+      "id": "d007",
+      "question": "bao tang lich su o quan nao",
+      "gold": [
+        "baotanglichsu_kien_thuc_nen_2"
+      ],
+      "rank_lexical": 2,
+      "rank_semantic": 9,
+      "rank_hybrid": 3,
+      "deployed_source": "fast_intent_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Bảo tàng nằm ở quận nào?"
+    },
+    {
+      "id": "d008",
+      "question": "Dinh thự chú Hỏa xây xong năm nào?",
+      "gold": [
+        "baotangmythuat_kien_thuc_nen_1"
+      ],
+      "rank_lexical": 2,
+      "rank_semantic": 1,
+      "rank_hybrid": 1,
+      "deployed_source": "fast_intent_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Toà nhà được xây dựng trong khoảng thời gian nào?"
+    },
+    {
+      "id": "d009",
+      "question": "Toà dinh thự màu vàng này là bảo tàng gì?",
+      "gold": [
+        "baotangmythuat_nhan_dien_1"
+      ],
+      "rank_lexical": 4,
+      "rank_semantic": 6,
+      "rank_hybrid": 5,
+      "deployed_source": "fast_intent_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Đây là công trình nào?"
+    },
+    {
+      "id": "d010",
+      "question": "bao tang phu nu nam bo co bao nhieu hien vat",
+      "gold": [
+        "baotangphununambo_kien_thuc_nen_2"
+      ],
+      "rank_lexical": 1,
+      "rank_semantic": 5,
+      "rank_hybrid": 1,
+      "deployed_source": "fast_lexical_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Bảo tàng quản lý bao nhiêu hiện vật?"
+    },
+    {
+      "id": "d011",
+      "question": "Trước đây toà nhà chính là nhà của vị thủ tướng nào?",
+      "gold": [
+        "baotangtonducthang_kien_thuc_nen_2"
+      ],
+      "rank_lexical": 1,
+      "rank_semantic": 1,
+      "rank_hybrid": 1,
+      "deployed_source": "semantic_rag_local",
+      "deployed_correct": true,
+      "deployed_matched_question": "Trước đây khối nhà chính của bảo tàng là gì?"
+    },
+    {
+      "id": "d012",
+      "question": "Bảo tàng Tôn Đức Thắng xây mới xong khi nào?",
+      "gold": [
+        "baotangtonducthang_kien_thuc_nen_3"
+      ],
+      "rank_lexical": 1,
+      "rank_semantic": 1,
+      "rank_hybrid": 1,
+      "deployed_source": "fast_intent_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Toà nhà bảo tàng hiện nay được xây dựng khi nào?"
+    },
+    {
+      "id": "d013",
+      "question": "bao tang thanh pho xay nam nao",
+      "gold": [
+        "baotangtphcm_kien_thuc_nen_1"
+      ],
+      "rank_lexical": 3,
+      "rank_semantic": 6,
+      "rank_hybrid": 5,
+      "deployed_source": "fast_intent_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Toà nhà được xây dựng trong khoảng thời gian nào?"
+    },
+    {
+      "id": "d014",
+      "question": "Trước 1975 toà nhà bảo tàng gọi là dinh gì?",
+      "gold": [
+        "baotangtphcm_kien_thuc_nen_2"
+      ],
+      "rank_lexical": 1,
+      "rank_semantic": 3,
+      "rank_hybrid": 2,
+      "deployed_source": "fast_intent_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Thời Việt Nam Cộng hòa toà nhà được gọi là gì?"
+    },
+    {
+      "id": "d015",
+      "question": "Lúc mới xây, toà nhà bảo tàng dự định làm gì?",
+      "gold": [
+        "baotangtphcm_mo_ta_2"
+      ],
+      "rank_lexical": 1,
+      "rank_semantic": 2,
+      "rank_hybrid": 1,
+      "deployed_source": "fast_lexical_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Ban đầu toà nhà được xây để làm gì?"
+    },
+    {
+      "id": "d016",
+      "question": "Toà nhà cổ màu trắng trên đường Lý Tự Trọng là bảo tàng gì?",
+      "gold": [
+        "baotangtphcm_nhan_dien_1"
+      ],
+      "rank_lexical": 5,
+      "rank_semantic": 6,
+      "rank_hybrid": 5,
+      "deployed_source": "fast_intent_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Đây là công trình nào?"
+    },
+    {
+      "id": "d017",
+      "question": "ten ben bach dang co tu nam nao",
+      "gold": [
+        "benbachdang_kien_thuc_nen_2"
+      ],
+      "rank_lexical": 1,
+      "rank_semantic": 2,
+      "rank_hybrid": 1,
+      "deployed_source": "fast_intent_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Tên gọi Bến Bạch Đằng có từ năm nào?"
+    },
+    {
+      "id": "d018",
+      "question": "Công viên Bến Bạch Đằng dài khoảng mấy km?",
+      "gold": [
+        "benbachdang_mo_ta_1"
+      ],
+      "rank_lexical": 1,
+      "rank_semantic": 1,
+      "rank_hybrid": 1,
+      "deployed_source": "fast_lexical_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Công viên bến sông dài khoảng bao nhiêu?"
+    },
+    {
+      "id": "d019",
+      "question": "Đêm giao thừa đến Bến Bạch Đằng để xem gì?",
+      "gold": [
+        "benbachdang_mo_ta_2"
+      ],
+      "rank_lexical": 3,
+      "rank_semantic": 1,
+      "rank_hybrid": 1,
+      "deployed_source": "semantic_rag_local",
+      "deployed_correct": true,
+      "deployed_matched_question": "Người dân thường đến đây vào dịp nào?"
+    },
+    {
+      "id": "d020",
+      "question": "Công viên ven sông Sài Gòn ở quận 1 này tên gì?",
+      "gold": [
+        "benbachdang_nhan_dien_1"
+      ],
+      "rank_lexical": 5,
+      "rank_semantic": 4,
+      "rank_hybrid": 4,
+      "deployed_source": "fast_intent_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Đây là địa danh nào?"
+    },
+    {
+      "id": "d021",
+      "question": "Bến Bạch Đằng nằm ở bờ nào của sông Sài Gòn?",
+      "gold": [
+        "benbachdang_nhan_dien_2"
+      ],
+      "rank_lexical": 1,
+      "rank_semantic": 2,
+      "rank_hybrid": 1,
+      "deployed_source": "fast_lexical_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Bến Bạch Đằng nằm bên dòng sông nào?"
+    },
+    {
+      "id": "d022",
+      "question": "Bác Hồ rời Bến Nhà Rồng vào ngày nào?",
+      "gold": [
+        "bennharong_kien_thuc_nen_1"
+      ],
+      "rank_lexical": 4,
+      "rank_semantic": 3,
+      "rank_hybrid": 3,
+      "deployed_source": "fast_intent_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Bến Nhà Rồng gắn với sự kiện lịch sử nào?"
+    },
+    {
+      "id": "d023",
+      "question": "ben nha rong co tu nam nao",
+      "gold": [
+        "bennharong_kien_thuc_nen_2"
+      ],
+      "rank_lexical": 1,
+      "rank_semantic": 12,
+      "rank_hybrid": 6,
+      "deployed_source": "fast_intent_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Bến Nhà Rồng được xây dựng vào năm nào?"
+    },
+    {
+      "id": "d024",
+      "question": "Trên nóc nhà có trang trí con vật gì?",
+      "gold": [
+        "bennharong_mo_ta_1"
+      ],
+      "rank_lexical": 8,
+      "rank_semantic": 1,
+      "rank_hybrid": 3,
+      "deployed_source": "semantic_rag_local",
+      "deployed_correct": true,
+      "deployed_matched_question": "Điểm đặc trưng trên mái toà nhà là gì?"
+    },
+    {
+      "id": "d025",
+      "question": "Đây có phải Bến Nhà Rồng không?",
+      "gold": [
+        "bennharong_nhan_dien_1"
+      ],
+      "rank_lexical": 10,
+      "rank_semantic": 7,
+      "rank_hybrid": 9,
+      "deployed_source": "semantic_rag_local",
+      "deployed_correct": false,
+      "deployed_matched_question": "Bến Nhà Rồng thuộc phường nào?"
+    },
+    {
+      "id": "d026",
+      "question": "Bây giờ Bến Nhà Rồng là bảo tàng gì?",
+      "gold": [
+        "bennharong_nhan_dien_2"
+      ],
+      "rank_lexical": 7,
+      "rank_semantic": 11,
+      "rank_hybrid": 9,
+      "deployed_source": "fast_lexical_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Hiện nay công trình này là gì?"
+    },
+    {
+      "id": "d027",
+      "question": "bitexco xay xong nam nao",
+      "gold": [
+        "bitexco_kien_thuc_nen_1"
+      ],
+      "rank_lexical": 1,
+      "rank_semantic": 3,
+      "rank_hybrid": 1,
+      "deployed_source": "needs_external",
+      "deployed_correct": false,
+      "deployed_matched_question": null
+    },
+    {
+      "id": "d028",
+      "question": "Muốn ngắm toàn cảnh Sài Gòn trên Bitexco thì lên đài nào?",
+      "gold": [
+        "bitexco_kien_thuc_nen_2"
+      ],
+      "rank_lexical": 1,
+      "rank_semantic": 7,
+      "rank_hybrid": 2,
+      "deployed_source": "semantic_rag_local",
+      "deployed_correct": true,
+      "deployed_matched_question": "Đài quan sát trên đỉnh toà nhà tên là gì?"
+    },
+    {
+      "id": "d029",
+      "question": "Kiến trúc sư lấy ý tưởng từ loài hoa nào để thiết kế Bitexco?",
+      "gold": [
+        "bitexco_mo_ta_1"
+      ],
+      "rank_lexical": 1,
+      "rank_semantic": 1,
+      "rank_hybrid": 1,
+      "deployed_source": "fast_intent_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Thiết kế toà nhà lấy cảm hứng từ hình ảnh gì?"
+    },
+    {
+      "id": "d030",
+      "question": "Toà tháp hình búp sen ở quận 1 là toà gì?",
+      "gold": [
+        "bitexco_nhan_dien_1"
+      ],
+      "rank_lexical": 3,
+      "rank_semantic": 3,
+      "rank_hybrid": 3,
+      "deployed_source": "fast_intent_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Toà nhà trong ảnh tên là gì?"
+    },
+    {
+      "id": "d031",
+      "question": "Bưu điện trung tâm hoàn thành vào năm nào?",
+      "gold": [
+        "buudien_kien_thuc_nen_1"
+      ],
+      "rank_lexical": 3,
+      "rank_semantic": 1,
+      "rank_hybrid": 1,
+      "deployed_source": "fast_intent_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Bưu điện được xây dựng trong khoảng thời gian nào?"
+    },
+    {
+      "id": "d032",
+      "question": "Có phải Eiffel thiết kế bưu điện không?",
+      "gold": [
+        "buudien_kien_thuc_nen_3"
+      ],
+      "rank_lexical": 1,
+      "rank_semantic": 6,
+      "rank_hybrid": 3,
+      "deployed_source": "fast_intent_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Ai là người thiết kế Bưu điện trung tâm Sài Gòn?"
+    },
+    {
+      "id": "d033",
+      "question": "ben trong buu dien co gi dac sac khong",
+      "gold": [
+        "buudien_mo_ta_1"
+      ],
+      "rank_lexical": 7,
+      "rank_semantic": 7,
+      "rank_hybrid": 5,
+      "deployed_source": "fast_lexical_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Đặc điểm kiến trúc nổi bật bên trong toà nhà là gì?"
+    },
+    {
+      "id": "d034",
+      "question": "Bưu điện Sài Gòn mang dấu ấn kiến trúc của người Pháp phải không?",
+      "gold": [
+        "buudien_mo_ta_2"
+      ],
+      "rank_lexical": 1,
+      "rank_semantic": 10,
+      "rank_hybrid": 4,
+      "deployed_source": "fast_intent_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Công trình mang phong cách kiến trúc của nước nào?"
+    },
+    {
+      "id": "d035",
+      "question": "Toà nhà màu vàng cạnh nhà thờ là gì vậy?",
+      "gold": [
+        "buudien_nhan_dien_1"
+      ],
+      "rank_lexical": 1,
+      "rank_semantic": 11,
+      "rank_hybrid": 6,
+      "deployed_source": "semantic_rag_local",
+      "deployed_correct": false,
+      "deployed_matched_question": "Công trình nào nằm ngay cạnh Bưu điện trung tâm?"
+    },
+    {
+      "id": "d036",
+      "question": "cau ba son truoc day ten la gi",
+      "gold": [
+        "caubason_kien_thuc_nen_2"
+      ],
+      "rank_lexical": 2,
+      "rank_semantic": 1,
+      "rank_hybrid": 1,
+      "deployed_source": "fast_intent_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Tên cũ của cầu là gì?"
+    },
+    {
+      "id": "d037",
+      "question": "Công ty nào của Pháp đã bỏ tiền làm cầu Mống?",
+      "gold": [
+        "caumong_kien_thuc_nen_1"
+      ],
+      "rank_lexical": 2,
+      "rank_semantic": 1,
+      "rank_hybrid": 2,
+      "deployed_source": "semantic_rag_local",
+      "deployed_correct": true,
+      "deployed_matched_question": "Ai bỏ vốn xây dựng cầu Mống?"
+    },
+    {
+      "id": "d038",
+      "question": "Chữ Mống trong tên cầu nghĩa là gì?",
+      "gold": [
+        "caumong_mo_ta_1"
+      ],
+      "rank_lexical": 2,
+      "rank_semantic": 1,
+      "rank_hybrid": 1,
+      "deployed_source": "semantic_rag_local",
+      "deployed_correct": true,
+      "deployed_matched_question": "Vì sao cầu có tên là cầu Mống?"
+    },
+    {
+      "id": "d039",
+      "question": "cau mong dai bao nhieu met",
+      "gold": [
+        "caumong_mo_ta_2"
+      ],
+      "rank_lexical": 1,
+      "rank_semantic": 6,
+      "rank_hybrid": 3,
+      "deployed_source": "fast_intent_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Cầu dài bao nhiêu mét?"
+    },
+    {
+      "id": "d040",
+      "question": "Cầu Mống nối quận 1 với quận nào?",
+      "gold": [
+        "caumong_nhan_dien_2"
+      ],
+      "rank_lexical": 2,
+      "rank_semantic": 1,
+      "rank_hybrid": 1,
+      "deployed_source": "fast_intent_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Cầu bắc qua dòng kênh nào?"
+    },
+    {
+      "id": "d041",
+      "question": "cau anh sao xay nam nao",
+      "gold": [
+        "causanhsao_kien_thuc_nen_2"
+      ],
+      "rank_lexical": 1,
+      "rank_semantic": 5,
+      "rank_hybrid": 3,
+      "deployed_source": "fast_exact_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Cầu được xây dựng khi nào?"
+    },
+    {
+      "id": "d042",
+      "question": "Cầu Ánh Sao có gì lung linh vào buổi tối?",
+      "gold": [
+        "causanhsao_mo_ta_1"
+      ],
+      "rank_lexical": 2,
+      "rank_semantic": 4,
+      "rank_hybrid": 2,
+      "deployed_source": "semantic_rag_local",
+      "deployed_correct": false,
+      "deployed_matched_question": "Cầu nằm trong khu đô thị nào?"
+    },
+    {
+      "id": "d043",
+      "question": "Biểu tượng ở cổng chính chợ Bến Thành là gì?",
+      "gold": [
+        "chobenthanh_mo_ta_1"
+      ],
+      "rank_lexical": 1,
+      "rank_semantic": 2,
+      "rank_hybrid": 1,
+      "deployed_source": "semantic_rag_local",
+      "deployed_correct": false,
+      "deployed_matched_question": "Cổng có tháp đồng hồ của chợ gọi là cổng gì?"
+    },
+    {
+      "id": "d044",
+      "question": "Chợ Bình Tây do ông nào bỏ tiền xây?",
+      "gold": [
+        "chobinhtay_kien_thuc_nen_1"
+      ],
+      "rank_lexical": 1,
+      "rank_semantic": 1,
+      "rank_hybrid": 1,
+      "deployed_source": "fast_lexical_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Ai là người bỏ tiền xây dựng ngôi chợ?"
+    },
+    {
+      "id": "d045",
+      "question": "cho binh tay xay nam nao",
+      "gold": [
+        "chobinhtay_kien_thuc_nen_2"
+      ],
+      "rank_lexical": 2,
+      "rank_semantic": 2,
+      "rank_hybrid": 2,
+      "deployed_source": "fast_exact_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Chợ được xây dựng trong khoảng thời gian nào?"
+    },
+    {
+      "id": "d046",
+      "question": "Người Chợ Lớn hay gọi chợ Bình Tây bằng tên gì?",
+      "gold": [
+        "chobinhtay_nhan_dien_2"
+      ],
+      "rank_lexical": 1,
+      "rank_semantic": 1,
+      "rank_hybrid": 1,
+      "deployed_source": "semantic_rag_local",
+      "deployed_correct": false,
+      "deployed_matched_question": "Ai là người bỏ tiền xây dựng ngôi chợ?"
+    },
+    {
+      "id": "d047",
+      "question": "cho tan dinh khanh thanh nam nao",
+      "gold": [
+        "chotandinh_kien_thuc_nen_2"
+      ],
+      "rank_lexical": 1,
+      "rank_semantic": 3,
+      "rank_hybrid": 1,
+      "deployed_source": "fast_intent_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Chợ mới được khánh thành khi nào?"
+    },
+    {
+      "id": "d048",
+      "question": "Mặt trước chợ Tân Định có mấy cái tháp?",
+      "gold": [
+        "chotandinh_mo_ta_1"
+      ],
+      "rank_lexical": 1,
+      "rank_semantic": 2,
+      "rank_hybrid": 1,
+      "deployed_source": "fast_lexical_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Mặt tiền chợ có đặc điểm gì?"
+    },
+    {
+      "id": "d049",
+      "question": "Chợ cổ trên đường Hai Bà Trưng quận 1 là chợ nào?",
+      "gold": [
+        "chotandinh_nhan_dien_1"
+      ],
+      "rank_lexical": 3,
+      "rank_semantic": 1,
+      "rank_hybrid": 1,
+      "deployed_source": "fast_direct_fact",
+      "deployed_correct": true,
+      "deployed_matched_question": null
+    },
+    {
+      "id": "d050",
+      "question": "Chợ Tân Định ở số mấy Hai Bà Trưng?",
+      "gold": [
+        "chotandinh_nhan_dien_2"
+      ],
+      "rank_lexical": 3,
+      "rank_semantic": 1,
+      "rank_hybrid": 2,
+      "deployed_source": "fast_intent_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Chợ nằm trên con đường nào?"
+    },
+    {
+      "id": "d051",
+      "question": "chua ba thien hau xay khoang nam nao",
+      "gold": [
+        "chuabathienhau_kien_thuc_nen_1"
+      ],
+      "rank_lexical": 1,
+      "rank_semantic": 10,
+      "rank_hybrid": 6,
+      "deployed_source": "fast_intent_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Chùa được xây dựng vào khoảng năm nào?"
+    },
+    {
+      "id": "d052",
+      "question": "Ngư dân cầu bà Thiên Hậu điều gì?",
+      "gold": [
+        "chuabathienhau_kien_thuc_nen_2"
+      ],
+      "rank_lexical": 7,
+      "rank_semantic": 2,
+      "rank_hybrid": 5,
+      "deployed_source": "fast_lexical_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Thiên Hậu Thánh Mẫu là vị thần bảo hộ cho ai?"
+    },
+    {
+      "id": "d053",
+      "question": "Chùa Bà thờ bà nào vậy?",
+      "gold": [
+        "chuabathienhau_mo_ta_2"
+      ],
+      "rank_lexical": 1,
+      "rank_semantic": 1,
+      "rank_hybrid": 1,
+      "deployed_source": "fast_lexical_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Chùa thờ vị thần nào?"
+    },
+    {
+      "id": "d054",
+      "question": "Muốn tới chùa Bà Thiên Hậu thì đi về khu nào?",
+      "gold": [
+        "chuabathienhau_nhan_dien_2"
+      ],
+      "rank_lexical": 7,
+      "rank_semantic": 11,
+      "rank_hybrid": 8,
+      "deployed_source": "semantic_rag_local",
+      "deployed_correct": false,
+      "deployed_matched_question": "Tượng gốm trên mái chùa Bà Thiên Hậu do đâu làm?"
+    },
+    {
+      "id": "d055",
+      "question": "Chùa Bửu Long mang nét kiến trúc của những nước nào?",
+      "gold": [
+        "chuabuulong_mo_ta_2"
+      ],
+      "rank_lexical": 1,
+      "rank_semantic": 1,
+      "rank_hybrid": 1,
+      "deployed_source": "fast_intent_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Kiến trúc chùa chịu ảnh hưởng từ đâu?"
+    },
+    {
+      "id": "d056",
+      "question": "Ngôi chùa có bảo tháp vàng kiểu Thái ở Thủ Đức là chùa gì?",
+      "gold": [
+        "chuabuulong_nhan_dien_1"
+      ],
+      "rank_lexical": 2,
+      "rank_semantic": 1,
+      "rank_hybrid": 2,
+      "deployed_source": "fast_intent_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Đây là ngôi chùa nào?"
+    },
+    {
+      "id": "d057",
+      "question": "chua giac lam o quan nao",
+      "gold": [
+        "chuagiaclam_nhan_dien_2"
+      ],
+      "rank_lexical": 1,
+      "rank_semantic": 4,
+      "rank_hybrid": 1,
+      "deployed_source": "fast_intent_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Chùa nằm ở quận nào?"
+    },
+    {
+      "id": "d058",
+      "question": "Chùa Ngọc Hoàng có từ thế kỷ nào?",
+      "gold": [
+        "chuangochoang_kien_thuc_nen_1"
+      ],
+      "rank_lexical": 3,
+      "rank_semantic": 1,
+      "rank_hybrid": 1,
+      "deployed_source": "semantic_rag_local",
+      "deployed_correct": false,
+      "deployed_matched_question": "Chùa Ngọc Hoàng được công nhận di tích khi nào?"
+    },
+    {
+      "id": "d059",
+      "question": "chua ngoc hoang theo dao gi",
+      "gold": [
+        "chuangochoang_kien_thuc_nen_2"
+      ],
+      "rank_lexical": 7,
+      "rank_semantic": 10,
+      "rank_hybrid": 10,
+      "deployed_source": "fast_lexical_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Chùa theo tín ngưỡng nào?"
+    },
+    {
+      "id": "d060",
+      "question": "Chùa có nhiều khói nhang và tượng gỗ này là chùa gì?",
+      "gold": [
+        "chuangochoang_nhan_dien_1"
+      ],
+      "rank_lexical": 10,
+      "rank_semantic": 1,
+      "rank_hybrid": 4,
+      "deployed_source": "fast_intent_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Đây là ngôi chùa nào?"
+    },
+    {
+      "id": "d061",
+      "question": "chua vinh nghiem xay nam nao",
+      "gold": [
+        "chuavinhnghiem_kien_thuc_nen_1"
+      ],
+      "rank_lexical": 3,
+      "rank_semantic": 5,
+      "rank_hybrid": 4,
+      "deployed_source": "fast_exact_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Chùa được xây dựng trong khoảng thời gian nào?"
+    },
+    {
+      "id": "d062",
+      "question": "chua xa loi duoc xay khi nao",
+      "gold": [
+        "chuaxaloi_kien_thuc_nen_1"
+      ],
+      "rank_lexical": 1,
+      "rank_semantic": 3,
+      "rank_hybrid": 1,
+      "deployed_source": "fast_intent_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Chùa được xây dựng trong khoảng thời gian nào?"
+    },
+    {
+      "id": "d063",
+      "question": "Chùa Xá Lợi do kiến trúc sư nào vẽ?",
+      "gold": [
+        "chuaxaloi_kien_thuc_nen_2"
+      ],
+      "rank_lexical": 1,
+      "rank_semantic": 1,
+      "rank_hybrid": 1,
+      "deployed_source": "fast_intent_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Ai là kiến trúc sư thiết kế chùa?"
+    },
+    {
+      "id": "d064",
+      "question": "Chùa có tháp chuông cao ở quận 3 là chùa gì?",
+      "gold": [
+        "chuaxaloi_nhan_dien_1"
+      ],
+      "rank_lexical": 5,
+      "rank_semantic": 2,
+      "rank_hybrid": 4,
+      "deployed_source": "fast_intent_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Đây là ngôi chùa nào?"
+    },
+    {
+      "id": "d065",
+      "question": "cong vien gia dinh thanh lap nam nao",
+      "gold": [
+        "congviengiadinh_kien_thuc_nen_2"
+      ],
+      "rank_lexical": 1,
+      "rank_semantic": 4,
+      "rank_hybrid": 1,
+      "deployed_source": "fast_intent_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Công viên Gia Định được thành lập năm nào?"
+    },
+    {
+      "id": "d066",
+      "question": "Công viên lớn ở Gò Vấp - Phú Nhuận này tên gì?",
+      "gold": [
+        "congviengiadinh_nhan_dien_1"
+      ],
+      "rank_lexical": 4,
+      "rank_semantic": 2,
+      "rank_hybrid": 4,
+      "deployed_source": "fast_direct_fact",
+      "deployed_correct": true,
+      "deployed_matched_question": null
+    },
+    {
+      "id": "d067",
+      "question": "cong vien thu thiem ton bao nhieu tien",
+      "gold": [
+        "congvienthuthiem_kien_thuc_nen_2"
+      ],
+      "rank_lexical": 1,
+      "rank_semantic": 6,
+      "rank_hybrid": 2,
+      "deployed_source": "fast_lexical_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Công viên được đầu tư bao nhiêu tiền?"
+    },
+    {
+      "id": "d068",
+      "question": "Đứng ở công viên Thủ Thiêm ngắm được cây cầu nào?",
+      "gold": [
+        "congvienthuthiem_mo_ta_2"
+      ],
+      "rank_lexical": 1,
+      "rank_semantic": 1,
+      "rank_hybrid": 1,
+      "deployed_source": "semantic_rag_local",
+      "deployed_correct": true,
+      "deployed_matched_question": "Từ công viên có thể ngắm những gì?"
+    },
+    {
+      "id": "d069",
+      "question": "cot co thu ngu cao bao nhieu",
+      "gold": [
+        "cotcothungu_mo_ta_2"
+      ],
+      "rank_lexical": 1,
+      "rank_semantic": 2,
+      "rank_hybrid": 1,
+      "deployed_source": "fast_intent_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Cột cờ cao bao nhiêu mét?"
+    },
+    {
+      "id": "d070",
+      "question": "Cột cờ cổ bên sông Sài Gòn là cột cờ gì?",
+      "gold": [
+        "cotcothungu_nhan_dien_1"
+      ],
+      "rank_lexical": 6,
+      "rank_semantic": 6,
+      "rank_hybrid": 6,
+      "deployed_source": "fast_intent_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Đây là công trình nào?"
+    },
+    {
+      "id": "d071",
+      "question": "Trước khi làm công viên, khu Đầm Sen là gì?",
+      "gold": [
+        "damsen_kien_thuc_nen_1"
+      ],
+      "rank_lexical": 1,
+      "rank_semantic": 5,
+      "rank_hybrid": 3,
+      "deployed_source": "semantic_rag_local",
+      "deployed_correct": true,
+      "deployed_matched_question": "Trước năm 1975 khu đất này là gì?"
+    },
+    {
+      "id": "d072",
+      "question": "dam sen mo cua tu nam nao",
+      "gold": [
+        "damsen_kien_thuc_nen_2"
+      ],
+      "rank_lexical": 1,
+      "rank_semantic": 6,
+      "rank_hybrid": 3,
+      "deployed_source": "fast_exact_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Công viên bắt đầu đưa vào sử dụng từ năm nào?"
+    },
+    {
+      "id": "d073",
+      "question": "Đầm Sen nằm trên đường gì?",
+      "gold": [
+        "damsen_nhan_dien_2"
+      ],
+      "rank_lexical": 1,
+      "rank_semantic": 1,
+      "rank_hybrid": 1,
+      "deployed_source": "fast_lexical_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Công viên nằm trên con đường nào?"
+    },
+    {
+      "id": "d074",
+      "question": "den mariamman thuoc ton giao nao",
+      "gold": [
+        "denmariamman_kien_thuc_nen_2"
+      ],
+      "rank_lexical": 1,
+      "rank_semantic": 4,
+      "rank_hybrid": 2,
+      "deployed_source": "fast_intent_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Đền thuộc tôn giáo nào?"
+    },
+    {
+      "id": "d075",
+      "question": "dia dao cu chi do ai dao",
+      "gold": [
+        "diadaocuchi_kien_thuc_nen_2"
+      ],
+      "rank_lexical": 9,
+      "rank_semantic": 2,
+      "rank_hybrid": 4,
+      "deployed_source": "fast_intent_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Ai là người đã đào hệ thống địa đạo này?"
+    },
+    {
+      "id": "d076",
+      "question": "Bộ đội dùng địa đạo để làm gì?",
+      "gold": [
+        "diadaocuchi_mo_ta_2"
+      ],
+      "rank_lexical": 1,
+      "rank_semantic": 5,
+      "rank_hybrid": 3,
+      "deployed_source": "fast_lexical_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Hệ thống đường hầm được dùng để làm gì?"
+    },
+    {
+      "id": "d077",
+      "question": "Khu đường hầm chiến tranh này là di tích gì?",
+      "gold": [
+        "diadaocuchi_nhan_dien_1"
+      ],
+      "rank_lexical": 1,
+      "rank_semantic": 3,
+      "rank_hybrid": 1,
+      "deployed_source": "fast_intent_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Đây là di tích nào?"
+    },
+    {
+      "id": "d078",
+      "question": "Ngày 30/4/1975 ở dinh đã diễn ra chuyện gì?",
+      "gold": [
+        "dinhdoclap_kien_thuc_nen_1"
+      ],
+      "rank_lexical": 4,
+      "rank_semantic": 5,
+      "rank_hybrid": 3,
+      "deployed_source": "semantic_rag_local",
+      "deployed_correct": false,
+      "deployed_matched_question": "Trước 1975, công trình này dùng để làm gì?"
+    },
+    {
+      "id": "d079",
+      "question": "Dinh được chính quyền nào sử dụng trước năm 1975?",
+      "gold": [
+        "dinhdoclap_kien_thuc_nen_2"
+      ],
+      "rank_lexical": 6,
+      "rank_semantic": 1,
+      "rank_hybrid": 2,
+      "deployed_source": "fast_intent_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Trước 1975, công trình này dùng để làm gì?"
+    },
+    {
+      "id": "d080",
+      "question": "Kiến trúc của dinh mang dấu ấn thời kỳ nào?",
+      "gold": [
+        "dinhdoclap_mo_ta_1"
+      ],
+      "rank_lexical": 1,
+      "rank_semantic": 1,
+      "rank_hybrid": 1,
+      "deployed_source": "fast_intent_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Phong cách kiến trúc của công trình trong ảnh là gì?"
+    },
+    {
+      "id": "d081",
+      "question": "Người thiết kế Dinh Độc Lập tên gì?",
+      "gold": [
+        "dinhdoclap_mo_ta_2"
+      ],
+      "rank_lexical": 2,
+      "rank_semantic": 1,
+      "rank_hybrid": 1,
+      "deployed_source": "fast_intent_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Ai là kiến trúc sư thiết kế công trình này?"
+    },
+    {
+      "id": "d082",
+      "question": "dinh doc lap thuoc quan nao vay",
+      "gold": [
+        "dinhdoclap_nhan_dien_2"
+      ],
+      "rank_lexical": 1,
+      "rank_semantic": 7,
+      "rank_hybrid": 3,
+      "deployed_source": "fast_intent_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Dinh Độc Lập nằm ở quận nào của TP.HCM?"
+    },
+    {
+      "id": "d083",
+      "question": "Khu Hồ Bán Nguyệt lấy cảm hứng từ vịnh nào?",
+      "gold": [
+        "hobannguyet_mo_ta_1"
+      ],
+      "rank_lexical": 3,
+      "rank_semantic": 2,
+      "rank_hybrid": 2,
+      "deployed_source": "fast_intent_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Khu Hồ Bán Nguyệt được thiết kế mô phỏng theo đâu?"
+    },
+    {
+      "id": "d084",
+      "question": "Cái hồ hình trăng khuyết ở quận 7 tên gì?",
+      "gold": [
+        "hobannguyet_nhan_dien_1"
+      ],
+      "rank_lexical": 6,
+      "rank_semantic": 5,
+      "rank_hybrid": 6,
+      "deployed_source": "fast_intent_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Đây là địa danh nào?"
+    },
+    {
+      "id": "d085",
+      "question": "Buổi tối quanh Hồ Con Rùa có gì vui?",
+      "gold": [
+        "hoconrua_mo_ta_2"
+      ],
+      "rank_lexical": 1,
+      "rank_semantic": 1,
+      "rank_hybrid": 1,
+      "deployed_source": "fast_lexical_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Khu vực quanh hồ có hoạt động gì?"
+    },
+    {
+      "id": "d086",
+      "question": "Người Hoa nhóm nào đã dựng hội quán Nghĩa An?",
+      "gold": [
+        "hoiquannghiaan_kien_thuc_nen_1"
+      ],
+      "rank_lexical": 2,
+      "rank_semantic": 1,
+      "rank_hybrid": 1,
+      "deployed_source": "fast_lexical_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Hội quán do cộng đồng nào lập nên?"
+    },
+    {
+      "id": "d087",
+      "question": "hoi quan nghia an duoc xep hang di tich quoc gia nam nao",
+      "gold": [
+        "hoiquannghiaan_kien_thuc_nen_2"
+      ],
+      "rank_lexical": 1,
+      "rank_semantic": 5,
+      "rank_hybrid": 3,
+      "deployed_source": "fast_intent_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Hội quán được công nhận di tích cấp quốc gia năm nào?"
+    },
+    {
+      "id": "d088",
+      "question": "Hội quán Nghĩa An thờ Quan Công phải không?",
+      "gold": [
+        "hoiquannghiaan_mo_ta_1"
+      ],
+      "rank_lexical": 5,
+      "rank_semantic": 3,
+      "rank_hybrid": 5,
+      "deployed_source": "fast_lexical_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Vị thần được thờ chính ở đây là ai?"
+    },
+    {
+      "id": "d089",
+      "question": "Hội quán Nghĩa An được trang trí theo lối của người Hoa vùng nào?",
+      "gold": [
+        "hoiquannghiaan_mo_ta_2"
+      ],
+      "rank_lexical": 3,
+      "rank_semantic": 1,
+      "rank_hybrid": 2,
+      "deployed_source": "semantic_rag_local",
+      "deployed_correct": false,
+      "deployed_matched_question": null
+    },
+    {
+      "id": "d090",
+      "question": "Hội quán Nghĩa An toạ lạc ở số mấy Nguyễn Trãi?",
+      "gold": [
+        "hoiquannghiaan_nhan_dien_2"
+      ],
+      "rank_lexical": 1,
+      "rank_semantic": 1,
+      "rank_hybrid": 1,
+      "deployed_source": "fast_intent_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Hội quán nằm ở địa chỉ nào?"
+    },
+    {
+      "id": "d091",
+      "question": "Hội quán Ôn Lăng thờ bà Thiên Hậu hay Quan Âm?",
+      "gold": [
+        "hoiquanonlang_mo_ta_1"
+      ],
+      "rank_lexical": 4,
+      "rank_semantic": 2,
+      "rank_hybrid": 3,
+      "deployed_source": "fast_lexical_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Vị thần được thờ chính ở hội quán là ai?"
+    },
+    {
+      "id": "d092",
+      "question": "hoi quan on lang o duong nao",
+      "gold": [
+        "hoiquanonlang_nhan_dien_2"
+      ],
+      "rank_lexical": 1,
+      "rank_semantic": 3,
+      "rank_hybrid": 1,
+      "deployed_source": "fast_intent_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Hội quán nằm trên con đường nào?"
+    },
+    {
+      "id": "d093",
+      "question": "Toà nhà cao nhất Việt Nam này tên gì?",
+      "gold": [
+        "landmark81_nhan_dien_1"
+      ],
+      "rank_lexical": 1,
+      "rank_semantic": 4,
+      "rank_hybrid": 1,
+      "deployed_source": "fast_intent_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Toà nhà trong ảnh tên là gì?"
+    },
+    {
+      "id": "d094",
+      "question": "Lăng Ông thờ những ai?",
+      "gold": [
+        "langongbachieu_mo_ta_1"
+      ],
+      "rank_lexical": 1,
+      "rank_semantic": 1,
+      "rank_hybrid": 1,
+      "deployed_source": "fast_lexical_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Lăng thờ ai?"
+    },
+    {
+      "id": "d095",
+      "question": "Vào Lăng Ông sẽ thấy những khu gì?",
+      "gold": [
+        "langongbachieu_mo_ta_2"
+      ],
+      "rank_lexical": 1,
+      "rank_semantic": 4,
+      "rank_hybrid": 1,
+      "deployed_source": "semantic_rag_local",
+      "deployed_correct": true,
+      "deployed_matched_question": "Quần thể lăng gồm những phần nào?"
+    },
+    {
+      "id": "d096",
+      "question": "Lăng thờ Tả quân Lê Văn Duyệt là lăng gì?",
+      "gold": [
+        "langongbachieu_nhan_dien_1"
+      ],
+      "rank_lexical": 5,
+      "rank_semantic": 5,
+      "rank_hybrid": 5,
+      "deployed_source": "fast_intent_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Đây là công trình nào?"
+    },
+    {
+      "id": "d097",
+      "question": "lang ong ba chieu o duong nao",
+      "gold": [
+        "langongbachieu_nhan_dien_2"
+      ],
+      "rank_lexical": 1,
+      "rank_semantic": 2,
+      "rank_hybrid": 1,
+      "deployed_source": "fast_intent_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Lăng nằm trên con đường nào?"
+    },
+    {
+      "id": "d098",
+      "question": "kien truc su nao thiet ke chua mot cot thu duc",
+      "gold": [
+        "namthiennhattru_kien_thuc_nen_2"
+      ],
+      "rank_lexical": 1,
+      "rank_semantic": 6,
+      "rank_hybrid": 3,
+      "deployed_source": "fast_intent_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Ai là kiến trúc sư thiết kế chùa?"
+    },
+    {
+      "id": "d099",
+      "question": "Đường nào dẫn tới chùa Một Cột Thủ Đức?",
+      "gold": [
+        "namthiennhattru_nhan_dien_2"
+      ],
+      "rank_lexical": 3,
+      "rank_semantic": 4,
+      "rank_hybrid": 2,
+      "deployed_source": "fast_intent_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Chùa nằm trên con đường nào?"
+    },
+    {
+      "id": "d100",
+      "question": "pho di bo nguyen hue dai may met",
+      "gold": [
+        "nguyenhue_mo_ta_2"
+      ],
+      "rank_lexical": 1,
+      "rank_semantic": 7,
+      "rank_hybrid": 3,
+      "deployed_source": "fast_lexical_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Phố đi bộ Nguyễn Huệ dài khoảng bao nhiêu mét?"
+    },
+    {
+      "id": "d101",
+      "question": "Con đường đi bộ rộng lớn này tên gì?",
+      "gold": [
+        "nguyenhue_nhan_dien_1"
+      ],
+      "rank_lexical": 10,
+      "rank_semantic": 6,
+      "rank_hybrid": 8,
+      "deployed_source": "semantic_rag_local",
+      "deployed_correct": true,
+      "deployed_matched_question": "Đây là địa điểm nào tại TP.HCM?"
+    },
+    {
+      "id": "d102",
+      "question": "Phố đi bộ Nguyễn Huệ chạy từ đâu tới đâu?",
+      "gold": [
+        "nguyenhue_nhan_dien_2"
+      ],
+      "rank_lexical": 6,
+      "rank_semantic": 7,
+      "rank_hybrid": 7,
+      "deployed_source": "fast_intent_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Phố đi bộ này nối liền hai điểm nào?"
+    },
+    {
+      "id": "d103",
+      "question": "nha hat thanh pho xay xong nam nao",
+      "gold": [
+        "nhahat_kien_thuc_nen_1"
+      ],
+      "rank_lexical": 2,
+      "rank_semantic": 11,
+      "rank_hybrid": 6,
+      "deployed_source": "fast_intent_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Nhà hát được xây dựng trong khoảng thời gian nào?"
+    },
+    {
+      "id": "d104",
+      "question": "Dân Sài Gòn còn gọi nhà hát này là gì?",
+      "gold": [
+        "nhahat_kien_thuc_nen_2"
+      ],
+      "rank_lexical": 6,
+      "rank_semantic": 1,
+      "rank_hybrid": 3,
+      "deployed_source": "fast_lexical_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Nhà hát còn được gọi bằng tên nào khác?"
+    },
+    {
+      "id": "d105",
+      "question": "Người ta vào nhà hát để làm gì?",
+      "gold": [
+        "nhahat_mo_ta_2"
+      ],
+      "rank_lexical": 6,
+      "rank_semantic": 11,
+      "rank_hybrid": 9,
+      "deployed_source": "fast_lexical_qa",
+      "deployed_correct": false,
+      "deployed_matched_question": "Nhà hát còn được gọi bằng tên nào khác?"
+    },
+    {
+      "id": "d106",
+      "question": "Công trình kiến trúc Pháp này là nhà gì vậy?",
+      "gold": [
+        "nhahat_nhan_dien_1"
+      ],
+      "rank_lexical": 1,
+      "rank_semantic": 9,
+      "rank_hybrid": 3,
+      "deployed_source": "fast_intent_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Công trình trong ảnh là gì?"
+    },
+    {
+      "id": "d107",
+      "question": "Điều gì khiến mặt tiền Nhà thờ Đức Bà dễ nhận ra?",
+      "gold": [
+        "nhatho_mo_ta_1"
+      ],
+      "rank_lexical": 12,
+      "rank_semantic": 13,
+      "rank_hybrid": 13,
+      "deployed_source": "fast_lexical_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Đặc điểm kiến trúc nổi bật trong ảnh là gì?"
+    },
+    {
+      "id": "d108",
+      "question": "nha tho nay ten la gi",
+      "gold": [
+        "nhatho_nhan_dien_1"
+      ],
+      "rank_lexical": 12,
+      "rank_semantic": 3,
+      "rank_hybrid": 5,
+      "deployed_source": "fast_intent_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Bức ảnh này chụp địa danh nào?"
+    },
+    {
+      "id": "d109",
+      "question": "Nhà thờ này của đạo Thiên Chúa hay đạo Phật?",
+      "gold": [
+        "nhatho_nhan_dien_2"
+      ],
+      "rank_lexical": 14,
+      "rank_semantic": 1,
+      "rank_hybrid": 8,
+      "deployed_source": "semantic_rag_local",
+      "deployed_correct": true,
+      "deployed_matched_question": "Đây là công trình thuộc tôn giáo nào?"
+    },
+    {
+      "id": "d110",
+      "question": "nha tho cha tam khanh thanh nam nao",
+      "gold": [
+        "nhathochatam_kien_thuc_nen_1"
+      ],
+      "rank_lexical": 1,
+      "rank_semantic": 5,
+      "rank_hybrid": 3,
+      "deployed_source": "fast_intent_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Nhà thờ được khánh thành năm nào?"
+    },
+    {
+      "id": "d111",
+      "question": "nha tho huyen sy khanh thanh nam nao",
+      "gold": [
+        "nhathohuyensi_kien_thuc_nen_1"
+      ],
+      "rank_lexical": 2,
+      "rank_semantic": 6,
+      "rank_hybrid": 5,
+      "deployed_source": "fast_intent_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Nhà thờ được xây dựng khi nào?"
+    },
+    {
+      "id": "d112",
+      "question": "nha tho tan dinh xay theo kieu kien truc gi",
+      "gold": [
+        "nhathotandinh_kien_thuc_nen_2"
+      ],
+      "rank_lexical": 1,
+      "rank_semantic": 4,
+      "rank_hybrid": 1,
+      "deployed_source": "fast_intent_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Nhà thờ mang phong cách kiến trúc nào?"
+    },
+    {
+      "id": "d113",
+      "question": "Nhà thờ màu hồng nổi tiếng ở Sài Gòn là nhà thờ nào?",
+      "gold": [
+        "nhathotandinh_nhan_dien_1"
+      ],
+      "rank_lexical": 5,
+      "rank_semantic": 6,
+      "rank_hybrid": 5,
+      "deployed_source": "fast_intent_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Đây là công trình nào?"
+    },
+    {
+      "id": "d114",
+      "question": "nha tho thu duc xay nam nao",
+      "gold": [
+        "nhathothuduc_kien_thuc_nen_1"
+      ],
+      "rank_lexical": 1,
+      "rank_semantic": 5,
+      "rank_hybrid": 3,
+      "deployed_source": "fast_exact_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Nhà thờ được xây dựng năm nào?"
+    },
+    {
+      "id": "d115",
+      "question": "Ngày xưa đường Hải Thượng Lãn Ông vốn là con rạch phải không?",
+      "gold": [
+        "phodongy_kien_thuc_nen_1"
+      ],
+      "rank_lexical": 3,
+      "rank_semantic": 2,
+      "rank_hybrid": 2,
+      "deployed_source": "semantic_rag_local",
+      "deployed_correct": false,
+      "deployed_matched_question": "Tên đường Hải Thượng Lãn Ông được đặt theo ai?"
+    },
+    {
+      "id": "d116",
+      "question": "pho hai thuong lan ong duoc cong nhan danh hieu gi nam 2010",
+      "gold": [
+        "phodongy_kien_thuc_nen_2"
+      ],
+      "rank_lexical": 1,
+      "rank_semantic": 1,
+      "rank_hybrid": 1,
+      "deployed_source": "fast_lexical_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Khu Hải Thượng Lãn Ông được công nhận là gì vào năm 2010?"
+    },
+    {
+      "id": "d117",
+      "question": "Đến phố Hải Thượng Lãn Ông thì mua được gì?",
+      "gold": [
+        "phodongy_mo_ta_1"
+      ],
+      "rank_lexical": 3,
+      "rank_semantic": 1,
+      "rank_hybrid": 2,
+      "deployed_source": "fast_lexical_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Khu phố này chuyên buôn bán mặt hàng gì?"
+    },
+    {
+      "id": "d118",
+      "question": "Hải Thượng Lãn Ông là danh y thời nào?",
+      "gold": [
+        "phodongy_mo_ta_2"
+      ],
+      "rank_lexical": 1,
+      "rank_semantic": 1,
+      "rank_hybrid": 1,
+      "deployed_source": "fast_lexical_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Tên đường Hải Thượng Lãn Ông được đặt theo ai?"
+    },
+    {
+      "id": "d119",
+      "question": "Phố thuốc bắc gồm các tuyến đường nào?",
+      "gold": [
+        "phodongy_nhan_dien_2"
+      ],
+      "rank_lexical": 1,
+      "rank_semantic": 1,
+      "rank_hybrid": 1,
+      "deployed_source": "fast_intent_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Khu phố gồm những con đường nào?"
+    },
+    {
+      "id": "d120",
+      "question": "Nên đi phố lồng đèn vào dịp lễ nào là vui nhất?",
+      "gold": [
+        "pholongden_mo_ta_2"
+      ],
+      "rank_lexical": 1,
+      "rank_semantic": 1,
+      "rank_hybrid": 1,
+      "deployed_source": "semantic_rag_local",
+      "deployed_correct": true,
+      "deployed_matched_question": "Phố đông vui nhất vào dịp nào trong năm?"
+    },
+    {
+      "id": "d121",
+      "question": "Con phố treo đầy lồng đèn ở quận 5 là phố gì?",
+      "gold": [
+        "pholongden_nhan_dien_1"
+      ],
+      "rank_lexical": 3,
+      "rank_semantic": 3,
+      "rank_hybrid": 3,
+      "deployed_source": "fast_direct_fact",
+      "deployed_correct": true,
+      "deployed_matched_question": null
+    },
+    {
+      "id": "d122",
+      "question": "Phố bán lồng đèn Trung thu ở khu nào của Sài Gòn?",
+      "gold": [
+        "pholongden_nhan_dien_2"
+      ],
+      "rank_lexical": 1,
+      "rank_semantic": 1,
+      "rank_hybrid": 1,
+      "deployed_source": "semantic_rag_local",
+      "deployed_correct": true,
+      "deployed_matched_question": "Phố lồng đèn nằm ở khu vực nào?"
+    },
+    {
+      "id": "d123",
+      "question": "suoi tien rong bao nhieu hecta",
+      "gold": [
+        "suoitien_kien_thuc_nen_2"
+      ],
+      "rank_lexical": 1,
+      "rank_semantic": 6,
+      "rank_hybrid": 3,
+      "deployed_source": "needs_external",
+      "deployed_correct": false,
+      "deployed_matched_question": null
+    },
+    {
+      "id": "d124",
+      "question": "Các trò chơi ở Suối Tiên lấy cảm hứng từ chuyện gì?",
+      "gold": [
+        "suoitien_mo_ta_1"
+      ],
+      "rank_lexical": 1,
+      "rank_semantic": 1,
+      "rank_hybrid": 1,
+      "deployed_source": "needs_external",
+      "deployed_correct": false,
+      "deployed_matched_question": null
+    },
+    {
+      "id": "d125",
+      "question": "Khu vui chơi ở Xa lộ Hà Nội này tên gì?",
+      "gold": [
+        "suoitien_nhan_dien_1"
+      ],
+      "rank_lexical": 5,
+      "rank_semantic": 2,
+      "rank_hybrid": 4,
+      "deployed_source": "fast_intent_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Đây là địa điểm nào?"
+    },
+    {
+      "id": "d126",
+      "question": "Sở thú Sài Gòn có từ năm nào?",
+      "gold": [
+        "thaocamvien_kien_thuc_nen_1"
+      ],
+      "rank_lexical": 1,
+      "rank_semantic": 1,
+      "rank_hybrid": 1,
+      "deployed_source": "semantic_rag_local",
+      "deployed_correct": true,
+      "deployed_matched_question": null
+    },
+    {
+      "id": "d127",
+      "question": "Thảo Cầm Viên có phải vườn thú lâu đời bậc nhất thế giới không?",
+      "gold": [
+        "thaocamvien_kien_thuc_nen_2"
+      ],
+      "rank_lexical": 1,
+      "rank_semantic": 1,
+      "rank_hybrid": 1,
+      "deployed_source": "semantic_rag_local",
+      "deployed_correct": true,
+      "deployed_matched_question": "Thảo Cầm Viên có vị trí như thế nào trong lịch sử thế giới?"
+    },
+    {
+      "id": "d128",
+      "question": "Vườn bách thú lâu đời ở Sài Gòn này tên gì?",
+      "gold": [
+        "thaocamvien_nhan_dien_1"
+      ],
+      "rank_lexical": 6,
+      "rank_semantic": 6,
+      "rank_hybrid": 5,
+      "deployed_source": "fast_intent_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Đây là địa điểm nào?"
+    },
+    {
+      "id": "d129",
+      "question": "Thảo Cầm Viên là vườn thú hay công viên?",
+      "gold": [
+        "thaocamvien_nhan_dien_2"
+      ],
+      "rank_lexical": 8,
+      "rank_semantic": 6,
+      "rank_hybrid": 8,
+      "deployed_source": "semantic_rag_local",
+      "deployed_correct": false,
+      "deployed_matched_question": "Nơi đây có chức năng gì đối với động thực vật?"
+    },
+    {
+      "id": "d130",
+      "question": "Trụ sở UBND thành phố hoàn thành năm nào?",
+      "gold": [
+        "trusoubndtphcm_kien_thuc_nen_1"
+      ],
+      "rank_lexical": 4,
+      "rank_semantic": 1,
+      "rank_hybrid": 2,
+      "deployed_source": "fast_intent_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Toà nhà được xây dựng khi nào?"
+    },
+    {
+      "id": "d131",
+      "question": "thoi phap toa nha ubnd goi la gi",
+      "gold": [
+        "trusoubndtphcm_kien_thuc_nen_2"
+      ],
+      "rank_lexical": 1,
+      "rank_semantic": 3,
+      "rank_hybrid": 1,
+      "deployed_source": "fast_lexical_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Thời Pháp thuộc toà nhà có tên gọi là gì?"
+    },
+    {
+      "id": "d132",
+      "question": "Phong cách trang trí mặt ngoài trụ sở UBND gồm những gì?",
+      "gold": [
+        "trusoubndtphcm_mo_ta_2"
+      ],
+      "rank_lexical": 1,
+      "rank_semantic": 1,
+      "rank_hybrid": 1,
+      "deployed_source": "semantic_rag_local",
+      "deployed_correct": true,
+      "deployed_matched_question": "Mặt đứng toà nhà pha trộn những phong cách nào?"
+    },
+    {
+      "id": "d133",
+      "question": "viet nam quoc tu do ai khai son",
+      "gold": [
+        "vietnamquoctu_kien_thuc_nen_2"
+      ],
+      "rank_lexical": 1,
+      "rank_semantic": 2,
+      "rank_hybrid": 1,
+      "deployed_source": "fast_lexical_qa",
+      "deployed_correct": false,
+      "deployed_matched_question": "Chùa nằm trên con đường nào?"
+    },
+    {
+      "id": "d134",
+      "question": "Kiến trúc sư nào đã thiết kế Việt Nam Quốc Tự?",
+      "gold": [
+        "vietnamquoctu_mo_ta_2"
+      ],
+      "rank_lexical": 1,
+      "rank_semantic": 1,
+      "rank_hybrid": 1,
+      "deployed_source": "fast_intent_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Ai là kiến trúc sư vẽ đồ án chùa?"
+    }
+  ],
+  "deployed_sources": {
+    "fast_intent_qa": 64,
+    "fast_lexical_qa": 30,
+    "semantic_rag_local": 28,
+    "fast_exact_qa": 5,
+    "fast_direct_fact": 4,
+    "needs_external": 3
+  },
+  "out_of_kb": {
+    "test_set": "vqa_dataset\\data\\metadata\\qa_eval_out_of_kb.json",
+    "num_questions": 14,
+    "num_landmarks": 62,
+    "n": 868,
+    "false_answers": 3,
+    "false_answer_rate": 0.0035,
+    "by_source": {
+      "needs_external": 749,
+      "verified_practical_kb": 116,
+      "semantic_rag_local": 3
+    },
+    "by_question": {
+      "o01": {
+        "question": "Vé người lớn hiện nay giá mấy chục nghìn?",
+        "false_answers": 0
+      },
+      "o02": {
+        "question": "Trẻ em có được miễn vé không?",
+        "false_answers": 0
+      },
+      "o03": {
+        "question": "Sáng mấy giờ bắt đầu cho khách vào?",
+        "false_answers": 0
+      },
+      "o04": {
+        "question": "Thứ Hai có đóng cửa không?",
+        "false_answers": 0
+      },
+      "o05": {
+        "question": "Có bãi đậu ô tô gần cổng không?",
+        "false_answers": 0
+      },
+      "o06": {
+        "question": "Có chỗ nào để sạc điện thoại không?",
+        "false_answers": 0
+      },
+      "o07": {
+        "question": "Mặc quần short vào có bị nhắc nhở không?",
+        "false_answers": 0
+      },
+      "o08": {
+        "question": "Có được dùng flycam quay phim ở đây không?",
+        "false_answers": 0
+      },
+      "o09": {
+        "question": "Có cho dắt chó mèo vào không?",
+        "false_answers": 0
+      },
+      "o10": {
+        "question": "Từ sân bay Tân Sơn Nhất đi taxi tới đây hết bao nhiêu tiền?",
+        "false_answers": 0
+      },
+      "o11": {
+        "question": "Tuyến metro số 1 có ga nào gần đây không?",
+        "false_answers": 0
+      },
+      "o12": {
+        "question": "Quanh khu này có khách sạn giá rẻ nào không?",
+        "false_answers": 0
+      },
+      "o13": {
+        "question": "Có hướng dẫn viên nói tiếng Anh không?",
+        "false_answers": 0
+      },
+      "o14": {
+        "question": "Mùa nào trong năm đến đây là đẹp nhất?",
+        "false_answers": 3
+      }
+    }
+  }
+}

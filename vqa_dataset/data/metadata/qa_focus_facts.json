@@ -1,0 +1,1922 @@
+[
+  {
+    "id": "dinhdoclap_nhan_dien_1",
+    "landmark": "Dinh Độc Lập",
+    "intent": "identity",
+    "question": "Công trình trong ảnh tên là gì?",
+    "answer": "Đây là Dinh Độc Lập, còn gọi là Dinh Thống Nhất.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "dinhdoclap_nhan_dien_2",
+    "landmark": "Dinh Độc Lập",
+    "intent": "location",
+    "question": "Dinh Độc Lập nằm ở quận nào của TP.HCM?",
+    "answer": "Quận 1.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "dinhdoclap_mo_ta_1",
+    "landmark": "Dinh Độc Lập",
+    "intent": "architecture_style",
+    "question": "Phong cách kiến trúc của công trình trong ảnh là gì?",
+    "answer": "Kiến trúc hiện đại theo phong cách thập niên 1960.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "dinhdoclap_mo_ta_2",
+    "landmark": "Dinh Độc Lập",
+    "intent": "architect",
+    "question": "Ai là kiến trúc sư thiết kế công trình này?",
+    "answer": "Kiến trúc sư Ngô Viết Thụ.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "dinhdoclap_kien_thuc_nen_1",
+    "landmark": "Dinh Độc Lập",
+    "intent": "historical_event",
+    "question": "Dinh Độc Lập gắn liền với sự kiện lịch sử nào?",
+    "answer": "Sự kiện thống nhất đất nước ngày 30/4/1975.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "dinhdoclap_kien_thuc_nen_2",
+    "landmark": "Dinh Độc Lập",
+    "intent": "historical_use",
+    "question": "Trước 1975, công trình này dùng để làm gì?",
+    "answer": "Nơi làm việc của chính quyền Việt Nam Cộng hòa.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "nhatho_nhan_dien_1",
+    "landmark": "Nhà thờ Đức Bà Sài Gòn",
+    "intent": "general",
+    "question": "Bức ảnh này chụp địa danh nào?",
+    "answer": "Đây là Nhà thờ Đức Bà Sài Gòn.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "nhatho_nhan_dien_2",
+    "landmark": "Nhà thờ Đức Bà Sài Gòn",
+    "intent": "religion",
+    "question": "Đây là công trình thuộc tôn giáo nào?",
+    "answer": "Công giáo.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "nhatho_mo_ta_1",
+    "landmark": "Nhà thờ Đức Bà Sài Gòn",
+    "intent": "description",
+    "question": "Đặc điểm kiến trúc nổi bật trong ảnh là gì?",
+    "answer": "Hai tháp chuông cao và mặt tiền bằng gạch đỏ.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "nhatho_mo_ta_2",
+    "landmark": "Nhà thờ Đức Bà Sài Gòn",
+    "intent": "architecture_style",
+    "question": "Nhà thờ mang phong cách kiến trúc nào?",
+    "answer": "Kiến trúc Roman kết hợp Gothic.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "nhatho_kien_thuc_nen_1",
+    "landmark": "Nhà thờ Đức Bà Sài Gòn",
+    "intent": "construction_date",
+    "question": "Nhà thờ được xây dựng vào thời gian nào?",
+    "answer": "Khởi công năm 1877, hoàn thành năm 1880.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "nhatho_kien_thuc_nen_2",
+    "landmark": "Nhà thờ Đức Bà Sài Gòn",
+    "intent": "material_origin",
+    "question": "Gạch xây mặt tiền nhà thờ được nhập từ đâu?",
+    "answer": "Nhập khẩu từ Pháp.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "buudien_nhan_dien_1",
+    "landmark": "Bưu điện trung tâm Sài Gòn",
+    "intent": "identity",
+    "question": "Công trình trong ảnh là gì?",
+    "answer": "Bưu điện trung tâm Sài Gòn.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "buudien_nhan_dien_2",
+    "landmark": "Bưu điện trung tâm Sài Gòn",
+    "intent": "nearby_landmark",
+    "question": "Công trình nào nằm ngay cạnh Bưu điện trung tâm?",
+    "answer": "Nhà thờ Đức Bà Sài Gòn.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "buudien_mo_ta_1",
+    "landmark": "Bưu điện trung tâm Sài Gòn",
+    "intent": "description",
+    "question": "Đặc điểm kiến trúc nổi bật bên trong toà nhà là gì?",
+    "answer": "Mái vòm lớn và bản đồ lịch sử Sài Gòn khổ lớn.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "buudien_mo_ta_2",
+    "landmark": "Bưu điện trung tâm Sài Gòn",
+    "intent": "architecture_style",
+    "question": "Công trình mang phong cách kiến trúc của nước nào?",
+    "answer": "Phong cách kiến trúc Pháp.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "buudien_kien_thuc_nen_1",
+    "landmark": "Bưu điện trung tâm Sài Gòn",
+    "intent": "construction_date",
+    "question": "Bưu điện được xây dựng trong khoảng thời gian nào?",
+    "answer": "Từ năm 1886 đến 1891.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "buudien_kien_thuc_nen_2",
+    "landmark": "Bưu điện trung tâm Sài Gòn",
+    "intent": "function",
+    "question": "Công trình hiện còn được sử dụng với chức năng gì?",
+    "answer": "Vẫn hoạt động như một bưu điện.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "chobenthanh_nhan_dien_1",
+    "landmark": "Chợ Bến Thành",
+    "intent": "general",
+    "question": "Đây là địa danh nào?",
+    "answer": "Đây là Chợ Bến Thành, TP. Hồ Chí Minh.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "chobenthanh_nhan_dien_2",
+    "landmark": "Chợ Bến Thành",
+    "intent": "location",
+    "question": "Chợ Bến Thành nằm ở quận nào?",
+    "answer": "Quận 1.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "chobenthanh_mo_ta_1",
+    "landmark": "Chợ Bến Thành",
+    "intent": "architecture_feature",
+    "question": "Công trình nào ở cổng chính giúp nhận diện ngôi chợ này?",
+    "answer": "Tháp đồng hồ ở cổng chính.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "chobenthanh_mo_ta_2",
+    "landmark": "Chợ Bến Thành",
+    "intent": "products",
+    "question": "Chợ thường bán những mặt hàng gì?",
+    "answer": "Đồ lưu niệm, ẩm thực, vải vóc.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "chobenthanh_kien_thuc_nen_1",
+    "landmark": "Chợ Bến Thành",
+    "intent": "construction_date",
+    "question": "Chợ Bến Thành được xây dựng trong khoảng thời gian nào?",
+    "answer": "Từ năm 1912 đến 1914.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "chobenthanh_kien_thuc_nen_2",
+    "landmark": "Chợ Bến Thành",
+    "intent": "specific_gate",
+    "question": "Cổng có tháp đồng hồ của chợ gọi là cổng gì?",
+    "answer": "Cổng Nam.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "nguyenhue_nhan_dien_1",
+    "landmark": "Phố đi bộ Nguyễn Huệ",
+    "intent": "general",
+    "question": "Đây là địa điểm nào tại TP.HCM?",
+    "answer": "Phố đi bộ Nguyễn Huệ.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "nguyenhue_nhan_dien_2",
+    "landmark": "Phố đi bộ Nguyễn Huệ",
+    "intent": "connects",
+    "question": "Phố đi bộ này nối liền hai điểm nào?",
+    "answer": "Trụ sở UBND TP.HCM và sông Sài Gòn.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "nguyenhue_mo_ta_1",
+    "landmark": "Phố đi bộ Nguyễn Huệ",
+    "intent": "general",
+    "question": "Không gian trong ảnh có đặc điểm gì?",
+    "answer": "Là phố đi bộ rộng, không có xe cộ lưu thông.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "nguyenhue_mo_ta_2",
+    "landmark": "Phố đi bộ Nguyễn Huệ",
+    "intent": "length",
+    "question": "Phố đi bộ Nguyễn Huệ dài khoảng bao nhiêu mét?",
+    "answer": "Khoảng 670 mét.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "nguyenhue_kien_thuc_nen_1",
+    "landmark": "Phố đi bộ Nguyễn Huệ",
+    "intent": "construction_date",
+    "question": "Phố đi bộ Nguyễn Huệ khánh thành năm nào?",
+    "answer": "Năm 2015.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "nguyenhue_kien_thuc_nen_2",
+    "landmark": "Phố đi bộ Nguyễn Huệ",
+    "intent": "seasonal_event",
+    "question": "Nơi đây thường tổ chức sự kiện gì vào dịp Tết?",
+    "answer": "Đường hoa và countdown năm mới.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "nhahat_nhan_dien_1",
+    "landmark": "Nhà hát Thành phố Hồ Chí Minh",
+    "intent": "identity",
+    "question": "Công trình trong ảnh là gì?",
+    "answer": "Nhà hát Thành phố Hồ Chí Minh.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "nhahat_nhan_dien_2",
+    "landmark": "Nhà hát Thành phố Hồ Chí Minh",
+    "intent": "general",
+    "question": "Nhà hát nằm ở đầu con đường nào?",
+    "answer": "Đầu đường Đồng Khởi.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "nhahat_mo_ta_1",
+    "landmark": "Nhà hát Thành phố Hồ Chí Minh",
+    "intent": "architecture_style",
+    "question": "Công trình mang phong cách kiến trúc nào?",
+    "answer": "Kiến trúc Gothic - Baroque của Pháp.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "nhahat_mo_ta_2",
+    "landmark": "Nhà hát Thành phố Hồ Chí Minh",
+    "intent": "general",
+    "question": "Công trình này được dùng vào mục đích gì?",
+    "answer": "Biểu diễn nghệ thuật.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "nhahat_kien_thuc_nen_1",
+    "landmark": "Nhà hát Thành phố Hồ Chí Minh",
+    "intent": "construction_date",
+    "question": "Nhà hát được xây dựng trong khoảng thời gian nào?",
+    "answer": "Từ năm 1898 đến 1900.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "nhahat_kien_thuc_nen_2",
+    "landmark": "Nhà hát Thành phố Hồ Chí Minh",
+    "intent": "general",
+    "question": "Nhà hát còn được gọi bằng tên nào khác?",
+    "answer": "Nhà hát Lớn Sài Gòn.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "bennharong_nhan_dien_1",
+    "landmark": "Bến Nhà Rồng",
+    "intent": "general",
+    "question": "Đây là địa danh nào?",
+    "answer": "Đây là Bến Nhà Rồng.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "bennharong_nhan_dien_2",
+    "landmark": "Bến Nhà Rồng",
+    "intent": "general",
+    "question": "Hiện nay công trình này là gì?",
+    "answer": "Bảo tàng Hồ Chí Minh - chi nhánh TP.HCM.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "bennharong_mo_ta_1",
+    "landmark": "Bến Nhà Rồng",
+    "intent": "general",
+    "question": "Điểm đặc trưng trên mái toà nhà là gì?",
+    "answer": "Hai con rồng theo thế lưỡng long chầu nguyệt.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "bennharong_mo_ta_2",
+    "landmark": "Bến Nhà Rồng",
+    "intent": "river",
+    "question": "Công trình nằm bên cạnh dòng sông nào?",
+    "answer": "Sông Sài Gòn.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "bennharong_kien_thuc_nen_1",
+    "landmark": "Bến Nhà Rồng",
+    "intent": "historical_event",
+    "question": "Bến Nhà Rồng gắn với sự kiện lịch sử nào?",
+    "answer": "Ngày 5/6/1911, Nguyễn Tất Thành ra đi tìm đường cứu nước.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "bennharong_kien_thuc_nen_2",
+    "landmark": "Bến Nhà Rồng",
+    "intent": "construction_date",
+    "question": "Bến Nhà Rồng được xây dựng vào năm nào?",
+    "answer": "Năm 1863.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "baotangchungtich_nhan_dien_1",
+    "landmark": "Bảo tàng Chứng tích Chiến tranh",
+    "intent": "general",
+    "question": "Đây là địa danh nào?",
+    "answer": "Bảo tàng Chứng tích Chiến tranh.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "baotangchungtich_nhan_dien_2",
+    "landmark": "Bảo tàng Chứng tích Chiến tranh",
+    "intent": "location",
+    "question": "Bảo tàng nằm ở quận nào?",
+    "answer": "Quận 3.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "baotangchungtich_mo_ta_1",
+    "landmark": "Bảo tàng Chứng tích Chiến tranh",
+    "intent": "display_content",
+    "question": "Bảo tàng trưng bày những nội dung gì?",
+    "answer": "Hiện vật, hình ảnh về hậu quả chiến tranh Việt Nam.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "baotangchungtich_mo_ta_2",
+    "landmark": "Bảo tàng Chứng tích Chiến tranh",
+    "intent": "general",
+    "question": "Bảo tàng đặc biệt trưng bày về vấn đề gì?",
+    "answer": "Hậu quả của chất độc da cam.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "baotangchungtich_kien_thuc_nen_1",
+    "landmark": "Bảo tàng Chứng tích Chiến tranh",
+    "intent": "construction_date",
+    "question": "Bảo tàng được thành lập vào năm nào?",
+    "answer": "Năm 1975.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "baotangchungtich_kien_thuc_nen_2",
+    "landmark": "Bảo tàng Chứng tích Chiến tranh",
+    "intent": "audience",
+    "question": "Bảo tàng này thu hút chủ yếu đối tượng khách nào?",
+    "answer": "Khách du lịch quốc tế.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "landmark81_nhan_dien_1",
+    "landmark": "Landmark 81",
+    "intent": "identity",
+    "question": "Toà nhà trong ảnh tên là gì?",
+    "answer": "Landmark 81.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "landmark81_nhan_dien_2",
+    "landmark": "Landmark 81",
+    "intent": "location",
+    "question": "Landmark 81 nằm ở khu vực nào?",
+    "answer": "Bình Thạnh, bên sông Sài Gòn.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "landmark81_mo_ta_1",
+    "landmark": "Landmark 81",
+    "intent": "floor_count",
+    "question": "Toà nhà có bao nhiêu tầng?",
+    "answer": "81 tầng.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "landmark81_mo_ta_2",
+    "landmark": "Landmark 81",
+    "intent": "general",
+    "question": "Toà nhà nằm trong khu đô thị nào?",
+    "answer": "Khu đô thị Vinhomes Central Park.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "landmark81_kien_thuc_nen_1",
+    "landmark": "Landmark 81",
+    "intent": "construction_date",
+    "question": "Landmark 81 hoàn thành vào năm nào?",
+    "answer": "Năm 2018.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "landmark81_kien_thuc_nen_2",
+    "landmark": "Landmark 81",
+    "intent": "height",
+    "question": "Chiều cao của Landmark 81 là bao nhiêu?",
+    "answer": "461,2 mét.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "bitexco_nhan_dien_1",
+    "landmark": "Bitexco Financial Tower",
+    "intent": "identity",
+    "question": "Toà nhà trong ảnh tên là gì?",
+    "answer": "Bitexco Financial Tower.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "bitexco_nhan_dien_2",
+    "landmark": "Bitexco Financial Tower",
+    "intent": "location",
+    "question": "Toà nhà này nằm ở quận nào?",
+    "answer": "Quận 1.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "bitexco_mo_ta_1",
+    "landmark": "Bitexco Financial Tower",
+    "intent": "design_inspiration",
+    "question": "Thiết kế toà nhà lấy cảm hứng từ hình ảnh gì?",
+    "answer": "Búp sen.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "bitexco_mo_ta_2",
+    "landmark": "Bitexco Financial Tower",
+    "intent": "special_feature",
+    "question": "Điểm đặc biệt nhô ra ở tầng 52 là gì?",
+    "answer": "Sân đáp trực thăng.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "bitexco_kien_thuc_nen_1",
+    "landmark": "Bitexco Financial Tower",
+    "intent": "construction_date",
+    "question": "Bitexco Financial Tower hoàn thành vào năm nào?",
+    "answer": "Năm 2010.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "bitexco_kien_thuc_nen_2",
+    "landmark": "Bitexco Financial Tower",
+    "intent": "identity",
+    "question": "Đài quan sát trên đỉnh toà nhà tên là gì?",
+    "answer": "Saigon Skydeck.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "chuangochoang_nhan_dien_1",
+    "landmark": "Chùa Ngọc Hoàng",
+    "intent": "general",
+    "question": "Đây là ngôi chùa nào?",
+    "answer": "Chùa Ngọc Hoàng.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "chuangochoang_nhan_dien_2",
+    "landmark": "Chùa Ngọc Hoàng",
+    "intent": "alternate_name",
+    "question": "Chùa còn có tên gọi khác là gì?",
+    "answer": "Phước Hải Tự.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "chuangochoang_mo_ta_1",
+    "landmark": "Chùa Ngọc Hoàng",
+    "intent": "architecture_feature",
+    "question": "Kiến trúc mái của chùa có đặc điểm gì?",
+    "answer": "Mái ngói cong, nhiều tượng gỗ chạm khắc tinh xảo.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "chuangochoang_mo_ta_2",
+    "landmark": "Chùa Ngọc Hoàng",
+    "intent": "deity",
+    "question": "Chùa thờ vị thần nào?",
+    "answer": "Ngọc Hoàng Thượng đế.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "chuangochoang_kien_thuc_nen_1",
+    "landmark": "Chùa Ngọc Hoàng",
+    "intent": "construction_date",
+    "question": "Chùa Ngọc Hoàng được xây dựng vào khoảng thời gian nào?",
+    "answer": "Đầu thế kỷ 20.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "chuangochoang_kien_thuc_nen_2",
+    "landmark": "Chùa Ngọc Hoàng",
+    "intent": "belief",
+    "question": "Chùa theo tín ngưỡng nào?",
+    "answer": "Đạo giáo.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "chuabathienhau_nhan_dien_1",
+    "landmark": "Chùa Bà Thiên Hậu",
+    "intent": "general",
+    "question": "Đây là ngôi chùa nào?",
+    "answer": "Chùa Bà Thiên Hậu.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "chuabathienhau_nhan_dien_2",
+    "landmark": "Chùa Bà Thiên Hậu",
+    "intent": "location",
+    "question": "Chùa nằm ở khu vực nào của TP.HCM?",
+    "answer": "Khu vực Chợ Lớn, Quận 5.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "chuabathienhau_mo_ta_1",
+    "landmark": "Chùa Bà Thiên Hậu",
+    "intent": "general",
+    "question": "Chùa mang đặc trưng kiến trúc của cộng đồng nào?",
+    "answer": "Cộng đồng người Hoa gốc Quảng Đông.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "chuabathienhau_mo_ta_2",
+    "landmark": "Chùa Bà Thiên Hậu",
+    "intent": "deity",
+    "question": "Chùa thờ vị thần nào?",
+    "answer": "Thiên Hậu Thánh Mẫu.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "chuabathienhau_kien_thuc_nen_1",
+    "landmark": "Chùa Bà Thiên Hậu",
+    "intent": "construction_date",
+    "question": "Chùa được xây dựng vào khoảng năm nào?",
+    "answer": "Khoảng năm 1760.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "chuabathienhau_kien_thuc_nen_2",
+    "landmark": "Chùa Bà Thiên Hậu",
+    "intent": "protector",
+    "question": "Thiên Hậu Thánh Mẫu là vị thần bảo hộ cho ai?",
+    "answer": "Người đi biển.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "thaocamvien_nhan_dien_1",
+    "landmark": "Thảo Cầm Viên Sài Gòn",
+    "intent": "general",
+    "question": "Đây là địa điểm nào?",
+    "answer": "Thảo Cầm Viên Sài Gòn.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "thaocamvien_nhan_dien_2",
+    "landmark": "Thảo Cầm Viên Sài Gòn",
+    "intent": "general",
+    "question": "Đây là loại hình địa điểm gì?",
+    "answer": "Vườn thú và vườn thực vật.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "thaocamvien_mo_ta_1",
+    "landmark": "Thảo Cầm Viên Sài Gòn",
+    "intent": "function",
+    "question": "Nơi đây có chức năng gì đối với động thực vật?",
+    "answer": "Bảo tồn nhiều loài động thực vật.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "thaocamvien_mo_ta_2",
+    "landmark": "Thảo Cầm Viên Sài Gòn",
+    "intent": "general",
+    "question": "Nơi đây thường được người dân dùng để làm gì?",
+    "answer": "Không gian giải trí, tham quan cuối tuần.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "thaocamvien_kien_thuc_nen_1",
+    "landmark": "Thảo Cầm Viên Sài Gòn",
+    "intent": "construction_date",
+    "question": "Thảo Cầm Viên thành lập vào năm nào?",
+    "answer": "Năm 1864.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "thaocamvien_kien_thuc_nen_2",
+    "landmark": "Thảo Cầm Viên Sài Gòn",
+    "intent": "historical_status",
+    "question": "Thảo Cầm Viên có vị trí như thế nào trong lịch sử thế giới?",
+    "answer": "Một trong những vườn thú lâu đời nhất còn hoạt động.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "diadaocuchi_nhan_dien_1",
+    "landmark": "Địa đạo Củ Chi",
+    "intent": "general",
+    "question": "Đây là di tích nào?",
+    "answer": "Địa đạo Củ Chi.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "diadaocuchi_nhan_dien_2",
+    "landmark": "Địa đạo Củ Chi",
+    "intent": "location",
+    "question": "Địa đạo nằm ở khu vực nào của TP.HCM?",
+    "answer": "Huyện Củ Chi.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "diadaocuchi_mo_ta_1",
+    "landmark": "Địa đạo Củ Chi",
+    "intent": "length",
+    "question": "Địa đạo có tổng chiều dài khoảng bao nhiêu?",
+    "answer": "Hơn 200km.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "diadaocuchi_mo_ta_2",
+    "landmark": "Địa đạo Củ Chi",
+    "intent": "general",
+    "question": "Hệ thống đường hầm được dùng để làm gì?",
+    "answer": "Trú ẩn, sinh hoạt và chiến đấu.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "diadaocuchi_kien_thuc_nen_1",
+    "landmark": "Địa đạo Củ Chi",
+    "intent": "construction_date",
+    "question": "Địa đạo được đào từ thời kỳ nào?",
+    "answer": "Từ thời kháng chiến chống Pháp, mở rộng trong kháng chiến chống Mỹ.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "diadaocuchi_kien_thuc_nen_2",
+    "landmark": "Địa đạo Củ Chi",
+    "intent": "general",
+    "question": "Ai là người đã đào hệ thống địa đạo này?",
+    "answer": "Quân và dân Củ Chi.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "baotanglichsu_nhan_dien_1",
+    "landmark": "Bảo tàng Lịch sử Thành phố Hồ Chí Minh",
+    "intent": "general",
+    "question": "Đây là công trình nào?",
+    "answer": "Bảo tàng Lịch sử Thành phố Hồ Chí Minh.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "baotanglichsu_nhan_dien_2",
+    "landmark": "Bảo tàng Lịch sử Thành phố Hồ Chí Minh",
+    "intent": "inside_place",
+    "question": "Bảo tàng nằm trong khuôn viên của địa điểm nào?",
+    "answer": "Thảo Cầm Viên Sài Gòn.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "baotanglichsu_mo_ta_1",
+    "landmark": "Bảo tàng Lịch sử Thành phố Hồ Chí Minh",
+    "intent": "architecture_style",
+    "question": "Bảo tàng mang phong cách kiến trúc nào?",
+    "answer": "Kiến trúc Đông Dương pha trộn Pháp - Á.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "baotanglichsu_mo_ta_2",
+    "landmark": "Bảo tàng Lịch sử Thành phố Hồ Chí Minh",
+    "intent": "display_content",
+    "question": "Bảo tàng trưng bày những nội dung gì?",
+    "answer": "Hiện vật khảo cổ và lịch sử văn hoá các dân tộc Việt Nam.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "baotanglichsu_kien_thuc_nen_1",
+    "landmark": "Bảo tàng Lịch sử Thành phố Hồ Chí Minh",
+    "intent": "construction_date",
+    "question": "Bảo tàng được xây dựng vào năm nào?",
+    "answer": "Năm 1929.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "baotanglichsu_kien_thuc_nen_2",
+    "landmark": "Bảo tàng Lịch sử Thành phố Hồ Chí Minh",
+    "intent": "location",
+    "question": "Bảo tàng nằm ở quận nào?",
+    "answer": "Quận 1.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "baotangtphcm_nhan_dien_1",
+    "landmark": "Bảo tàng Thành phố Hồ Chí Minh",
+    "intent": "general",
+    "question": "Địa điểm trong ảnh là đâu?",
+    "answer": "Đây là Bảo tàng Thành phố Hồ Chí Minh.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "baotangtphcm_vi_tri_1",
+    "landmark": "Bảo tàng Thành phố Hồ Chí Minh",
+    "intent": "location",
+    "question": "Địa điểm này nằm ở khu vực nào của TP.HCM?",
+    "answer": "Bảo tàng Thành phố Hồ Chí Minh nằm tại Quận 1.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "baotangtphcm_phan_loai_1",
+    "landmark": "Bảo tàng Thành phố Hồ Chí Minh",
+    "intent": "place_type",
+    "question": "Đây thuộc loại địa điểm nào?",
+    "answer": "Bảo tàng Thành phố Hồ Chí Minh thuộc nhóm Bảo tàng.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "baotangtphcm_loai_cong_trinh_1",
+    "landmark": "Bảo tàng Thành phố Hồ Chí Minh",
+    "intent": "general",
+    "question": "Loại hình công trình hoặc không gian này là gì?",
+    "answer": "Bảo tàng lịch sử - văn hóa.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "baotangtphcm_mo_ta_1",
+    "landmark": "Bảo tàng Thành phố Hồ Chí Minh",
+    "intent": "description",
+    "question": "Hãy giới thiệu ngắn gọn về địa điểm này.",
+    "answer": "Bảo tàng Thành phố Hồ Chí Minh nằm trong một công trình kiến trúc cổ ở trung tâm thành phố, trưng bày nhiều nội dung về lịch sử, văn hóa và quá trình phát triển đô thị Sài Gòn - TP.HCM.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "baotangtphcm_noi_bat_1",
+    "landmark": "Bảo tàng Thành phố Hồ Chí Minh",
+    "intent": "description",
+    "question": "Địa điểm này có gì nổi bật?",
+    "answer": "Bảo tàng Thành phố Hồ Chí Minh nằm trong một công trình kiến trúc cổ ở trung tâm thành phố, trưng bày nhiều nội dung về lịch sử, văn hóa và quá trình phát triển đô thị Sài Gòn - TP.HCM.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "baotangmythuat_nhan_dien_1",
+    "landmark": "Bảo tàng Mỹ thuật Thành phố Hồ Chí Minh",
+    "intent": "general",
+    "question": "Địa điểm trong ảnh là đâu?",
+    "answer": "Đây là Bảo tàng Mỹ thuật Thành phố Hồ Chí Minh.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "baotangmythuat_vi_tri_1",
+    "landmark": "Bảo tàng Mỹ thuật Thành phố Hồ Chí Minh",
+    "intent": "location",
+    "question": "Địa điểm này nằm ở khu vực nào của TP.HCM?",
+    "answer": "Bảo tàng Mỹ thuật Thành phố Hồ Chí Minh nằm tại Quận 1.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "baotangmythuat_phan_loai_1",
+    "landmark": "Bảo tàng Mỹ thuật Thành phố Hồ Chí Minh",
+    "intent": "place_type",
+    "question": "Đây thuộc loại địa điểm nào?",
+    "answer": "Bảo tàng Mỹ thuật Thành phố Hồ Chí Minh thuộc nhóm Bảo tàng.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "baotangmythuat_loai_cong_trinh_1",
+    "landmark": "Bảo tàng Mỹ thuật Thành phố Hồ Chí Minh",
+    "intent": "general",
+    "question": "Loại hình công trình hoặc không gian này là gì?",
+    "answer": "Bảo tàng mỹ thuật.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "baotangmythuat_mo_ta_1",
+    "landmark": "Bảo tàng Mỹ thuật Thành phố Hồ Chí Minh",
+    "intent": "description",
+    "question": "Hãy giới thiệu ngắn gọn về địa điểm này.",
+    "answer": "Bảo tàng Mỹ thuật Thành phố Hồ Chí Minh nổi bật với tòa nhà kiến trúc Đông - Tây kết hợp, là nơi trưng bày các bộ sưu tập mỹ thuật và tác phẩm nghệ thuật Việt Nam.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "baotangmythuat_noi_bat_1",
+    "landmark": "Bảo tàng Mỹ thuật Thành phố Hồ Chí Minh",
+    "intent": "description",
+    "question": "Địa điểm này có gì nổi bật?",
+    "answer": "Bảo tàng Mỹ thuật Thành phố Hồ Chí Minh nổi bật với tòa nhà kiến trúc Đông - Tây kết hợp, là nơi trưng bày các bộ sưu tập mỹ thuật và tác phẩm nghệ thuật Việt Nam.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "baotangtonducthang_nhan_dien_1",
+    "landmark": "Bảo tàng Tôn Đức Thắng",
+    "intent": "general",
+    "question": "Địa điểm trong ảnh là đâu?",
+    "answer": "Đây là Bảo tàng Tôn Đức Thắng.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "baotangtonducthang_vi_tri_1",
+    "landmark": "Bảo tàng Tôn Đức Thắng",
+    "intent": "location",
+    "question": "Địa điểm này nằm ở khu vực nào của TP.HCM?",
+    "answer": "Bảo tàng Tôn Đức Thắng nằm tại Quận 1.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "baotangtonducthang_phan_loai_1",
+    "landmark": "Bảo tàng Tôn Đức Thắng",
+    "intent": "place_type",
+    "question": "Đây thuộc loại địa điểm nào?",
+    "answer": "Bảo tàng Tôn Đức Thắng thuộc nhóm Bảo tàng.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "baotangtonducthang_loai_cong_trinh_1",
+    "landmark": "Bảo tàng Tôn Đức Thắng",
+    "intent": "general",
+    "question": "Loại hình công trình hoặc không gian này là gì?",
+    "answer": "Bảo tàng danh nhân.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "baotangtonducthang_mo_ta_1",
+    "landmark": "Bảo tàng Tôn Đức Thắng",
+    "intent": "description",
+    "question": "Hãy giới thiệu ngắn gọn về địa điểm này.",
+    "answer": "Bảo tàng Tôn Đức Thắng giới thiệu cuộc đời, sự nghiệp và các tư liệu liên quan đến Chủ tịch Tôn Đức Thắng.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "baotangtonducthang_noi_bat_1",
+    "landmark": "Bảo tàng Tôn Đức Thắng",
+    "intent": "description",
+    "question": "Địa điểm này có gì nổi bật?",
+    "answer": "Bảo tàng Tôn Đức Thắng giới thiệu cuộc đời, sự nghiệp và các tư liệu liên quan đến Chủ tịch Tôn Đức Thắng.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "benbachdang_nhan_dien_1",
+    "landmark": "Bến Bạch Đằng",
+    "intent": "general",
+    "question": "Địa điểm trong ảnh là đâu?",
+    "answer": "Đây là Bến Bạch Đằng.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "benbachdang_vi_tri_1",
+    "landmark": "Bến Bạch Đằng",
+    "intent": "location",
+    "question": "Địa điểm này nằm ở khu vực nào của TP.HCM?",
+    "answer": "Bến Bạch Đằng nằm tại Quận 1.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "benbachdang_phan_loai_1",
+    "landmark": "Bến Bạch Đằng",
+    "intent": "place_type",
+    "question": "Đây thuộc loại địa điểm nào?",
+    "answer": "Bến Bạch Đằng thuộc nhóm Không gian công cộng.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "benbachdang_loai_cong_trinh_1",
+    "landmark": "Bến Bạch Đằng",
+    "intent": "general",
+    "question": "Loại hình công trình hoặc không gian này là gì?",
+    "answer": "Bến sông - công viên.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "benbachdang_mo_ta_1",
+    "landmark": "Bến Bạch Đằng",
+    "intent": "description",
+    "question": "Hãy giới thiệu ngắn gọn về địa điểm này.",
+    "answer": "Bến Bạch Đằng là không gian ven sông Sài Gòn ở trung tâm thành phố, có công viên, lối đi bộ và tầm nhìn hướng về khu Thủ Thiêm.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "benbachdang_noi_bat_1",
+    "landmark": "Bến Bạch Đằng",
+    "intent": "description",
+    "question": "Địa điểm này có gì nổi bật?",
+    "answer": "Bến Bạch Đằng là không gian ven sông Sài Gòn ở trung tâm thành phố, có công viên, lối đi bộ và tầm nhìn hướng về khu Thủ Thiêm.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "cotcothungu_nhan_dien_1",
+    "landmark": "Cột cờ Thủ Ngữ",
+    "intent": "general",
+    "question": "Địa điểm trong ảnh là đâu?",
+    "answer": "Đây là Cột cờ Thủ Ngữ.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "cotcothungu_vi_tri_1",
+    "landmark": "Cột cờ Thủ Ngữ",
+    "intent": "location",
+    "question": "Địa điểm này nằm ở khu vực nào của TP.HCM?",
+    "answer": "Cột cờ Thủ Ngữ nằm tại Quận 1.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "cotcothungu_phan_loai_1",
+    "landmark": "Cột cờ Thủ Ngữ",
+    "intent": "place_type",
+    "question": "Đây thuộc loại địa điểm nào?",
+    "answer": "Cột cờ Thủ Ngữ thuộc nhóm Di tích lịch sử.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "cotcothungu_loai_cong_trinh_1",
+    "landmark": "Cột cờ Thủ Ngữ",
+    "intent": "general",
+    "question": "Loại hình công trình hoặc không gian này là gì?",
+    "answer": "Công trình lịch sử ven sông.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "cotcothungu_mo_ta_1",
+    "landmark": "Cột cờ Thủ Ngữ",
+    "intent": "description",
+    "question": "Hãy giới thiệu ngắn gọn về địa điểm này.",
+    "answer": "Cột cờ Thủ Ngữ là một dấu tích lịch sử nằm gần khu vực Bến Bạch Đằng, gắn với không gian cảng Sài Gòn xưa.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "cotcothungu_noi_bat_1",
+    "landmark": "Cột cờ Thủ Ngữ",
+    "intent": "description",
+    "question": "Địa điểm này có gì nổi bật?",
+    "answer": "Cột cờ Thủ Ngữ là một dấu tích lịch sử nằm gần khu vực Bến Bạch Đằng, gắn với không gian cảng Sài Gòn xưa.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "nhathotandinh_nhan_dien_1",
+    "landmark": "Nhà thờ Tân Định",
+    "intent": "general",
+    "question": "Địa điểm trong ảnh là đâu?",
+    "answer": "Đây là Nhà thờ Tân Định.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "nhathotandinh_vi_tri_1",
+    "landmark": "Nhà thờ Tân Định",
+    "intent": "location",
+    "question": "Địa điểm này nằm ở khu vực nào của TP.HCM?",
+    "answer": "Nhà thờ Tân Định nằm tại Quận 3.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "nhathotandinh_phan_loai_1",
+    "landmark": "Nhà thờ Tân Định",
+    "intent": "place_type",
+    "question": "Đây thuộc loại địa điểm nào?",
+    "answer": "Nhà thờ Tân Định thuộc nhóm Kiến trúc tôn giáo.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "nhathotandinh_loai_cong_trinh_1",
+    "landmark": "Nhà thờ Tân Định",
+    "intent": "general",
+    "question": "Loại hình công trình hoặc không gian này là gì?",
+    "answer": "Nhà thờ Công giáo.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "nhathotandinh_mo_ta_1",
+    "landmark": "Nhà thờ Tân Định",
+    "intent": "description",
+    "question": "Hãy giới thiệu ngắn gọn về địa điểm này.",
+    "answer": "Nhà thờ Tân Định là một công trình Công giáo nổi bật của TP.HCM, được nhiều người nhận biết bởi mặt tiền và tháp chuông màu hồng đặc trưng.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "nhathotandinh_noi_bat_1",
+    "landmark": "Nhà thờ Tân Định",
+    "intent": "description",
+    "question": "Địa điểm này có gì nổi bật?",
+    "answer": "Nhà thờ Tân Định là một công trình Công giáo nổi bật của TP.HCM, được nhiều người nhận biết bởi mặt tiền và tháp chuông màu hồng đặc trưng.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "chuavinhnghiem_nhan_dien_1",
+    "landmark": "Chùa Vĩnh Nghiêm",
+    "intent": "general",
+    "question": "Địa điểm trong ảnh là đâu?",
+    "answer": "Đây là Chùa Vĩnh Nghiêm.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "chuavinhnghiem_vi_tri_1",
+    "landmark": "Chùa Vĩnh Nghiêm",
+    "intent": "location",
+    "question": "Địa điểm này nằm ở khu vực nào của TP.HCM?",
+    "answer": "Chùa Vĩnh Nghiêm nằm tại Quận 3.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "chuavinhnghiem_phan_loai_1",
+    "landmark": "Chùa Vĩnh Nghiêm",
+    "intent": "place_type",
+    "question": "Đây thuộc loại địa điểm nào?",
+    "answer": "Chùa Vĩnh Nghiêm thuộc nhóm Kiến trúc tôn giáo.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "chuavinhnghiem_loai_cong_trinh_1",
+    "landmark": "Chùa Vĩnh Nghiêm",
+    "intent": "general",
+    "question": "Loại hình công trình hoặc không gian này là gì?",
+    "answer": "Chùa Phật giáo.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "chuavinhnghiem_mo_ta_1",
+    "landmark": "Chùa Vĩnh Nghiêm",
+    "intent": "description",
+    "question": "Hãy giới thiệu ngắn gọn về địa điểm này.",
+    "answer": "Chùa Vĩnh Nghiêm là một ngôi chùa lớn ở TP.HCM, nổi bật với kiến trúc Phật giáo Việt Nam và tháp cao trong khuôn viên.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "chuavinhnghiem_noi_bat_1",
+    "landmark": "Chùa Vĩnh Nghiêm",
+    "intent": "description",
+    "question": "Địa điểm này có gì nổi bật?",
+    "answer": "Chùa Vĩnh Nghiêm là một ngôi chùa lớn ở TP.HCM, nổi bật với kiến trúc Phật giáo Việt Nam và tháp cao trong khuôn viên.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "vietnamquoctu_nhan_dien_1",
+    "landmark": "Việt Nam Quốc Tự",
+    "intent": "general",
+    "question": "Địa điểm trong ảnh là đâu?",
+    "answer": "Đây là Việt Nam Quốc Tự.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "vietnamquoctu_vi_tri_1",
+    "landmark": "Việt Nam Quốc Tự",
+    "intent": "location",
+    "question": "Địa điểm này nằm ở khu vực nào của TP.HCM?",
+    "answer": "Việt Nam Quốc Tự nằm tại Quận 10.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "vietnamquoctu_phan_loai_1",
+    "landmark": "Việt Nam Quốc Tự",
+    "intent": "place_type",
+    "question": "Đây thuộc loại địa điểm nào?",
+    "answer": "Việt Nam Quốc Tự thuộc nhóm Kiến trúc tôn giáo.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "vietnamquoctu_loai_cong_trinh_1",
+    "landmark": "Việt Nam Quốc Tự",
+    "intent": "general",
+    "question": "Loại hình công trình hoặc không gian này là gì?",
+    "answer": "Chùa Phật giáo.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "vietnamquoctu_mo_ta_1",
+    "landmark": "Việt Nam Quốc Tự",
+    "intent": "description",
+    "question": "Hãy giới thiệu ngắn gọn về địa điểm này.",
+    "answer": "Việt Nam Quốc Tự là một cơ sở Phật giáo lớn tại TP.HCM, có khu chính điện rộng và bảo tháp nhiều tầng nổi bật.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "vietnamquoctu_noi_bat_1",
+    "landmark": "Việt Nam Quốc Tự",
+    "intent": "description",
+    "question": "Địa điểm này có gì nổi bật?",
+    "answer": "Việt Nam Quốc Tự là một cơ sở Phật giáo lớn tại TP.HCM, có khu chính điện rộng và bảo tháp nhiều tầng nổi bật.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "chuagiaclam_nhan_dien_1",
+    "landmark": "Chùa Giác Lâm",
+    "intent": "general",
+    "question": "Địa điểm trong ảnh là đâu?",
+    "answer": "Đây là Chùa Giác Lâm.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "chuagiaclam_vi_tri_1",
+    "landmark": "Chùa Giác Lâm",
+    "intent": "location",
+    "question": "Địa điểm này nằm ở khu vực nào của TP.HCM?",
+    "answer": "Chùa Giác Lâm nằm tại Quận Tân Bình.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "chuagiaclam_phan_loai_1",
+    "landmark": "Chùa Giác Lâm",
+    "intent": "place_type",
+    "question": "Đây thuộc loại địa điểm nào?",
+    "answer": "Chùa Giác Lâm thuộc nhóm Di tích - tôn giáo.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "chuagiaclam_loai_cong_trinh_1",
+    "landmark": "Chùa Giác Lâm",
+    "intent": "general",
+    "question": "Loại hình công trình hoặc không gian này là gì?",
+    "answer": "Chùa cổ.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "chuagiaclam_mo_ta_1",
+    "landmark": "Chùa Giác Lâm",
+    "intent": "description",
+    "question": "Hãy giới thiệu ngắn gọn về địa điểm này.",
+    "answer": "Chùa Giác Lâm là một trong những ngôi chùa cổ nổi tiếng của TP.HCM, có giá trị về lịch sử, kiến trúc và văn hóa Phật giáo.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "chuagiaclam_noi_bat_1",
+    "landmark": "Chùa Giác Lâm",
+    "intent": "description",
+    "question": "Địa điểm này có gì nổi bật?",
+    "answer": "Chùa Giác Lâm là một trong những ngôi chùa cổ nổi tiếng của TP.HCM, có giá trị về lịch sử, kiến trúc và văn hóa Phật giáo.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "chobinhtay_nhan_dien_1",
+    "landmark": "Chợ Bình Tây",
+    "intent": "general",
+    "question": "Địa điểm trong ảnh là đâu?",
+    "answer": "Đây là Chợ Bình Tây.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "chobinhtay_vi_tri_1",
+    "landmark": "Chợ Bình Tây",
+    "intent": "location",
+    "question": "Địa điểm này nằm ở khu vực nào của TP.HCM?",
+    "answer": "Chợ Bình Tây nằm tại Quận 6.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "chobinhtay_phan_loai_1",
+    "landmark": "Chợ Bình Tây",
+    "intent": "place_type",
+    "question": "Đây thuộc loại địa điểm nào?",
+    "answer": "Chợ Bình Tây thuộc nhóm Chợ - thương mại.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "chobinhtay_loai_cong_trinh_1",
+    "landmark": "Chợ Bình Tây",
+    "intent": "general",
+    "question": "Loại hình công trình hoặc không gian này là gì?",
+    "answer": "Chợ truyền thống.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "chobinhtay_mo_ta_1",
+    "landmark": "Chợ Bình Tây",
+    "intent": "description",
+    "question": "Hãy giới thiệu ngắn gọn về địa điểm này.",
+    "answer": "Chợ Bình Tây là chợ lớn ở khu Chợ Lớn, nổi bật với kiến trúc đặc trưng và vai trò đầu mối thương mại lâu đời.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "chobinhtay_noi_bat_1",
+    "landmark": "Chợ Bình Tây",
+    "intent": "description",
+    "question": "Địa điểm này có gì nổi bật?",
+    "answer": "Chợ Bình Tây là chợ lớn ở khu Chợ Lớn, nổi bật với kiến trúc đặc trưng và vai trò đầu mối thương mại lâu đời.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "hoiquannghiaan_nhan_dien_1",
+    "landmark": "Hội quán Nghĩa An",
+    "intent": "general",
+    "question": "Địa điểm trong ảnh là đâu?",
+    "answer": "Đây là Hội quán Nghĩa An.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "hoiquannghiaan_vi_tri_1",
+    "landmark": "Hội quán Nghĩa An",
+    "intent": "location",
+    "question": "Địa điểm này nằm ở khu vực nào của TP.HCM?",
+    "answer": "Hội quán Nghĩa An nằm tại Quận 5.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "hoiquannghiaan_phan_loai_1",
+    "landmark": "Hội quán Nghĩa An",
+    "intent": "place_type",
+    "question": "Đây thuộc loại địa điểm nào?",
+    "answer": "Hội quán Nghĩa An thuộc nhóm Di sản văn hóa.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "hoiquannghiaan_loai_cong_trinh_1",
+    "landmark": "Hội quán Nghĩa An",
+    "intent": "general",
+    "question": "Loại hình công trình hoặc không gian này là gì?",
+    "answer": "Hội quán người Hoa.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "hoiquannghiaan_mo_ta_1",
+    "landmark": "Hội quán Nghĩa An",
+    "intent": "description",
+    "question": "Hãy giới thiệu ngắn gọn về địa điểm này.",
+    "answer": "Hội quán Nghĩa An là công trình tín ngưỡng của cộng đồng người Hoa tại Chợ Lớn, nổi bật với kiến trúc trang trí truyền thống.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "hoiquannghiaan_noi_bat_1",
+    "landmark": "Hội quán Nghĩa An",
+    "intent": "description",
+    "question": "Địa điểm này có gì nổi bật?",
+    "answer": "Hội quán Nghĩa An là công trình tín ngưỡng của cộng đồng người Hoa tại Chợ Lớn, nổi bật với kiến trúc trang trí truyền thống.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "hoiquanonlang_nhan_dien_1",
+    "landmark": "Hội quán Ôn Lăng",
+    "intent": "general",
+    "question": "Địa điểm trong ảnh là đâu?",
+    "answer": "Đây là Hội quán Ôn Lăng.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "hoiquanonlang_vi_tri_1",
+    "landmark": "Hội quán Ôn Lăng",
+    "intent": "location",
+    "question": "Địa điểm này nằm ở khu vực nào của TP.HCM?",
+    "answer": "Hội quán Ôn Lăng nằm tại Quận 5.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "hoiquanonlang_phan_loai_1",
+    "landmark": "Hội quán Ôn Lăng",
+    "intent": "place_type",
+    "question": "Đây thuộc loại địa điểm nào?",
+    "answer": "Hội quán Ôn Lăng thuộc nhóm Di sản văn hóa.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "hoiquanonlang_loai_cong_trinh_1",
+    "landmark": "Hội quán Ôn Lăng",
+    "intent": "general",
+    "question": "Loại hình công trình hoặc không gian này là gì?",
+    "answer": "Hội quán người Hoa.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "hoiquanonlang_mo_ta_1",
+    "landmark": "Hội quán Ôn Lăng",
+    "intent": "description",
+    "question": "Hãy giới thiệu ngắn gọn về địa điểm này.",
+    "answer": "Hội quán Ôn Lăng là một địa điểm tín ngưỡng lâu đời tại Chợ Lớn, mang đậm dấu ấn kiến trúc và văn hóa cộng đồng người Hoa.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "hoiquanonlang_noi_bat_1",
+    "landmark": "Hội quán Ôn Lăng",
+    "intent": "description",
+    "question": "Địa điểm này có gì nổi bật?",
+    "answer": "Hội quán Ôn Lăng là một địa điểm tín ngưỡng lâu đời tại Chợ Lớn, mang đậm dấu ấn kiến trúc và văn hóa cộng đồng người Hoa.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "phodongy_nhan_dien_1",
+    "landmark": "Phố Đông y Hải Thượng Lãn Ông",
+    "intent": "general",
+    "question": "Địa điểm trong ảnh là đâu?",
+    "answer": "Đây là Phố Đông y Hải Thượng Lãn Ông.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "phodongy_vi_tri_1",
+    "landmark": "Phố Đông y Hải Thượng Lãn Ông",
+    "intent": "location",
+    "question": "Địa điểm này nằm ở khu vực nào của TP.HCM?",
+    "answer": "Phố Đông y Hải Thượng Lãn Ông nằm tại Quận 5.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "phodongy_phan_loai_1",
+    "landmark": "Phố Đông y Hải Thượng Lãn Ông",
+    "intent": "place_type",
+    "question": "Đây thuộc loại địa điểm nào?",
+    "answer": "Phố Đông y Hải Thượng Lãn Ông thuộc nhóm Phố văn hóa - thương mại.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "phodongy_loai_cong_trinh_1",
+    "landmark": "Phố Đông y Hải Thượng Lãn Ông",
+    "intent": "general",
+    "question": "Loại hình công trình hoặc không gian này là gì?",
+    "answer": "Phố Đông y.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "phodongy_mo_ta_1",
+    "landmark": "Phố Đông y Hải Thượng Lãn Ông",
+    "intent": "description",
+    "question": "Hãy giới thiệu ngắn gọn về địa điểm này.",
+    "answer": "Phố Hải Thượng Lãn Ông nổi tiếng với các cửa hàng thuốc Đông y, dược liệu và không gian thương mại đặc trưng của khu Chợ Lớn.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "phodongy_noi_bat_1",
+    "landmark": "Phố Đông y Hải Thượng Lãn Ông",
+    "intent": "description",
+    "question": "Địa điểm này có gì nổi bật?",
+    "answer": "Phố Hải Thượng Lãn Ông nổi tiếng với các cửa hàng thuốc Đông y, dược liệu và không gian thương mại đặc trưng của khu Chợ Lớn.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "pholongden_nhan_dien_1",
+    "landmark": "Phố lồng đèn Lương Nhữ Học",
+    "intent": "general",
+    "question": "Địa điểm trong ảnh là đâu?",
+    "answer": "Đây là Phố lồng đèn Lương Nhữ Học.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "pholongden_vi_tri_1",
+    "landmark": "Phố lồng đèn Lương Nhữ Học",
+    "intent": "location",
+    "question": "Địa điểm này nằm ở khu vực nào của TP.HCM?",
+    "answer": "Phố lồng đèn Lương Nhữ Học nằm tại Quận 5.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "pholongden_phan_loai_1",
+    "landmark": "Phố lồng đèn Lương Nhữ Học",
+    "intent": "place_type",
+    "question": "Đây thuộc loại địa điểm nào?",
+    "answer": "Phố lồng đèn Lương Nhữ Học thuộc nhóm Phố văn hóa.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "pholongden_loai_cong_trinh_1",
+    "landmark": "Phố lồng đèn Lương Nhữ Học",
+    "intent": "general",
+    "question": "Loại hình công trình hoặc không gian này là gì?",
+    "answer": "Phố lồng đèn.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "pholongden_mo_ta_1",
+    "landmark": "Phố lồng đèn Lương Nhữ Học",
+    "intent": "description",
+    "question": "Hãy giới thiệu ngắn gọn về địa điểm này.",
+    "answer": "Phố lồng đèn Lương Nhữ Học trở nên đặc biệt sôi động vào dịp Trung thu, với nhiều cửa hàng và lồng đèn đầy màu sắc.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "pholongden_noi_bat_1",
+    "landmark": "Phố lồng đèn Lương Nhữ Học",
+    "intent": "description",
+    "question": "Địa điểm này có gì nổi bật?",
+    "answer": "Phố lồng đèn Lương Nhữ Học trở nên đặc biệt sôi động vào dịp Trung thu, với nhiều cửa hàng và lồng đèn đầy màu sắc.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "nhathoChatam_nhan_dien_1",
+    "landmark": "Nhà thờ Cha Tam",
+    "intent": "general",
+    "question": "Địa điểm trong ảnh là đâu?",
+    "answer": "Đây là Nhà thờ Cha Tam.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "nhathoChatam_vi_tri_1",
+    "landmark": "Nhà thờ Cha Tam",
+    "intent": "location",
+    "question": "Địa điểm này nằm ở khu vực nào của TP.HCM?",
+    "answer": "Nhà thờ Cha Tam nằm tại Quận 5.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "nhathoChatam_phan_loai_1",
+    "landmark": "Nhà thờ Cha Tam",
+    "intent": "place_type",
+    "question": "Đây thuộc loại địa điểm nào?",
+    "answer": "Nhà thờ Cha Tam thuộc nhóm Kiến trúc tôn giáo.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "nhathoChatam_loai_cong_trinh_1",
+    "landmark": "Nhà thờ Cha Tam",
+    "intent": "general",
+    "question": "Loại hình công trình hoặc không gian này là gì?",
+    "answer": "Nhà thờ Công giáo.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "nhathoChatam_mo_ta_1",
+    "landmark": "Nhà thờ Cha Tam",
+    "intent": "description",
+    "question": "Hãy giới thiệu ngắn gọn về địa điểm này.",
+    "answer": "Nhà thờ Cha Tam nằm trong khu Chợ Lớn, mang nét giao thoa kiến trúc Công giáo với các chi tiết văn hóa Hoa.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "nhathoChatam_noi_bat_1",
+    "landmark": "Nhà thờ Cha Tam",
+    "intent": "description",
+    "question": "Địa điểm này có gì nổi bật?",
+    "answer": "Nhà thờ Cha Tam nằm trong khu Chợ Lớn, mang nét giao thoa kiến trúc Công giáo với các chi tiết văn hóa Hoa.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "caumong_nhan_dien_1",
+    "landmark": "Cầu Mống",
+    "intent": "general",
+    "question": "Địa điểm trong ảnh là đâu?",
+    "answer": "Đây là Cầu Mống.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "caumong_vi_tri_1",
+    "landmark": "Cầu Mống",
+    "intent": "location",
+    "question": "Địa điểm này nằm ở khu vực nào của TP.HCM?",
+    "answer": "Cầu Mống nằm tại Quận 1 - Quận 4.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "caumong_phan_loai_1",
+    "landmark": "Cầu Mống",
+    "intent": "place_type",
+    "question": "Đây thuộc loại địa điểm nào?",
+    "answer": "Cầu Mống thuộc nhóm Công trình đô thị.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "caumong_loai_cong_trinh_1",
+    "landmark": "Cầu Mống",
+    "intent": "general",
+    "question": "Loại hình công trình hoặc không gian này là gì?",
+    "answer": "Cầu đi bộ lịch sử.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "caumong_mo_ta_1",
+    "landmark": "Cầu Mống",
+    "intent": "description",
+    "question": "Hãy giới thiệu ngắn gọn về địa điểm này.",
+    "answer": "Cầu Mống là cây cầu thép cổ bắc qua kênh Bến Nghé, hiện là điểm đi bộ và chụp ảnh quen thuộc gần trung tâm TP.HCM.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "caumong_noi_bat_1",
+    "landmark": "Cầu Mống",
+    "intent": "description",
+    "question": "Địa điểm này có gì nổi bật?",
+    "answer": "Cầu Mống là cây cầu thép cổ bắc qua kênh Bến Nghé, hiện là điểm đi bộ và chụp ảnh quen thuộc gần trung tâm TP.HCM.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "caubason_nhan_dien_1",
+    "landmark": "Cầu Ba Son",
+    "intent": "general",
+    "question": "Địa điểm trong ảnh là đâu?",
+    "answer": "Đây là Cầu Ba Son.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "caubason_vi_tri_1",
+    "landmark": "Cầu Ba Son",
+    "intent": "location",
+    "question": "Địa điểm này nằm ở khu vực nào của TP.HCM?",
+    "answer": "Cầu Ba Son nằm tại Quận 1 - Thủ Thiêm.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "caubason_phan_loai_1",
+    "landmark": "Cầu Ba Son",
+    "intent": "place_type",
+    "question": "Đây thuộc loại địa điểm nào?",
+    "answer": "Cầu Ba Son thuộc nhóm Công trình đô thị.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "caubason_loai_cong_trinh_1",
+    "landmark": "Cầu Ba Son",
+    "intent": "general",
+    "question": "Loại hình công trình hoặc không gian này là gì?",
+    "answer": "Cầu dây văng.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "caubason_mo_ta_1",
+    "landmark": "Cầu Ba Son",
+    "intent": "description",
+    "question": "Hãy giới thiệu ngắn gọn về địa điểm này.",
+    "answer": "Cầu Ba Son kết nối trung tâm Quận 1 với khu Thủ Thiêm, có thiết kế hiện đại và là một điểm nhấn mới trên sông Sài Gòn.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "caubason_noi_bat_1",
+    "landmark": "Cầu Ba Son",
+    "intent": "description",
+    "question": "Địa điểm này có gì nổi bật?",
+    "answer": "Cầu Ba Son kết nối trung tâm Quận 1 với khu Thủ Thiêm, có thiết kế hiện đại và là một điểm nhấn mới trên sông Sài Gòn.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "congvienthuthiem_nhan_dien_1",
+    "landmark": "Công viên bờ sông Sài Gòn Thủ Thiêm",
+    "intent": "general",
+    "question": "Địa điểm trong ảnh là đâu?",
+    "answer": "Đây là Công viên bờ sông Sài Gòn Thủ Thiêm.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "congvienthuthiem_vi_tri_1",
+    "landmark": "Công viên bờ sông Sài Gòn Thủ Thiêm",
+    "intent": "location",
+    "question": "Địa điểm này nằm ở khu vực nào của TP.HCM?",
+    "answer": "Công viên bờ sông Sài Gòn Thủ Thiêm nằm tại Thủ Thiêm.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "congvienthuthiem_phan_loai_1",
+    "landmark": "Công viên bờ sông Sài Gòn Thủ Thiêm",
+    "intent": "place_type",
+    "question": "Đây thuộc loại địa điểm nào?",
+    "answer": "Công viên bờ sông Sài Gòn Thủ Thiêm thuộc nhóm Không gian công cộng.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "congvienthuthiem_loai_cong_trinh_1",
+    "landmark": "Công viên bờ sông Sài Gòn Thủ Thiêm",
+    "intent": "general",
+    "question": "Loại hình công trình hoặc không gian này là gì?",
+    "answer": "Công viên ven sông.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "congvienthuthiem_mo_ta_1",
+    "landmark": "Công viên bờ sông Sài Gòn Thủ Thiêm",
+    "intent": "description",
+    "question": "Hãy giới thiệu ngắn gọn về địa điểm này.",
+    "answer": "Công viên bờ sông Thủ Thiêm là không gian công cộng ven sông có tầm nhìn trực diện sang trung tâm TP.HCM.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "congvienthuthiem_noi_bat_1",
+    "landmark": "Công viên bờ sông Sài Gòn Thủ Thiêm",
+    "intent": "description",
+    "question": "Địa điểm này có gì nổi bật?",
+    "answer": "Công viên bờ sông Thủ Thiêm là không gian công cộng ven sông có tầm nhìn trực diện sang trung tâm TP.HCM.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "baotangaodai_nhan_dien_1",
+    "landmark": "Bảo tàng Áo dài",
+    "intent": "general",
+    "question": "Địa điểm trong ảnh là đâu?",
+    "answer": "Đây là Bảo tàng Áo dài.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "baotangaodai_vi_tri_1",
+    "landmark": "Bảo tàng Áo dài",
+    "intent": "location",
+    "question": "Địa điểm này nằm ở khu vực nào của TP.HCM?",
+    "answer": "Bảo tàng Áo dài nằm tại Thành phố Thủ Đức.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "baotangaodai_phan_loai_1",
+    "landmark": "Bảo tàng Áo dài",
+    "intent": "place_type",
+    "question": "Đây thuộc loại địa điểm nào?",
+    "answer": "Bảo tàng Áo dài thuộc nhóm Bảo tàng.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "baotangaodai_loai_cong_trinh_1",
+    "landmark": "Bảo tàng Áo dài",
+    "intent": "general",
+    "question": "Loại hình công trình hoặc không gian này là gì?",
+    "answer": "Bảo tàng văn hóa.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "baotangaodai_mo_ta_1",
+    "landmark": "Bảo tàng Áo dài",
+    "intent": "description",
+    "question": "Hãy giới thiệu ngắn gọn về địa điểm này.",
+    "answer": "Bảo tàng Áo dài giới thiệu lịch sử, kiểu dáng và giá trị văn hóa của áo dài Việt Nam trong không gian mang nét kiến trúc truyền thống.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "baotangaodai_noi_bat_1",
+    "landmark": "Bảo tàng Áo dài",
+    "intent": "description",
+    "question": "Địa điểm này có gì nổi bật?",
+    "answer": "Bảo tàng Áo dài giới thiệu lịch sử, kiểu dáng và giá trị văn hóa của áo dài Việt Nam trong không gian mang nét kiến trúc truyền thống.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "suoitien_nhan_dien_1",
+    "landmark": "Khu du lịch Suối Tiên",
+    "intent": "general",
+    "question": "Địa điểm trong ảnh là đâu?",
+    "answer": "Đây là Khu du lịch Suối Tiên.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "suoitien_vi_tri_1",
+    "landmark": "Khu du lịch Suối Tiên",
+    "intent": "location",
+    "question": "Địa điểm này nằm ở khu vực nào của TP.HCM?",
+    "answer": "Khu du lịch Suối Tiên nằm tại Thành phố Thủ Đức.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "suoitien_phan_loai_1",
+    "landmark": "Khu du lịch Suối Tiên",
+    "intent": "place_type",
+    "question": "Đây thuộc loại địa điểm nào?",
+    "answer": "Khu du lịch Suối Tiên thuộc nhóm Khu vui chơi.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "suoitien_loai_cong_trinh_1",
+    "landmark": "Khu du lịch Suối Tiên",
+    "intent": "general",
+    "question": "Loại hình công trình hoặc không gian này là gì?",
+    "answer": "Công viên văn hóa - giải trí.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "suoitien_mo_ta_1",
+    "landmark": "Khu du lịch Suối Tiên",
+    "intent": "description",
+    "question": "Hãy giới thiệu ngắn gọn về địa điểm này.",
+    "answer": "Suối Tiên là khu vui chơi văn hóa nổi tiếng với nhiều công trình tạo hình lớn lấy cảm hứng từ truyền thuyết, lịch sử và văn hóa Việt Nam.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "suoitien_noi_bat_1",
+    "landmark": "Khu du lịch Suối Tiên",
+    "intent": "description",
+    "question": "Địa điểm này có gì nổi bật?",
+    "answer": "Suối Tiên là khu vui chơi văn hóa nổi tiếng với nhiều công trình tạo hình lớn lấy cảm hứng từ truyền thuyết, lịch sử và văn hóa Việt Nam.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "chuabuulong_nhan_dien_1",
+    "landmark": "Chùa Bửu Long",
+    "intent": "general",
+    "question": "Địa điểm trong ảnh là đâu?",
+    "answer": "Đây là Chùa Bửu Long.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "chuabuulong_vi_tri_1",
+    "landmark": "Chùa Bửu Long",
+    "intent": "location",
+    "question": "Địa điểm này nằm ở khu vực nào của TP.HCM?",
+    "answer": "Chùa Bửu Long nằm tại Thành phố Thủ Đức.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "chuabuulong_phan_loai_1",
+    "landmark": "Chùa Bửu Long",
+    "intent": "place_type",
+    "question": "Đây thuộc loại địa điểm nào?",
+    "answer": "Chùa Bửu Long thuộc nhóm Kiến trúc tôn giáo.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "chuabuulong_loai_cong_trinh_1",
+    "landmark": "Chùa Bửu Long",
+    "intent": "general",
+    "question": "Loại hình công trình hoặc không gian này là gì?",
+    "answer": "Chùa Phật giáo.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "chuabuulong_mo_ta_1",
+    "landmark": "Chùa Bửu Long",
+    "intent": "description",
+    "question": "Hãy giới thiệu ngắn gọn về địa điểm này.",
+    "answer": "Chùa Bửu Long nổi bật với bảo tháp vàng và phong cách kiến trúc Phật giáo Nam tông, nằm trên khu đất cao nhiều cây xanh.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "chuabuulong_noi_bat_1",
+    "landmark": "Chùa Bửu Long",
+    "intent": "description",
+    "question": "Địa điểm này có gì nổi bật?",
+    "answer": "Chùa Bửu Long nổi bật với bảo tháp vàng và phong cách kiến trúc Phật giáo Nam tông, nằm trên khu đất cao nhiều cây xanh.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "causanhsao_nhan_dien_1",
+    "landmark": "Cầu Ánh Sao",
+    "intent": "general",
+    "question": "Địa điểm trong ảnh là đâu?",
+    "answer": "Đây là Cầu Ánh Sao.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "causanhsao_vi_tri_1",
+    "landmark": "Cầu Ánh Sao",
+    "intent": "location",
+    "question": "Địa điểm này nằm ở khu vực nào của TP.HCM?",
+    "answer": "Cầu Ánh Sao nằm tại Quận 7.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "causanhsao_phan_loai_1",
+    "landmark": "Cầu Ánh Sao",
+    "intent": "place_type",
+    "question": "Đây thuộc loại địa điểm nào?",
+    "answer": "Cầu Ánh Sao thuộc nhóm Công trình đô thị.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "causanhsao_loai_cong_trinh_1",
+    "landmark": "Cầu Ánh Sao",
+    "intent": "general",
+    "question": "Loại hình công trình hoặc không gian này là gì?",
+    "answer": "Cầu đi bộ.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "causanhsao_mo_ta_1",
+    "landmark": "Cầu Ánh Sao",
+    "intent": "description",
+    "question": "Hãy giới thiệu ngắn gọn về địa điểm này.",
+    "answer": "Cầu Ánh Sao là cầu đi bộ tại khu Hồ Bán Nguyệt, nổi bật về đêm với hệ thống chiếu sáng và cảnh quan mặt nước.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "causanhsao_noi_bat_1",
+    "landmark": "Cầu Ánh Sao",
+    "intent": "description",
+    "question": "Địa điểm này có gì nổi bật?",
+    "answer": "Cầu Ánh Sao là cầu đi bộ tại khu Hồ Bán Nguyệt, nổi bật về đêm với hệ thống chiếu sáng và cảnh quan mặt nước.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "hobannguyet_nhan_dien_1",
+    "landmark": "Hồ Bán Nguyệt",
+    "intent": "general",
+    "question": "Địa điểm trong ảnh là đâu?",
+    "answer": "Đây là Hồ Bán Nguyệt.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "hobannguyet_vi_tri_1",
+    "landmark": "Hồ Bán Nguyệt",
+    "intent": "location",
+    "question": "Địa điểm này nằm ở khu vực nào của TP.HCM?",
+    "answer": "Hồ Bán Nguyệt nằm tại Quận 7.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "hobannguyet_phan_loai_1",
+    "landmark": "Hồ Bán Nguyệt",
+    "intent": "place_type",
+    "question": "Đây thuộc loại địa điểm nào?",
+    "answer": "Hồ Bán Nguyệt thuộc nhóm Không gian công cộng.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "hobannguyet_loai_cong_trinh_1",
+    "landmark": "Hồ Bán Nguyệt",
+    "intent": "general",
+    "question": "Loại hình công trình hoặc không gian này là gì?",
+    "answer": "Hồ cảnh quan đô thị.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "hobannguyet_mo_ta_1",
+    "landmark": "Hồ Bán Nguyệt",
+    "intent": "description",
+    "question": "Hãy giới thiệu ngắn gọn về địa điểm này.",
+    "answer": "Hồ Bán Nguyệt là không gian cảnh quan và đi bộ tại khu Phú Mỹ Hưng, nằm gần Cầu Ánh Sao và nhiều khu thương mại.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "hobannguyet_noi_bat_1",
+    "landmark": "Hồ Bán Nguyệt",
+    "intent": "description",
+    "question": "Địa điểm này có gì nổi bật?",
+    "answer": "Hồ Bán Nguyệt là không gian cảnh quan và đi bộ tại khu Phú Mỹ Hưng, nằm gần Cầu Ánh Sao và nhiều khu thương mại.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "damsen_nhan_dien_1",
+    "landmark": "Công viên Văn hóa Đầm Sen",
+    "intent": "general",
+    "question": "Địa điểm trong ảnh là đâu?",
+    "answer": "Đây là Công viên Văn hóa Đầm Sen.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "damsen_vi_tri_1",
+    "landmark": "Công viên Văn hóa Đầm Sen",
+    "intent": "location",
+    "question": "Địa điểm này nằm ở khu vực nào của TP.HCM?",
+    "answer": "Công viên Văn hóa Đầm Sen nằm tại Quận 11.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "damsen_phan_loai_1",
+    "landmark": "Công viên Văn hóa Đầm Sen",
+    "intent": "place_type",
+    "question": "Đây thuộc loại địa điểm nào?",
+    "answer": "Công viên Văn hóa Đầm Sen thuộc nhóm Khu vui chơi.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "damsen_loai_cong_trinh_1",
+    "landmark": "Công viên Văn hóa Đầm Sen",
+    "intent": "general",
+    "question": "Loại hình công trình hoặc không gian này là gì?",
+    "answer": "Công viên văn hóa - giải trí.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "damsen_mo_ta_1",
+    "landmark": "Công viên Văn hóa Đầm Sen",
+    "intent": "description",
+    "question": "Hãy giới thiệu ngắn gọn về địa điểm này.",
+    "answer": "Đầm Sen là khu vui chơi và công viên văn hóa lâu đời ở TP.HCM, có hồ nước, cảnh quan, trò chơi và nhiều khu tham quan.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "damsen_noi_bat_1",
+    "landmark": "Công viên Văn hóa Đầm Sen",
+    "intent": "description",
+    "question": "Địa điểm này có gì nổi bật?",
+    "answer": "Đầm Sen là khu vui chơi và công viên văn hóa lâu đời ở TP.HCM, có hồ nước, cảnh quan, trò chơi và nhiều khu tham quan.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "congviengiadinh_nhan_dien_1",
+    "landmark": "Công viên Gia Định",
+    "intent": "general",
+    "question": "Địa điểm trong ảnh là đâu?",
+    "answer": "Đây là Công viên Gia Định.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "congviengiadinh_vi_tri_1",
+    "landmark": "Công viên Gia Định",
+    "intent": "location",
+    "question": "Địa điểm này nằm ở khu vực nào của TP.HCM?",
+    "answer": "Công viên Gia Định nằm tại Gò Vấp - Phú Nhuận.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "congviengiadinh_phan_loai_1",
+    "landmark": "Công viên Gia Định",
+    "intent": "place_type",
+    "question": "Đây thuộc loại địa điểm nào?",
+    "answer": "Công viên Gia Định thuộc nhóm Không gian công cộng.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "congviengiadinh_loai_cong_trinh_1",
+    "landmark": "Công viên Gia Định",
+    "intent": "general",
+    "question": "Loại hình công trình hoặc không gian này là gì?",
+    "answer": "Công viên đô thị.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "congviengiadinh_mo_ta_1",
+    "landmark": "Công viên Gia Định",
+    "intent": "description",
+    "question": "Hãy giới thiệu ngắn gọn về địa điểm này.",
+    "answer": "Công viên Gia Định là một trong những công viên cây xanh lớn của TP.HCM, có nhiều lối đi bộ, bãi cỏ và cây cổ thụ.",
+    "source": "vqa_dataset.json"
+  },
+  {
+    "id": "congviengiadinh_noi_bat_1",
+    "landmark": "Công viên Gia Định",
+    "intent": "description",
+    "question": "Địa điểm này có gì nổi bật?",
+    "answer": "Công viên Gia Định là một trong những công viên cây xanh lớn của TP.HCM, có nhiều lối đi bộ, bãi cỏ và cây cổ thụ.",
+    "source": "vqa_dataset.json"
+  }
+]

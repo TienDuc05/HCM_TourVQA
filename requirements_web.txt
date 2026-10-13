@@ -1,0 +1,11 @@
+Flask>=3.0,<4
+Pillow>=10
+numpy>=1.26
+requests>=2.31
+torch>=2.2
+# transformers 5.x xử lý ảnh CLIP/DINOv2 bằng torchvision; thiếu nó thì dùng nhánh PIL (lệch cosine <= 0,0014,
+# 200/200 quyết định Test như nhau — kiểm tra 8/10) — cài để tái lập đúng từng bit
+torchvision>=0.17
+transformers>=4.57,<6
+accelerate>=1.7
+sentence-transformers>=3.0

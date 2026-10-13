@@ -1,0 +1,101 @@
+{
+ "C": 10.0,
+ "cv_top1": {
+  "0.3": 0.6524,
+  "1.0": 0.7173,
+  "3.0": 0.7577,
+  "10.0": 0.7656,
+  "30.0": 0.7514,
+  "100.0": 0.7321,
+  "300.0": 0.7179,
+  "1000.0": 0.7088
+ },
+ "variants": {
+  "knn (đang dùng)": {
+   "thresholds": {
+    "fusion_weight": 0.5,
+    "accept_score": 0.561582,
+    "accept_margin": 0.052501,
+    "require_agreement": false,
+    "background_margin": -0.000554
+   },
+   "validation": {
+    "known_acc": 0.7176,
+    "known_acc_ci": [
+     0.635,
+     0.788
+    ],
+    "false_reject": 0.2595,
+    "wrong_class": 0.0229,
+    "closed_set_top1": 0.8626,
+    "unknown_reject": 0.9368,
+    "fpr": 0.0632,
+    "fpr_ci": [
+     0.029,
+     0.131
+    ],
+    "balanced": 0.8272,
+    "auroc_score": 0.787,
+    "auroc_margin": 0.8504
+   }
+  },
+  "logreg — xác suất": {
+   "thresholds": {
+    "fusion_weight": 0.5,
+    "accept_score": 0.53212,
+    "accept_margin": 0.279116,
+    "require_agreement": false,
+    "background_margin": null
+   },
+   "validation": {
+    "known_acc": 0.6641,
+    "known_acc_ci": [
+     0.58,
+     0.739
+    ],
+    "false_reject": 0.3053,
+    "wrong_class": 0.0305,
+    "closed_set_top1": 0.8321,
+    "unknown_reject": 0.9263,
+    "fpr": 0.0737,
+    "fpr_ci": [
+     0.036,
+     0.144
+    ],
+    "balanced": 0.7952,
+    "auroc_score": 0.8473,
+    "auroc_margin": 0.8446
+   }
+  },
+  "logreg — log xác suất": {
+   "thresholds": {
+    "fusion_weight": 0.0,
+    "accept_score": -0.944441,
+    "accept_margin": 0.256632,
+    "require_agreement": false,
+    "background_margin": null
+   },
+   "validation": {
+    "known_acc": 0.6718,
+    "known_acc_ci": [
+     0.587,
+     0.746
+    ],
+    "false_reject": 0.2901,
+    "wrong_class": 0.0382,
+    "closed_set_top1": 0.8397,
+    "unknown_reject": 0.9053,
+    "fpr": 0.0947,
+    "fpr_ci": [
+     0.051,
+     0.17
+    ],
+    "balanced": 0.7885,
+    "auroc_score": 0.843,
+    "auroc_margin": 0.828
+   }
+  }
+ },
+ "chosen_on_validation": "knn (đang dùng)",
+ "rule": "đổi khi cân bằng Validation hơn >= 0.02 và AUROC margin không kém; nếu nhiều biến thể đạt thì lấy cân bằng cao nhất"
+}

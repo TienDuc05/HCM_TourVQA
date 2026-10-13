@@ -1,0 +1,994 @@
+[
+  {
+    "id": "dinhdoclap",
+    "landmark": "Dinh Độc Lập",
+    "district": "Quận 1",
+    "category_group": "Di tích lịch sử",
+    "type": "Di tích lịch sử cấp quốc gia đặc biệt",
+    "description": "Dinh Độc Lập (còn gọi là Dinh Thống Nhất) là công trình từng là nơi làm việc của chính quyền Việt Nam Cộng hòa, gắn liền với sự kiện 30/4/1975 khi xe tăng quân giải phóng húc đổ cổng chính. Công trình mang phong cách kiến trúc hiện đại thập niên 1960 do kiến trúc sư Ngô Viết Thụ thiết kế.",
+    "image_file": "dinhdoclap.jpg",
+    "source": "https://vi.wikipedia.org/wiki/Dinh_Độc_Lập",
+    "english_alias": "Independence Palace Saigon",
+    "visual_cues": [
+      "modernist palace",
+      "white facade",
+      "large front lawn"
+    ]
+  },
+  {
+    "id": "nhatho",
+    "landmark": "Nhà thờ Đức Bà Sài Gòn",
+    "district": "Quận 1",
+    "category_group": "Kiến trúc tôn giáo",
+    "type": "Nhà thờ Công giáo",
+    "description": "Nhà thờ Đức Bà là công trình kiến trúc Roman kết hợp Gothic, khởi công năm 1877 và hoàn thành năm 1880 dưới thời Pháp thuộc. Nổi bật với hai tháp chuông cao và mặt tiền bằng gạch đỏ nhập từ Pháp, là biểu tượng kiến trúc trung tâm TP.HCM.",
+    "image_file": "nhatho.jpg",
+    "source": "https://vi.wikipedia.org/wiki/Nhà_thờ_Đức_Bà_Sài_Gòn",
+    "english_alias": "Saigon Notre Dame Cathedral",
+    "visual_cues": [
+      "red brick cathedral",
+      "twin bell towers",
+      "Romanesque facade"
+    ]
+  },
+  {
+    "id": "buudien",
+    "landmark": "Bưu điện trung tâm Sài Gòn",
+    "district": "Quận 1",
+    "category_group": "Kiến trúc thời Pháp",
+    "type": "Công trình kiến trúc Pháp cổ",
+    "description": "Bưu điện trung tâm Sài Gòn được xây dựng cuối thế kỷ 19 (1886-1891), mang phong cách kiến trúc Pháp kết hợp châu Âu, nằm ngay cạnh Nhà thờ Đức Bà. Bên trong có bản đồ lịch sử Sài Gòn khổ lớn và mái vòm đặc trưng, vẫn hoạt động như bưu điện đến nay.",
+    "image_file": "buudien.jpg",
+    "source": "https://vi.wikipedia.org/wiki/Bưu_điện_trung_tâm_Sài_Gòn",
+    "english_alias": "Saigon Central Post Office",
+    "visual_cues": [
+      "yellow colonial facade",
+      "arched windows",
+      "historic post office"
+    ]
+  },
+  {
+    "id": "chobenthanh",
+    "landmark": "Chợ Bến Thành",
+    "district": "Quận 1",
+    "category_group": "Chợ truyền thống",
+    "type": "Biểu tượng thương mại thành phố",
+    "description": "Chợ Bến Thành xây dựng từ năm 1912-1914, là một trong những chợ lâu đời và nổi tiếng nhất TP.HCM. Với tháp đồng hồ ở cổng chính (cổng Nam), chợ bán các mặt hàng lưu niệm, ẩm thực, vải vóc và là biểu tượng du lịch quen thuộc.",
+    "image_file": "chobenthanh.jpg",
+    "source": "https://vi.wikipedia.org/wiki/Chợ_Bến_Thành",
+    "english_alias": "Ben Thanh Market",
+    "visual_cues": [
+      "clock tower",
+      "cream market building",
+      "busy city market"
+    ]
+  },
+  {
+    "id": "nguyenhue",
+    "landmark": "Phố đi bộ Nguyễn Huệ",
+    "district": "Quận 1",
+    "category_group": "Không gian công cộng",
+    "type": "Phố đi bộ trung tâm",
+    "description": "Phố đi bộ Nguyễn Huệ khánh thành năm 2015, dài khoảng 670m, nối từ trụ sở UBND TP.HCM đến sông Sài Gòn. Là không gian tổ chức các sự kiện lớn (countdown năm mới, đường hoa Tết) và điểm check-in quen thuộc của người dân, du khách.",
+    "image_file": "nguyenhue.jpg",
+    "source": "https://vi.wikipedia.org/wiki/Phố_đi_bộ_Nguyễn_Huệ",
+    "english_alias": "Nguyen Hue Walking Street",
+    "visual_cues": [
+      "wide pedestrian boulevard",
+      "city hall axis",
+      "urban plaza"
+    ]
+  },
+  {
+    "id": "nhahat",
+    "landmark": "Nhà hát Thành phố Hồ Chí Minh",
+    "district": "Quận 1",
+    "category_group": "Kiến trúc thời Pháp",
+    "type": "Nhà hát opera cổ",
+    "description": "Nhà hát Thành phố (Nhà hát Lớn Sài Gòn) được xây dựng năm 1898-1900 theo phong cách kiến trúc Gothic-Baroque của Pháp, là một trong những công trình biểu diễn nghệ thuật lâu đời nhất Việt Nam, nằm ở đầu đường Đồng Khởi.",
+    "image_file": "nhahat.jpg",
+    "source": "https://vi.wikipedia.org/wiki/Nhà_hát_Thành_phố_Hồ_Chí_Minh",
+    "english_alias": "Saigon Opera House",
+    "visual_cues": [
+      "French colonial opera house",
+      "ornate white facade",
+      "arched entrance"
+    ]
+  },
+  {
+    "id": "bennharong",
+    "landmark": "Bến Nhà Rồng",
+    "district": "Quận 4",
+    "category_group": "Di tích lịch sử",
+    "type": "Bảo tàng Hồ Chí Minh",
+    "description": "Bến Nhà Rồng được xây dựng năm 1863 bởi hãng vận tải Pháp Messageries Maritimes, mang kiến trúc phương Tây kết hợp hai con rồng trên mái theo phong cách Á Đông. Đây là nơi ngày 5/6/1911, Nguyễn Tất Thành xuống tàu ra đi tìm đường cứu nước. Từ 1979, nơi đây trở thành Bảo tàng Hồ Chí Minh - chi nhánh TP.HCM.",
+    "image_file": "bennharong.jpg",
+    "source": "https://vi.wikipedia.org/wiki/Bến_Nhà_Rồng",
+    "english_alias": "Nha Rong Wharf Ho Chi Minh Museum",
+    "visual_cues": [
+      "historic riverside building",
+      "dragon roof ornaments",
+      "Saigon River"
+    ]
+  },
+  {
+    "id": "baotangchungtich",
+    "landmark": "Bảo tàng Chứng tích Chiến tranh",
+    "district": "Quận 3",
+    "category_group": "Bảo tàng",
+    "type": "Bảo tàng lịch sử chiến tranh",
+    "description": "Bảo tàng Chứng tích Chiến tranh thành lập năm 1975, trưng bày hiện vật, hình ảnh về hậu quả chiến tranh Việt Nam, đặc biệt là chất độc da cam. Là một trong những bảo tàng thu hút đông đảo khách quốc tế nhất TP.HCM.",
+    "image_file": "baotangchungtich.jpg",
+    "source": "https://vi.wikipedia.org/wiki/Bảo_tàng_Chứng_tích_Chiến_tranh",
+    "english_alias": "War Remnants Museum Ho Chi Minh City",
+    "visual_cues": [
+      "museum building",
+      "military exhibits",
+      "urban museum"
+    ]
+  },
+  {
+    "id": "landmark81",
+    "landmark": "Landmark 81",
+    "district": "Bình Thạnh",
+    "category_group": "Kiến trúc hiện đại",
+    "type": "Toà nhà cao tầng biểu tượng",
+    "description": "Landmark 81 hoàn thành năm 2018, cao 461,2m với 81 tầng, từng là toà nhà cao nhất Việt Nam. Nằm bên sông Sài Gòn thuộc khu đô thị Vinhomes Central Park, có đài quan sát Landmark 81 SkyView ở tầng cao.",
+    "image_file": "landmark81.jpg",
+    "source": "https://vi.wikipedia.org/wiki/Landmark_81",
+    "english_alias": "Landmark 81",
+    "visual_cues": [
+      "very tall blue glass skyscraper",
+      "Saigon skyline",
+      "tapered tower"
+    ]
+  },
+  {
+    "id": "bitexco",
+    "landmark": "Bitexco Financial Tower",
+    "district": "Quận 1",
+    "category_group": "Kiến trúc hiện đại",
+    "type": "Toà nhà văn phòng - Đài quan sát",
+    "description": "Bitexco Financial Tower hoàn thành năm 2010, cao 262,5m với 68 tầng, có thiết kế lấy cảm hứng từ búp sen. Nổi bật với sân đáp trực thăng nhô ra ở tầng 52 và đài quan sát Saigon Skydeck.",
+    "image_file": "bitexco.jpg",
+    "source": "https://vi.wikipedia.org/wiki/Bitexco_Financial_Tower",
+    "english_alias": "Bitexco Financial Tower",
+    "visual_cues": [
+      "glass skyscraper",
+      "helipad-like protrusion",
+      "Saigon skyline"
+    ]
+  },
+  {
+    "id": "chuangochoang",
+    "landmark": "Chùa Ngọc Hoàng",
+    "district": "Quận 1",
+    "category_group": "Kiến trúc tôn giáo",
+    "type": "Chùa Đạo giáo cổ",
+    "description": "Chùa Ngọc Hoàng (Phước Hải Tự) xây dựng đầu thế kỷ 20 bởi cộng đồng người Hoa, thờ Ngọc Hoàng Thượng đế theo tín ngưỡng Đạo giáo. Nổi tiếng với kiến trúc mái ngói cong, nhiều tượng gỗ chạm khắc tinh xảo và khói hương nghi ngút.",
+    "image_file": "chuangochoang.jpg",
+    "source": "https://vi.wikipedia.org/wiki/Chùa_Ngọc_Hoàng",
+    "english_alias": "Jade Emperor Pagoda Saigon",
+    "visual_cues": [
+      "red temple",
+      "Chinese style roof",
+      "incense temple courtyard"
+    ]
+  },
+  {
+    "id": "chuabathienhau",
+    "landmark": "Chùa Bà Thiên Hậu",
+    "district": "Quận 5",
+    "category_group": "Kiến trúc tôn giáo",
+    "type": "Chùa người Hoa cổ",
+    "description": "Chùa Bà Thiên Hậu được cộng đồng người Hoa gốc Quảng Đông xây dựng khoảng năm 1760, thờ Thiên Hậu Thánh Mẫu - vị thần bảo hộ người đi biển. Là một trong những ngôi chùa cổ nhất của người Hoa tại khu vực Chợ Lớn.",
+    "image_file": "chuabathienhau.jpg",
+    "source": "https://vi.wikipedia.org/wiki/Chùa_Bà_Thiên_Hậu,_Thành_phố_Hồ_Chí_Minh",
+    "english_alias": "Thien Hau Temple Cho Lon",
+    "visual_cues": [
+      "Chinese temple",
+      "red lanterns",
+      "ornate tiled roof"
+    ]
+  },
+  {
+    "id": "thaocamvien",
+    "landmark": "Thảo Cầm Viên Sài Gòn",
+    "district": "Quận 1",
+    "category_group": "Công viên - Sở thú",
+    "type": "Vườn thú và thực vật lâu đời",
+    "description": "Thảo Cầm Viên Sài Gòn thành lập năm 1864, là một trong những vườn thú lâu đời nhất thế giới còn hoạt động. Là nơi bảo tồn nhiều loài động thực vật, đồng thời là không gian giải trí quen thuộc của người dân thành phố.",
+    "image_file": "thaocamvien.jpg",
+    "source": "https://vi.wikipedia.org/wiki/Thảo_Cầm_Viên_Sài_Gòn",
+    "english_alias": "Saigon Zoo and Botanical Gardens",
+    "visual_cues": [
+      "historic zoo entrance",
+      "large tropical trees",
+      "botanical garden"
+    ]
+  },
+  {
+    "id": "diadaocuchi",
+    "landmark": "Địa đạo Củ Chi",
+    "district": "Huyện Củ Chi",
+    "category_group": "Di tích lịch sử",
+    "type": "Di tích lịch sử chiến tranh",
+    "description": "Địa đạo Củ Chi là hệ thống đường hầm dài hơn 200km, được quân dân Củ Chi đào từ thời kháng chiến chống Pháp và mở rộng trong kháng chiến chống Mỹ, dùng làm nơi trú ẩn, sinh hoạt và chiến đấu. Nay là di tích lịch sử và điểm tham quan nổi tiếng.",
+    "image_file": "diadaocuchi.jpg",
+    "source": "https://vi.wikipedia.org/wiki/Địa_đạo_Củ_Chi",
+    "english_alias": "Cu Chi Tunnels",
+    "visual_cues": [
+      "forest historical site",
+      "underground tunnel entrance",
+      "wartime heritage"
+    ]
+  },
+  {
+    "id": "baotanglichsu",
+    "landmark": "Bảo tàng Lịch sử Thành phố Hồ Chí Minh",
+    "district": "Quận 1",
+    "category_group": "Bảo tàng",
+    "type": "Bảo tàng lịch sử - văn hoá",
+    "description": "Bảo tàng Lịch sử TP.HCM xây dựng năm 1929, nằm trong khuôn viên Thảo Cầm Viên, mang kiến trúc Đông Dương pha trộn Pháp - Á. Trưng bày hiện vật khảo cổ và lịch sử văn hoá các dân tộc Việt Nam qua nhiều thời kỳ.",
+    "image_file": "baotanglichsu.jpg",
+    "source": "https://vi.wikipedia.org/wiki/Bảo_tàng_Lịch_sử_Thành_phố_Hồ_Chí_Minh",
+    "english_alias": "Ho Chi Minh City History Museum",
+    "visual_cues": [
+      "historic museum",
+      "Asian colonial architecture",
+      "museum near zoo"
+    ]
+  },
+  {
+    "id": "baotangtphcm",
+    "landmark": "Bảo tàng Thành phố Hồ Chí Minh",
+    "english_alias": "Ho Chi Minh City Museum",
+    "district": "Quận 1",
+    "category_group": "Bảo tàng",
+    "type": "Bảo tàng lịch sử - văn hóa",
+    "description": "Bảo tàng Thành phố Hồ Chí Minh nằm tại số 65 Lý Tự Trọng, trên khu đất gần 2 ha. Toà nhà khởi công năm 1885, hoàn thành năm 1890 theo thiết kế của kiến trúc sư người Pháp Alfred Foulhoux, ban đầu định làm Bảo tàng Thương mại nhưng được dùng làm dinh Phó Toàn quyền Đông Dương, sau là Dinh Thống đốc Nam Kỳ; thời Việt Nam Cộng hòa gọi là dinh Gia Long. Từ năm 1978 toà nhà được dùng làm bảo tàng.",
+    "visual_cues": [
+      "cream colonial museum",
+      "ornate classical facade",
+      "central Saigon museum"
+    ],
+    "image_file": "baotangtphcm.jpg",
+    "source": "manual_review"
+  },
+  {
+    "id": "baotangmythuat",
+    "landmark": "Bảo tàng Mỹ thuật Thành phố Hồ Chí Minh",
+    "english_alias": "Ho Chi Minh City Museum of Fine Arts",
+    "district": "Quận 1",
+    "category_group": "Bảo tàng",
+    "type": "Bảo tàng mỹ thuật",
+    "description": "Bảo tàng Mỹ thuật TP.HCM đặt trong dinh thự của thương gia Hui Bon Hoa (chú Hỏa), do kiến trúc sư Rivera thiết kế năm 1929 và hoàn thành năm 1934, kết hợp phong cách Á Đông với châu Âu. Toà nhà trở thành bảo tàng từ năm 1987 và chính thức mở cửa năm 1992, nổi tiếng với bức sơn mài Vườn xuân Bắc Trung Nam.",
+    "visual_cues": [
+      "yellow colonial mansion",
+      "arched balconies",
+      "fine arts museum"
+    ],
+    "image_file": "baotangmythuat.jpg",
+    "source": "manual_review"
+  },
+  {
+    "id": "baotangtonducthang",
+    "landmark": "Bảo tàng Tôn Đức Thắng",
+    "english_alias": "Ton Duc Thang Museum",
+    "district": "Quận 1",
+    "category_group": "Bảo tàng",
+    "type": "Bảo tàng danh nhân",
+    "description": "Bảo tàng Tôn Đức Thắng tọa lạc tại số 5 đường Tôn Đức Thắng, là bảo tàng lưu niệm về cuộc đời và sự nghiệp Chủ tịch Tôn Đức Thắng. Bảo tàng thành lập năm 1988 nhân kỷ niệm 100 năm ngày sinh của ông, ban đầu tên là Nhà trưng bày cuộc đời và sự nghiệp Chủ tịch Tôn Đức Thắng, đổi tên thành bảo tàng năm 1990. Khối nhà chính trước đây là tư dinh của Thủ tướng Việt Nam Cộng hòa Trần Thiện Khiêm.",
+    "visual_cues": [
+      "modern museum building",
+      "Ton Duc Thang museum",
+      "Saigon riverside area"
+    ],
+    "image_file": "baotangtonducthang.jpg",
+    "source": "manual_review"
+  },
+  {
+    "id": "benbachdang",
+    "landmark": "Bến Bạch Đằng",
+    "english_alias": "Bach Dang Wharf Saigon",
+    "district": "Quận 1",
+    "category_group": "Không gian công cộng",
+    "type": "Bến sông - công viên",
+    "description": "Bến Bạch Đằng là khu công viên và bến sông bên bờ tây sông Sài Gòn, ở số 2 đường Tôn Đức Thắng, gồm bến cảng và công viên dài 1,3 km. Thời nhà Nguyễn khu vực này gọi là Bến Ngự; tên Bến Bạch Đằng có từ năm 1955. Đây là nơi người dân và du khách vui chơi, ngắm pháo hoa dịp lễ, Tết.",
+    "visual_cues": [
+      "Saigon river promenade",
+      "riverside park",
+      "downtown skyline"
+    ],
+    "image_file": "benbachdang.jpg",
+    "source": "manual_review"
+  },
+  {
+    "id": "cotcothungu",
+    "landmark": "Cột cờ Thủ Ngữ",
+    "english_alias": "Thu Ngu Flagpole Saigon",
+    "district": "Quận 1",
+    "category_group": "Di tích lịch sử",
+    "type": "Công trình lịch sử ven sông",
+    "description": "Cột cờ Thủ Ngữ nằm trên đường Tôn Đức Thắng, được người Pháp xây dựng tháng 10 năm 1865 trên nền dinh quan thủ ngự thời Nguyễn. Ban đầu công trình tên là Mât des signaux (Cột tín hiệu), dùng làm cột tín hiệu cho tàu bè ra vào Sài Gòn. Giai đoạn 1890–1910 cột được dựng lại bằng sắt, cao 35 m; công trình được trùng tu năm 2011 và xếp hạng di tích cấp thành phố năm 2016.",
+    "visual_cues": [
+      "historic flagpole",
+      "Saigon riverfront",
+      "old port landmark"
+    ],
+    "image_file": "cotcothungu.jpg",
+    "source": "manual_review"
+  },
+  {
+    "id": "nhathotandinh",
+    "landmark": "Nhà thờ Tân Định",
+    "english_alias": "Tan Dinh Church Saigon",
+    "district": "Quận 3",
+    "category_group": "Kiến trúc tôn giáo",
+    "type": "Nhà thờ Công giáo",
+    "description": "Nhà thờ Tân Định khởi công năm 1870, khánh thành tháng 12 năm 1876, là một trong những nhà thờ Công giáo lâu đời nhất Sài Gòn. Công trình mang phong cách Roman kết hợp yếu tố Gothic, tháp chuông chính cao khoảng 58 mét, nổi tiếng với sắc hồng phủ toàn bộ mặt tiền và tháp chuông.",
+    "visual_cues": [
+      "pink church",
+      "tall pink bell tower",
+      "Gothic church facade"
+    ],
+    "image_file": "nhathotandinh.jpg",
+    "source": "manual_review"
+  },
+  {
+    "id": "chuavinhnghiem",
+    "landmark": "Chùa Vĩnh Nghiêm",
+    "english_alias": "Vinh Nghiem Pagoda Saigon",
+    "district": "Quận 3",
+    "category_group": "Kiến trúc tôn giáo",
+    "type": "Chùa Phật giáo",
+    "description": "Chùa Vĩnh Nghiêm khởi công năm 1964 và hoàn thành các hạng mục chính năm 1971, do hai hoà thượng Thích Tâm Giác và Thích Thanh Kiểm từ miền Bắc vào xây dựng, lấy nguyên mẫu từ chùa Vĩnh Nghiêm ở Bắc Giang. Kiến trúc sư Nguyễn Bá Lăng thiết kế theo lối chùa cổ miền Bắc nhưng dùng vật liệu và kỹ thuật hiện đại. Bảo tháp Quán Thế Âm bảy tầng cao khoảng 32 mét là điểm nhấn của khuôn viên.",
+    "visual_cues": [
+      "large Buddhist pagoda",
+      "multi-level temple roof",
+      "stone tower"
+    ],
+    "image_file": "chuavinhnghiem.jpg",
+    "source": "manual_review"
+  },
+  {
+    "id": "vietnamquoctu",
+    "landmark": "Việt Nam Quốc Tự",
+    "english_alias": "Vietnam Quoc Tu Pagoda",
+    "district": "Quận 10",
+    "category_group": "Kiến trúc tôn giáo",
+    "type": "Chùa Phật giáo",
+    "description": "Việt Nam Quốc Tự tọa lạc tại 244 đường Ba Tháng Hai, do Hòa thượng Thích Tâm Giác khai sơn. Lễ đặt đá xây dựng diễn ra ngày 26 tháng 4 năm 1964; kiến trúc sư Ngô Viết Thụ vẽ đồ án, nổi bật là ngôi tháp 7 tầng mái cong. Chùa hiện là trụ sở Ban trị sự Thành hội Phật giáo Thành phố Hồ Chí Minh.",
+    "visual_cues": [
+      "large Buddhist temple",
+      "tall multi-storey pagoda tower",
+      "Vietnam Quoc Tu"
+    ],
+    "image_file": "vietnamquoctu.jpg",
+    "source": "manual_review"
+  },
+  {
+    "id": "chuagiaclam",
+    "landmark": "Chùa Giác Lâm",
+    "english_alias": "Giac Lam Pagoda Saigon",
+    "district": "Quận Tân Bình",
+    "category_group": "Di tích - tôn giáo",
+    "type": "Chùa cổ",
+    "description": "Chùa Giác Lâm được cư sĩ Lý Thụy Long, người Minh Hương, quyên tiền xây dựng vào mùa xuân năm 1744 dưới thời chúa Nguyễn Phúc Khoát. Chùa từng mang các tên Sơn Can, Cẩm Sơn, Cẩm Đệm trước khi thiền sư Viên Quang đổi thành Giác Lâm. Đây là tổ đình phái Thiền Lâm Tế ở Nam Bộ, bố cục kiến trúc chữ Tam, được công nhận Di tích lịch sử - văn hoá quốc gia năm 1988.",
+    "visual_cues": [
+      "historic Vietnamese pagoda",
+      "traditional temple roof",
+      "old Buddhist complex"
+    ],
+    "image_file": "chuagiaclam.jpg",
+    "source": "manual_review"
+  },
+  {
+    "id": "chobinhtay",
+    "landmark": "Chợ Bình Tây",
+    "english_alias": "Binh Tay Market Cho Lon",
+    "district": "Quận 6",
+    "category_group": "Chợ - thương mại",
+    "type": "Chợ truyền thống",
+    "description": "Chợ Bình Tây, còn gọi là Chợ Lớn Mới, khởi công năm 1928 và hoàn thành năm 1930, do thương nhân người Hoa Quách Đàm bỏ tiền xây rồi hiến tặng thành phố. Chợ mang kiến trúc Á Đông kết hợp kỹ thuật xây dựng phương Tây, nổi bật với tháp đồng hồ ở cổng chính, nằm giữa khu Chợ Lớn.",
+    "visual_cues": [
+      "historic market",
+      "central clock tower",
+      "Cho Lon market architecture"
+    ],
+    "image_file": "chobinhtay.jpg",
+    "source": "manual_review"
+  },
+  {
+    "id": "hoiquannghiaan",
+    "landmark": "Hội quán Nghĩa An",
+    "english_alias": "Nghia An Hoi Quan Temple Cho Lon",
+    "district": "Quận 5",
+    "category_group": "Di sản văn hóa",
+    "type": "Hội quán người Hoa",
+    "description": "Hội quán Nghĩa An, thường gọi là Miếu Quan Đế hay Chùa Ông, là cơ sở tín ngưỡng của người Tiều (Triều Châu) tại 678 đường Nguyễn Trãi. Hội quán được lập khoảng cuối thế kỷ 18, thờ chính Quan Vũ, bố cục hình chữ khẩu mang phong cách Triều Châu với màu đỏ chủ đạo; được công nhận di tích kiến trúc nghệ thuật cấp quốc gia năm 1993.",
+    "visual_cues": [
+      "Chinese assembly hall",
+      "red temple facade",
+      "ornate Chinese roof"
+    ],
+    "image_file": "hoiquannghiaan.jpg",
+    "source": "manual_review"
+  },
+  {
+    "id": "hoiquanonlang",
+    "landmark": "Hội quán Ôn Lăng",
+    "english_alias": "On Lang Assembly Hall Cho Lon",
+    "district": "Quận 5",
+    "category_group": "Di sản văn hóa",
+    "type": "Hội quán người Hoa",
+    "description": "Hội quán Ôn Lăng, còn gọi là chùa Quan Âm hay chùa Ông Lào, tọa lạc tại số 12 đường Lão Tử, do người Hoa gốc Tuyền Châu (Phúc Kiến) lập năm 1740. Hội quán thờ chính Thiên Hậu Thánh mẫu, sau thờ thêm Quan Âm Bồ tát; kiến trúc đền miếu cổ Trung Hoa với mái ngói uốn cong gắn mô hình tòa thành bằng gốm. Được công nhận di tích kiến trúc nghệ thuật cấp quốc gia năm 2004.",
+    "visual_cues": [
+      "Chinese temple courtyard",
+      "ornate red roof",
+      "Cho Lon heritage"
+    ],
+    "image_file": "hoiquanonlang.jpg",
+    "source": "manual_review"
+  },
+  {
+    "id": "phodongy",
+    "landmark": "Phố Đông y Hải Thượng Lãn Ông",
+    "english_alias": "Hai Thuong Lan Ong Traditional Medicine Street",
+    "district": "Quận 5",
+    "category_group": "Phố văn hóa - thương mại",
+    "type": "Phố Đông y",
+    "description": "Phố Đông y Hải Thượng Lãn Ông là khu vực các con đường Hải Thượng Lãn Ông, Lương Nhữ Học, Triệu Quang Phục ở Chợ Lớn, được xem là phố Đông y lớn nhất Thành phố Hồ Chí Minh với hàng trăm cửa hàng, hiệu thuốc y học cổ truyền. Đường Hải Thượng Lãn Ông xưa là một con rạch tự nhiên; tháng 7 năm 2010 khu Hải Thượng Lãn Ông được công nhận là khu phố cổ nhất thành phố. Tên đường đặt theo danh y Lê Hữu Trác (1724–1791), hiệu Hải Thượng Lãn Ông.",
+    "visual_cues": [
+      "traditional medicine shops",
+      "old Cho Lon street",
+      "herbal medicine storefronts"
+    ],
+    "image_file": "phodongy.jpg",
+    "source": "manual_review"
+  },
+  {
+    "id": "pholongden",
+    "landmark": "Phố lồng đèn Lương Nhữ Học",
+    "english_alias": "Luong Nhu Hoc Lantern Street",
+    "district": "Quận 5",
+    "category_group": "Phố văn hóa",
+    "type": "Phố lồng đèn",
+    "description": "Phố lồng đèn nằm trên đường Lương Nhữ Học ở khu Chợ Lớn. Từ cuối thập niên 2010, con đường thường được báo chí gọi là \"phố đèn lồng\" vì buôn bán nhiều đèn lồng dịp Trung thu. Tên đường đặt theo Lương Như Hộc (1420–1501), quan nhà Lê sơ được tôn là ông tổ nghề khắc ván in, nhưng bị ghi sai thành Lương Nhữ Học.",
+    "visual_cues": [
+      "colorful lantern street",
+      "Chinese lantern shops",
+      "Mid Autumn festival"
+    ],
+    "image_file": "pholongden.jpg",
+    "source": "manual_review"
+  },
+  {
+    "id": "nhathochatam",
+    "landmark": "Nhà thờ Cha Tam",
+    "english_alias": "Cha Tam Church Cho Lon",
+    "district": "Quận 5",
+    "category_group": "Kiến trúc tôn giáo",
+    "type": "Nhà thờ Công giáo",
+    "description": "Nhà thờ Cha Tam, tên chính thức là Nhà thờ Thánh Phanxicô Xaviê, tọa lạc tại số 25 đường Học Lạc. Viên đá đầu tiên được làm phép ngày 3 tháng 12 năm 1900 và nhà thờ được cung hiến ngày 10 tháng 1 năm 1902. Tên dân gian lấy theo linh mục Pierre d'Assou (tên Hoa Đàm Á Tố, đọc âm Việt là Cha Tam). Nhà thờ có kiến trúc Gothic kết hợp yếu tố văn hóa Hoa như cổng tam quan, tên nhà thờ ghi bằng chữ Hán, mái ngói âm dương.",
+    "visual_cues": [
+      "Cho Lon Catholic church",
+      "church with Chinese architectural details",
+      "cream church facade"
+    ],
+    "image_file": "nhathochatam.jpg",
+    "source": "manual_review"
+  },
+  {
+    "id": "caumong",
+    "landmark": "Cầu Mống",
+    "english_alias": "Mong Bridge Saigon",
+    "district": "Quận 1 - Quận 4",
+    "category_group": "Công trình đô thị",
+    "type": "Cầu đi bộ lịch sử",
+    "description": "Cầu Mống bắc qua kênh Bến Nghé, nối Quận 1 và Quận 4 (cũ), là một trong những cây cầu cổ nhất thành phố. Cầu bằng thép do công ty hàng hải Messageries Maritimes của Pháp bỏ vốn xây dựng, dài 128 mét, rộng 5,2 mét; được làm theo kiểu vồng mống nên dân gian gọi là cầu Mống (tên Pháp Arc-en-ciel, nghĩa là cầu vồng). Cầu từng được tháo dỡ khi thi công đường hầm sông Sài Gòn rồi lắp lại theo nguyên bản.",
+    "visual_cues": [
+      "green steel bridge",
+      "historic pedestrian bridge",
+      "Ben Nghe canal"
+    ],
+    "image_file": "caumong.jpg",
+    "source": "manual_review"
+  },
+  {
+    "id": "caubason",
+    "landmark": "Cầu Ba Son",
+    "english_alias": "Ba Son Bridge Ho Chi Minh City",
+    "district": "Quận 1 - Thủ Thiêm",
+    "category_group": "Công trình đô thị",
+    "type": "Cầu dây văng",
+    "description": "Cầu Ba Son là cầu dây văng bắc qua sông Sài Gòn, nối phường Sài Gòn với phường An Khánh (trước đây nối Quận 1 với Thủ Thiêm). Cầu khởi công ngày 3 tháng 2 năm 2015, hoàn thành tháng 4 năm 2022; ban đầu tên là cầu Thủ Thiêm 2, đến tháng 12 năm 2022 được đặt tên Ba Son theo xưởng đóng tàu Ba Son xưa. Trụ tháp hình vòm cao 113 m nghiêng về phía An Khánh.",
+    "visual_cues": [
+      "modern cable stayed bridge",
+      "Saigon river bridge",
+      "tall bridge pylon"
+    ],
+    "image_file": "caubason.jpg",
+    "source": "manual_review"
+  },
+  {
+    "id": "congvienthuthiem",
+    "landmark": "Công viên bờ sông Sài Gòn Thủ Thiêm",
+    "english_alias": "Thu Thiem Riverside Park",
+    "district": "Thủ Thiêm",
+    "category_group": "Không gian công cộng",
+    "type": "Công viên ven sông",
+    "description": "Công viên bờ sông Sài Gòn ở Thủ Thiêm khánh thành chiều 23 tháng 12 năm 2023, dài khoảng 600 m dọc bờ sông từ cầu Ba Son (cầu Thủ Thiêm 2) về hướng đường hầm sông Sài Gòn. Công viên được đầu tư khoảng 90 tỉ đồng từ nguồn xã hội hóa, có khu sinh hoạt cộng đồng, chuỗi bè nổi thủy sinh, công viên đá, đài phun nước và các cánh đồng hoa theo mùa.",
+    "visual_cues": [
+      "riverside park",
+      "downtown Saigon skyline view",
+      "Thu Thiem riverbank"
+    ],
+    "image_file": "congvienthuthiem.jpg",
+    "source": "manual_review"
+  },
+  {
+    "id": "baotangaodai",
+    "landmark": "Bảo tàng Áo dài",
+    "english_alias": "Ao Dai Museum Ho Chi Minh City",
+    "district": "Thành phố Thủ Đức",
+    "category_group": "Bảo tàng",
+    "type": "Bảo tàng văn hóa",
+    "description": "Bảo tàng Áo dài ở số 206/19/30 Long Thuận, phường Long Phước, do họa sĩ – nhà thiết kế Sĩ Hoàng khởi xướng và khai trương ngày 22 tháng 1 năm 2014. Khuôn viên gần 20.000 m², trưng bày hơn 300 mẫu áo dài từ nhiều thời kỳ; kiến trúc giao thoa giữa nhà rường truyền thống Quảng Nam và nét vùng sông nước Nam Bộ.",
+    "visual_cues": [
+      "Vietnamese traditional architecture",
+      "Ao Dai museum",
+      "wooden heritage buildings"
+    ],
+    "image_file": "baotangaodai.jpg",
+    "source": "manual_review"
+  },
+  {
+    "id": "suoitien",
+    "landmark": "Khu du lịch Suối Tiên",
+    "english_alias": "Suoi Tien Theme Park",
+    "district": "Thành phố Thủ Đức",
+    "category_group": "Khu vui chơi",
+    "type": "Công viên văn hóa - giải trí",
+    "description": "Khu Du lịch Văn hóa Suối Tiên ở 120 Xa lộ Hà Nội là công viên vui chơi giải trí kết hợp các yếu tố văn hóa – lịch sử – tâm linh, gắn với truyền thuyết Việt Nam như Lạc Long Quân – Âu Cơ, Sơn Tinh – Thủy Tinh. Nơi đây ban đầu là lâm trại nuôi trăn do ông Đinh Văn Vui xây dựng năm 1987, nay rộng 105 ha với trên 150 công trình, có biển Tiên Đồng – biển nhân tạo đầu tiên ở Việt Nam.",
+    "visual_cues": [
+      "colorful theme park",
+      "large mythical statues",
+      "Vietnamese cultural theme park"
+    ],
+    "image_file": "suoitien.jpg",
+    "source": "manual_review"
+  },
+  {
+    "id": "chuabuulong",
+    "landmark": "Chùa Bửu Long",
+    "english_alias": "Buu Long Pagoda Saigon",
+    "district": "Thành phố Thủ Đức",
+    "category_group": "Kiến trúc tôn giáo",
+    "type": "Chùa Phật giáo",
+    "description": "Chùa Bửu Long (Thiền viện Tổ đình Bửu Long) tọa lạc trên đồi bên sông Đồng Nai, số 81 đường Nguyễn Xiển. Chùa thuộc hệ phái Phật giáo Nam tông, do cư sĩ Võ Hà Thuật lập năm 1942, kiến trúc kết hợp nét chùa Thái Lan, Ấn Độ và chùa thời Nguyễn. Điểm nhấn là bảo tháp Gotama Cetiya cao 70 m, xây từ năm 2007, hoàn thành sau 6 năm.",
+    "visual_cues": [
+      "golden Buddhist stupa",
+      "Theravada pagoda",
+      "white and gold temple"
+    ],
+    "image_file": "chuabuulong.jpg",
+    "source": "manual_review"
+  },
+  {
+    "id": "causanhsao",
+    "landmark": "Cầu Ánh Sao",
+    "english_alias": "Starlight Bridge Phu My Hung",
+    "district": "Quận 7",
+    "category_group": "Công trình đô thị",
+    "type": "Cầu đi bộ",
+    "description": "Cầu Ánh Sao (Starlight Bridge) là cầu dành riêng cho người đi bộ trong khu đô thị Phú Mỹ Hưng, bắc qua rạch Thầy Tiêu nối khu Hồ Bán Nguyệt với khu Kênh Đào, được xem là cây cầu bộ hành hiện đại đầu tiên của Việt Nam. Cầu dài 170 m, rộng 8,3 m, khởi công tháng 5 năm 2009 và hoạt động từ khoảng cuối năm 2010. Tên cầu xuất phát từ hệ thống đèn LED trên mặt cầu chiếu ngược lên như muôn vì sao.",
+    "visual_cues": [
+      "pedestrian bridge lights",
+      "Crescent Lake",
+      "night illuminated bridge"
+    ],
+    "image_file": "causanhsao.jpg",
+    "source": "manual_review"
+  },
+  {
+    "id": "hobannguyet",
+    "landmark": "Hồ Bán Nguyệt",
+    "english_alias": "Crescent Lake Phu My Hung",
+    "district": "Quận 7",
+    "category_group": "Không gian công cộng",
+    "type": "Hồ cảnh quan đô thị",
+    "description": "Hồ Bán Nguyệt nằm trong khu đô thị Phú Mỹ Hưng. Khu Hồ Bán Nguyệt rộng hơn 10 ha, được thiết kế mô phỏng theo Vịnh Singapore với nhiều toà nhà hiện đại dọc đường cong của hồ, thấp tầng phía trước, cao tầng phía sau. Khu hồ nối với khu Kênh Đào qua Cầu Ánh Sao, tạo thành phố đi bộ dài khoảng 1,5 km, và là nơi diễn ra hội hoa xuân của khu đô thị.",
+    "visual_cues": [
+      "urban crescent lake",
+      "Phu My Hung waterfront",
+      "Starlight Bridge area"
+    ],
+    "image_file": "hobannguyet.jpg",
+    "source": "manual_review"
+  },
+  {
+    "id": "damsen",
+    "landmark": "Công viên Văn hóa Đầm Sen",
+    "english_alias": "Dam Sen Cultural Park",
+    "district": "Quận 11",
+    "category_group": "Khu vui chơi",
+    "type": "Công viên văn hóa - giải trí",
+    "description": "Công viên Văn hóa Đầm Sen trên đường Hòa Bình rộng 50 ha, trong đó 20% là mặt hồ và 60% là cây xanh, vườn hoa. Trước năm 1975 nơi đây là khu đầm lầy bỏ hoang; công viên bước đầu đưa vào sử dụng năm 1983 và từ năm 1989 do Công ty Dịch vụ Du lịch Phú Thọ quản lý. Công viên có hòn non bộ cao 22 m với thủy cung, công viên nước và nhiều khu trò chơi.",
+    "visual_cues": [
+      "amusement park",
+      "large lake",
+      "theme park rides"
+    ],
+    "image_file": "damsen.jpg",
+    "source": "manual_review"
+  },
+  {
+    "id": "congviengiadinh",
+    "landmark": "Công viên Gia Định",
+    "english_alias": "Gia Dinh Park Ho Chi Minh City",
+    "district": "Gò Vấp - Phú Nhuận",
+    "category_group": "Không gian công cộng",
+    "type": "Công viên đô thị",
+    "description": "Công viên Gia Định là công viên cây xanh ở phường Hạnh Thông, được xem là lá phổi xanh của thành phố. Năm 1950 khu đất được quy hoạch làm sân golf đầu tiên của Sài Gòn; năm 1978 thành phố quyết định chuyển thành Công viên Gia Định. Cổng chính nằm trên đường Hoàng Minh Giám; công viên có gần 700 cây xanh.",
+    "visual_cues": [
+      "large green urban park",
+      "tree-lined paths",
+      "open lawns"
+    ],
+    "image_file": "congviengiadinh.jpg",
+    "source": "manual_review"
+  },
+  {
+    "id": "trusoubndtphcm",
+    "landmark": "Trụ sở Ủy ban Nhân dân Thành phố Hồ Chí Minh",
+    "english_alias": "Ho Chi Minh City Hall",
+    "district": "Quận 1",
+    "category_group": "Kiến trúc - hành chính",
+    "type": "Công trình hành chính lịch sử",
+    "description": "Trụ sở Ủy ban nhân dân Thành phố Hồ Chí Minh ở số 86 Lê Thánh Tôn, đầu đường Nguyễn Huệ, được xây dựng từ năm 1898 đến 1908 và khánh thành năm 1909. Thời Pháp gọi là Hôtel de ville (Dinh xã Tây), thời Việt Nam Cộng hòa là Tòa đô chánh Sài Gòn. Công trình mô phỏng Tòa thị chính Paris, pha trộn phong cách Baroque, Rococo; được xếp hạng di tích kiến trúc nghệ thuật cấp quốc gia năm 2020.",
+    "visual_cues": [
+      "Ho Chi Minh City Hall facade",
+      "ornate French colonial civic building",
+      "central tower and symmetrical facade"
+    ],
+    "image_file": "trusoubndtphcm.jpg",
+    "source": "expansion_50_manual"
+  },
+  {
+    "id": "hoconrua",
+    "landmark": "Hồ Con Rùa",
+    "english_alias": "Turtle Lake Ho Chi Minh City",
+    "district": "Quận 3",
+    "category_group": "Không gian công cộng",
+    "type": "Vòng xoay - quảng trường đô thị",
+    "description": "Hồ Con Rùa là tên dân gian của hồ phun nước nhân tạo ở giao lộ Võ Văn Tần – Phạm Ngọc Thạch – Trần Cao Vân, tên chính thức là Công trường Quốc tế. Thời nhà Nguyễn đây là vị trí cổng thành Khảm Khuyết của thành Bát Quái; năm 1878 người Pháp xây tháp nước tại đây, phá bỏ năm 1921. Giai đoạn 1970–1974 hồ được chỉnh trang với tháp chính cao 34 mét và 5 cột bê tông hình bàn tay xòe.",
+    "visual_cues": [
+      "Turtle Lake Saigon roundabout",
+      "central concrete monument over water",
+      "urban public plaza"
+    ],
+    "image_file": "hoconrua.jpg",
+    "source": "expansion_50_manual"
+  },
+  {
+    "id": "langongbachieu",
+    "landmark": "Lăng Ông Bà Chiểu",
+    "english_alias": "Le Van Duyet Tomb Saigon",
+    "district": "Quận Bình Thạnh",
+    "category_group": "Di tích lịch sử - văn hóa",
+    "type": "Lăng miếu",
+    "description": "Lăng Ông Bà Chiểu (Lăng Tả quân Lê Văn Duyệt, tên chữ Thượng Công Miếu) là quần thể lăng mộ và miếu thờ Tả quân Lê Văn Duyệt (1764–1832) cùng phu nhân Đỗ Thị Phẫn, tại số 1 đường Vũ Tùng, cạnh chợ Bà Chiểu. Quần thể gồm tam quan, nhà bia, khu mộ song táng và miếu thờ, mang phong cách mỹ thuật triều Nguyễn với nhiều mảng khảm sành sứ. Di tích được xếp hạng cấp quốc gia năm 1988.",
+    "visual_cues": [
+      "Le Van Duyet tomb temple gate",
+      "traditional Vietnamese shrine complex",
+      "ornate red temple architecture"
+    ],
+    "image_file": "langongbachieu.jpg",
+    "source": "expansion_50_manual"
+  },
+  {
+    "id": "chuaxaloi",
+    "landmark": "Chùa Xá Lợi",
+    "english_alias": "Xa Loi Pagoda Saigon",
+    "district": "Quận 3",
+    "category_group": "Kiến trúc tôn giáo",
+    "type": "Chùa Phật giáo",
+    "description": "Chùa Xá Lợi khởi công ngày 5/8/1956 và hoàn thành ngày 2/5/1958, do kiến trúc sư Trần Văn Đường và Đỗ Bá Vinh thiết kế, trên khuôn viên rộng khoảng 2.500 m². Chùa được xây để thờ xá lợi Phật tổ, là công trình Phật giáo đầu tiên ở Việt Nam làm theo lối kiến trúc mới. Tháp chuông bảy tầng cao khoảng 32 mét. Chùa gắn với sự kiện Hoà thượng Thích Quảng Đức tự thiêu năm 1963.",
+    "visual_cues": [
+      "Xa Loi Pagoda Saigon",
+      "tall Buddhist bell tower",
+      "Vietnamese Buddhist temple courtyard"
+    ],
+    "image_file": "chuaxaloi.jpg",
+    "source": "expansion_50_manual"
+  },
+  {
+    "id": "nhathohuyensi",
+    "landmark": "Nhà thờ Huyện Sỹ",
+    "english_alias": "Huyen Sy Church Saigon",
+    "district": "Quận 1",
+    "category_group": "Kiến trúc tôn giáo",
+    "type": "Nhà thờ Công giáo",
+    "description": "Nhà thờ Huyện Sỹ (Nhà thờ Thánh Philipphê Tông đồ) ở số 1 đường Tôn Thất Tùng là nhà thờ của giáo xứ Chợ Đũi. Nhà thờ do ông bà Lê Phát Đạt (Huyện Sỹ) hiến đất và góp tiền xây, khởi công năm 1902 theo thiết kế của linh mục Bouttier và khánh thành năm 1905. Nhà thờ theo phong cách Gothic, mặt tiền và cột ốp đá hoa cương Biên Hòa, được đánh giá có khuôn viên rộng rãi nhất Sài Gòn.",
+    "visual_cues": [
+      "Huyen Sy Church Saigon",
+      "Gothic Catholic church tower",
+      "stone church facade"
+    ],
+    "image_file": "nhathohuyensi.jpg",
+    "source": "expansion_50_manual"
+  },
+  {
+    "id": "denmariamman",
+    "landmark": "Đền Mariamman",
+    "english_alias": "Mariamman Hindu Temple Ho Chi Minh City",
+    "district": "Quận 1",
+    "category_group": "Kiến trúc tôn giáo",
+    "type": "Đền Hindu",
+    "description": "Đền Mariamman (Đền Bà Ấn) là đền Ấn Độ giáo thờ nữ thần Mariamman tại số 45 đường Trương Định, do cộng đồng thương nhân người Tamil (Ấn Độ) xây dựng. Tháp cổng Raja-gopuram cao khoảng 12 m, tường ngoài có nhiều tượng các vị thần.",
+    "visual_cues": [
+      "Mariamman Hindu Temple Saigon",
+      "colorful Hindu gopuram",
+      "dense deity sculptures on temple facade"
+    ],
+    "image_file": "denmariamman.jpg",
+    "source": "expansion_50_manual"
+  },
+  {
+    "id": "chotandinh",
+    "landmark": "Chợ Tân Định",
+    "english_alias": "Tan Dinh Market Saigon",
+    "district": "Quận 1",
+    "category_group": "Chợ truyền thống",
+    "type": "Chợ đô thị",
+    "description": "Chợ Tân Định ở số 314–336 đường Hai Bà Trưng là một trong những ngôi chợ lâu đời nhất thành phố, ban đầu tên là chợ Phú Hòa. Chợ mới do nhà thầu Pháp SIDEC thiết kế, thi công và khánh thành ngày 26 tháng 7 năm 1927. Mặt tiền mang kiến trúc Pháp với ba tháp chuông; chợ nổi tiếng là vựa vải vụn lớn và rẻ nhất Sài Gòn.",
+    "visual_cues": [
+      "Tan Dinh Market Saigon facade",
+      "historic urban market building",
+      "busy Vietnamese market entrance"
+    ],
+    "image_file": "chotandinh.jpg",
+    "source": "expansion_50_manual"
+  },
+  {
+    "id": "baotangphununambo",
+    "landmark": "Bảo tàng Phụ nữ Nam Bộ",
+    "english_alias": "Southern Women's Museum Ho Chi Minh City",
+    "district": "Quận 3",
+    "category_group": "Bảo tàng",
+    "type": "Bảo tàng lịch sử - xã hội",
+    "description": "Bảo tàng Phụ nữ Nam Bộ ở số 202 Võ Thị Sáu, có 10 phòng trưng bày về truyền thống xây dựng và bảo vệ Tổ quốc của phụ nữ Nam Bộ. Tiền thân là Nhà truyền thống Phụ nữ Nam Bộ thành lập ngày 29 tháng 4 năm 1985. Bảo tàng quản lý hơn 31.000 hiện vật, trong đó có khoảng 200 chiếc áo dài được lưu giữ và trưng bày.",
+    "visual_cues": [
+      "Southern Women's Museum Ho Chi Minh City",
+      "museum entrance facade",
+      "Vietnamese women's history museum"
+    ],
+    "image_file": "baotangphununambo.jpg",
+    "source": "expansion_50_manual"
+  },
+  {
+    "id": "nhathothuduc",
+    "landmark": "Nhà thờ Thủ Đức",
+    "english_alias": "Thu Duc Church Ho Chi Minh City",
+    "district": "Thành phố Thủ Đức",
+    "category_group": "Kiến trúc tôn giáo",
+    "type": "Nhà thờ Công giáo",
+    "description": "Nhà thờ Thủ Đức nằm trên đường Võ Văn Ngân, được xem là nhà thờ lâu đời nhất vùng Thủ Đức. Nhà thờ xây năm 1889, ban đầu chỉ có phần chính giữa và tháp chuông; giai đoạn 1931–1935 được mở rộng thêm hai cánh tạo hình Thánh Giá. Công trình mang phong cách Gothic, gian thánh đường rộng khoảng 800 m² trên khuôn viên hơn 6.400 m², được trùng tu năm 2013.",
+    "visual_cues": [
+      "Thu Duc Church Ho Chi Minh City",
+      "Catholic church twin tower facade",
+      "church in Thu Duc"
+    ],
+    "image_file": "nhathothuduc.jpg",
+    "source": "expansion_50_manual"
+  },
+  {
+    "id": "namthiennhattru",
+    "landmark": "Chùa Nam Thiên Nhất Trụ",
+    "english_alias": "Nam Thien Nhat Tru Pagoda Ho Chi Minh City",
+    "district": "Thành phố Thủ Đức",
+    "category_group": "Kiến trúc tôn giáo",
+    "type": "Chùa Phật giáo",
+    "description": "Chùa Nam Thiên Nhất Trụ, còn gọi là chùa Một Cột Thủ Đức, nằm trên đường Đặng Văn Bi, có cấu trúc tương tự chùa Một Cột ở Hà Nội. Chùa do Hòa thượng Thích Trí Dũng dựng ngày 8 tháng 4 năm 1958, theo thiết kế của kiến trúc sư Nguyễn Gia Đức, hoàn tất năm 1977. Trụ chùa đúc bằng xi măng cốt thép, mái lợp ngói uốn cong.",
+    "visual_cues": [
+      "Nam Thien Nhat Tru one pillar pagoda",
+      "single pillar temple over pond",
+      "Buddhist pagoda in Thu Duc"
+    ],
+    "image_file": "namthiennhattru.jpg",
+    "source": "expansion_50_manual"
+  },
+  {
+    "id": "dentranhungdao",
+    "landmark": "Đền thờ Trần Hưng Đạo",
+    "district": "Quận 1",
+    "category_group": "Kiến trúc tôn giáo",
+    "type": "Đền thờ danh nhân",
+    "description": "Đền thờ Đức Thánh Trần Hưng Đạo ở số 36 đường Võ Thị Sáu (phường Tân Định), xây năm 1932 và xây lại năm 1957–1958 theo đồ án của kiến trúc sư Nguyễn Mạnh Bảo. Đền có ba cổng, cổng chính mái cong trang trí rồng phụng; đền thờ hình chữ đinh với tượng đồng Trần Hưng Đạo cao 1,7 m.",
+    "image_file": "dentranhungdao.jpg",
+    "source": "https://vi.wikipedia.org/wiki/Đền_thờ_Trần_Hưng_Đạo_(Thành_phố_Hồ_Chí_Minh)",
+    "english_alias": "Tran Hung Dao Temple Saigon",
+    "visual_cues": [
+      "ornate temple gate with curved tiled roof",
+      "dragon and phoenix decorations",
+      "courtyard with a statue of Tran Hung Dao"
+    ]
+  },
+  {
+    "id": "congvientaodan",
+    "landmark": "Công viên Tao Đàn",
+    "district": "Quận 1",
+    "category_group": "Không gian công cộng",
+    "type": "Công viên văn hóa",
+    "description": "Công viên Tao Đàn (Công viên Văn hóa Tao Đàn) ở Quận 1, giới hạn bởi các đường Nguyễn Thị Minh Khai, Huyền Trân Công Chúa, Nguyễn Du và Cách Mạng Tháng Tám. Nguyên là vườn thuộc khuôn viên Dinh Toàn quyền thời Pháp (Jardin de la Ville, Vườn Ông Thượng), công viên nổi tiếng nhiều cây xanh và là nơi triển lãm hoa xuân trước Tết.",
+    "image_file": "congvientaodan.jpg",
+    "source": "https://vi.wikipedia.org/wiki/Công_viên_Tao_Đàn",
+    "english_alias": "Tao Dan Park Saigon",
+    "visual_cues": [
+      "large old shade trees",
+      "park paths and lawns",
+      "city park in downtown Saigon"
+    ]
+  },
+  {
+    "id": "chuagiacvien",
+    "landmark": "Chùa Giác Viên",
+    "district": "Quận 11",
+    "category_group": "Kiến trúc tôn giáo",
+    "type": "Chùa Phật giáo",
+    "description": "Chùa Giác Viên (tổ đình Giác Viên, chùa Hố Đất) ở số 161/35/20 đường Lạc Long Quân là ngôi cổ tự, di tích lịch sử – văn hóa cấp quốc gia từ năm 1993. Chùa nổi tiếng với bộ sườn gỗ chạm trổ tinh vi và 153 pho tượng cổ, kiến trúc tương tự chùa Giác Lâm.",
+    "image_file": "chuagiacvien.jpg",
+    "source": "https://vi.wikipedia.org/wiki/Chùa_Giác_Viên",
+    "english_alias": "Giac Vien Pagoda",
+    "visual_cues": [
+      "old Vietnamese Buddhist pagoda",
+      "carved wooden interior",
+      "traditional tiled roof"
+    ]
+  },
+  {
+    "id": "congvienlethirieng",
+    "landmark": "Công viên Văn hóa Lê Thị Riêng",
+    "district": "Quận 10",
+    "category_group": "Không gian công cộng",
+    "type": "Công viên văn hóa",
+    "description": "Công viên Văn hóa Lê Thị Riêng rộng khoảng 9 ha, giáp các đường Cách Mạng Tháng Tám, Bắc Hải và Trường Sơn, khánh thành ngày 19/3/1988 trên nền Nghĩa địa Đô Thành cũ. Công viên có hồ nước nhân tạo, cây xanh, nhà truyền thống và các bia tưởng niệm liệt sĩ.",
+    "image_file": "congvienlethirieng.jpg",
+    "source": "https://vi.wikipedia.org/wiki/Công_viên_Văn_hóa_Lê_Thị_Riêng",
+    "english_alias": "Le Thi Rieng Park",
+    "visual_cues": [
+      "urban park with an artificial lake",
+      "large old shade trees",
+      "memorial stele in a park"
+    ]
+  },
+  {
+    "id": "chuaphungson",
+    "landmark": "Chùa Phụng Sơn",
+    "district": "Quận 11",
+    "category_group": "Kiến trúc tôn giáo",
+    "type": "Chùa Phật giáo",
+    "description": "Chùa Phụng Sơn (Phụng Sơn Tự, chùa Gò) ở số 1408 đường 3 tháng 2 do thiền sư Liễu Thông lập đầu thế kỷ 19 trên nền một ngôi chùa Chân Lạp cổ; di tích lịch sử văn hóa cấp Quốc gia từ năm 1988. Chùa giữ kiến trúc cổ với khung gỗ, mái ngói âm dương, xây theo kiểu chữ \"quốc\".",
+    "image_file": "chuaphungson.jpg",
+    "source": "https://vi.wikipedia.org/wiki/Chùa_Phụng_Sơn",
+    "english_alias": "Phung Son Pagoda",
+    "visual_cues": [
+      "old pagoda with tiled roof",
+      "triple-arch temple gate",
+      "courtyard with rockery and bonsai"
+    ]
+  },
+  {
+    "id": "khachsancontinental",
+    "landmark": "Khách sạn Continental",
+    "district": "Quận 1",
+    "category_group": "Kiến trúc thời Pháp",
+    "type": "Khách sạn lịch sử",
+    "description": "Khách sạn Continental ở số 132–134 đường Đồng Khởi, khởi công năm 1878 và khánh thành năm 1880 thời Pháp thuộc. Nơi đây từng đón nhiều nhân vật nổi tiếng như Rabindranath Tagore, André Malraux, Graham Greene và được công nhận di tích cấp thành phố năm 2012.",
+    "image_file": "khachsancontinental.jpg",
+    "source": "https://vi.wikipedia.org/wiki/Khách_sạn_Continental",
+    "english_alias": "Hotel Continental Saigon",
+    "visual_cues": [
+      "white colonial hotel facade",
+      "arched windows",
+      "corner building on Dong Khoi street"
+    ]
+  },
+  {
+    "id": "khachsanrex",
+    "landmark": "Khách sạn Rex",
+    "district": "Quận 1",
+    "category_group": "Kiến trúc thời Pháp",
+    "type": "Khách sạn lịch sử",
+    "description": "Khách sạn Rex ở số 141 đường Nguyễn Huệ, gần Trụ sở Ủy ban nhân dân Thành phố và Nhà hát Thành phố, thuộc Tổng Công ty Du lịch Sài Gòn. Tòa nhà xây năm 1927 làm nơi để xe và bán ô tô, từ năm 1959 được nâng cấp thành khách sạn \"Rex Complex\".",
+    "image_file": "khachsanrex.jpg",
+    "source": "https://vi.wikipedia.org/wiki/Khách_sạn_Rex",
+    "english_alias": "Rex Hotel Saigon",
+    "visual_cues": [
+      "hotel with a crown on the rooftop",
+      "corner building on Nguyen Hue street",
+      "illuminated REX sign"
+    ]
+  },
+  {
+    "id": "hoiquannhiphu",
+    "landmark": "Hội quán Nhị Phủ",
+    "district": "Quận 5",
+    "category_group": "Kiến trúc tôn giáo",
+    "type": "Hội quán người Hoa",
+    "description": "Hội quán Nhị Phủ (Miếu Nhị Phủ, Chùa Ông Bổn) ở số 264 đường Hải Thượng Lãn Ông, do người Hoa gốc Phúc Kiến lập khoảng năm 1730; là nơi duy nhất ở Chợ Lớn thờ chính Bổn Đầu Công. Miếu có kiến trúc hình chữ \"khẩu\", mái ngói ống trang trí gốm nhiều màu; di tích cấp quốc gia từ năm 1998.",
+    "image_file": "hoiquannhiphu.jpg",
+    "source": "https://vi.wikipedia.org/wiki/Hội_quán_Nhị_Phủ",
+    "english_alias": "Nhi Phu Temple Cho Lon",
+    "visual_cues": [
+      "Chinese temple facade",
+      "colorful ceramic figurines on the roof ridge",
+      "carved wooden altars and incense"
+    ]
+  },
+  {
+    "id": "gasaigon",
+    "landmark": "Ga Sài Gòn",
+    "district": "Quận 3",
+    "category_group": "Công trình đô thị",
+    "type": "Nhà ga đường sắt",
+    "description": "Ga Sài Gòn (tên cũ Ga Hòa Hưng) là nhà ga cuối của tuyến đường sắt Bắc – Nam và là ga đầu mối của khu vực Nam Bộ. Ga hiện nay được nâng cấp từ ga hàng hóa Hòa Hưng và chính thức hoạt động từ tháng 11/1983.",
+    "image_file": "gasaigon.jpg",
+    "source": "https://vi.wikipedia.org/wiki/Ga_Sài_Gòn",
+    "english_alias": "Saigon Railway Station",
+    "visual_cues": [
+      "railway station building",
+      "station sign Ga Sai Gon",
+      "trains at platforms"
+    ]
+  },
+  {
+    "id": "khachsancaravelle",
+    "landmark": "Khách sạn Caravelle",
+    "district": "Quận 1",
+    "category_group": "Kiến trúc hiện đại",
+    "type": "Khách sạn lịch sử",
+    "description": "Khách sạn Caravelle ở số 19 Công trường Lam Sơn, quay ra Nhà hát Thành phố; tòa nhà gốc do kiến trúc sư Nguyễn Văn Hoa thiết kế, khai trương đêm vọng Giáng sinh năm 1959 và từng là tòa nhà cao nhất Sài Gòn. Năm 1997 có thêm cao ốc 24 tầng, tòa nhà năm 1959 vẫn được giữ nguyên.",
+    "image_file": "khachsancaravelle.jpg",
+    "source": "https://vi.wikipedia.org/wiki/Khách_sạn_Caravelle_Sài_Gòn",
+    "english_alias": "Caravelle Hotel Saigon",
+    "visual_cues": [
+      "modern high-rise hotel",
+      "Lam Son square",
+      "tall tower next to an older building"
+    ]
+  },
+  {
+    "id": "kenhnhieuloc",
+    "landmark": "Kênh Nhiêu Lộc – Thị Nghè",
+    "district": "Quận 1, Quận 3, Phú Nhuận, Bình Thạnh",
+    "category_group": "Không gian công cộng",
+    "type": "Kênh rạch đô thị",
+    "description": "Kênh Nhiêu Lộc – Thị Nghè dài gần 9 km chảy qua trung tâm Thành phố Hồ Chí Minh rồi đổ ra sông Sài Gòn; hai bên là đường Hoàng Sa và Trường Sa. Sau dự án vệ sinh môi trường 2002–2012, kênh được nạo vét, gia cố bờ và có tuyến du lịch bằng thuyền từ năm 2015.",
+    "image_file": "kenhnhieuloc.jpg",
+    "source": "https://vi.wikipedia.org/wiki/Kênh_Nhiêu_Lộc_–_Thị_Nghè",
+    "english_alias": "Nhieu Loc - Thi Nghe Canal",
+    "visual_cues": [
+      "urban canal with concrete embankments",
+      "tree-lined roads along the canal",
+      "bridges over the canal"
+    ]
+  },
+  {
+    "id": "rungsaccangio",
+    "landmark": "Rừng Sác Cần Giờ",
+    "district": "Huyện Cần Giờ",
+    "category_group": "Khu du lịch sinh thái",
+    "type": "Khu dự trữ sinh quyển rừng ngập mặn",
+    "description": "Khu dự trữ sinh quyển rừng ngập mặn Cần Giờ (Rừng Sác) ở cửa ngõ Đông Nam Thành phố Hồ Chí Minh, cách trung tâm khoảng 60 km, được UNESCO công nhận ngày 21/1/2000 — khu dự trữ sinh quyển đầu tiên của Việt Nam. Rừng được trồng lại từ năm 1979, nổi tiếng với đàn khỉ đuôi dài và khu du lịch sinh thái Vàm Sát.",
+    "image_file": "rungsaccangio.jpg",
+    "source": "https://vi.wikipedia.org/wiki/Khu_dự_trữ_sinh_quyển_rừng_ngập_mặn_Cần_Giờ",
+    "english_alias": "Can Gio Mangrove Forest",
+    "visual_cues": [
+      "mangrove forest",
+      "wooden boardwalk among mangroves",
+      "long-tailed macaques"
+    ]
+  }
+]

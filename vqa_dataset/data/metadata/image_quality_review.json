@@ -1,0 +1,1309 @@
+{
+ "description": "V5.13 (26/9): XEM LẠI TỪNG ẢNH của 390 ảnh gốc (bộ thu thập cũ) theo cùng tiêu chí đã dùng cho ảnh Commons: loại ảnh không nhận ra địa danh (cận cảnh hiện vật/bàn thờ/tượng, tài liệu, chân dung, phòng bên trong, ảnh thú), ảnh xưa khác hẳn hiện nay, ảnh xoay/lộn ngược, ảnh gần trùng cảnh (giữ 1), và ảnh SAI NHÃN. Chỉ dựa vào nội dung ảnh, KHÔNG dùng dự đoán của mô hình. Cách ly bằng audit_duplicates.py --quarantine-review (hoàn tác: --restore).",
+ "reviewed": "2026-09-26",
+ "num_images": 186,
+ "images": [
+  {
+   "file": "vqa_dataset/data/images/dinhdoclap/0003_wikimedi_89929bd7f3.jpg",
+   "landmark_id": "dinhdoclap",
+   "kind": "not_recognizable",
+   "reason": "bảng chú thích trong phòng",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/dinhdoclap/0004_wikimedi_720cacb3e6.jpg",
+   "landmark_id": "dinhdoclap",
+   "kind": "not_recognizable",
+   "reason": "bảng chú thích trong phòng",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/dinhdoclap/0009_wikimedi_e108836769.jpg",
+   "landmark_id": "dinhdoclap",
+   "kind": "not_recognizable",
+   "reason": "bảng chú thích trong phòng",
+   "split": "test"
+  },
+  {
+   "file": "vqa_dataset/data/images/dinhdoclap/0005_wikimedi_6a53749dc5.jpg",
+   "landmark_id": "dinhdoclap",
+   "kind": "not_recognizable",
+   "reason": "phòng bên trong, không nhận ra công trình",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/dinhdoclap/0006_wikimedi_543a54932c.jpg",
+   "landmark_id": "dinhdoclap",
+   "kind": "not_recognizable",
+   "reason": "phòng bên trong, không nhận ra công trình",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/dinhdoclap/0007_wikimedi_f7e0fcfce9.jpg",
+   "landmark_id": "dinhdoclap",
+   "kind": "not_recognizable",
+   "reason": "phòng bên trong, không nhận ra công trình",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/dinhdoclap/0008_wikimedi_27dc5f1874.jpg",
+   "landmark_id": "dinhdoclap",
+   "kind": "not_recognizable",
+   "reason": "phòng bên trong, không nhận ra công trình",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/dinhdoclap/0010_wikimedi_e9b839ea6e.jpg",
+   "landmark_id": "dinhdoclap",
+   "kind": "not_recognizable",
+   "reason": "thảm trong phòng, không nhận ra công trình",
+   "split": "validation"
+  },
+  {
+   "file": "vqa_dataset/data/images/nhatho/0001_wikimedi_b74789047c.jpg",
+   "landmark_id": "nhatho",
+   "kind": "mislabeled",
+   "reason": "SAI NHÃN: nhà thờ Gothic màu xám, không phải Nhà thờ Đức Bà Sài Gòn",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/nhatho/0008_wikimedi_ad804a8601.jpg",
+   "landmark_id": "nhatho",
+   "kind": "not_recognizable",
+   "reason": "cận cảnh tượng Đức Mẹ",
+   "split": "validation"
+  },
+  {
+   "file": "vqa_dataset/data/images/nhatho/0010_wikimedi_7b49a55297.jpg",
+   "landmark_id": "nhatho",
+   "kind": "not_recognizable",
+   "reason": "cận cảnh nội thất",
+   "split": "test"
+  },
+  {
+   "file": "vqa_dataset/data/images/buudien/0001_wikimedi_9809701174.jpg",
+   "landmark_id": "buudien",
+   "kind": "not_recognizable",
+   "reason": "người viết thư, không thấy công trình",
+   "split": "test"
+  },
+  {
+   "file": "vqa_dataset/data/images/buudien/0003_wikimedi_88f87f56db.jpg",
+   "landmark_id": "buudien",
+   "kind": "near_duplicate",
+   "reason": "gần trùng 0002",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/buudien/0004_wikimedi_facd674c9c.jpg",
+   "landmark_id": "buudien",
+   "kind": "near_duplicate",
+   "reason": "gần trùng 0002",
+   "split": "test"
+  },
+  {
+   "file": "vqa_dataset/data/images/buudien/0005_wikimedi_38a84ecaf5.jpg",
+   "landmark_id": "buudien",
+   "kind": "near_duplicate",
+   "reason": "gần trùng 0002",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/buudien/0009_wikimedi_47fd349711.jpg",
+   "landmark_id": "buudien",
+   "kind": "near_duplicate",
+   "reason": "gần trùng 0008",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/chobenthanh/0003_wikimedi_632ee2acd3.jpg",
+   "landmark_id": "chobenthanh",
+   "kind": "not_recognizable",
+   "reason": "chủ thể là tượng Trần Nguyên Hãn",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/chobenthanh/0004_wikimedi_d5fcf25205.jpg",
+   "landmark_id": "chobenthanh",
+   "kind": "not_recognizable",
+   "reason": "chủ thể là tượng Trần Nguyên Hãn",
+   "split": "validation"
+  },
+  {
+   "file": "vqa_dataset/data/images/chobenthanh/0005_wikimedi_eb106e2827.jpg",
+   "landmark_id": "chobenthanh",
+   "kind": "not_recognizable",
+   "reason": "cận cảnh sạp hàng",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/chobenthanh/0006_wikimedi_e80dd4e893.jpg",
+   "landmark_id": "chobenthanh",
+   "kind": "not_recognizable",
+   "reason": "cận cảnh sạp hàng",
+   "split": "validation"
+  },
+  {
+   "file": "vqa_dataset/data/images/chobenthanh/0009_wikimedi_3a651c1325.jpg",
+   "landmark_id": "chobenthanh",
+   "kind": "not_recognizable",
+   "reason": "lối đi trong chợ, không nhận ra",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/chobenthanh/0010_wikimedi_74b7f0801f.jpg",
+   "landmark_id": "chobenthanh",
+   "kind": "not_recognizable",
+   "reason": "lối đi trong chợ, không nhận ra",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/nguyenhue/0007_wikimedi_7ffabfea4f.jpg",
+   "landmark_id": "nguyenhue",
+   "kind": "not_recognizable",
+   "reason": "chủ thể là UBND Thành phố (địa danh khác)",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/nguyenhue/0008_wikimedi_2129d7742c.jpg",
+   "landmark_id": "nguyenhue",
+   "kind": "not_recognizable",
+   "reason": "chủ thể là khách sạn Rex",
+   "split": "test"
+  },
+  {
+   "file": "vqa_dataset/data/images/nguyenhue/0006_wikimedi_1fc6a3e031.jpg",
+   "landmark_id": "nguyenhue",
+   "kind": "not_recognizable",
+   "reason": "chủ thể là Bitexco về đêm",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/nhahat/0003_wikimedi_aacaddb07a.jpg",
+   "landmark_id": "nhahat",
+   "kind": "not_recognizable",
+   "reason": "lối vào ga metro",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/bennharong/0001_wikimedi_d19f7825b0.jpg",
+   "landmark_id": "bennharong",
+   "kind": "not_recognizable",
+   "reason": "cận cảnh bàn thờ bên trong",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/bennharong/0004_wikimedi_ec255d597d.jpg",
+   "landmark_id": "bennharong",
+   "kind": "near_duplicate",
+   "reason": "gần trùng 0003",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/bennharong/0007_wikimedi_7e0c49f20b.jpg",
+   "landmark_id": "bennharong",
+   "kind": "not_recognizable",
+   "reason": "hiện vật xe hơi",
+   "split": "validation"
+  },
+  {
+   "file": "vqa_dataset/data/images/bennharong/0008_wikimedi_597dca4f62.jpg",
+   "landmark_id": "bennharong",
+   "kind": "not_recognizable",
+   "reason": "hiện vật xe kéo",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/bennharong/0009_wikimedi_ecf8f7b3af.jpg",
+   "landmark_id": "bennharong",
+   "kind": "not_recognizable",
+   "reason": "hiện vật xe kéo",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/bennharong/0010_wikimedi_cde018e499.jpg",
+   "landmark_id": "bennharong",
+   "kind": "not_recognizable",
+   "reason": "hiện vật xe hơi",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/baotangchungtich/0003_wikimedi_a732e25af4.jpg",
+   "landmark_id": "baotangchungtich",
+   "kind": "near_duplicate",
+   "reason": "gần trùng 0002",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/baotangchungtich/0008_wikimedi_72f6d74852.jpg",
+   "landmark_id": "baotangchungtich",
+   "kind": "not_recognizable",
+   "reason": "hiện vật trong nhà",
+   "split": "validation"
+  },
+  {
+   "file": "vqa_dataset/data/images/baotangchungtich/0009_wikimedi_1e796ed830.jpg",
+   "landmark_id": "baotangchungtich",
+   "kind": "not_recognizable",
+   "reason": "biển chữ",
+   "split": "validation"
+  },
+  {
+   "file": "vqa_dataset/data/images/landmark81/0001_wikimedi_78a802a011.jpg",
+   "landmark_id": "landmark81",
+   "kind": "near_duplicate",
+   "reason": "gần trùng 0002",
+   "split": "validation"
+  },
+  {
+   "file": "vqa_dataset/data/images/landmark81/0003_wikimedi_0d876d37dc.jpg",
+   "landmark_id": "landmark81",
+   "kind": "near_duplicate",
+   "reason": "gần trùng 0002",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/bitexco/0001_wikimedi_7415595ecb.jpg",
+   "landmark_id": "bitexco",
+   "kind": "not_recognizable",
+   "reason": "chủ thể là toà Ngân hàng Nhà nước (Bitexco phía sau)",
+   "split": "test"
+  },
+  {
+   "file": "vqa_dataset/data/images/bitexco/0007_wikimedi_677d3fe2f5.jpg",
+   "landmark_id": "bitexco",
+   "kind": "near_duplicate",
+   "reason": "gần trùng 0006",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/bitexco/0009_wikimedi_9c820bf852.jpg",
+   "landmark_id": "bitexco",
+   "kind": "not_recognizable",
+   "reason": "lúc đang xây, khác hẳn hiện nay",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/bitexco/0010_wikimedi_db0df8f47d.jpg",
+   "landmark_id": "bitexco",
+   "kind": "not_recognizable",
+   "reason": "lúc đang xây, khác hẳn hiện nay",
+   "split": "test"
+  },
+  {
+   "file": "vqa_dataset/data/images/chuangochoang/0002_wikimedi_0da272fe98.jpg",
+   "landmark_id": "chuangochoang",
+   "kind": "not_recognizable",
+   "reason": "cận cảnh bàn thờ",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/chuangochoang/0003_wikimedi_d4b937a049.jpg",
+   "landmark_id": "chuangochoang",
+   "kind": "not_recognizable",
+   "reason": "cận cảnh tượng",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/chuangochoang/0004_wikimedi_ef2614742c.jpg",
+   "landmark_id": "chuangochoang",
+   "kind": "not_recognizable",
+   "reason": "cận cảnh phù điêu",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/chuangochoang/0005_wikimedi_1bfe2609c1.jpg",
+   "landmark_id": "chuangochoang",
+   "kind": "not_recognizable",
+   "reason": "cận cảnh hồ rùa",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/chuangochoang/0006_wikimedi_3bf965be65.jpg",
+   "landmark_id": "chuangochoang",
+   "kind": "not_recognizable",
+   "reason": "cận cảnh trang trí mái",
+   "split": "validation"
+  },
+  {
+   "file": "vqa_dataset/data/images/chuangochoang/0007_wikimedi_501b923832.jpg",
+   "landmark_id": "chuangochoang",
+   "kind": "not_recognizable",
+   "reason": "cây đa, không nhận ra",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/chuangochoang/0010_wikimedi_41e070da61.jpg",
+   "landmark_id": "chuangochoang",
+   "kind": "not_recognizable",
+   "reason": "cận cảnh tượng",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/chuabathienhau/0002_wikimedi_8df561e4da.jpg",
+   "landmark_id": "chuabathienhau",
+   "kind": "not_recognizable",
+   "reason": "cận cảnh gốm mái",
+   "split": "validation"
+  },
+  {
+   "file": "vqa_dataset/data/images/chuabathienhau/0003_wikimedi_d2cdd85dca.jpg",
+   "landmark_id": "chuabathienhau",
+   "kind": "not_recognizable",
+   "reason": "cận cảnh gốm mái",
+   "split": "validation"
+  },
+  {
+   "file": "vqa_dataset/data/images/chuabathienhau/0004_wikimedi_11ece60dac.jpg",
+   "landmark_id": "chuabathienhau",
+   "kind": "not_recognizable",
+   "reason": "cận cảnh gốm mái",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/chuabathienhau/0005_wikimedi_8a3cdd3715.jpg",
+   "landmark_id": "chuabathienhau",
+   "kind": "not_recognizable",
+   "reason": "cận cảnh tượng",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/chuabathienhau/0006_wikimedi_abcfbcead8.jpg",
+   "landmark_id": "chuabathienhau",
+   "kind": "not_recognizable",
+   "reason": "bàn thờ tối, không nhận ra",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/chuabathienhau/0009_wikimedi_bbe46682ea.jpg",
+   "landmark_id": "chuabathienhau",
+   "kind": "near_duplicate",
+   "reason": "gần trùng 0008",
+   "split": "test"
+  },
+  {
+   "file": "vqa_dataset/data/images/chuabathienhau/0010_wikimedi_d3b13017d0.jpg",
+   "landmark_id": "chuabathienhau",
+   "kind": "near_duplicate",
+   "reason": "gần trùng 0008",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/thaocamvien/0001_wikimedi_7f28133791.jpg",
+   "landmark_id": "thaocamvien",
+   "kind": "not_recognizable",
+   "reason": "ảnh thú, không thấy dấu hiệu Thảo Cầm Viên",
+   "split": "validation"
+  },
+  {
+   "file": "vqa_dataset/data/images/thaocamvien/0002_wikimedi_16274d63b7.jpg",
+   "landmark_id": "thaocamvien",
+   "kind": "not_recognizable",
+   "reason": "ảnh thú, không thấy dấu hiệu Thảo Cầm Viên",
+   "split": "test"
+  },
+  {
+   "file": "vqa_dataset/data/images/thaocamvien/0003_wikimedi_a16656d3bd.jpg",
+   "landmark_id": "thaocamvien",
+   "kind": "not_recognizable",
+   "reason": "ảnh thú, không thấy dấu hiệu Thảo Cầm Viên",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/thaocamvien/0004_wikimedi_c528a21117.jpg",
+   "landmark_id": "thaocamvien",
+   "kind": "not_recognizable",
+   "reason": "ảnh thú, không thấy dấu hiệu Thảo Cầm Viên",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/thaocamvien/0005_wikimedi_1ce9596eff.jpg",
+   "landmark_id": "thaocamvien",
+   "kind": "not_recognizable",
+   "reason": "ảnh thú, không thấy dấu hiệu Thảo Cầm Viên",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/thaocamvien/0006_wikimedi_cc3689b780.jpg",
+   "landmark_id": "thaocamvien",
+   "kind": "not_recognizable",
+   "reason": "ảnh thú, không thấy dấu hiệu Thảo Cầm Viên",
+   "split": "validation"
+  },
+  {
+   "file": "vqa_dataset/data/images/thaocamvien/0007_wikimedi_65a75f5905.jpg",
+   "landmark_id": "thaocamvien",
+   "kind": "not_recognizable",
+   "reason": "ảnh thú, không thấy dấu hiệu Thảo Cầm Viên",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/thaocamvien/0008_wikimedi_fd20ce0aa1.jpg",
+   "landmark_id": "thaocamvien",
+   "kind": "not_recognizable",
+   "reason": "ảnh thú, không thấy dấu hiệu Thảo Cầm Viên",
+   "split": "test"
+  },
+  {
+   "file": "vqa_dataset/data/images/thaocamvien/0009_wikimedi_4fdc4668c0.jpg",
+   "landmark_id": "thaocamvien",
+   "kind": "not_recognizable",
+   "reason": "ảnh thú, không thấy dấu hiệu Thảo Cầm Viên",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/thaocamvien/0010_wikimedi_deabbac09a.jpg",
+   "landmark_id": "thaocamvien",
+   "kind": "not_recognizable",
+   "reason": "ảnh thú, không thấy dấu hiệu Thảo Cầm Viên",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/diadaocuchi/0001_wikimedi_deea2cf80a.jpg",
+   "landmark_id": "diadaocuchi",
+   "kind": "not_recognizable",
+   "reason": "ảnh chân dung",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/diadaocuchi/0002_wikimedi_e1796ac580.jpg",
+   "landmark_id": "diadaocuchi",
+   "kind": "not_recognizable",
+   "reason": "ảnh chân dung",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/diadaocuchi/0003_wikimedi_e7e48f30d5.jpg",
+   "landmark_id": "diadaocuchi",
+   "kind": "not_recognizable",
+   "reason": "người trong lán, không nhận ra",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/diadaocuchi/0006_wikimedi_7dd35d3e4c.jpg",
+   "landmark_id": "diadaocuchi",
+   "kind": "not_recognizable",
+   "reason": "hiện vật",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/diadaocuchi/0010_wikimedi_652b44c5a9.jpg",
+   "landmark_id": "diadaocuchi",
+   "kind": "not_recognizable",
+   "reason": "hiện vật (vỏ bom)",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/baotanglichsu/0001_wikimedi_15db1b5698.jpg",
+   "landmark_id": "baotanglichsu",
+   "kind": "not_recognizable",
+   "reason": "hiện vật trong tủ",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/baotanglichsu/0002_wikimedi_0b42dcf055.jpg",
+   "landmark_id": "baotanglichsu",
+   "kind": "not_recognizable",
+   "reason": "hiện vật trong tủ",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/baotanglichsu/0003_wikimedi_8751a0f51f.jpg",
+   "landmark_id": "baotanglichsu",
+   "kind": "not_recognizable",
+   "reason": "hiện vật trong tủ",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/baotanglichsu/0004_wikimedi_9d26e4fc01.jpg",
+   "landmark_id": "baotanglichsu",
+   "kind": "not_recognizable",
+   "reason": "hiện vật trong tủ",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/baotanglichsu/0005_wikimedi_932c31d7e5.jpg",
+   "landmark_id": "baotanglichsu",
+   "kind": "not_recognizable",
+   "reason": "hiện vật trong tủ",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/baotanglichsu/0006_wikimedi_a5505d8b25.jpg",
+   "landmark_id": "baotanglichsu",
+   "kind": "not_recognizable",
+   "reason": "hiện vật trong tủ",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/baotanglichsu/0007_wikimedi_0a65639bea.jpg",
+   "landmark_id": "baotanglichsu",
+   "kind": "not_recognizable",
+   "reason": "hiện vật (khẩu pháo)",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/baotanglichsu/0008_wikimedi_71e864c9ef.jpg",
+   "landmark_id": "baotanglichsu",
+   "kind": "not_recognizable",
+   "reason": "phòng trưng bày, không nhận ra",
+   "split": "test"
+  },
+  {
+   "file": "vqa_dataset/data/images/baotanglichsu/0009_wikimedi_0685709cf8.jpg",
+   "landmark_id": "baotanglichsu",
+   "kind": "not_recognizable",
+   "reason": "phòng trưng bày, không nhận ra",
+   "split": "validation"
+  },
+  {
+   "file": "vqa_dataset/data/images/baotanglichsu/0010_wikimedi_0f750dbbd7.jpg",
+   "landmark_id": "baotanglichsu",
+   "kind": "not_recognizable",
+   "reason": "hiện vật trong tủ",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/baotangtphcm/0005_wikimedi_3368af3247.jpg",
+   "landmark_id": "baotangtphcm",
+   "kind": "not_recognizable",
+   "reason": "hiện vật (tượng)",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/baotangmythuat/0003_wikimedi_a28fc90502.jpg",
+   "landmark_id": "baotangmythuat",
+   "kind": "not_recognizable",
+   "reason": "cận cảnh bồn hoa",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/baotangmythuat/0004_wikimedi_fa064449d4.jpg",
+   "landmark_id": "baotangmythuat",
+   "kind": "near_duplicate",
+   "reason": "gần trùng 0002",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/baotangmythuat/0005_wikimedi_d3decb7ec9.jpg",
+   "landmark_id": "baotangmythuat",
+   "kind": "not_recognizable",
+   "reason": "cận cảnh tượng",
+   "split": "test"
+  },
+  {
+   "file": "vqa_dataset/data/images/baotangmythuat/0006_wikimedi_1b823eca64.jpg",
+   "landmark_id": "baotangmythuat",
+   "kind": "near_duplicate",
+   "reason": "cận cảnh tượng (gần trùng 0005)",
+   "split": "test"
+  },
+  {
+   "file": "vqa_dataset/data/images/baotangmythuat/0008_wikimedi_f53ffa64ce.jpg",
+   "landmark_id": "baotangmythuat",
+   "kind": "not_recognizable",
+   "reason": "hiện vật (bình gốm)",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/baotangmythuat/0009_wikimedi_af7e64355d.jpg",
+   "landmark_id": "baotangmythuat",
+   "kind": "not_recognizable",
+   "reason": "hiện vật (bình gốm)",
+   "split": "validation"
+  },
+  {
+   "file": "vqa_dataset/data/images/baotangmythuat/0010_wikimedi_e20462157b.jpg",
+   "landmark_id": "baotangmythuat",
+   "kind": "not_recognizable",
+   "reason": "hiện vật trong nhà",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/baotangtonducthang/0004_wikimedi_4feeae8a3b.jpg",
+   "landmark_id": "baotangtonducthang",
+   "kind": "near_duplicate",
+   "reason": "gần trùng 0002",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/baotangtonducthang/0008_wikimedi_e85f5b99b0.jpg",
+   "landmark_id": "baotangtonducthang",
+   "kind": "near_duplicate",
+   "reason": "gần trùng 0002",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/baotangtonducthang/0009_wikimedi_de967becff.jpg",
+   "landmark_id": "baotangtonducthang",
+   "kind": "not_recognizable",
+   "reason": "tài liệu",
+   "split": "validation"
+  },
+  {
+   "file": "vqa_dataset/data/images/benbachdang/0001_wikimedi_f0a0950078.jpg",
+   "landmark_id": "benbachdang",
+   "kind": "not_recognizable",
+   "reason": "chủ thể là Bitexco",
+   "split": "validation"
+  },
+  {
+   "file": "vqa_dataset/data/images/benbachdang/0010_wikimedi_676597c076.jpg",
+   "landmark_id": "benbachdang",
+   "kind": "not_recognizable",
+   "reason": "chủ thể là Bitexco và cao ốc",
+   "split": "test"
+  },
+  {
+   "file": "vqa_dataset/data/images/benbachdang/0007_wikimedi_e6912a9522.jpg",
+   "landmark_id": "benbachdang",
+   "kind": "not_recognizable",
+   "reason": "đường phố (khách sạn Liberty), không phải bến",
+   "split": "validation"
+  },
+  {
+   "file": "vqa_dataset/data/images/cotcothungu/0004_wikimedi_3e9c8bfbb9.jpg",
+   "landmark_id": "cotcothungu",
+   "kind": "not_recognizable",
+   "reason": "không thấy cột cờ",
+   "split": "validation"
+  },
+  {
+   "file": "vqa_dataset/data/images/cotcothungu/0006_wikimedi_c8a3d9ffcd.jpg",
+   "landmark_id": "cotcothungu",
+   "kind": "not_recognizable",
+   "reason": "ảnh xưa, khác hẳn hiện nay",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/cotcothungu/0008_wikimedi_605eb51aa2.jpg",
+   "landmark_id": "cotcothungu",
+   "kind": "not_recognizable",
+   "reason": "ảnh xưa, khác hẳn hiện nay",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/cotcothungu/0009_wikimedi_21d86044a2.jpg",
+   "landmark_id": "cotcothungu",
+   "kind": "not_recognizable",
+   "reason": "ảnh xưa, khác hẳn hiện nay",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/cotcothungu/0010_wikimedi_959f36698d.jpg",
+   "landmark_id": "cotcothungu",
+   "kind": "not_recognizable",
+   "reason": "ảnh xưa, khác hẳn hiện nay",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/nhathotandinh/0005_wikimedi_959b6add52.jpg",
+   "landmark_id": "nhathotandinh",
+   "kind": "near_duplicate",
+   "reason": "gần trùng 0001",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/nhathotandinh/0006_wikimedi_e3e40454b5.jpg",
+   "landmark_id": "nhathotandinh",
+   "kind": "not_recognizable",
+   "reason": "ảnh bị xoay ngang",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/nhathotandinh/0010_wikimedi_a01144b644.jpg",
+   "landmark_id": "nhathotandinh",
+   "kind": "not_recognizable",
+   "reason": "ảnh nhóm người",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/chuavinhnghiem/0002_wikimedi_736309bede.jpg",
+   "landmark_id": "chuavinhnghiem",
+   "kind": "not_recognizable",
+   "reason": "cận cảnh bàn thờ",
+   "split": "validation"
+  },
+  {
+   "file": "vqa_dataset/data/images/chuavinhnghiem/0003_wikimedi_a0f292f3e8.jpg",
+   "landmark_id": "chuavinhnghiem",
+   "kind": "not_recognizable",
+   "reason": "cận cảnh bàn thờ",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/vietnamquoctu/0006_wikimedi_92948d7ce2.jpg",
+   "landmark_id": "vietnamquoctu",
+   "kind": "not_recognizable",
+   "reason": "tài liệu (lời bài hát)",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/vietnamquoctu/0007_wikimedi_7a5189e7fc.jpg",
+   "landmark_id": "vietnamquoctu",
+   "kind": "not_recognizable",
+   "reason": "ảnh xưa chụp người, không thấy chùa",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/vietnamquoctu/0009_wikimedi_43cad94a90.jpg",
+   "landmark_id": "vietnamquoctu",
+   "kind": "not_recognizable",
+   "reason": "ảnh xưa chụp người, không thấy chùa",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/vietnamquoctu/0010_wikimedi_fce6f958d0.jpg",
+   "landmark_id": "vietnamquoctu",
+   "kind": "not_recognizable",
+   "reason": "đường phố, không thấy chùa",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/chobinhtay/0004_wikimedi_653e20ceec.jpg",
+   "landmark_id": "chobinhtay",
+   "kind": "not_recognizable",
+   "reason": "cận cảnh sạp hàng",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/chobinhtay/0005_wikimedi_4d8aa1a0a1.jpg",
+   "landmark_id": "chobinhtay",
+   "kind": "not_recognizable",
+   "reason": "cận cảnh hàng khô",
+   "split": "validation"
+  },
+  {
+   "file": "vqa_dataset/data/images/chobinhtay/0006_wikimedi_d590823dd5.jpg",
+   "landmark_id": "chobinhtay",
+   "kind": "not_recognizable",
+   "reason": "cận cảnh hàng khô",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/chobinhtay/0007_wikimedi_d5632057e5.jpg",
+   "landmark_id": "chobinhtay",
+   "kind": "not_recognizable",
+   "reason": "cận cảnh hàng khô",
+   "split": "test"
+  },
+  {
+   "file": "vqa_dataset/data/images/chobinhtay/0008_wikimedi_4941ff6977.jpg",
+   "landmark_id": "chobinhtay",
+   "kind": "not_recognizable",
+   "reason": "cận cảnh hàng khô",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/hoiquannghiaan/0002_wikimedi_0fa3efa0c1.jpg",
+   "landmark_id": "hoiquannghiaan",
+   "kind": "not_recognizable",
+   "reason": "cận cảnh chuông trống",
+   "split": "test"
+  },
+  {
+   "file": "vqa_dataset/data/images/hoiquannghiaan/0003_wikimedi_52e41454a5.jpg",
+   "landmark_id": "hoiquannghiaan",
+   "kind": "not_recognizable",
+   "reason": "cận cảnh tượng",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/hoiquannghiaan/0004_wikimedi_620e6f05b5.jpg",
+   "landmark_id": "hoiquannghiaan",
+   "kind": "not_recognizable",
+   "reason": "cận cảnh tượng",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/hoiquannghiaan/0005_wikimedi_93304e0555.jpg",
+   "landmark_id": "hoiquannghiaan",
+   "kind": "not_recognizable",
+   "reason": "cận cảnh bàn thờ",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/hoiquannghiaan/0007_wikimedi_d15c9992d9.jpg",
+   "landmark_id": "hoiquannghiaan",
+   "kind": "not_recognizable",
+   "reason": "cận cảnh tượng trên mái",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/hoiquannghiaan/0009_wikimedi_5c35ca3bff.jpg",
+   "landmark_id": "hoiquannghiaan",
+   "kind": "not_recognizable",
+   "reason": "cận cảnh tượng",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/hoiquannghiaan/0010_wikimedi_e371d1ce6d.jpg",
+   "landmark_id": "hoiquannghiaan",
+   "kind": "not_recognizable",
+   "reason": "cận cảnh chạm khắc",
+   "split": "test"
+  },
+  {
+   "file": "vqa_dataset/data/images/hoiquanonlang/0002_wikimedi_37f5929ff3.jpg",
+   "landmark_id": "hoiquanonlang",
+   "kind": "not_recognizable",
+   "reason": "cận cảnh mái",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/hoiquanonlang/0003_wikimedi_ef13ff972c.jpg",
+   "landmark_id": "hoiquanonlang",
+   "kind": "not_recognizable",
+   "reason": "cận cảnh cột rồng",
+   "split": "validation"
+  },
+  {
+   "file": "vqa_dataset/data/images/hoiquanonlang/0004_wikimedi_ebfb642e0d.jpg",
+   "landmark_id": "hoiquanonlang",
+   "kind": "not_recognizable",
+   "reason": "cận cảnh bàn thờ",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/hoiquanonlang/0005_wikimedi_499ae7b2fe.jpg",
+   "landmark_id": "hoiquanonlang",
+   "kind": "not_recognizable",
+   "reason": "cận cảnh tượng",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/hoiquanonlang/0008_wikimedi_bb8934f902.jpg",
+   "landmark_id": "hoiquanonlang",
+   "kind": "not_recognizable",
+   "reason": "cận cảnh bàn thờ",
+   "split": "test"
+  },
+  {
+   "file": "vqa_dataset/data/images/nhathochatam/0008_wikimedi_5c300e9e88.jpg",
+   "landmark_id": "nhathochatam",
+   "kind": "not_recognizable",
+   "reason": "cận cảnh phù điêu",
+   "split": "test"
+  },
+  {
+   "file": "vqa_dataset/data/images/caumong/0003_wikimedi_27f0cd41c1.jpg",
+   "landmark_id": "caumong",
+   "kind": "not_recognizable",
+   "reason": "bưu thiếp xưa, khác hẳn hiện nay",
+   "split": "test"
+  },
+  {
+   "file": "vqa_dataset/data/images/caumong/0006_wikimedi_0c655a6c88.jpg",
+   "landmark_id": "caumong",
+   "kind": "not_recognizable",
+   "reason": "ảnh xưa, khác hẳn hiện nay",
+   "split": "validation"
+  },
+  {
+   "file": "vqa_dataset/data/images/caubason/0003_wikimedi_256b5f1fed.jpg",
+   "landmark_id": "caubason",
+   "kind": "not_recognizable",
+   "reason": "đường dẫn cầu, không nhận ra",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/caubason/0004_wikimedi_c086002da7.jpg",
+   "landmark_id": "caubason",
+   "kind": "near_duplicate",
+   "reason": "gần trùng 0005",
+   "split": "test"
+  },
+  {
+   "file": "vqa_dataset/data/images/caubason/0007_wikimedi_76f8800924.jpg",
+   "landmark_id": "caubason",
+   "kind": "not_recognizable",
+   "reason": "gầm cầu, không nhận ra",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/caubason/0009_wikimedi_bdd72b6435.jpg",
+   "landmark_id": "caubason",
+   "kind": "not_recognizable",
+   "reason": "lúc đang xây, khác hẳn hiện nay",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/congvienthuthiem/0002_wikimedi_39c3999451.jpg",
+   "landmark_id": "congvienthuthiem",
+   "kind": "not_recognizable",
+   "reason": "chung cư về đêm, không nhận ra công viên",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/baotangaodai/0001_wikimedi_d5a41b7a6d.jpg",
+   "landmark_id": "baotangaodai",
+   "kind": "not_recognizable",
+   "reason": "cận cảnh hiện vật trong tủ",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/suoitien/0002_wikimedi_78554d196e.jpg",
+   "landmark_id": "suoitien",
+   "kind": "not_recognizable",
+   "reason": "đường cao tốc, không thấy khu du lịch",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/suoitien/0003_wikimedi_b10eedbf13.jpg",
+   "landmark_id": "suoitien",
+   "kind": "not_recognizable",
+   "reason": "cầu vượt đường phố, không thấy khu du lịch",
+   "split": "validation"
+  },
+  {
+   "file": "vqa_dataset/data/images/suoitien/0004_wikimedi_f454fa84e5.jpg",
+   "landmark_id": "suoitien",
+   "kind": "not_recognizable",
+   "reason": "sảnh trong nhà, không nhận ra",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/suoitien/0006_wikimedi_65812ca966.jpg",
+   "landmark_id": "suoitien",
+   "kind": "not_recognizable",
+   "reason": "cây treo dải đỏ, không nhận ra",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/suoitien/0007_wikimedi_b2a97cd21b.jpg",
+   "landmark_id": "suoitien",
+   "kind": "not_recognizable",
+   "reason": "cận cảnh tượng",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/suoitien/0010_wikimedi_fda11245b2.jpg",
+   "landmark_id": "suoitien",
+   "kind": "not_recognizable",
+   "reason": "toà nhà chung chung, không nhận ra",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/chuabuulong/0002_wikimedi_64001d4687.jpg",
+   "landmark_id": "chuabuulong",
+   "kind": "mislabeled",
+   "reason": "SAI NHÃN/không nhận ra: trần đèn lồng, không phải chùa Bửu Long",
+   "split": "validation"
+  },
+  {
+   "file": "vqa_dataset/data/images/chuabuulong/0003_wikimedi_3a098b8f21.jpg",
+   "landmark_id": "chuabuulong",
+   "kind": "mislabeled",
+   "reason": "SAI NHÃN/không nhận ra: trần đèn lồng (gần trùng 0002)",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/chuabuulong/0004_wikimedi_4ad69ae4fa.jpg",
+   "landmark_id": "chuabuulong",
+   "kind": "mislabeled",
+   "reason": "SAI NHÃN/không nhận ra: trần đèn lồng (gần trùng 0002)",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/chuabuulong/0005_wikimedi_139ae4e8bc.jpg",
+   "landmark_id": "chuabuulong",
+   "kind": "mislabeled",
+   "reason": "SAI NHÃN/không nhận ra: trần đèn lồng (gần trùng 0002)",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/chuabuulong/0006_wikimedi_c504f9177a.jpg",
+   "landmark_id": "chuabuulong",
+   "kind": "mislabeled",
+   "reason": "SAI NHÃN/không nhận ra: trần đèn lồng (gần trùng 0002)",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/chuabuulong/0007_wikimedi_378acb71b3.jpg",
+   "landmark_id": "chuabuulong",
+   "kind": "not_recognizable",
+   "reason": "ảnh xưa, khác hẳn hiện nay",
+   "split": "test"
+  },
+  {
+   "file": "vqa_dataset/data/images/chuabuulong/0008_wikimedi_90d63afe94.jpg",
+   "landmark_id": "chuabuulong",
+   "kind": "not_recognizable",
+   "reason": "tài liệu",
+   "split": "validation"
+  },
+  {
+   "file": "vqa_dataset/data/images/chuabuulong/0009_wikimedi_83741d9f99.jpg",
+   "landmark_id": "chuabuulong",
+   "kind": "not_recognizable",
+   "reason": "ảnh xưa, không rõ là chùa Bửu Long",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/chuabuulong/0010_wikimedi_fe9f15cc03.jpg",
+   "landmark_id": "chuabuulong",
+   "kind": "not_recognizable",
+   "reason": "tài liệu",
+   "split": "test"
+  },
+  {
+   "file": "vqa_dataset/data/images/hobannguyet/0003_wikimedi_0967466ffb.jpg",
+   "landmark_id": "hobannguyet",
+   "kind": "near_duplicate",
+   "reason": "gần trùng 0001",
+   "split": "test"
+  },
+  {
+   "file": "vqa_dataset/data/images/hobannguyet/0010_wikimedi_96e9961e9f.jpg",
+   "landmark_id": "hobannguyet",
+   "kind": "near_duplicate",
+   "reason": "gần trùng 0009",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/damsen/0002_wikimedi_821711fa69.jpg",
+   "landmark_id": "damsen",
+   "kind": "near_duplicate",
+   "reason": "gần trùng 0001",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/damsen/0006_wikimedi_a4052ffa21.jpg",
+   "landmark_id": "damsen",
+   "kind": "not_recognizable",
+   "reason": "cận cảnh tượng rồng",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/damsen/0007_wikimedi_a1d5b75fe1.jpg",
+   "landmark_id": "damsen",
+   "kind": "not_recognizable",
+   "reason": "cận cảnh tượng ngựa phát sáng",
+   "split": "test"
+  },
+  {
+   "file": "vqa_dataset/data/images/damsen/0008_wikimedi_775216a172.jpg",
+   "landmark_id": "damsen",
+   "kind": "not_recognizable",
+   "reason": "pháo hoa, không nhận ra",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/congviengiadinh/0001_wikimedi_934b591838.jpg",
+   "landmark_id": "congviengiadinh",
+   "kind": "not_recognizable",
+   "reason": "bầu trời đêm, không nhận ra",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/congviengiadinh/0004_wikimedi_eb3f68a225.jpg",
+   "landmark_id": "congviengiadinh",
+   "kind": "near_duplicate",
+   "reason": "gần trùng 0003",
+   "split": "validation"
+  },
+  {
+   "file": "vqa_dataset/data/images/congviengiadinh/0005_wikimedi_96bc736ad6.jpg",
+   "landmark_id": "congviengiadinh",
+   "kind": "near_duplicate",
+   "reason": "gần trùng 0003",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/congviengiadinh/0006_wikimedi_1fc922c8a8.jpg",
+   "landmark_id": "congviengiadinh",
+   "kind": "near_duplicate",
+   "reason": "gần trùng 0003",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/congviengiadinh/0008_wikimedi_b3c45a7347.jpg",
+   "landmark_id": "congviengiadinh",
+   "kind": "near_duplicate",
+   "reason": "gần trùng 0007",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/congviengiadinh/0009_wikimedi_89461f3cef.jpg",
+   "landmark_id": "congviengiadinh",
+   "kind": "not_recognizable",
+   "reason": "đường phố về đêm, không thấy công viên",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/trusoubndtphcm/0002_wikimedi_4cd719ff96.jpg",
+   "landmark_id": "trusoubndtphcm",
+   "kind": "near_duplicate",
+   "reason": "gần trùng 0001",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/trusoubndtphcm/0003_wikimedi_3620f9559b.jpg",
+   "landmark_id": "trusoubndtphcm",
+   "kind": "near_duplicate",
+   "reason": "gần trùng 0001",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/trusoubndtphcm/0009_wikimedi_6d59fa0b4b.jpg",
+   "landmark_id": "trusoubndtphcm",
+   "kind": "near_duplicate",
+   "reason": "gần trùng 0007",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/hoconrua/0008_wikimedi_27dc9b1aaa.jpg",
+   "landmark_id": "hoconrua",
+   "kind": "not_recognizable",
+   "reason": "dãy nhà phố, không thấy công trình",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/hoconrua/0009_wikimedi_e82745b644.jpg",
+   "landmark_id": "hoconrua",
+   "kind": "near_duplicate",
+   "reason": "gần trùng 0010",
+   "split": "validation"
+  },
+  {
+   "file": "vqa_dataset/data/images/langongbachieu/0003_wikimedi_7c0091fbc9.jpg",
+   "landmark_id": "langongbachieu",
+   "kind": "not_recognizable",
+   "reason": "bưu thiếp xưa, khác hẳn hiện nay",
+   "split": "test"
+  },
+  {
+   "file": "vqa_dataset/data/images/langongbachieu/0004_wikimedi_c52109e208.jpg",
+   "landmark_id": "langongbachieu",
+   "kind": "not_recognizable",
+   "reason": "cận cảnh khẩu súng thần công",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/langongbachieu/0005_wikimedi_62a214c61b.jpg",
+   "landmark_id": "langongbachieu",
+   "kind": "not_recognizable",
+   "reason": "cận cảnh bàn thờ",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/langongbachieu/0007_wikimedi_5b6d7e2e70.jpg",
+   "landmark_id": "langongbachieu",
+   "kind": "near_duplicate",
+   "reason": "gần trùng 0006",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/chuaxaloi/0002_wikimedi_0f5eeacb43.jpg",
+   "landmark_id": "chuaxaloi",
+   "kind": "not_recognizable",
+   "reason": "đám đông trước bảng hiệu, không nhận ra",
+   "split": "test"
+  },
+  {
+   "file": "vqa_dataset/data/images/chuaxaloi/0007_wikimedi_66b539e300.jpg",
+   "landmark_id": "chuaxaloi",
+   "kind": "not_recognizable",
+   "reason": "cận cảnh tượng bán thân",
+   "split": "test"
+  },
+  {
+   "file": "vqa_dataset/data/images/chuaxaloi/0009_wikimedi_90e9933613.jpg",
+   "landmark_id": "chuaxaloi",
+   "kind": "not_recognizable",
+   "reason": "phòng bên trong",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/chuaxaloi/0010_wikimedi_682130db33.jpg",
+   "landmark_id": "chuaxaloi",
+   "kind": "not_recognizable",
+   "reason": "ảnh chân dung",
+   "split": "validation"
+  },
+  {
+   "file": "vqa_dataset/data/images/nhathohuyensi/0002_wikimedi_b2808486bc.jpg",
+   "landmark_id": "nhathohuyensi",
+   "kind": "near_duplicate",
+   "reason": "gần trùng 0001",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/nhathohuyensi/0004_wikimedi_af359a739a.jpg",
+   "landmark_id": "nhathohuyensi",
+   "kind": "not_recognizable",
+   "reason": "cận cảnh tượng",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/nhathohuyensi/0007_wikimedi_e0b46d37e9.jpg",
+   "landmark_id": "nhathohuyensi",
+   "kind": "near_duplicate",
+   "reason": "gần trùng 0006",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/nhathohuyensi/0009_wikimedi_759514c2ea.jpg",
+   "landmark_id": "nhathohuyensi",
+   "kind": "near_duplicate",
+   "reason": "gần trùng 0008",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/denmariamman/0003_wikimedi_3203ec5db7.jpg",
+   "landmark_id": "denmariamman",
+   "kind": "not_recognizable",
+   "reason": "bảng chữ",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/denmariamman/0004_wikimedi_47131131bd.jpg",
+   "landmark_id": "denmariamman",
+   "kind": "not_recognizable",
+   "reason": "bảng chữ",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/denmariamman/0005_wikimedi_6109dfca6a.jpg",
+   "landmark_id": "denmariamman",
+   "kind": "near_duplicate",
+   "reason": "gần trùng 0006",
+   "split": "test"
+  },
+  {
+   "file": "vqa_dataset/data/images/chotandinh/0004_wikimedi_89f2d5e39c.jpg",
+   "landmark_id": "chotandinh",
+   "kind": "not_recognizable",
+   "reason": "ảnh lộn ngược",
+   "split": "validation"
+  },
+  {
+   "file": "vqa_dataset/data/images/chotandinh/0009_wikimedi_58888017ec.jpg",
+   "landmark_id": "chotandinh",
+   "kind": "not_recognizable",
+   "reason": "ảnh bị xoay ngang",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/chotandinh/0010_wikimedi_0b9d291c48.jpg",
+   "landmark_id": "chotandinh",
+   "kind": "mislabeled",
+   "reason": "SAI NHÃN: bản in sách cổ, không phải chợ",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/namthiennhattru/0001_wikimedi_4c155f33bc.jpg",
+   "landmark_id": "namthiennhattru",
+   "kind": "mislabeled",
+   "reason": "SAI NHÃN: văn bản cổ, không phải chùa",
+   "split": "reference"
+  },
+  {
+   "file": "vqa_dataset/data/images/namthiennhattru/0002_wikimedi_26ff967b4c.jpg",
+   "landmark_id": "namthiennhattru",
+   "kind": "mislabeled",
+   "reason": "SAI NHÃN: văn bản cổ, không phải chùa",
+   "split": "reference"
+  }
+ ]
+}

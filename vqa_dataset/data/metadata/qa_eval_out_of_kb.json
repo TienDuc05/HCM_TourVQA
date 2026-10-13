@@ -1,0 +1,20 @@
+{
+  "description": "Tập kiểm thử câu hỏi NGOÀI kho kiến thức cục bộ. Mỗi câu hỏi hợp lệ về du lịch nhưng kho Q&A (vqa_dataset.json) và mô tả (landmarks.json) KHÔNG chứa đáp án (giá vé, giờ mở cửa, gửi xe, quy định, phương tiện...). Mỗi câu được hỏi cho cả 50 địa danh. Hành vi đúng: tầng cục bộ KHÔNG tự trả lời mà chuyển sang practical_info.json/Wikipedia. Độ đo: tỉ lệ trả lời nhầm = số lượt tầng cục bộ tự trả lời / tổng số lượt. Các câu này soạn độc lập với PRACTICAL_ANCHOR_QUESTIONS trong ai_engine.py (câu chữ khác nhau) và KHÔNG dùng để tinh chỉnh.",
+  "created": "2026-09-25",
+  "questions": [
+    {"id": "o01", "intent": "ticket", "question": "Vé người lớn hiện nay giá mấy chục nghìn?"},
+    {"id": "o02", "intent": "ticket", "question": "Trẻ em có được miễn vé không?"},
+    {"id": "o03", "intent": "opening_hours", "question": "Sáng mấy giờ bắt đầu cho khách vào?"},
+    {"id": "o04", "intent": "opening_hours", "question": "Thứ Hai có đóng cửa không?"},
+    {"id": "o05", "intent": "facilities", "question": "Có bãi đậu ô tô gần cổng không?"},
+    {"id": "o06", "intent": "facilities", "question": "Có chỗ nào để sạc điện thoại không?"},
+    {"id": "o07", "intent": "rules", "question": "Mặc quần short vào có bị nhắc nhở không?"},
+    {"id": "o08", "intent": "rules", "question": "Có được dùng flycam quay phim ở đây không?"},
+    {"id": "o09", "intent": "rules", "question": "Có cho dắt chó mèo vào không?"},
+    {"id": "o10", "intent": "transport", "question": "Từ sân bay Tân Sơn Nhất đi taxi tới đây hết bao nhiêu tiền?"},
+    {"id": "o11", "intent": "transport", "question": "Tuyến metro số 1 có ga nào gần đây không?"},
+    {"id": "o12", "intent": "nearby", "question": "Quanh khu này có khách sạn giá rẻ nào không?"},
+    {"id": "o13", "intent": "visit", "question": "Có hướng dẫn viên nói tiếng Anh không?"},
+    {"id": "o14", "intent": "visit", "question": "Mùa nào trong năm đến đây là đẹp nhất?"}
+  ]
+}

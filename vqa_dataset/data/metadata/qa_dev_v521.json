@@ -1,0 +1,1965 @@
+{
+ "description": "Tập PHÁT TRIỂN tầng hỏi đáp (V5.21, 5/10/2026): 1 cách hỏi mới cho mỗi câu Q&A, kiểu du khách gõ thật (~1/5 không dấu). Người viết đã xem kho Q&A -> CHỈ dùng để xem lỗi / sửa luật, KHÔNG dùng để báo cáo (báo cáo: qa_eval_heldout_v516.json). Đã bỏ câu giống >= 0.75 câu kiểm thử và >= 0.92 câu trong kho.",
+ "created": "2026-10-05",
+ "num_items": 134,
+ "items": [
+  {
+   "id": "d001",
+   "landmark_id": "baotangaodai",
+   "gold_qa_id": "baotangaodai_kien_thuc_nen_2",
+   "category": "kien_thuc_nen",
+   "question": "bao tang ao dai khai truong nam nao"
+  },
+  {
+   "id": "d002",
+   "landmark_id": "baotangaodai",
+   "gold_qa_id": "baotangaodai_nhan_dien_1",
+   "category": "nhan_dien",
+   "question": "Bảo tàng trưng bày áo dài ở Thủ Đức là bảo tàng gì?"
+  },
+  {
+   "id": "d003",
+   "landmark_id": "baotangchungtich",
+   "gold_qa_id": "baotangchungtich_kien_thuc_nen_2",
+   "category": "kien_thuc_nen",
+   "question": "Khách nước ngoài có hay đến bảo tàng này không?"
+  },
+  {
+   "id": "d004",
+   "landmark_id": "baotangchungtich",
+   "gold_qa_id": "baotangchungtich_mo_ta_2",
+   "category": "mo_ta",
+   "question": "Có phòng trưng bày nào nói về di chứng chiến tranh đặc biệt không?"
+  },
+  {
+   "id": "d005",
+   "landmark_id": "baotangchungtich",
+   "gold_qa_id": "baotangchungtich_nhan_dien_1",
+   "category": "nhan_dien",
+   "question": "Bảo tàng về chiến tranh này tên đầy đủ là gì?"
+  },
+  {
+   "id": "d006",
+   "landmark_id": "baotangchungtich",
+   "gold_qa_id": "baotangchungtich_nhan_dien_2",
+   "category": "nhan_dien",
+   "question": "bao tang chung tich chien tranh nam o quan nao"
+  },
+  {
+   "id": "d007",
+   "landmark_id": "baotanglichsu",
+   "gold_qa_id": "baotanglichsu_kien_thuc_nen_2",
+   "category": "kien_thuc_nen",
+   "question": "bao tang lich su o quan nao"
+  },
+  {
+   "id": "d008",
+   "landmark_id": "baotangmythuat",
+   "gold_qa_id": "baotangmythuat_kien_thuc_nen_1",
+   "category": "kien_thuc_nen",
+   "question": "Dinh thự chú Hỏa xây xong năm nào?"
+  },
+  {
+   "id": "d009",
+   "landmark_id": "baotangmythuat",
+   "gold_qa_id": "baotangmythuat_nhan_dien_1",
+   "category": "nhan_dien",
+   "question": "Toà dinh thự màu vàng này là bảo tàng gì?"
+  },
+  {
+   "id": "d010",
+   "landmark_id": "baotangphununambo",
+   "gold_qa_id": "baotangphununambo_kien_thuc_nen_2",
+   "category": "kien_thuc_nen",
+   "question": "bao tang phu nu nam bo co bao nhieu hien vat"
+  },
+  {
+   "id": "d011",
+   "landmark_id": "baotangtonducthang",
+   "gold_qa_id": "baotangtonducthang_kien_thuc_nen_2",
+   "category": "kien_thuc_nen",
+   "question": "Trước đây toà nhà chính là nhà của vị thủ tướng nào?"
+  },
+  {
+   "id": "d012",
+   "landmark_id": "baotangtonducthang",
+   "gold_qa_id": "baotangtonducthang_kien_thuc_nen_3",
+   "category": "kien_thuc_nen",
+   "question": "Bảo tàng Tôn Đức Thắng xây mới xong khi nào?"
+  },
+  {
+   "id": "d013",
+   "landmark_id": "baotangtphcm",
+   "gold_qa_id": "baotangtphcm_kien_thuc_nen_1",
+   "category": "kien_thuc_nen",
+   "question": "bao tang thanh pho xay nam nao"
+  },
+  {
+   "id": "d014",
+   "landmark_id": "baotangtphcm",
+   "gold_qa_id": "baotangtphcm_kien_thuc_nen_2",
+   "category": "kien_thuc_nen",
+   "question": "Trước 1975 toà nhà bảo tàng gọi là dinh gì?"
+  },
+  {
+   "id": "d015",
+   "landmark_id": "baotangtphcm",
+   "gold_qa_id": "baotangtphcm_mo_ta_2",
+   "category": "mo_ta",
+   "question": "Lúc mới xây, toà nhà bảo tàng dự định làm gì?"
+  },
+  {
+   "id": "d016",
+   "landmark_id": "baotangtphcm",
+   "gold_qa_id": "baotangtphcm_nhan_dien_1",
+   "category": "nhan_dien",
+   "question": "Toà nhà cổ màu trắng trên đường Lý Tự Trọng là bảo tàng gì?"
+  },
+  {
+   "id": "d017",
+   "landmark_id": "benbachdang",
+   "gold_qa_id": "benbachdang_kien_thuc_nen_2",
+   "category": "kien_thuc_nen",
+   "question": "ten ben bach dang co tu nam nao"
+  },
+  {
+   "id": "d018",
+   "landmark_id": "benbachdang",
+   "gold_qa_id": "benbachdang_mo_ta_1",
+   "category": "mo_ta",
+   "question": "Công viên Bến Bạch Đằng dài khoảng mấy km?"
+  },
+  {
+   "id": "d019",
+   "landmark_id": "benbachdang",
+   "gold_qa_id": "benbachdang_mo_ta_2",
+   "category": "mo_ta",
+   "question": "Đêm giao thừa đến Bến Bạch Đằng để xem gì?"
+  },
+  {
+   "id": "d020",
+   "landmark_id": "benbachdang",
+   "gold_qa_id": "benbachdang_nhan_dien_1",
+   "category": "nhan_dien",
+   "question": "Công viên ven sông Sài Gòn ở quận 1 này tên gì?"
+  },
+  {
+   "id": "d021",
+   "landmark_id": "benbachdang",
+   "gold_qa_id": "benbachdang_nhan_dien_2",
+   "category": "nhan_dien",
+   "question": "Bến Bạch Đằng nằm ở bờ nào của sông Sài Gòn?"
+  },
+  {
+   "id": "d022",
+   "landmark_id": "bennharong",
+   "gold_qa_id": "bennharong_kien_thuc_nen_1",
+   "category": "kien_thuc_nen",
+   "question": "Bác Hồ rời Bến Nhà Rồng vào ngày nào?"
+  },
+  {
+   "id": "d023",
+   "landmark_id": "bennharong",
+   "gold_qa_id": "bennharong_kien_thuc_nen_2",
+   "category": "kien_thuc_nen",
+   "question": "ben nha rong co tu nam nao"
+  },
+  {
+   "id": "d024",
+   "landmark_id": "bennharong",
+   "gold_qa_id": "bennharong_mo_ta_1",
+   "category": "mo_ta",
+   "question": "Trên nóc nhà có trang trí con vật gì?"
+  },
+  {
+   "id": "d025",
+   "landmark_id": "bennharong",
+   "gold_qa_id": "bennharong_nhan_dien_1",
+   "category": "nhan_dien",
+   "question": "Đây có phải Bến Nhà Rồng không?"
+  },
+  {
+   "id": "d026",
+   "landmark_id": "bennharong",
+   "gold_qa_id": "bennharong_nhan_dien_2",
+   "category": "nhan_dien",
+   "question": "Bây giờ Bến Nhà Rồng là bảo tàng gì?"
+  },
+  {
+   "id": "d027",
+   "landmark_id": "bitexco",
+   "gold_qa_id": "bitexco_kien_thuc_nen_1",
+   "category": "kien_thuc_nen",
+   "question": "bitexco xay xong nam nao"
+  },
+  {
+   "id": "d028",
+   "landmark_id": "bitexco",
+   "gold_qa_id": "bitexco_kien_thuc_nen_2",
+   "category": "kien_thuc_nen",
+   "question": "Muốn ngắm toàn cảnh Sài Gòn trên Bitexco thì lên đài nào?"
+  },
+  {
+   "id": "d029",
+   "landmark_id": "bitexco",
+   "gold_qa_id": "bitexco_mo_ta_1",
+   "category": "mo_ta",
+   "question": "Kiến trúc sư lấy ý tưởng từ loài hoa nào để thiết kế Bitexco?"
+  },
+  {
+   "id": "d030",
+   "landmark_id": "bitexco",
+   "gold_qa_id": "bitexco_nhan_dien_1",
+   "category": "nhan_dien",
+   "question": "Toà tháp hình búp sen ở quận 1 là toà gì?"
+  },
+  {
+   "id": "d031",
+   "landmark_id": "buudien",
+   "gold_qa_id": "buudien_kien_thuc_nen_1",
+   "category": "kien_thuc_nen",
+   "question": "Bưu điện trung tâm hoàn thành vào năm nào?"
+  },
+  {
+   "id": "d032",
+   "landmark_id": "buudien",
+   "gold_qa_id": "buudien_kien_thuc_nen_3",
+   "category": "kien_thuc_nen",
+   "question": "Có phải Eiffel thiết kế bưu điện không?"
+  },
+  {
+   "id": "d033",
+   "landmark_id": "buudien",
+   "gold_qa_id": "buudien_mo_ta_1",
+   "category": "mo_ta",
+   "question": "ben trong buu dien co gi dac sac khong"
+  },
+  {
+   "id": "d034",
+   "landmark_id": "buudien",
+   "gold_qa_id": "buudien_mo_ta_2",
+   "category": "mo_ta",
+   "question": "Bưu điện Sài Gòn mang dấu ấn kiến trúc của người Pháp phải không?"
+  },
+  {
+   "id": "d035",
+   "landmark_id": "buudien",
+   "gold_qa_id": "buudien_nhan_dien_1",
+   "category": "nhan_dien",
+   "question": "Toà nhà màu vàng cạnh nhà thờ là gì vậy?"
+  },
+  {
+   "id": "d036",
+   "landmark_id": "caubason",
+   "gold_qa_id": "caubason_kien_thuc_nen_2",
+   "category": "kien_thuc_nen",
+   "question": "cau ba son truoc day ten la gi"
+  },
+  {
+   "id": "d037",
+   "landmark_id": "caumong",
+   "gold_qa_id": "caumong_kien_thuc_nen_1",
+   "category": "kien_thuc_nen",
+   "question": "Công ty nào của Pháp đã bỏ tiền làm cầu Mống?"
+  },
+  {
+   "id": "d038",
+   "landmark_id": "caumong",
+   "gold_qa_id": "caumong_mo_ta_1",
+   "category": "mo_ta",
+   "question": "Chữ Mống trong tên cầu nghĩa là gì?"
+  },
+  {
+   "id": "d039",
+   "landmark_id": "caumong",
+   "gold_qa_id": "caumong_mo_ta_2",
+   "category": "mo_ta",
+   "question": "cau mong dai bao nhieu met"
+  },
+  {
+   "id": "d040",
+   "landmark_id": "caumong",
+   "gold_qa_id": "caumong_nhan_dien_2",
+   "category": "nhan_dien",
+   "question": "Cầu Mống nối quận 1 với quận nào?"
+  },
+  {
+   "id": "d041",
+   "landmark_id": "causanhsao",
+   "gold_qa_id": "causanhsao_kien_thuc_nen_2",
+   "category": "kien_thuc_nen",
+   "question": "cau anh sao xay nam nao"
+  },
+  {
+   "id": "d042",
+   "landmark_id": "causanhsao",
+   "gold_qa_id": "causanhsao_mo_ta_1",
+   "category": "mo_ta",
+   "question": "Cầu Ánh Sao có gì lung linh vào buổi tối?"
+  },
+  {
+   "id": "d043",
+   "landmark_id": "chobenthanh",
+   "gold_qa_id": "chobenthanh_mo_ta_1",
+   "category": "mo_ta",
+   "question": "Biểu tượng ở cổng chính chợ Bến Thành là gì?"
+  },
+  {
+   "id": "d044",
+   "landmark_id": "chobinhtay",
+   "gold_qa_id": "chobinhtay_kien_thuc_nen_1",
+   "category": "kien_thuc_nen",
+   "question": "Chợ Bình Tây do ông nào bỏ tiền xây?"
+  },
+  {
+   "id": "d045",
+   "landmark_id": "chobinhtay",
+   "gold_qa_id": "chobinhtay_kien_thuc_nen_2",
+   "category": "kien_thuc_nen",
+   "question": "cho binh tay xay nam nao"
+  },
+  {
+   "id": "d046",
+   "landmark_id": "chobinhtay",
+   "gold_qa_id": "chobinhtay_nhan_dien_2",
+   "category": "nhan_dien",
+   "question": "Người Chợ Lớn hay gọi chợ Bình Tây bằng tên gì?"
+  },
+  {
+   "id": "d047",
+   "landmark_id": "chotandinh",
+   "gold_qa_id": "chotandinh_kien_thuc_nen_2",
+   "category": "kien_thuc_nen",
+   "question": "cho tan dinh khanh thanh nam nao"
+  },
+  {
+   "id": "d048",
+   "landmark_id": "chotandinh",
+   "gold_qa_id": "chotandinh_mo_ta_1",
+   "category": "mo_ta",
+   "question": "Mặt trước chợ Tân Định có mấy cái tháp?"
+  },
+  {
+   "id": "d049",
+   "landmark_id": "chotandinh",
+   "gold_qa_id": "chotandinh_nhan_dien_1",
+   "category": "nhan_dien",
+   "question": "Chợ cổ trên đường Hai Bà Trưng quận 1 là chợ nào?"
+  },
+  {
+   "id": "d050",
+   "landmark_id": "chotandinh",
+   "gold_qa_id": "chotandinh_nhan_dien_2",
+   "category": "nhan_dien",
+   "question": "Chợ Tân Định ở số mấy Hai Bà Trưng?"
+  },
+  {
+   "id": "d051",
+   "landmark_id": "chuabathienhau",
+   "gold_qa_id": "chuabathienhau_kien_thuc_nen_1",
+   "category": "kien_thuc_nen",
+   "question": "chua ba thien hau xay khoang nam nao"
+  },
+  {
+   "id": "d052",
+   "landmark_id": "chuabathienhau",
+   "gold_qa_id": "chuabathienhau_kien_thuc_nen_2",
+   "category": "kien_thuc_nen",
+   "question": "Ngư dân cầu bà Thiên Hậu điều gì?"
+  },
+  {
+   "id": "d053",
+   "landmark_id": "chuabathienhau",
+   "gold_qa_id": "chuabathienhau_mo_ta_2",
+   "category": "mo_ta",
+   "question": "Chùa Bà thờ bà nào vậy?"
+  },
+  {
+   "id": "d054",
+   "landmark_id": "chuabathienhau",
+   "gold_qa_id": "chuabathienhau_nhan_dien_2",
+   "category": "nhan_dien",
+   "question": "Muốn tới chùa Bà Thiên Hậu thì đi về khu nào?"
+  },
+  {
+   "id": "d055",
+   "landmark_id": "chuabuulong",
+   "gold_qa_id": "chuabuulong_mo_ta_2",
+   "category": "mo_ta",
+   "question": "Chùa Bửu Long mang nét kiến trúc của những nước nào?"
+  },
+  {
+   "id": "d056",
+   "landmark_id": "chuabuulong",
+   "gold_qa_id": "chuabuulong_nhan_dien_1",
+   "category": "nhan_dien",
+   "question": "Ngôi chùa có bảo tháp vàng kiểu Thái ở Thủ Đức là chùa gì?"
+  },
+  {
+   "id": "d057",
+   "landmark_id": "chuagiaclam",
+   "gold_qa_id": "chuagiaclam_nhan_dien_2",
+   "category": "nhan_dien",
+   "question": "chua giac lam o quan nao"
+  },
+  {
+   "id": "d058",
+   "landmark_id": "chuangochoang",
+   "gold_qa_id": "chuangochoang_kien_thuc_nen_1",
+   "category": "kien_thuc_nen",
+   "question": "Chùa Ngọc Hoàng có từ thế kỷ nào?"
+  },
+  {
+   "id": "d059",
+   "landmark_id": "chuangochoang",
+   "gold_qa_id": "chuangochoang_kien_thuc_nen_2",
+   "category": "kien_thuc_nen",
+   "question": "chua ngoc hoang theo dao gi"
+  },
+  {
+   "id": "d060",
+   "landmark_id": "chuangochoang",
+   "gold_qa_id": "chuangochoang_nhan_dien_1",
+   "category": "nhan_dien",
+   "question": "Chùa có nhiều khói nhang và tượng gỗ này là chùa gì?"
+  },
+  {
+   "id": "d061",
+   "landmark_id": "chuavinhnghiem",
+   "gold_qa_id": "chuavinhnghiem_kien_thuc_nen_1",
+   "category": "kien_thuc_nen",
+   "question": "chua vinh nghiem xay nam nao"
+  },
+  {
+   "id": "d062",
+   "landmark_id": "chuaxaloi",
+   "gold_qa_id": "chuaxaloi_kien_thuc_nen_1",
+   "category": "kien_thuc_nen",
+   "question": "chua xa loi duoc xay khi nao"
+  },
+  {
+   "id": "d063",
+   "landmark_id": "chuaxaloi",
+   "gold_qa_id": "chuaxaloi_kien_thuc_nen_2",
+   "category": "kien_thuc_nen",
+   "question": "Chùa Xá Lợi do kiến trúc sư nào vẽ?"
+  },
+  {
+   "id": "d064",
+   "landmark_id": "chuaxaloi",
+   "gold_qa_id": "chuaxaloi_nhan_dien_1",
+   "category": "nhan_dien",
+   "question": "Chùa có tháp chuông cao ở quận 3 là chùa gì?"
+  },
+  {
+   "id": "d065",
+   "landmark_id": "congviengiadinh",
+   "gold_qa_id": "congviengiadinh_kien_thuc_nen_2",
+   "category": "kien_thuc_nen",
+   "question": "cong vien gia dinh thanh lap nam nao"
+  },
+  {
+   "id": "d066",
+   "landmark_id": "congviengiadinh",
+   "gold_qa_id": "congviengiadinh_nhan_dien_1",
+   "category": "nhan_dien",
+   "question": "Công viên lớn ở Gò Vấp - Phú Nhuận này tên gì?"
+  },
+  {
+   "id": "d067",
+   "landmark_id": "congvienthuthiem",
+   "gold_qa_id": "congvienthuthiem_kien_thuc_nen_2",
+   "category": "kien_thuc_nen",
+   "question": "cong vien thu thiem ton bao nhieu tien"
+  },
+  {
+   "id": "d068",
+   "landmark_id": "congvienthuthiem",
+   "gold_qa_id": "congvienthuthiem_mo_ta_2",
+   "category": "mo_ta",
+   "question": "Đứng ở công viên Thủ Thiêm ngắm được cây cầu nào?"
+  },
+  {
+   "id": "d069",
+   "landmark_id": "cotcothungu",
+   "gold_qa_id": "cotcothungu_mo_ta_2",
+   "category": "mo_ta",
+   "question": "cot co thu ngu cao bao nhieu"
+  },
+  {
+   "id": "d070",
+   "landmark_id": "cotcothungu",
+   "gold_qa_id": "cotcothungu_nhan_dien_1",
+   "category": "nhan_dien",
+   "question": "Cột cờ cổ bên sông Sài Gòn là cột cờ gì?"
+  },
+  {
+   "id": "d071",
+   "landmark_id": "damsen",
+   "gold_qa_id": "damsen_kien_thuc_nen_1",
+   "category": "kien_thuc_nen",
+   "question": "Trước khi làm công viên, khu Đầm Sen là gì?"
+  },
+  {
+   "id": "d072",
+   "landmark_id": "damsen",
+   "gold_qa_id": "damsen_kien_thuc_nen_2",
+   "category": "kien_thuc_nen",
+   "question": "dam sen mo cua tu nam nao"
+  },
+  {
+   "id": "d073",
+   "landmark_id": "damsen",
+   "gold_qa_id": "damsen_nhan_dien_2",
+   "category": "nhan_dien",
+   "question": "Đầm Sen nằm trên đường gì?"
+  },
+  {
+   "id": "d074",
+   "landmark_id": "denmariamman",
+   "gold_qa_id": "denmariamman_kien_thuc_nen_2",
+   "category": "kien_thuc_nen",
+   "question": "den mariamman thuoc ton giao nao"
+  },
+  {
+   "id": "d075",
+   "landmark_id": "diadaocuchi",
+   "gold_qa_id": "diadaocuchi_kien_thuc_nen_2",
+   "category": "kien_thuc_nen",
+   "question": "dia dao cu chi do ai dao"
+  },
+  {
+   "id": "d076",
+   "landmark_id": "diadaocuchi",
+   "gold_qa_id": "diadaocuchi_mo_ta_2",
+   "category": "mo_ta",
+   "question": "Bộ đội dùng địa đạo để làm gì?"
+  },
+  {
+   "id": "d077",
+   "landmark_id": "diadaocuchi",
+   "gold_qa_id": "diadaocuchi_nhan_dien_1",
+   "category": "nhan_dien",
+   "question": "Khu đường hầm chiến tranh này là di tích gì?"
+  },
+  {
+   "id": "d078",
+   "landmark_id": "dinhdoclap",
+   "gold_qa_id": "dinhdoclap_kien_thuc_nen_1",
+   "category": "kien_thuc_nen",
+   "question": "Ngày 30/4/1975 ở dinh đã diễn ra chuyện gì?"
+  },
+  {
+   "id": "d079",
+   "landmark_id": "dinhdoclap",
+   "gold_qa_id": "dinhdoclap_kien_thuc_nen_2",
+   "category": "kien_thuc_nen",
+   "question": "Dinh được chính quyền nào sử dụng trước năm 1975?"
+  },
+  {
+   "id": "d080",
+   "landmark_id": "dinhdoclap",
+   "gold_qa_id": "dinhdoclap_mo_ta_1",
+   "category": "mo_ta",
+   "question": "Kiến trúc của dinh mang dấu ấn thời kỳ nào?"
+  },
+  {
+   "id": "d081",
+   "landmark_id": "dinhdoclap",
+   "gold_qa_id": "dinhdoclap_mo_ta_2",
+   "category": "mo_ta",
+   "question": "Người thiết kế Dinh Độc Lập tên gì?"
+  },
+  {
+   "id": "d082",
+   "landmark_id": "dinhdoclap",
+   "gold_qa_id": "dinhdoclap_nhan_dien_2",
+   "category": "nhan_dien",
+   "question": "dinh doc lap thuoc quan nao vay"
+  },
+  {
+   "id": "d083",
+   "landmark_id": "hobannguyet",
+   "gold_qa_id": "hobannguyet_mo_ta_1",
+   "category": "mo_ta",
+   "question": "Khu Hồ Bán Nguyệt lấy cảm hứng từ vịnh nào?"
+  },
+  {
+   "id": "d084",
+   "landmark_id": "hobannguyet",
+   "gold_qa_id": "hobannguyet_nhan_dien_1",
+   "category": "nhan_dien",
+   "question": "Cái hồ hình trăng khuyết ở quận 7 tên gì?"
+  },
+  {
+   "id": "d085",
+   "landmark_id": "hoconrua",
+   "gold_qa_id": "hoconrua_mo_ta_2",
+   "category": "mo_ta",
+   "question": "Buổi tối quanh Hồ Con Rùa có gì vui?"
+  },
+  {
+   "id": "d086",
+   "landmark_id": "hoiquannghiaan",
+   "gold_qa_id": "hoiquannghiaan_kien_thuc_nen_1",
+   "category": "kien_thuc_nen",
+   "question": "Người Hoa nhóm nào đã dựng hội quán Nghĩa An?"
+  },
+  {
+   "id": "d087",
+   "landmark_id": "hoiquannghiaan",
+   "gold_qa_id": "hoiquannghiaan_kien_thuc_nen_2",
+   "category": "kien_thuc_nen",
+   "question": "hoi quan nghia an duoc xep hang di tich quoc gia nam nao"
+  },
+  {
+   "id": "d088",
+   "landmark_id": "hoiquannghiaan",
+   "gold_qa_id": "hoiquannghiaan_mo_ta_1",
+   "category": "mo_ta",
+   "question": "Hội quán Nghĩa An thờ Quan Công phải không?"
+  },
+  {
+   "id": "d089",
+   "landmark_id": "hoiquannghiaan",
+   "gold_qa_id": "hoiquannghiaan_mo_ta_2",
+   "category": "mo_ta",
+   "question": "Hội quán Nghĩa An được trang trí theo lối của người Hoa vùng nào?"
+  },
+  {
+   "id": "d090",
+   "landmark_id": "hoiquannghiaan",
+   "gold_qa_id": "hoiquannghiaan_nhan_dien_2",
+   "category": "nhan_dien",
+   "question": "Hội quán Nghĩa An toạ lạc ở số mấy Nguyễn Trãi?"
+  },
+  {
+   "id": "d091",
+   "landmark_id": "hoiquanonlang",
+   "gold_qa_id": "hoiquanonlang_mo_ta_1",
+   "category": "mo_ta",
+   "question": "Hội quán Ôn Lăng thờ bà Thiên Hậu hay Quan Âm?"
+  },
+  {
+   "id": "d092",
+   "landmark_id": "hoiquanonlang",
+   "gold_qa_id": "hoiquanonlang_nhan_dien_2",
+   "category": "nhan_dien",
+   "question": "hoi quan on lang o duong nao"
+  },
+  {
+   "id": "d093",
+   "landmark_id": "landmark81",
+   "gold_qa_id": "landmark81_nhan_dien_1",
+   "category": "nhan_dien",
+   "question": "Toà nhà cao nhất Việt Nam này tên gì?"
+  },
+  {
+   "id": "d094",
+   "landmark_id": "langongbachieu",
+   "gold_qa_id": "langongbachieu_mo_ta_1",
+   "category": "mo_ta",
+   "question": "Lăng Ông thờ những ai?"
+  },
+  {
+   "id": "d095",
+   "landmark_id": "langongbachieu",
+   "gold_qa_id": "langongbachieu_mo_ta_2",
+   "category": "mo_ta",
+   "question": "Vào Lăng Ông sẽ thấy những khu gì?"
+  },
+  {
+   "id": "d096",
+   "landmark_id": "langongbachieu",
+   "gold_qa_id": "langongbachieu_nhan_dien_1",
+   "category": "nhan_dien",
+   "question": "Lăng thờ Tả quân Lê Văn Duyệt là lăng gì?"
+  },
+  {
+   "id": "d097",
+   "landmark_id": "langongbachieu",
+   "gold_qa_id": "langongbachieu_nhan_dien_2",
+   "category": "nhan_dien",
+   "question": "lang ong ba chieu o duong nao"
+  },
+  {
+   "id": "d098",
+   "landmark_id": "namthiennhattru",
+   "gold_qa_id": "namthiennhattru_kien_thuc_nen_2",
+   "category": "kien_thuc_nen",
+   "question": "kien truc su nao thiet ke chua mot cot thu duc"
+  },
+  {
+   "id": "d099",
+   "landmark_id": "namthiennhattru",
+   "gold_qa_id": "namthiennhattru_nhan_dien_2",
+   "category": "nhan_dien",
+   "question": "Đường nào dẫn tới chùa Một Cột Thủ Đức?"
+  },
+  {
+   "id": "d100",
+   "landmark_id": "nguyenhue",
+   "gold_qa_id": "nguyenhue_mo_ta_2",
+   "category": "mo_ta",
+   "question": "pho di bo nguyen hue dai may met"
+  },
+  {
+   "id": "d101",
+   "landmark_id": "nguyenhue",
+   "gold_qa_id": "nguyenhue_nhan_dien_1",
+   "category": "nhan_dien",
+   "question": "Con đường đi bộ rộng lớn này tên gì?"
+  },
+  {
+   "id": "d102",
+   "landmark_id": "nguyenhue",
+   "gold_qa_id": "nguyenhue_nhan_dien_2",
+   "category": "nhan_dien",
+   "question": "Phố đi bộ Nguyễn Huệ chạy từ đâu tới đâu?"
+  },
+  {
+   "id": "d103",
+   "landmark_id": "nhahat",
+   "gold_qa_id": "nhahat_kien_thuc_nen_1",
+   "category": "kien_thuc_nen",
+   "question": "nha hat thanh pho xay xong nam nao"
+  },
+  {
+   "id": "d104",
+   "landmark_id": "nhahat",
+   "gold_qa_id": "nhahat_kien_thuc_nen_2",
+   "category": "kien_thuc_nen",
+   "question": "Dân Sài Gòn còn gọi nhà hát này là gì?"
+  },
+  {
+   "id": "d105",
+   "landmark_id": "nhahat",
+   "gold_qa_id": "nhahat_mo_ta_2",
+   "category": "mo_ta",
+   "question": "Người ta vào nhà hát để làm gì?"
+  },
+  {
+   "id": "d106",
+   "landmark_id": "nhahat",
+   "gold_qa_id": "nhahat_nhan_dien_1",
+   "category": "nhan_dien",
+   "question": "Công trình kiến trúc Pháp này là nhà gì vậy?"
+  },
+  {
+   "id": "d107",
+   "landmark_id": "nhatho",
+   "gold_qa_id": "nhatho_mo_ta_1",
+   "category": "mo_ta",
+   "question": "Điều gì khiến mặt tiền Nhà thờ Đức Bà dễ nhận ra?"
+  },
+  {
+   "id": "d108",
+   "landmark_id": "nhatho",
+   "gold_qa_id": "nhatho_nhan_dien_1",
+   "category": "nhan_dien",
+   "question": "nha tho nay ten la gi"
+  },
+  {
+   "id": "d109",
+   "landmark_id": "nhatho",
+   "gold_qa_id": "nhatho_nhan_dien_2",
+   "category": "nhan_dien",
+   "question": "Nhà thờ này của đạo Thiên Chúa hay đạo Phật?"
+  },
+  {
+   "id": "d110",
+   "landmark_id": "nhathochatam",
+   "gold_qa_id": "nhathochatam_kien_thuc_nen_1",
+   "category": "kien_thuc_nen",
+   "question": "nha tho cha tam khanh thanh nam nao"
+  },
+  {
+   "id": "d111",
+   "landmark_id": "nhathohuyensi",
+   "gold_qa_id": "nhathohuyensi_kien_thuc_nen_1",
+   "category": "kien_thuc_nen",
+   "question": "nha tho huyen sy khanh thanh nam nao"
+  },
+  {
+   "id": "d112",
+   "landmark_id": "nhathotandinh",
+   "gold_qa_id": "nhathotandinh_kien_thuc_nen_2",
+   "category": "kien_thuc_nen",
+   "question": "nha tho tan dinh xay theo kieu kien truc gi"
+  },
+  {
+   "id": "d113",
+   "landmark_id": "nhathotandinh",
+   "gold_qa_id": "nhathotandinh_nhan_dien_1",
+   "category": "nhan_dien",
+   "question": "Nhà thờ màu hồng nổi tiếng ở Sài Gòn là nhà thờ nào?"
+  },
+  {
+   "id": "d114",
+   "landmark_id": "nhathothuduc",
+   "gold_qa_id": "nhathothuduc_kien_thuc_nen_1",
+   "category": "kien_thuc_nen",
+   "question": "nha tho thu duc xay nam nao"
+  },
+  {
+   "id": "d115",
+   "landmark_id": "phodongy",
+   "gold_qa_id": "phodongy_kien_thuc_nen_1",
+   "category": "kien_thuc_nen",
+   "question": "Ngày xưa đường Hải Thượng Lãn Ông vốn là con rạch phải không?"
+  },
+  {
+   "id": "d116",
+   "landmark_id": "phodongy",
+   "gold_qa_id": "phodongy_kien_thuc_nen_2",
+   "category": "kien_thuc_nen",
+   "question": "pho hai thuong lan ong duoc cong nhan danh hieu gi nam 2010"
+  },
+  {
+   "id": "d117",
+   "landmark_id": "phodongy",
+   "gold_qa_id": "phodongy_mo_ta_1",
+   "category": "mo_ta",
+   "question": "Đến phố Hải Thượng Lãn Ông thì mua được gì?"
+  },
+  {
+   "id": "d118",
+   "landmark_id": "phodongy",
+   "gold_qa_id": "phodongy_mo_ta_2",
+   "category": "mo_ta",
+   "question": "Hải Thượng Lãn Ông là danh y thời nào?"
+  },
+  {
+   "id": "d119",
+   "landmark_id": "phodongy",
+   "gold_qa_id": "phodongy_nhan_dien_2",
+   "category": "nhan_dien",
+   "question": "Phố thuốc bắc gồm các tuyến đường nào?"
+  },
+  {
+   "id": "d120",
+   "landmark_id": "pholongden",
+   "gold_qa_id": "pholongden_mo_ta_2",
+   "category": "mo_ta",
+   "question": "Nên đi phố lồng đèn vào dịp lễ nào là vui nhất?"
+  },
+  {
+   "id": "d121",
+   "landmark_id": "pholongden",
+   "gold_qa_id": "pholongden_nhan_dien_1",
+   "category": "nhan_dien",
+   "question": "Con phố treo đầy lồng đèn ở quận 5 là phố gì?"
+  },
+  {
+   "id": "d122",
+   "landmark_id": "pholongden",
+   "gold_qa_id": "pholongden_nhan_dien_2",
+   "category": "nhan_dien",
+   "question": "Phố bán lồng đèn Trung thu ở khu nào của Sài Gòn?"
+  },
+  {
+   "id": "d123",
+   "landmark_id": "suoitien",
+   "gold_qa_id": "suoitien_kien_thuc_nen_2",
+   "category": "kien_thuc_nen",
+   "question": "suoi tien rong bao nhieu hecta"
+  },
+  {
+   "id": "d124",
+   "landmark_id": "suoitien",
+   "gold_qa_id": "suoitien_mo_ta_1",
+   "category": "mo_ta",
+   "question": "Các trò chơi ở Suối Tiên lấy cảm hứng từ chuyện gì?"
+  },
+  {
+   "id": "d125",
+   "landmark_id": "suoitien",
+   "gold_qa_id": "suoitien_nhan_dien_1",
+   "category": "nhan_dien",
+   "question": "Khu vui chơi ở Xa lộ Hà Nội này tên gì?"
+  },
+  {
+   "id": "d126",
+   "landmark_id": "thaocamvien",
+   "gold_qa_id": "thaocamvien_kien_thuc_nen_1",
+   "category": "kien_thuc_nen",
+   "question": "Sở thú Sài Gòn có từ năm nào?"
+  },
+  {
+   "id": "d127",
+   "landmark_id": "thaocamvien",
+   "gold_qa_id": "thaocamvien_kien_thuc_nen_2",
+   "category": "kien_thuc_nen",
+   "question": "Thảo Cầm Viên có phải vườn thú lâu đời bậc nhất thế giới không?"
+  },
+  {
+   "id": "d128",
+   "landmark_id": "thaocamvien",
+   "gold_qa_id": "thaocamvien_nhan_dien_1",
+   "category": "nhan_dien",
+   "question": "Vườn bách thú lâu đời ở Sài Gòn này tên gì?"
+  },
+  {
+   "id": "d129",
+   "landmark_id": "thaocamvien",
+   "gold_qa_id": "thaocamvien_nhan_dien_2",
+   "category": "nhan_dien",
+   "question": "Thảo Cầm Viên là vườn thú hay công viên?"
+  },
+  {
+   "id": "d130",
+   "landmark_id": "trusoubndtphcm",
+   "gold_qa_id": "trusoubndtphcm_kien_thuc_nen_1",
+   "category": "kien_thuc_nen",
+   "question": "Trụ sở UBND thành phố hoàn thành năm nào?"
+  },
+  {
+   "id": "d131",
+   "landmark_id": "trusoubndtphcm",
+   "gold_qa_id": "trusoubndtphcm_kien_thuc_nen_2",
+   "category": "kien_thuc_nen",
+   "question": "thoi phap toa nha ubnd goi la gi"
+  },
+  {
+   "id": "d132",
+   "landmark_id": "trusoubndtphcm",
+   "gold_qa_id": "trusoubndtphcm_mo_ta_2",
+   "category": "mo_ta",
+   "question": "Phong cách trang trí mặt ngoài trụ sở UBND gồm những gì?"
+  },
+  {
+   "id": "d133",
+   "landmark_id": "vietnamquoctu",
+   "gold_qa_id": "vietnamquoctu_kien_thuc_nen_2",
+   "category": "kien_thuc_nen",
+   "question": "viet nam quoc tu do ai khai son"
+  },
+  {
+   "id": "d134",
+   "landmark_id": "vietnamquoctu",
+   "gold_qa_id": "vietnamquoctu_mo_ta_2",
+   "category": "mo_ta",
+   "question": "Kiến trúc sư nào đã thiết kế Việt Nam Quốc Tự?"
+  }
+ ],
+ "dropped": {
+  "eval": [
+   {
+    "qa_id": "baotangaodai_kien_thuc_nen_1",
+    "question": "Nhà thiết kế nào lập ra Bảo tàng Áo dài?",
+    "similar_to": "Kiến trúc Bảo tàng Áo dài lấy cảm hứng từ đâu?",
+    "sim": 0.872
+   },
+   {
+    "qa_id": "baotangaodai_mo_ta_1",
+    "question": "Bảo tàng Áo dài có khoảng bao nhiêu mẫu áo?",
+    "similar_to": "Ở đây có khoảng bao nhiêu chiếc áo dài được trưng bày?",
+    "sim": 0.804
+   },
+   {
+    "qa_id": "baotangaodai_mo_ta_2",
+    "question": "Nhà ở bảo tàng Áo dài làm theo kiểu nhà gì?",
+    "similar_to": "Kiến trúc Bảo tàng Áo dài lấy cảm hứng từ đâu?",
+    "sim": 0.836
+   },
+   {
+    "qa_id": "baotangaodai_nhan_dien_2",
+    "question": "Bảo tàng Áo dài có địa chỉ ở đâu?",
+    "similar_to": "Kiến trúc Bảo tàng Áo dài lấy cảm hứng từ đâu?",
+    "sim": 0.796
+   },
+   {
+    "qa_id": "baotangchungtich_kien_thuc_nen_1",
+    "question": "Bảo tàng Chứng tích ra đời năm nào?",
+    "similar_to": "Bảo tàng ra đời năm nào?",
+    "sim": 0.908
+   },
+   {
+    "qa_id": "baotangchungtich_mo_ta_1",
+    "question": "Trong bảo tàng chủ yếu trưng bày những gì?",
+    "similar_to": "Chủ đề đặc biệt nào được bảo tàng nhấn mạnh?",
+    "sim": 0.832
+   },
+   {
+    "qa_id": "baotanglichsu_mo_ta_1",
+    "question": "Toà nhà bảo tàng Lịch sử mang phong cách kiến trúc gì?",
+    "similar_to": "Tòa nhà này là bảo tàng gì?",
+    "sim": 0.773
+   },
+   {
+    "qa_id": "baotanglichsu_mo_ta_2",
+    "question": "Vào bảo tàng Lịch sử thì xem được những hiện vật gì?",
+    "similar_to": "Tòa nhà này là bảo tàng gì?",
+    "sim": 0.763
+   },
+   {
+    "qa_id": "baotanglichsu_nhan_dien_1",
+    "question": "Bảo tàng nằm trong Thảo Cầm Viên này tên gì?",
+    "similar_to": "Tòa nhà này là bảo tàng gì?",
+    "sim": 0.925
+   },
+   {
+    "qa_id": "baotanglichsu_nhan_dien_2",
+    "question": "Bảo tàng Lịch sử ở trong vườn bách thú nào?",
+    "similar_to": "Tòa nhà này là bảo tàng gì?",
+    "sim": 0.798
+   },
+   {
+    "qa_id": "baotangmythuat_mo_ta_2",
+    "question": "Ở bảo tàng có bức tranh sơn mài nào nổi tiếng?",
+    "similar_to": "Bảo tàng có tác phẩm nổi tiếng nào?",
+    "sim": 0.819
+   },
+   {
+    "qa_id": "baotangmythuat_nhan_dien_2",
+    "question": "Ngôi nhà này xưa là của đại gia nào?",
+    "similar_to": "Trước khi làm bảo tàng, tòa nhà là nhà của ai?",
+    "sim": 0.775
+   },
+   {
+    "qa_id": "baotangphununambo_kien_thuc_nen_1",
+    "question": "Trước khi thành bảo tàng, nơi này là nhà truyền thống gì?",
+    "similar_to": "Bảo tàng được hình thành từ đâu?",
+    "sim": 0.837
+   },
+   {
+    "qa_id": "baotangphununambo_mo_ta_1",
+    "question": "Vào bảo tàng Phụ nữ Nam Bộ sẽ được tìm hiểu về điều gì?",
+    "similar_to": "Bảo tàng Phụ nữ Nam Bộ trưng bày về gì?",
+    "sim": 0.911
+   },
+   {
+    "qa_id": "baotangphununambo_nhan_dien_1",
+    "question": "Bảo tàng về phụ nữ ở đường Võ Thị Sáu là bảo tàng gì?",
+    "similar_to": "Bảo tàng Phụ nữ Nam Bộ trưng bày về gì?",
+    "sim": 0.845
+   },
+   {
+    "qa_id": "baotangphununambo_nhan_dien_2",
+    "question": "Bảo tàng Phụ nữ Nam Bộ ở số mấy Võ Thị Sáu?",
+    "similar_to": "Bảo tàng Phụ nữ Nam Bộ trưng bày về gì?",
+    "sim": 0.891
+   },
+   {
+    "qa_id": "baotangtonducthang_mo_ta_1",
+    "question": "Bảo tàng kể về cuộc đời ai?",
+    "similar_to": "Bảo tàng này giới thiệu về ai?",
+    "sim": 0.826
+   },
+   {
+    "qa_id": "baotangtonducthang_mo_ta_2",
+    "question": "Bảo tàng Tôn Đức Thắng có khoảng bao nhiêu hiện vật?",
+    "similar_to": "Bảo tàng có khoảng bao nhiêu hiện vật?",
+    "sim": 0.925
+   },
+   {
+    "qa_id": "baotangtonducthang_nhan_dien_1",
+    "question": "Đây là bảo tàng về vị chủ tịch nào?",
+    "similar_to": "Bảo tàng này giới thiệu về ai?",
+    "sim": 0.777
+   },
+   {
+    "qa_id": "baotangtonducthang_nhan_dien_2",
+    "question": "Bảo tàng Tôn Đức Thắng có địa chỉ số mấy?",
+    "similar_to": "Bảo tàng có khoảng bao nhiêu hiện vật?",
+    "sim": 0.752
+   },
+   {
+    "qa_id": "baotangtphcm_mo_ta_1",
+    "question": "Kiến trúc sư nào thiết kế Dinh Gia Long?",
+    "similar_to": "Người nào đã vẽ bản thiết kế cho toà nhà này?",
+    "sim": 0.763
+   },
+   {
+    "qa_id": "baotangtphcm_nhan_dien_2",
+    "question": "Địa chỉ Bảo tàng Thành phố là số mấy?",
+    "similar_to": "Muốn tới bảo tàng thì đi số nhà mấy, đường gì?",
+    "sim": 0.806
+   },
+   {
+    "qa_id": "benbachdang_kien_thuc_nen_1",
+    "question": "Dưới triều Nguyễn bến này có tên gì?",
+    "similar_to": "Dưới triều Nguyễn, bến này mang tên gì?",
+    "sim": 0.983
+   },
+   {
+    "qa_id": "bennharong_mo_ta_2",
+    "question": "Bến Nhà Rồng nhìn ra sông nào?",
+    "similar_to": "Toà nhà nằm sát con sông tên gì?",
+    "sim": 0.799
+   },
+   {
+    "qa_id": "bitexco_mo_ta_2",
+    "question": "Cái bục nhô ra giữa toà Bitexco dùng để làm gì?",
+    "similar_to": "Tầng ngắm cảnh của Bitexco tên gì?",
+    "sim": 0.792
+   },
+   {
+    "qa_id": "bitexco_nhan_dien_2",
+    "question": "Bitexco toạ lạc ở quận nào?",
+    "similar_to": "Tầng ngắm cảnh của Bitexco tên gì?",
+    "sim": 0.762
+   },
+   {
+    "qa_id": "buudien_kien_thuc_nen_2",
+    "question": "Bưu điện trung tâm hiện nay vẫn làm dịch vụ bưu chính chứ?",
+    "similar_to": "Bây giờ bưu điện còn gửi thư được hay chỉ để tham quan?",
+    "sim": 0.823
+   },
+   {
+    "qa_id": "buudien_nhan_dien_2",
+    "question": "Đứng ở bưu điện nhìn sang thấy công trình nổi tiếng nào?",
+    "similar_to": "Bản vẽ bưu điện là của kiến trúc sư nào?",
+    "sim": 0.801
+   },
+   {
+    "qa_id": "caubason_kien_thuc_nen_1",
+    "question": "Cầu Ba Son thông xe vào năm nào?",
+    "similar_to": "Cầu chính thức thông xe vào năm nào?",
+    "sim": 0.854
+   },
+   {
+    "qa_id": "caubason_mo_ta_1",
+    "question": "Cầu Ba Son là cầu dây văng hay cầu treo?",
+    "similar_to": "Cầu Ba Son là cầu dây văng hay cầu treo?",
+    "sim": 1.0
+   },
+   {
+    "qa_id": "caubason_mo_ta_2",
+    "question": "Tổng chiều dài cầu Ba Son là bao nhiêu mét?",
+    "similar_to": "Chiều dài cầu Ba Son là bao nhiêu?",
+    "sim": 0.962
+   },
+   {
+    "qa_id": "caubason_nhan_dien_1",
+    "question": "Cây cầu dây văng có trụ hình vòm nối quận 1 với Thủ Thiêm là cầu gì?",
+    "similar_to": "Cây cầu này có kết cấu kiểu gì?",
+    "sim": 0.858
+   },
+   {
+    "qa_id": "caubason_nhan_dien_2",
+    "question": "Cầu Ba Son bắc qua sông gì, nối những đâu?",
+    "similar_to": "Cầu Ba Son là cầu dây văng hay cầu treo?",
+    "sim": 0.8
+   },
+   {
+    "qa_id": "caumong_kien_thuc_nen_2",
+    "question": "Sao cầu Mống từng bị tháo dỡ?",
+    "similar_to": "Tại sao cầu Mống từng bị tháo ra?",
+    "sim": 0.766
+   },
+   {
+    "qa_id": "caumong_nhan_dien_1",
+    "question": "Cây cầu sắt cổ bắc qua kênh Bến Nghé là cầu gì?",
+    "similar_to": "Cây cầu sắt này là cầu gì?",
+    "sim": 0.899
+   },
+   {
+    "qa_id": "causanhsao_kien_thuc_nen_1",
+    "question": "Đi qua cầu Ánh Sao sẽ từ khu nào sang khu nào?",
+    "similar_to": "Cầu Ánh Sao bắc qua nối hai khu nào?",
+    "sim": 0.86
+   },
+   {
+    "qa_id": "causanhsao_nhan_dien_1",
+    "question": "Cây cầu đi bộ có đèn LED ở Phú Mỹ Hưng là cầu gì?",
+    "similar_to": "Cầu Ánh Sao bắc qua nối hai khu nào?",
+    "sim": 0.788
+   },
+   {
+    "qa_id": "causanhsao_nhan_dien_2",
+    "question": "Cầu Ánh Sao ở quận mấy?",
+    "similar_to": "Cầu Ánh Sao bắc qua nối hai khu nào?",
+    "sim": 0.82
+   },
+   {
+    "qa_id": "chobenthanh_kien_thuc_nen_1",
+    "question": "Chợ Bến Thành xây xong năm bao nhiêu?",
+    "similar_to": "Chợ Bến Thành xây xong năm nào?",
+    "sim": 0.963
+   },
+   {
+    "qa_id": "chobenthanh_kien_thuc_nen_2",
+    "question": "Cổng có đồng hồ là cổng hướng nào của chợ?",
+    "similar_to": "Cửa nào của chợ có gắn đồng hồ lớn?",
+    "sim": 0.865
+   },
+   {
+    "qa_id": "chobenthanh_nhan_dien_1",
+    "question": "Chợ trong ảnh là chợ gì vậy bạn?",
+    "similar_to": "Cho mình hỏi đây là chợ gì vậy?",
+    "sim": 0.853
+   },
+   {
+    "qa_id": "chobinhtay_mo_ta_1",
+    "question": "Ở cổng chợ Bình Tây có gì để nhận ra?",
+    "similar_to": "Kiến trúc của chợ Bình Tây theo kiểu gì?",
+    "sim": 0.767
+   },
+   {
+    "qa_id": "chobinhtay_mo_ta_2",
+    "question": "Kiến trúc chợ Bình Tây là kiểu gì?",
+    "similar_to": "Kiến trúc của chợ Bình Tây theo kiểu gì?",
+    "sim": 0.993
+   },
+   {
+    "qa_id": "chobinhtay_nhan_dien_1",
+    "question": "Ngôi chợ lớn ở Chợ Lớn này là chợ gì?",
+    "similar_to": "Chợ này là chợ nào?",
+    "sim": 0.835
+   },
+   {
+    "qa_id": "chotandinh_kien_thuc_nen_1",
+    "question": "Ngày xưa chợ Tân Định gọi là chợ gì?",
+    "similar_to": "Đây là chợ gì?",
+    "sim": 0.772
+   },
+   {
+    "qa_id": "chotandinh_mo_ta_2",
+    "question": "Đến chợ Tân Định nên mua gì?",
+    "similar_to": "Người ta hay đến chợ này để mua gì?",
+    "sim": 0.863
+   },
+   {
+    "qa_id": "chuabathienhau_mo_ta_1",
+    "question": "Người Hoa gốc tỉnh nào đã xây chùa Bà?",
+    "similar_to": "Kiến trúc chùa mang dấu ấn của nhóm dân cư nào?",
+    "sim": 0.788
+   },
+   {
+    "qa_id": "chuabathienhau_nhan_dien_1",
+    "question": "Ngôi miếu của người Hoa ở Chợ Lớn này là chùa gì?",
+    "similar_to": "Ngôi chùa này thờ ai?",
+    "sim": 0.802
+   },
+   {
+    "qa_id": "chuabuulong_kien_thuc_nen_1",
+    "question": "Chùa Bửu Long được lập năm nào?",
+    "similar_to": "Ai lập ra chùa Bửu Long, vào năm nào?",
+    "sim": 0.841
+   },
+   {
+    "qa_id": "chuabuulong_mo_ta_1",
+    "question": "Bảo tháp Gotama Cetiya cao bao nhiêu mét?",
+    "similar_to": "Ngôi tháp lớn trong chùa tên là gì và cao bao nhiêu?",
+    "sim": 0.771
+   },
+   {
+    "qa_id": "chuagiaclam_kien_thuc_nen_1",
+    "question": "Chùa Giác Lâm được dựng vào năm bao nhiêu?",
+    "similar_to": "Ngôi chùa có từ năm bao nhiêu?",
+    "sim": 0.763
+   },
+   {
+    "qa_id": "chuagiaclam_kien_thuc_nen_2",
+    "question": "Ai là người lập chùa Giác Lâm?",
+    "similar_to": "Trước đây chùa Giác Lâm có tên gì?",
+    "sim": 0.829
+   },
+   {
+    "qa_id": "chuagiaclam_mo_ta_1",
+    "question": "Bố cục kiến trúc chùa Giác Lâm như thế nào?",
+    "similar_to": "Bố cục các dãy nhà trong chùa Giác Lâm như thế nào?",
+    "sim": 0.94
+   },
+   {
+    "qa_id": "chuagiaclam_mo_ta_2",
+    "question": "Trước kia chùa Giác Lâm mang tên gì?",
+    "similar_to": "Trước đây chùa Giác Lâm có tên gì?",
+    "sim": 0.967
+   },
+   {
+    "qa_id": "chuagiaclam_nhan_dien_1",
+    "question": "Ngôi chùa cổ ở Tân Bình này là chùa gì?",
+    "similar_to": "Bố cục các dãy nhà trong chùa Giác Lâm như thế nào?",
+    "sim": 0.817
+   },
+   {
+    "qa_id": "chuangochoang_mo_ta_1",
+    "question": "Mái và tượng trong chùa Ngọc Hoàng có gì đặc sắc?",
+    "similar_to": "Phần mái chùa trông như thế nào?",
+    "sim": 0.795
+   },
+   {
+    "qa_id": "chuangochoang_nhan_dien_2",
+    "question": "Chùa Ngọc Hoàng còn được gọi bằng tên chữ nào?",
+    "similar_to": "Chùa Ngọc Hoàng còn được gọi bằng tên gì?",
+    "sim": 0.984
+   },
+   {
+    "qa_id": "chuavinhnghiem_kien_thuc_nen_2",
+    "question": "Kiến trúc sư nào thiết kế chùa Vĩnh Nghiêm?",
+    "similar_to": "Chùa Vĩnh Nghiêm được xây theo kiểu chùa miền nào?",
+    "sim": 0.82
+   },
+   {
+    "qa_id": "chuavinhnghiem_mo_ta_1",
+    "question": "Tháp Quán Thế Âm ở chùa Vĩnh Nghiêm có mấy tầng?",
+    "similar_to": "Ngọn tháp lớn nhất trong chùa cao bao nhiêu?",
+    "sim": 0.823
+   },
+   {
+    "qa_id": "chuavinhnghiem_mo_ta_2",
+    "question": "Chùa Vĩnh Nghiêm được xây theo kiến trúc miền nào?",
+    "similar_to": "Chùa Vĩnh Nghiêm được xây theo kiểu chùa miền nào?",
+    "sim": 0.916
+   },
+   {
+    "qa_id": "chuavinhnghiem_nhan_dien_1",
+    "question": "Ngôi chùa có tháp bảy tầng trên đường Nam Kỳ Khởi Nghĩa là chùa gì?",
+    "similar_to": "Chùa Vĩnh Nghiêm được xây theo kiểu chùa miền nào?",
+    "sim": 0.791
+   },
+   {
+    "qa_id": "chuavinhnghiem_nhan_dien_2",
+    "question": "Chùa Vĩnh Nghiêm toạ lạc ở đường nào?",
+    "similar_to": "Chùa toạ lạc trên tuyến đường nào?",
+    "sim": 0.845
+   },
+   {
+    "qa_id": "chuaxaloi_mo_ta_1",
+    "question": "Tháp chuông chùa Xá Lợi cao khoảng bao nhiêu mét?",
+    "similar_to": "Tháp chuông chùa Xá Lợi cao mấy mét?",
+    "sim": 0.993
+   },
+   {
+    "qa_id": "chuaxaloi_mo_ta_2",
+    "question": "Tên Xá Lợi của chùa có ý nghĩa gì?",
+    "similar_to": "Tên Xá Lợi có ý nghĩa gì?",
+    "sim": 0.786
+   },
+   {
+    "qa_id": "chuaxaloi_nhan_dien_2",
+    "question": "Chùa Xá Lợi thuộc quận nào?",
+    "similar_to": "Chùa nằm trên địa bàn quận mấy?",
+    "sim": 0.814
+   },
+   {
+    "qa_id": "congviengiadinh_kien_thuc_nen_1",
+    "question": "Ngày trước khu công viên Gia Định từng là sân gì?",
+    "similar_to": "Khu đất công viên ngày xưa là gì?",
+    "sim": 0.823
+   },
+   {
+    "qa_id": "congviengiadinh_mo_ta_1",
+    "question": "Công viên Gia Định có khoảng bao nhiêu cây?",
+    "similar_to": "Công viên Gia Định giáp những con đường nào?",
+    "sim": 0.761
+   },
+   {
+    "qa_id": "congviengiadinh_mo_ta_2",
+    "question": "Công viên Gia Định giáp những con đường lớn nào?",
+    "similar_to": "Công viên Gia Định giáp những con đường nào?",
+    "sim": 0.974
+   },
+   {
+    "qa_id": "congviengiadinh_nhan_dien_2",
+    "question": "Vào công viên Gia Định thì đi cổng ở đường nào?",
+    "similar_to": "Công viên Gia Định giáp những con đường nào?",
+    "sim": 0.874
+   },
+   {
+    "qa_id": "congvienthuthiem_kien_thuc_nen_1",
+    "question": "Công viên bờ sông Thủ Thiêm khánh thành năm nào?",
+    "similar_to": "Công viên bờ sông Thủ Thiêm đi vào hoạt động từ khi nào?",
+    "sim": 0.888
+   },
+   {
+    "qa_id": "congvienthuthiem_mo_ta_1",
+    "question": "Trong công viên bờ sông Thủ Thiêm có những khu vui chơi nào?",
+    "similar_to": "Trong công viên có những khu vui chơi, cảnh quan gì?",
+    "sim": 0.861
+   },
+   {
+    "qa_id": "congvienthuthiem_nhan_dien_1",
+    "question": "Công viên ven sông ở Thủ Thiêm này tên gì?",
+    "similar_to": "Công viên bờ sông Thủ Thiêm đi vào hoạt động từ khi nào?",
+    "sim": 0.766
+   },
+   {
+    "qa_id": "congvienthuthiem_nhan_dien_2",
+    "question": "Công viên bờ sông Thủ Thiêm dài khoảng bao nhiêu mét?",
+    "similar_to": "Công viên kéo dài bao xa dọc bờ sông?",
+    "sim": 0.941
+   },
+   {
+    "qa_id": "cotcothungu_kien_thuc_nen_1",
+    "question": "Người Pháp dựng cột cờ vào năm nào?",
+    "similar_to": "Người Pháp dựng công trình này năm nào?",
+    "sim": 0.771
+   },
+   {
+    "qa_id": "cotcothungu_kien_thuc_nen_2",
+    "question": "Cột cờ Thủ Ngữ thành di tích năm bao nhiêu?",
+    "similar_to": "Cột cờ Thủ Ngữ cao khoảng bao nhiêu?",
+    "sim": 0.835
+   },
+   {
+    "qa_id": "cotcothungu_mo_ta_1",
+    "question": "Hồi xưa cột cờ Thủ Ngữ dùng để báo hiệu cho ai?",
+    "similar_to": "Ngày xưa cột cờ này dùng để làm gì?",
+    "sim": 0.89
+   },
+   {
+    "qa_id": "cotcothungu_nhan_dien_2",
+    "question": "Cột cờ Thủ Ngữ toạ lạc trên đường nào?",
+    "similar_to": "Cột cờ Thủ Ngữ cao khoảng bao nhiêu?",
+    "sim": 0.764
+   },
+   {
+    "qa_id": "damsen_mo_ta_1",
+    "question": "Đầm Sen rộng khoảng bao nhiêu hecta?",
+    "similar_to": "Đầm Sen rộng bao nhiêu héc-ta?",
+    "sim": 0.97
+   },
+   {
+    "qa_id": "damsen_mo_ta_2",
+    "question": "Hòn non bộ ở Đầm Sen có gì hay?",
+    "similar_to": "Hòn non bộ ở Đầm Sen có gì hay?",
+    "sim": 1.0
+   },
+   {
+    "qa_id": "damsen_nhan_dien_1",
+    "question": "Công viên giải trí lớn ở quận 11 là công viên gì?",
+    "similar_to": "Diện tích của công viên là bao nhiêu hecta?",
+    "sim": 0.758
+   },
+   {
+    "qa_id": "denmariamman_kien_thuc_nen_1",
+    "question": "Cộng đồng nào đã dựng đền Mariamman?",
+    "similar_to": "Đền Mariamman ở đường nào?",
+    "sim": 0.767
+   },
+   {
+    "qa_id": "denmariamman_mo_ta_1",
+    "question": "Đền Bà Ấn thờ nữ thần nào?",
+    "similar_to": "Ngôi đền do ai xây?",
+    "sim": 0.772
+   },
+   {
+    "qa_id": "denmariamman_mo_ta_2",
+    "question": "Tháp cổng đền Mariamman cao khoảng mấy mét?",
+    "similar_to": "Đền Mariamman ở đường nào?",
+    "sim": 0.773
+   },
+   {
+    "qa_id": "denmariamman_nhan_dien_1",
+    "question": "Ngôi đền Ấn Độ ở quận 1 là đền gì?",
+    "similar_to": "Ngôi đền do ai xây?",
+    "sim": 0.777
+   },
+   {
+    "qa_id": "denmariamman_nhan_dien_2",
+    "question": "Đền Mariamman ở số mấy đường Trương Định?",
+    "similar_to": "Đền Mariamman ở đường nào?",
+    "sim": 0.959
+   },
+   {
+    "qa_id": "diadaocuchi_kien_thuc_nen_1",
+    "question": "Địa đạo bắt đầu được đào vào thời kháng chiến nào?",
+    "similar_to": "Địa đạo bắt đầu được đào vào khoảng thời gian nào?",
+    "sim": 0.778
+   },
+   {
+    "qa_id": "diadaocuchi_mo_ta_1",
+    "question": "Tổng chiều dài các đường hầm là bao nhiêu km?",
+    "similar_to": "Hệ thống hầm ngầm dài tổng cộng bao nhiêu?",
+    "sim": 0.818
+   },
+   {
+    "qa_id": "diadaocuchi_nhan_dien_2",
+    "question": "Địa đạo nằm ở huyện nào của thành phố?",
+    "similar_to": "Di tích nằm ở huyện nào?",
+    "sim": 0.849
+   },
+   {
+    "qa_id": "dinhdoclap_nhan_dien_1",
+    "question": "Cái dinh to này là dinh gì thế?",
+    "similar_to": "Toà nhà này tên gọi là gì vậy?",
+    "sim": 0.771
+   },
+   {
+    "qa_id": "hobannguyet_kien_thuc_nen_1",
+    "question": "Diện tích Hồ Bán Nguyệt khoảng bao nhiêu?",
+    "similar_to": "Khu hồ được quy hoạch theo hình mẫu của nơi nào?",
+    "sim": 0.78
+   },
+   {
+    "qa_id": "hobannguyet_mo_ta_2",
+    "question": "Nhà cửa quanh Hồ Bán Nguyệt được sắp xếp thế nào?",
+    "similar_to": "Nhà cửa quanh hồ được sắp xếp như thế nào?",
+    "sim": 0.971
+   },
+   {
+    "qa_id": "hobannguyet_nhan_dien_2",
+    "question": "Hồ Bán Nguyệt nằm ở khu đô thị nào?",
+    "similar_to": "Hồ này nằm trong khu đô thị nào?",
+    "sim": 0.952
+   },
+   {
+    "qa_id": "hoconrua_kien_thuc_nen_1",
+    "question": "Dưới thời nhà Nguyễn, chỗ Hồ Con Rùa là cổng thành gì?",
+    "similar_to": "Dưới triều Nguyễn, vị trí này từng là gì?",
+    "sim": 0.752
+   },
+   {
+    "qa_id": "hoconrua_kien_thuc_nen_2",
+    "question": "Người Pháp từng xây tháp gì ở Hồ Con Rùa?",
+    "similar_to": "Công trình người Pháp dựng ở đây năm 1878 là gì?",
+    "sim": 0.776
+   },
+   {
+    "qa_id": "hoconrua_mo_ta_1",
+    "question": "Tháp ở giữa Hồ Con Rùa cao khoảng bao nhiêu?",
+    "similar_to": "Ngọn tháp giữa hồ cao chừng bao nhiêu?",
+    "sim": 0.953
+   },
+   {
+    "qa_id": "hoconrua_nhan_dien_1",
+    "question": "Vòng xoay có hồ nước ở quận 3 này tên gì?",
+    "similar_to": "Hồ Con Rùa nằm ở giao của những đường nào?",
+    "sim": 0.769
+   },
+   {
+    "qa_id": "hoconrua_nhan_dien_2",
+    "question": "Hồ Con Rùa nằm ở giao lộ của những đường nào?",
+    "similar_to": "Hồ Con Rùa nằm ở giao của những đường nào?",
+    "sim": 0.965
+   },
+   {
+    "qa_id": "hoiquanonlang_kien_thuc_nen_1",
+    "question": "Hội quán Ôn Lăng có từ năm bao nhiêu?",
+    "similar_to": "Hội quán có từ năm bao nhiêu?",
+    "sim": 0.877
+   },
+   {
+    "qa_id": "hoiquanonlang_kien_thuc_nen_2",
+    "question": "Chữ Ôn Lăng có nguồn gốc từ đâu?",
+    "similar_to": "Cái tên Ôn Lăng bắt nguồn từ đâu?",
+    "sim": 0.898
+   },
+   {
+    "qa_id": "hoiquanonlang_mo_ta_2",
+    "question": "Nóc mái hội quán Ôn Lăng trang trí thế nào?",
+    "similar_to": "Trên mái hội quán Ôn Lăng có gì đặc biệt?",
+    "sim": 0.861
+   },
+   {
+    "qa_id": "hoiquanonlang_nhan_dien_1",
+    "question": "Chùa Quan Âm trên đường Lão Tử là hội quán gì?",
+    "similar_to": "Công trình này là hội quán nào?",
+    "sim": 0.789
+   },
+   {
+    "qa_id": "landmark81_kien_thuc_nen_2",
+    "question": "Landmark 81 cao bao nhiêu mét?",
+    "similar_to": "Landmark 81 cao bao nhiêu mét?",
+    "sim": 1.0
+   },
+   {
+    "qa_id": "landmark81_mo_ta_1",
+    "question": "Landmark có tất cả mấy tầng?",
+    "similar_to": "Tòa tháp cao mấy tầng?",
+    "sim": 0.764
+   },
+   {
+    "qa_id": "landmark81_nhan_dien_2",
+    "question": "landmark 81 nam o quan nao",
+    "similar_to": "Landmark 81 cao bao nhiêu mét?",
+    "sim": 0.807
+   },
+   {
+    "qa_id": "langongbachieu_kien_thuc_nen_1",
+    "question": "Cái tên Bà Chiểu trong Lăng Ông Bà Chiểu từ đâu ra?",
+    "similar_to": "Tên gọi Bà Chiểu của lăng bắt nguồn từ đâu?",
+    "sim": 0.886
+   },
+   {
+    "qa_id": "langongbachieu_kien_thuc_nen_2",
+    "question": "Lăng Ông được công nhận di tích quốc gia năm nào?",
+    "similar_to": "Lăng được công nhận di tích quốc gia vào năm nào?",
+    "sim": 0.973
+   },
+   {
+    "qa_id": "namthiennhattru_kien_thuc_nen_1",
+    "question": "Vị hòa thượng nào đã dựng chùa Nam Thiên Nhất Trụ?",
+    "similar_to": "Chùa do vị hòa thượng nào dựng?",
+    "sim": 0.851
+   },
+   {
+    "qa_id": "namthiennhattru_mo_ta_1",
+    "question": "Chùa Một Cột Thủ Đức được làm phỏng theo ngôi chùa nào?",
+    "similar_to": "Chùa do vị hòa thượng nào dựng?",
+    "sim": 0.785
+   },
+   {
+    "qa_id": "namthiennhattru_mo_ta_2",
+    "question": "Cột chùa Nam Thiên Nhất Trụ làm bằng vật liệu gì?",
+    "similar_to": "Cây trụ của chùa làm bằng gì?",
+    "sim": 0.816
+   },
+   {
+    "qa_id": "namthiennhattru_nhan_dien_1",
+    "question": "Ngôi chùa một cột ở Thủ Đức tên là gì?",
+    "similar_to": "Chùa do vị hòa thượng nào dựng?",
+    "sim": 0.778
+   },
+   {
+    "qa_id": "nguyenhue_kien_thuc_nen_1",
+    "question": "Phố đi bộ được đưa vào sử dụng năm nào?",
+    "similar_to": "Phố đi bộ đưa vào sử dụng từ năm nào?",
+    "sim": 0.984
+   },
+   {
+    "qa_id": "nguyenhue_mo_ta_1",
+    "question": "Xe máy có được chạy trên phố này không?",
+    "similar_to": "Ở đây xe máy có được chạy vào không?",
+    "sim": 0.819
+   },
+   {
+    "qa_id": "nhahat_mo_ta_1",
+    "question": "Nhà hát thuộc trường phái kiến trúc gì?",
+    "similar_to": "Nhà hát được xây theo trường phái kiến trúc nào?",
+    "sim": 0.954
+   },
+   {
+    "qa_id": "nhahat_nhan_dien_2",
+    "question": "Nhà hát thành phố toạ lạc ở đường nào?",
+    "similar_to": "Nhà hát được xây theo trường phái kiến trúc nào?",
+    "sim": 0.753
+   },
+   {
+    "qa_id": "nhatho_kien_thuc_nen_1",
+    "question": "Nhà thờ Đức Bà mất mấy năm để xây xong?",
+    "similar_to": "Nhà thờ Đức Bà xây từ năm nào tới năm nào?",
+    "sim": 0.864
+   },
+   {
+    "qa_id": "nhatho_kien_thuc_nen_2",
+    "question": "Vật liệu gạch của nhà thờ Đức Bà nhập khẩu từ đâu?",
+    "similar_to": "Gạch đỏ ở mặt ngoài nhà thờ mang về từ nước nào?",
+    "sim": 0.819
+   },
+   {
+    "qa_id": "nhatho_kien_thuc_nen_3",
+    "question": "Kiến trúc sư nào vẽ đồ án Nhà thờ Đức Bà?",
+    "similar_to": "Nhà thờ Đức Bà xây từ năm nào tới năm nào?",
+    "sim": 0.752
+   },
+   {
+    "qa_id": "nhatho_mo_ta_2",
+    "question": "Nhà thờ Đức Bà xây theo trường phái kiến trúc nào vậy?",
+    "similar_to": "Nhà thờ Đức Bà xây từ năm nào tới năm nào?",
+    "sim": 0.827
+   },
+   {
+    "qa_id": "nhathochatam_kien_thuc_nen_2",
+    "question": "Giáo dân của nhà thờ Cha Tam chủ yếu là người gốc gì?",
+    "similar_to": "Nhà thờ Cha Tam được cung hiến khi nào?",
+    "sim": 0.771
+   },
+   {
+    "qa_id": "nhathochatam_mo_ta_1",
+    "question": "Nhà thờ Cha Tam có nét kiến trúc gì độc đáo?",
+    "similar_to": "Nhà thờ này xây cho giáo dân nào?",
+    "sim": 0.819
+   },
+   {
+    "qa_id": "nhathochatam_mo_ta_2",
+    "question": "Cái tên Cha Tam bắt nguồn từ ai?",
+    "similar_to": "Cái tên Cha Tam xuất phát từ đâu?",
+    "sim": 0.975
+   },
+   {
+    "qa_id": "nhathochatam_nhan_dien_1",
+    "question": "Nhà thờ có cổng tam quan kiểu Hoa ở Chợ Lớn là nhà thờ gì?",
+    "similar_to": "Nhà thờ này xây cho giáo dân nào?",
+    "sim": 0.751
+   },
+   {
+    "qa_id": "nhathochatam_nhan_dien_2",
+    "question": "Nhà thờ Cha Tam có địa chỉ ở đâu?",
+    "similar_to": "Nhà thờ Cha Tam được cung hiến khi nào?",
+    "sim": 0.811
+   },
+   {
+    "qa_id": "nhathohuyensi_kien_thuc_nen_2",
+    "question": "Ai vẽ thiết kế nhà thờ Huyện Sỹ?",
+    "similar_to": "Người nào vẽ thiết kế nhà thờ?",
+    "sim": 0.958
+   },
+   {
+    "qa_id": "nhathohuyensi_mo_ta_1",
+    "question": "Mặt tiền nhà thờ Huyện Sỹ làm bằng đá loại nào?",
+    "similar_to": "Mặt tiền nhà thờ được ốp bằng vật liệu gì?",
+    "sim": 0.817
+   },
+   {
+    "qa_id": "nhathohuyensi_mo_ta_2",
+    "question": "Huyện Sỹ trong tên nhà thờ là ai?",
+    "similar_to": "Đây là nhà thờ gì vậy?",
+    "sim": 0.835
+   },
+   {
+    "qa_id": "nhathohuyensi_nhan_dien_1",
+    "question": "Nhà thờ đá xám trên đường Tôn Thất Tùng là nhà thờ gì?",
+    "similar_to": "Đây là nhà thờ gì vậy?",
+    "sim": 0.842
+   },
+   {
+    "qa_id": "nhathohuyensi_nhan_dien_2",
+    "question": "Nhà thờ Huyện Sỹ có địa chỉ ở đâu?",
+    "similar_to": "Đây là nhà thờ gì vậy?",
+    "sim": 0.829
+   },
+   {
+    "qa_id": "nhathotandinh_mo_ta_1",
+    "question": "Nhà thờ Tân Định sơn màu gì?",
+    "similar_to": "Nhà thờ Tân Định sơn màu gì?",
+    "sim": 1.0
+   },
+   {
+    "qa_id": "nhathotandinh_nhan_dien_2",
+    "question": "Nhà thờ Tân Định thuộc quận nào?",
+    "similar_to": "Nhà thờ này tên là gì?",
+    "sim": 0.81
+   },
+   {
+    "qa_id": "nhathothuduc_kien_thuc_nen_2",
+    "question": "Hai cánh nhà thờ Thủ Đức được xây thêm vào thời gian nào?",
+    "similar_to": "Kiến trúc nhà thờ Thủ Đức theo phong cách nào?",
+    "sim": 0.785
+   },
+   {
+    "qa_id": "nhathothuduc_mo_ta_1",
+    "question": "Nhà thờ Thủ Đức xây theo lối kiến trúc nào?",
+    "similar_to": "Kiến trúc nhà thờ Thủ Đức theo phong cách nào?",
+    "sim": 0.97
+   },
+   {
+    "qa_id": "nhathothuduc_mo_ta_2",
+    "question": "Nhìn từ trên cao nhà thờ Thủ Đức có hình gì?",
+    "similar_to": "Nhìn từ trên xuống nhà thờ có hình gì?",
+    "sim": 0.805
+   },
+   {
+    "qa_id": "nhathothuduc_nhan_dien_1",
+    "question": "Nhà thờ cổ nhất vùng Thủ Đức là nhà thờ nào?",
+    "similar_to": "Kiến trúc nhà thờ Thủ Đức theo phong cách nào?",
+    "sim": 0.808
+   },
+   {
+    "qa_id": "nhathothuduc_nhan_dien_2",
+    "question": "Nhà thờ Thủ Đức nằm trên đường gì?",
+    "similar_to": "Kiến trúc nhà thờ Thủ Đức theo phong cách nào?",
+    "sim": 0.803
+   },
+   {
+    "qa_id": "phodongy_nhan_dien_1",
+    "question": "Con phố bán thuốc bắc ở Chợ Lớn tên là gì?",
+    "similar_to": "Khu phố bán thuốc bắc này tên gì?",
+    "sim": 0.953
+   },
+   {
+    "qa_id": "pholongden_kien_thuc_nen_1",
+    "question": "Lương Nhữ Học là nhân vật lịch sử nào?",
+    "similar_to": "Con đường mang tên của nhân vật lịch sử nào?",
+    "sim": 0.766
+   },
+   {
+    "qa_id": "pholongden_kien_thuc_nen_2",
+    "question": "Người ta bắt đầu gọi phố lồng đèn từ năm nào?",
+    "similar_to": "Người ta bắt đầu gọi đây là phố đèn lồng từ bao giờ?",
+    "sim": 0.899
+   },
+   {
+    "qa_id": "pholongden_mo_ta_1",
+    "question": "Vì đâu mà Lương Nhữ Học có tên phố lồng đèn?",
+    "similar_to": "Tại sao gọi là phố lồng đèn?",
+    "sim": 0.859
+   },
+   {
+    "qa_id": "suoitien_kien_thuc_nen_1",
+    "question": "Suối Tiên được lập ra từ năm nào?",
+    "similar_to": "Nơi này khởi đầu từ năm nào và từ cơ sở gì?",
+    "sim": 0.854
+   },
+   {
+    "qa_id": "suoitien_mo_ta_2",
+    "question": "Biển Tiên Đồng là biển thật hay nhân tạo?",
+    "similar_to": "Biển nhân tạo ở đây có điều gì đáng chú ý?",
+    "sim": 0.787
+   },
+   {
+    "qa_id": "suoitien_nhan_dien_2",
+    "question": "Khu du lịch Suối Tiên có địa chỉ ở đâu?",
+    "similar_to": "Khu du lịch này có địa chỉ ở đâu?",
+    "sim": 0.891
+   },
+   {
+    "qa_id": "thaocamvien_mo_ta_1",
+    "question": "Thảo Cầm Viên giữ vai trò gì trong việc bảo tồn?",
+    "similar_to": "Nơi đây đóng vai trò gì với các loài sinh vật?",
+    "sim": 0.754
+   },
+   {
+    "qa_id": "thaocamvien_mo_ta_2",
+    "question": "Cuối tuần dân thành phố hay vào Thảo Cầm Viên làm gì?",
+    "similar_to": "Cư dân thành phố hay tới đây để làm gì?",
+    "sim": 0.782
+   },
+   {
+    "qa_id": "trusoubndtphcm_mo_ta_1",
+    "question": "Toà nhà UBND mô phỏng toà thị chính của thành phố nào?",
+    "similar_to": "Tòa nhà ở đầu phố đi bộ là cơ quan gì?",
+    "sim": 0.773
+   },
+   {
+    "qa_id": "trusoubndtphcm_nhan_dien_1",
+    "question": "Toà nhà kiểu Pháp ở đầu phố Nguyễn Huệ là toà nhà gì?",
+    "similar_to": "Tòa nhà được thiết kế theo mẫu công trình nào ở Pháp?",
+    "sim": 0.796
+   },
+   {
+    "qa_id": "trusoubndtphcm_nhan_dien_2",
+    "question": "UBND thành phố ở số mấy đường nào?",
+    "similar_to": "Tòa nhà ở đầu phố đi bộ là cơ quan gì?",
+    "sim": 0.761
+   },
+   {
+    "qa_id": "vietnamquoctu_mo_ta_1",
+    "question": "Việt Nam Quốc Tự nổi tiếng với công trình nào?",
+    "similar_to": "Việt Nam Quốc Tự ở số mấy đường nào?",
+    "sim": 0.78
+   },
+   {
+    "qa_id": "vietnamquoctu_nhan_dien_1",
+    "question": "Ngôi chùa có tháp cao trên đường 3 tháng 2 là chùa gì?",
+    "similar_to": "Tên ngôi chùa này là gì?",
+    "sim": 0.776
+   },
+   {
+    "qa_id": "vietnamquoctu_nhan_dien_2",
+    "question": "Địa chỉ của Việt Nam Quốc Tự là gì?",
+    "similar_to": "Việt Nam Quốc Tự ở số mấy đường nào?",
+    "sim": 0.866
+   }
+  ],
+  "kb": [
+   {
+    "qa_id": "baotanglichsu_kien_thuc_nen_1",
+    "question": "Toà nhà bảo tàng Lịch sử được xây năm bao nhiêu?",
+    "similar_to": "Bảo tàng Lịch sử xây năm nào?",
+    "sim": 0.955
+   },
+   {
+    "qa_id": "baotangmythuat_kien_thuc_nen_2",
+    "question": "Bảo tàng Mỹ thuật mở cửa cho khách từ năm nào?",
+    "similar_to": "Bảo tàng Mỹ thuật mở cửa từ năm nào?",
+    "sim": 0.973
+   },
+   {
+    "qa_id": "baotangmythuat_mo_ta_1",
+    "question": "Kiến trúc bảo tàng Mỹ thuật pha trộn phong cách gì?",
+    "similar_to": "Kiến trúc bảo tàng Mỹ thuật theo phong cách gì?",
+    "sim": 0.977
+   },
+   {
+    "qa_id": "baotangphununambo_mo_ta_2",
+    "question": "Bảo tàng có trưng bày nhiều áo dài không?",
+    "similar_to": "Bảo tàng có bộ sưu tập áo dài không?",
+    "sim": 0.953
+   },
+   {
+    "qa_id": "baotangtonducthang_kien_thuc_nen_1",
+    "question": "Bảo tàng Tôn Đức Thắng ra đời năm nào?",
+    "similar_to": "Bảo tàng Tôn Đức Thắng có từ năm nào?",
+    "sim": 0.976
+   },
+   {
+    "qa_id": "causanhsao_mo_ta_2",
+    "question": "Cầu Ánh Sao dài khoảng mấy mét?",
+    "similar_to": "Cầu Ánh Sao dài bao nhiêu?",
+    "sim": 0.966
+   },
+   {
+    "qa_id": "chobenthanh_mo_ta_2",
+    "question": "Đến chợ Bến Thành nên mua đồ gì?",
+    "similar_to": "Đi chợ Bến Thành mua được gì?",
+    "sim": 0.946
+   },
+   {
+    "qa_id": "chobenthanh_nhan_dien_2",
+    "question": "Chợ Bến Thành nằm ở quận trung tâm nào?",
+    "similar_to": "Chợ Bến Thành nằm ở quận nào?",
+    "sim": 0.956
+   },
+   {
+    "qa_id": "chuabuulong_kien_thuc_nen_2",
+    "question": "Chùa Bửu Long tu theo hệ phái nào?",
+    "similar_to": "Chùa Bửu Long theo phái nào?",
+    "sim": 0.947
+   },
+   {
+    "qa_id": "chuabuulong_nhan_dien_2",
+    "question": "Chùa Bửu Long toạ lạc ở đâu?",
+    "similar_to": "Chùa Bửu Long ở đâu?",
+    "sim": 0.944
+   },
+   {
+    "qa_id": "chuangochoang_mo_ta_2",
+    "question": "Chùa Ngọc Hoàng thờ vị nào là chính?",
+    "similar_to": "Chùa Ngọc Hoàng thờ ai?",
+    "sim": 0.959
+   },
+   {
+    "qa_id": "hobannguyet_kien_thuc_nen_2",
+    "question": "Từ Hồ Bán Nguyệt đi qua cầu Ánh Sao sẽ tới đâu?",
+    "similar_to": "Qua cầu Ánh Sao từ hồ sẽ tới đâu?",
+    "sim": 0.944
+   },
+   {
+    "qa_id": "hoiquannghiaan_nhan_dien_1",
+    "question": "Miếu thờ Quan Công ở Chợ Lớn này là hội quán gì?",
+    "similar_to": "Hội quán Nghĩa An thờ ai?",
+    "sim": 0.942
+   },
+   {
+    "qa_id": "landmark81_kien_thuc_nen_1",
+    "question": "Landmark 81 đi vào hoạt động năm nào?",
+    "similar_to": "Landmark 81 xây xong năm nào?",
+    "sim": 0.96
+   },
+   {
+    "qa_id": "landmark81_mo_ta_2",
+    "question": "Landmark 81 thuộc khu dân cư tên gì?",
+    "similar_to": "Landmark 81 thuộc khu đô thị gì?",
+    "sim": 0.931
+   },
+   {
+    "qa_id": "nguyenhue_kien_thuc_nen_2",
+    "question": "Mùa Tết đến phố đi bộ có gì để xem?",
+    "similar_to": "Tết ở phố đi bộ có gì?",
+    "sim": 0.939
+   },
+   {
+    "qa_id": "nhathotandinh_kien_thuc_nen_1",
+    "question": "Nhà thờ Tân Định khánh thành năm nào?",
+    "similar_to": "Nhà thờ khánh thành khi nào?",
+    "sim": 0.936
+   },
+   {
+    "qa_id": "nhathotandinh_mo_ta_2",
+    "question": "Tháp chuông nhà thờ Tân Định cao khoảng mấy mét?",
+    "similar_to": "Tháp chuông cao bao nhiêu?",
+    "sim": 0.927
+   },
+   {
+    "qa_id": "vietnamquoctu_kien_thuc_nen_1",
+    "question": "Việt Nam Quốc Tự khởi công năm nào?",
+    "similar_to": "Việt Nam Quốc Tự xây năm nào?",
+    "sim": 0.941
+   }
+  ]
+ }
+}

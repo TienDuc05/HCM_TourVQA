@@ -1,0 +1,74 @@
+[
+  {
+    "id": "dinhdoclap_nhan_dien_1",
+    "landmark": "Dinh Độc Lập",
+    "image_file": "dinhdoclap.jpg",
+    "category": "nhan_dien",
+    "question": "Công trình trong ảnh tên là gì?",
+    "answer": "Đây là Dinh Độc Lập, còn gọi là Dinh Thống Nhất."
+  },
+  {
+    "id": "dinhdoclap_mo_ta_1",
+    "landmark": "Dinh Độc Lập",
+    "image_file": "dinhdoclap.jpg",
+    "category": "mo_ta",
+    "question": "Phong cách kiến trúc của công trình trong ảnh là gì?",
+    "answer": "Kiến trúc hiện đại theo phong cách thập niên 1960."
+  },
+  {
+    "id": "dinhdoclap_kien_thuc_nen_1",
+    "landmark": "Dinh Độc Lập",
+    "image_file": "dinhdoclap.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Dinh Độc Lập gắn liền với sự kiện lịch sử nào?",
+    "answer": "Sự kiện thống nhất đất nước ngày 30/4/1975."
+  },
+  {
+    "id": "nhatho_nhan_dien_1",
+    "landmark": "Nhà thờ Đức Bà Sài Gòn",
+    "image_file": "nhatho.jpg",
+    "category": "nhan_dien",
+    "question": "Bức ảnh này chụp địa danh nào?",
+    "answer": "Đây là Nhà thờ Đức Bà Sài Gòn."
+  },
+  {
+    "id": "nhatho_mo_ta_1",
+    "landmark": "Nhà thờ Đức Bà Sài Gòn",
+    "image_file": "nhatho.jpg",
+    "category": "mo_ta",
+    "question": "Đặc điểm kiến trúc nổi bật trong ảnh là gì?",
+    "answer": "Hai tháp chuông cao và mặt tiền bằng gạch đỏ."
+  },
+  {
+    "id": "nhatho_kien_thuc_nen_1",
+    "landmark": "Nhà thờ Đức Bà Sài Gòn",
+    "image_file": "nhatho.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Nhà thờ được xây dựng vào thời kỳ nào?",
+    "answer": "Cuối thế kỷ 19, dưới thời Pháp thuộc."
+  },
+  {
+    "id": "chobenthanh_nhan_dien_1",
+    "landmark": "Chợ Bến Thành",
+    "image_file": "chobenthanh.jpg",
+    "category": "nhan_dien",
+    "question": "Đây là địa danh nào?",
+    "answer": "Đây là Chợ Bến Thành, TP. Hồ Chí Minh."
+  },
+  {
+    "id": "chobenthanh_mo_ta_1",
+    "landmark": "Chợ Bến Thành",
+    "image_file": "chobenthanh.jpg",
+    "category": "mo_ta",
+    "question": "Công trình nào ở cổng chính giúp nhận diện ngôi chợ này?",
+    "answer": "Tháp đồng hồ ở cổng chính."
+  },
+  {
+    "id": "chobenthanh_kien_thuc_nen_1",
+    "landmark": "Chợ Bến Thành",
+    "image_file": "chobenthanh.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Chợ Bến Thành được xây dựng từ khi nào?",
+    "answer": "Từ đầu thế kỷ 20."
+  }
+]

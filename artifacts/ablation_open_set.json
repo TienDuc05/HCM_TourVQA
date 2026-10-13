@@ -1,0 +1,74 @@
+{
+  "test_known": 105,
+  "test_unknown": 93,
+  "variants": [
+    {
+      "variant": "Đầy đủ (lớp nền + zero-shot)",
+      "thresholds": {
+        "fusion_weight": 0.0,
+        "require_agreement": false,
+        "accept_score": 0.565799,
+        "accept_margin": 0.04206,
+        "background_margin": -0.042093
+      },
+      "val_balanced": 0.8143039049235994,
+      "known_acc": 0.7238095238095238,
+      "false_reject": 0.24761904761904763,
+      "wrong_class": 0.02857142857142857,
+      "unknown_reject": 0.8387096774193549,
+      "fpr": 0.16129032258064516,
+      "balanced": 0.7812596006144393
+    },
+    {
+      "variant": "Bỏ lớp nền",
+      "thresholds": {
+        "fusion_weight": 0.0,
+        "require_agreement": false,
+        "accept_score": 0.565799,
+        "accept_margin": 0.04206,
+        "background_margin": null
+      },
+      "val_balanced": 0.8037775891341257,
+      "known_acc": 0.7238095238095238,
+      "false_reject": 0.23809523809523808,
+      "wrong_class": 0.0380952380952381,
+      "unknown_reject": 0.7849462365591398,
+      "fpr": 0.21505376344086022,
+      "balanced": 0.7543778801843317
+    },
+    {
+      "variant": "Bỏ zero-shot (w = 0)",
+      "thresholds": {
+        "fusion_weight": 0.0,
+        "require_agreement": false,
+        "accept_score": 0.565799,
+        "accept_margin": 0.04206,
+        "background_margin": -0.042093
+      },
+      "val_balanced": 0.8143039049235994,
+      "known_acc": 0.7238095238095238,
+      "false_reject": 0.24761904761904763,
+      "wrong_class": 0.02857142857142857,
+      "unknown_reject": 0.8387096774193549,
+      "fpr": 0.16129032258064516,
+      "balanced": 0.7812596006144393
+    },
+    {
+      "variant": "Bỏ cả hai (= luật V5.10)",
+      "thresholds": {
+        "fusion_weight": 0.0,
+        "require_agreement": false,
+        "accept_score": 0.565799,
+        "accept_margin": 0.04206,
+        "background_margin": null
+      },
+      "val_balanced": 0.8037775891341257,
+      "known_acc": 0.7238095238095238,
+      "false_reject": 0.23809523809523808,
+      "wrong_class": 0.0380952380952381,
+      "unknown_reject": 0.7849462365591398,
+      "fpr": 0.21505376344086022,
+      "balanced": 0.7543778801843317
+    }
+  ]
+}

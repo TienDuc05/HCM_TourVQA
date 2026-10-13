@@ -1,0 +1,354 @@
+{
+ "note": "Ảnh báo chí giấy phép research-only: dùng nội bộ để huấn luyện/đo, KHÔNG phân phối lại nên không có trong bản nộp. Index/kết quả đo đã gồm đặc trưng của chúng.",
+ "count": 58,
+ "files": [
+  {
+   "local_file": "vqa_dataset/data/images/namthiennhattru/0001_webimg_77e560d97e.jpg",
+   "landmark_id": "namthiennhattru",
+   "source_url": "https://vnexpress.net/chua-mot-cot-hon-50-nam-tuoi-o-sai-gon-3748690.html",
+   "license": "research-only (ảnh báo chí, không phân phối lại)"
+  },
+  {
+   "local_file": "vqa_dataset/data/images/namthiennhattru/0002_webimg_758293f4e5.jpg",
+   "landmark_id": "namthiennhattru",
+   "source_url": "https://vnexpress.net/chua-mot-cot-hon-50-nam-tuoi-o-sai-gon-3748690.html",
+   "license": "research-only (ảnh báo chí, không phân phối lại)"
+  },
+  {
+   "local_file": "vqa_dataset/data/images/namthiennhattru/0003_webimg_115a5a7812.jpg",
+   "landmark_id": "namthiennhattru",
+   "source_url": "https://vnexpress.net/chua-mot-cot-hon-50-nam-tuoi-o-sai-gon-3748690.html",
+   "license": "research-only (ảnh báo chí, không phân phối lại)"
+  },
+  {
+   "local_file": "vqa_dataset/data/images/namthiennhattru/0004_webimg_679890c5c1.jpg",
+   "landmark_id": "namthiennhattru",
+   "source_url": "https://vnexpress.net/chua-mot-cot-hon-50-nam-tuoi-o-sai-gon-3748690.html",
+   "license": "research-only (ảnh báo chí, không phân phối lại)"
+  },
+  {
+   "local_file": "vqa_dataset/data/images/namthiennhattru/0005_webimg_87606fe3ed.jpg",
+   "landmark_id": "namthiennhattru",
+   "source_url": "https://vnexpress.net/chua-mot-cot-hon-50-nam-tuoi-o-sai-gon-3748690.html",
+   "license": "research-only (ảnh báo chí, không phân phối lại)"
+  },
+  {
+   "local_file": "vqa_dataset/data/images/namthiennhattru/0006_webimg_38d9325f7b.jpg",
+   "landmark_id": "namthiennhattru",
+   "source_url": "https://vnexpress.net/chua-mot-cot-hon-50-nam-tuoi-o-sai-gon-3748690.html",
+   "license": "research-only (ảnh báo chí, không phân phối lại)"
+  },
+  {
+   "local_file": "vqa_dataset/data/images/namthiennhattru/0007_webimg_625e967606.jpg",
+   "landmark_id": "namthiennhattru",
+   "source_url": "https://vnexpress.net/chua-mot-cot-hon-50-nam-tuoi-o-sai-gon-3748690.html",
+   "license": "research-only (ảnh báo chí, không phân phối lại)"
+  },
+  {
+   "local_file": "vqa_dataset/data/images/namthiennhattru/0008_webimg_9a1e86ea49.jpg",
+   "landmark_id": "namthiennhattru",
+   "source_url": "https://vnexpress.net/chua-mot-cot-hon-50-nam-tuoi-o-sai-gon-3748690.html",
+   "license": "research-only (ảnh báo chí, không phân phối lại)"
+  },
+  {
+   "local_file": "vqa_dataset/data/images/pholongden/0001_webimg_1d1beb2a0f.jpg",
+   "landmark_id": "pholongden",
+   "source_url": "https://vnexpress.net/nhung-luu-y-khi-tham-quan-pho-long-den-tp-hcm-4657886.html",
+   "license": "research-only (ảnh báo chí, không phân phối lại)"
+  },
+  {
+   "local_file": "vqa_dataset/data/images/pholongden/0002_webimg_860ff9f712.jpg",
+   "landmark_id": "pholongden",
+   "source_url": "https://thanhnien.vn/dong-nghit-nguoi-check-in-pho-long-den-luong-nhu-hoc-len-hinh-dep-nhu-phim-185260823225149749.htm",
+   "license": "research-only (ảnh báo chí, không phân phối lại)"
+  },
+  {
+   "local_file": "vqa_dataset/data/images/pholongden/0003_webimg_144d418a75.jpg",
+   "landmark_id": "pholongden",
+   "source_url": "https://thanhnien.vn/dong-nghit-nguoi-check-in-pho-long-den-luong-nhu-hoc-len-hinh-dep-nhu-phim-185260823225149749.htm",
+   "license": "research-only (ảnh báo chí, không phân phối lại)"
+  },
+  {
+   "local_file": "vqa_dataset/data/images/pholongden/0004_webimg_8887f0accc.jpg",
+   "landmark_id": "pholongden",
+   "source_url": "https://thanhnien.vn/dong-nghit-nguoi-check-in-pho-long-den-luong-nhu-hoc-len-hinh-dep-nhu-phim-185260823225149749.htm",
+   "license": "research-only (ảnh báo chí, không phân phối lại)"
+  },
+  {
+   "local_file": "vqa_dataset/data/images/pholongden/0005_webimg_90c0a9b88f.jpg",
+   "landmark_id": "pholongden",
+   "source_url": "https://thanhnien.vn/dong-nghit-nguoi-check-in-pho-long-den-luong-nhu-hoc-len-hinh-dep-nhu-phim-185260823225149749.htm",
+   "license": "research-only (ảnh báo chí, không phân phối lại)"
+  },
+  {
+   "local_file": "vqa_dataset/data/images/pholongden/0006_webimg_ed3f7aa1c0.jpg",
+   "landmark_id": "pholongden",
+   "source_url": "https://thanhnien.vn/dong-nghit-nguoi-check-in-pho-long-den-luong-nhu-hoc-len-hinh-dep-nhu-phim-185260823225149749.htm",
+   "license": "research-only (ảnh báo chí, không phân phối lại)"
+  },
+  {
+   "local_file": "vqa_dataset/data/images/pholongden/0007_webimg_8171db7cd5.jpg",
+   "landmark_id": "pholongden",
+   "source_url": "https://tuoitre.vn/pho-long-den-khong-gian-trung-thu-ruc-ro-giua-long-cho-lon-chinh-thuc-khai-hoi-20250924181317253.htm",
+   "license": "research-only (ảnh báo chí, không phân phối lại)"
+  },
+  {
+   "local_file": "vqa_dataset/data/images/pholongden/0008_webimg_2360264234.jpg",
+   "landmark_id": "pholongden",
+   "source_url": "https://tuoitre.vn/pho-long-den-khong-gian-trung-thu-ruc-ro-giua-long-cho-lon-chinh-thuc-khai-hoi-20250924181317253.htm",
+   "license": "research-only (ảnh báo chí, không phân phối lại)"
+  },
+  {
+   "local_file": "vqa_dataset/data/images/pholongden/0009_webimg_b4f221df15.jpg",
+   "landmark_id": "pholongden",
+   "source_url": "https://tuoitre.vn/pho-long-den-khong-gian-trung-thu-ruc-ro-giua-long-cho-lon-chinh-thuc-khai-hoi-20250924181317253.htm",
+   "license": "research-only (ảnh báo chí, không phân phối lại)"
+  },
+  {
+   "local_file": "vqa_dataset/data/images/pholongden/0010_webimg_b024cae0c5.jpg",
+   "landmark_id": "pholongden",
+   "source_url": "https://plo.vn/pho-long-den-tai-tphcm-ruc-ro-sac-mau-nguoi-dan-no-nuc-check-in-trung-thu-som-post872651.html",
+   "license": "research-only (ảnh báo chí, không phân phối lại)"
+  },
+  {
+   "local_file": "vqa_dataset/data/images/pholongden/0011_webimg_182238813d.jpg",
+   "landmark_id": "pholongden",
+   "source_url": "https://plo.vn/pho-long-den-tai-tphcm-ruc-ro-sac-mau-nguoi-dan-no-nuc-check-in-trung-thu-som-post872651.html",
+   "license": "research-only (ảnh báo chí, không phân phối lại)"
+  },
+  {
+   "local_file": "vqa_dataset/data/images/baotangaodai/0001_webimg_10925c885b.jpg",
+   "landmark_id": "baotangaodai",
+   "source_url": "https://thanhnien.vn/bao-tang-o-tphcm-bao-tang-ao-dai-o-cu-lao-long-phuoc-185250413144045227.htm",
+   "license": "research-only (ảnh báo chí, không phân phối lại)"
+  },
+  {
+   "local_file": "vqa_dataset/data/images/baotangaodai/0002_webimg_6a6200fd7e.jpg",
+   "landmark_id": "baotangaodai",
+   "source_url": "https://thanhnien.vn/bao-tang-o-tphcm-bao-tang-ao-dai-o-cu-lao-long-phuoc-185250413144045227.htm",
+   "license": "research-only (ảnh báo chí, không phân phối lại)"
+  },
+  {
+   "local_file": "vqa_dataset/data/images/baotangaodai/0003_webimg_65a04ac144.jpg",
+   "landmark_id": "baotangaodai",
+   "source_url": "https://thanhnien.vn/bao-tang-o-tphcm-bao-tang-ao-dai-o-cu-lao-long-phuoc-185250413144045227.htm",
+   "license": "research-only (ảnh báo chí, không phân phối lại)"
+  },
+  {
+   "local_file": "vqa_dataset/data/images/baotangaodai/0004_webimg_8e5b1794ce.jpg",
+   "landmark_id": "baotangaodai",
+   "source_url": "https://thanhnien.vn/bao-tang-o-tphcm-bao-tang-ao-dai-o-cu-lao-long-phuoc-185250413144045227.htm",
+   "license": "research-only (ảnh báo chí, không phân phối lại)"
+  },
+  {
+   "local_file": "vqa_dataset/data/images/baotangaodai/0005_webimg_251cabc9b3.jpg",
+   "landmark_id": "baotangaodai",
+   "source_url": "https://thanhnien.vn/bao-tang-o-tphcm-bao-tang-ao-dai-o-cu-lao-long-phuoc-185250413144045227.htm",
+   "license": "research-only (ảnh báo chí, không phân phối lại)"
+  },
+  {
+   "local_file": "vqa_dataset/data/images/congvienthuthiem/0001_webimg_d40b486c32.jpg",
+   "landmark_id": "congvienthuthiem",
+   "source_url": "https://vnexpress.net/dien-mao-moi-cua-cong-vien-bo-song-sai-gon-phia-thu-thiem-4709885.html",
+   "license": "research-only (ảnh báo chí, không phân phối lại)"
+  },
+  {
+   "local_file": "vqa_dataset/data/images/congvienthuthiem/0002_webimg_40694527ba.jpg",
+   "landmark_id": "congvienthuthiem",
+   "source_url": "https://vnexpress.net/dien-mao-moi-cua-cong-vien-bo-song-sai-gon-phia-thu-thiem-4709885.html",
+   "license": "research-only (ảnh báo chí, không phân phối lại)"
+  },
+  {
+   "local_file": "vqa_dataset/data/images/congvienthuthiem/0003_webimg_eb46f1e595.jpg",
+   "landmark_id": "congvienthuthiem",
+   "source_url": "https://vnexpress.net/dien-mao-moi-cua-cong-vien-bo-song-sai-gon-phia-thu-thiem-4709885.html",
+   "license": "research-only (ảnh báo chí, không phân phối lại)"
+  },
+  {
+   "local_file": "vqa_dataset/data/images/congvienthuthiem/0004_webimg_53ecac3ed2.jpg",
+   "landmark_id": "congvienthuthiem",
+   "source_url": "https://vnexpress.net/dien-mao-moi-cua-cong-vien-bo-song-sai-gon-phia-thu-thiem-4709885.html",
+   "license": "research-only (ảnh báo chí, không phân phối lại)"
+  },
+  {
+   "local_file": "vqa_dataset/data/images/congvienthuthiem/0005_webimg_4662fe3017.jpg",
+   "landmark_id": "congvienthuthiem",
+   "source_url": "https://vnexpress.net/dien-mao-moi-cua-cong-vien-bo-song-sai-gon-phia-thu-thiem-4709885.html",
+   "license": "research-only (ảnh báo chí, không phân phối lại)"
+  },
+  {
+   "local_file": "vqa_dataset/data/images/congvienthuthiem/0006_webimg_7146cf0c1a.jpg",
+   "landmark_id": "congvienthuthiem",
+   "source_url": "https://vnexpress.net/dien-mao-moi-cua-cong-vien-bo-song-sai-gon-phia-thu-thiem-4709885.html",
+   "license": "research-only (ảnh báo chí, không phân phối lại)"
+  },
+  {
+   "local_file": "vqa_dataset/data/images/congvienthuthiem/0007_webimg_a384bd556f.jpg",
+   "landmark_id": "congvienthuthiem",
+   "source_url": "https://vnexpress.net/dien-mao-moi-cua-cong-vien-bo-song-sai-gon-phia-thu-thiem-4709885.html",
+   "license": "research-only (ảnh báo chí, không phân phối lại)"
+  },
+  {
+   "local_file": "vqa_dataset/data/images/congvienthuthiem/0008_webimg_950601f3d1.jpg",
+   "landmark_id": "congvienthuthiem",
+   "source_url": "https://vnexpress.net/dien-mao-moi-cua-cong-vien-bo-song-sai-gon-phia-thu-thiem-4709885.html",
+   "license": "research-only (ảnh báo chí, không phân phối lại)"
+  },
+  {
+   "local_file": "vqa_dataset/data/images/congvienthuthiem/0009_webimg_3259417ce2.jpg",
+   "landmark_id": "congvienthuthiem",
+   "source_url": "https://vnexpress.net/dien-mao-moi-cua-cong-vien-bo-song-sai-gon-phia-thu-thiem-4709885.html",
+   "license": "research-only (ảnh báo chí, không phân phối lại)"
+  },
+  {
+   "local_file": "vqa_dataset/data/images/congvienthuthiem/0010_webimg_c5bba4361a.jpg",
+   "landmark_id": "congvienthuthiem",
+   "source_url": "https://vnexpress.net/dien-mao-moi-cua-cong-vien-bo-song-sai-gon-phia-thu-thiem-4709885.html",
+   "license": "research-only (ảnh báo chí, không phân phối lại)"
+  },
+  {
+   "local_file": "vqa_dataset/data/images/nhathothuduc/0002_webimg_76f42266a6.jpg",
+   "landmark_id": "nhathothuduc",
+   "source_url": "https://vnexpress.net/nha-tho-lau-doi-nhat-vung-dat-thu-duc-4210103.html",
+   "license": "research-only (ảnh báo chí, không phân phối lại)"
+  },
+  {
+   "local_file": "vqa_dataset/data/images/nhathothuduc/0003_webimg_28682c4226.jpg",
+   "landmark_id": "nhathothuduc",
+   "source_url": "https://vnexpress.net/nha-tho-lau-doi-nhat-vung-dat-thu-duc-4210103.html",
+   "license": "research-only (ảnh báo chí, không phân phối lại)"
+  },
+  {
+   "local_file": "vqa_dataset/data/images/nhathothuduc/0004_webimg_4f7f079eae.jpg",
+   "landmark_id": "nhathothuduc",
+   "source_url": "https://vnexpress.net/nha-tho-lau-doi-nhat-vung-dat-thu-duc-4210103.html",
+   "license": "research-only (ảnh báo chí, không phân phối lại)"
+  },
+  {
+   "local_file": "vqa_dataset/data/images/baotangphununambo/0005_webimg_b4ade10fb7.jpg",
+   "landmark_id": "baotangphununambo",
+   "source_url": "https://www.sggp.org.vn/nhieu-doan-khach-tham-quan-bao-tang-phu-nu-nam-bo-dip-8-3-post841231.html",
+   "license": "research-only (ảnh báo chí, không phân phối lại)"
+  },
+  {
+   "local_file": "vqa_dataset/data/images/baotangaodai/0006_webimg_12f2367cff.jpg",
+   "landmark_id": "baotangaodai",
+   "source_url": "https://vnexpress.net/du-lich/bao-tang-ao-dai-tu-nhan-duy-nhat-o-sai-gon-3499458.html",
+   "license": "research-only (ảnh báo chí, không phân phối lại)"
+  },
+  {
+   "local_file": "vqa_dataset/data/images/baotangaodai/0007_webimg_9ef44b7489.jpg",
+   "landmark_id": "baotangaodai",
+   "source_url": "https://vnexpress.net/du-lich/bao-tang-ao-dai-tu-nhan-duy-nhat-o-sai-gon-3499458.html",
+   "license": "research-only (ảnh báo chí, không phân phối lại)"
+  },
+  {
+   "local_file": "vqa_dataset/data/images/baotangaodai/0008_webimg_935800d4b4.jpg",
+   "landmark_id": "baotangaodai",
+   "source_url": "https://vnexpress.net/du-lich/bao-tang-ao-dai-tu-nhan-duy-nhat-o-sai-gon-3499458.html",
+   "license": "research-only (ảnh báo chí, không phân phối lại)"
+  },
+  {
+   "local_file": "vqa_dataset/data/images/baotangaodai/0009_webimg_1342de1e0d.jpg",
+   "landmark_id": "baotangaodai",
+   "source_url": "https://vnexpress.net/du-lich/bao-tang-ao-dai-tu-nhan-duy-nhat-o-sai-gon-3499458.html",
+   "license": "research-only (ảnh báo chí, không phân phối lại)"
+  },
+  {
+   "local_file": "vqa_dataset/data/images/baotangtonducthang/0008_webimg_b66f09fb51.jpg",
+   "landmark_id": "baotangtonducthang",
+   "source_url": "https://tuoitre.vn/khanh-thanh-cong-trinh-xay-dung-moi-bao-tang-ton-duc-thang-20250103110026354.htm",
+   "license": "research-only"
+  },
+  {
+   "local_file": "vqa_dataset/data/images/baotangtonducthang/0009_webimg_91eac1444c.jpg",
+   "landmark_id": "baotangtonducthang",
+   "source_url": "https://thanhnien.vn/tphcm-khanh-thanh-bao-tang-ton-duc-thang-185250103214744897.htm",
+   "license": "research-only"
+  },
+  {
+   "local_file": "vqa_dataset/data/images/baotangtonducthang/0010_webimg_06437d7bff.jpg",
+   "landmark_id": "baotangtonducthang",
+   "source_url": "https://vnexpress.net/khanh-thanh-bao-tang-ton-duc-thang-4835176.html",
+   "license": "research-only"
+  },
+  {
+   "local_file": "vqa_dataset/data/images/cotcothungu/0016_webimg_1069b28e60.jpg",
+   "landmark_id": "cotcothungu",
+   "source_url": "https://tuoitre.vn/khanh-thanh-di-tich-cot-co-thu-ngu-20210104094735536.htm",
+   "license": "research-only"
+  },
+  {
+   "local_file": "vqa_dataset/data/images/cotcothungu/0017_webimg_319e023d59.jpg",
+   "landmark_id": "cotcothungu",
+   "source_url": "https://www.sggp.org.vn/tphcm-khanh-thanh-cot-co-thu-ngu-post580428.html",
+   "license": "research-only"
+  },
+  {
+   "local_file": "vqa_dataset/data/images/cotcothungu/0018_webimg_ab6338c132.jpg",
+   "landmark_id": "cotcothungu",
+   "source_url": "https://thanhnien.vn/trung-tu-cot-co-thu-ngu-155-tuoi-o-tphcm-185986749.htm",
+   "license": "research-only"
+  },
+  {
+   "local_file": "vqa_dataset/data/images/cotcothungu/0019_webimg_047e530653.jpg",
+   "landmark_id": "cotcothungu",
+   "source_url": "https://thanhnien.vn/trung-tu-cot-co-thu-ngu-155-tuoi-o-tphcm-185986749.htm",
+   "license": "research-only"
+  },
+  {
+   "local_file": "vqa_dataset/data/images/chotandinh/0015_webimg_703e64c7c0.jpg",
+   "landmark_id": "chotandinh",
+   "source_url": "https://dantri.com.vn/du-lich/ngam-cho-tan-dinh-hoi-tho-sai-gon-xua-giua-long-do-thi-20251203132212438.htm",
+   "license": "research-only"
+  },
+  {
+   "local_file": "vqa_dataset/data/images/chotandinh/0016_webimg_74d3526746.jpg",
+   "landmark_id": "chotandinh",
+   "source_url": "https://dantri.com.vn/du-lich/ngam-cho-tan-dinh-hoi-tho-sai-gon-xua-giua-long-do-thi-20251203132212438.htm",
+   "license": "research-only"
+  },
+  {
+   "local_file": "vqa_dataset/data/images/chotandinh/0017_webimg_46c409a533.jpg",
+   "landmark_id": "chotandinh",
+   "source_url": "https://thanhnien.vn/100-nam-cho-tan-dinh-chuyen-ve-cho-nha-giau-giua-long-sai-gon-185260624082522348.htm",
+   "license": "research-only"
+  },
+  {
+   "local_file": "vqa_dataset/data/images/chotandinh/0018_webimg_8196134b3a.jpg",
+   "landmark_id": "chotandinh",
+   "source_url": "https://tuoitre.vn/khoahocphothong/dau-an-tram-nam-cua-cho-tan-dinh-giua-dong-chay-hien-dai-104262220.htm",
+   "license": "research-only"
+  },
+  {
+   "local_file": "vqa_dataset/data/images/baotangaodai/0010_webimg_f249a620b8.jpg",
+   "landmark_id": "baotangaodai",
+   "source_url": "https://vnexpress.net/bao-tang-ao-dai-o-sai-gon-4016743.html",
+   "license": "research-only"
+  },
+  {
+   "local_file": "vqa_dataset/data/images/namthiennhattru/0009_webimg_18ad20d547.jpg",
+   "landmark_id": "namthiennhattru",
+   "source_url": "https://vinwonders.com/vi/wonderpedia/news/chua-mot-cot-thu-duc-sai-gon/",
+   "license": "research-only"
+  },
+  {
+   "local_file": "vqa_dataset/data/images/namthiennhattru/0010_webimg_0a8a2637f7.jpg",
+   "landmark_id": "namthiennhattru",
+   "source_url": "https://vinwonders.com/vi/wonderpedia/news/chua-mot-cot-thu-duc-sai-gon/",
+   "license": "research-only"
+  },
+  {
+   "local_file": "vqa_dataset/data/images/namthiennhattru/0011_webimg_35e5ea9214.jpg",
+   "landmark_id": "namthiennhattru",
+   "source_url": "https://www.xanhsm.com/news/chua-mot-cot-thu-duc",
+   "license": "research-only"
+  },
+  {
+   "local_file": "vqa_dataset/data/images/nhathothuduc/0005_webimg_0a2d92d158.jpg",
+   "landmark_id": "nhathothuduc",
+   "source_url": "https://nhathoconggiaovietnam.com/nha-tho/nha-tho-thu-duc",
+   "license": "research-only"
+  }
+ ]
+}

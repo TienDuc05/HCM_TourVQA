@@ -1,0 +1,1144 @@
+{
+ "known_test_images": 141,
+ "unknown_test_images": 93,
+ "known_accuracy": {
+  "image_only": 0.7446808510638298,
+  "question_without_name": 0.7446808510638298,
+  "question_with_correct_name": 0.9716312056737588
+ },
+ "unknown_false_accept": {
+  "image_only": 0.21505376344086022,
+  "question_names_image_top1": 1.0,
+  "question_names_random_landmark": 0.2903225806451613
+ },
+ "known_rows": [
+  {
+   "file": "vqa_dataset\\data\\images\\dinhdoclap\\0019_commcat_4718df4de2.jpg",
+   "gold": "dinhdoclap",
+   "image_known": true,
+   "image_top1": "dinhdoclap",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\dinhdoclap\\0023_commcat_6669547a9d.jpg",
+   "gold": "dinhdoclap",
+   "image_known": true,
+   "image_top1": "dinhdoclap",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\dinhdoclap\\0024_commcat_27f25e1fa9.jpg",
+   "gold": "dinhdoclap",
+   "image_known": true,
+   "image_top1": "dinhdoclap",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\dinhdoclap\\0029_commcat_59f6ad97ed.jpg",
+   "gold": "dinhdoclap",
+   "image_known": true,
+   "image_top1": "dinhdoclap",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\nhatho\\0002_wikimedi_867954bb59.jpg",
+   "gold": "nhatho",
+   "image_known": true,
+   "image_top1": "nhatho",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\nhatho\\0018_commcat_7b4c597284.jpg",
+   "gold": "nhatho",
+   "image_known": true,
+   "image_top1": "nhatho",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\nhatho\\0023_commcat_6613435a6b.jpg",
+   "gold": "nhatho",
+   "image_known": true,
+   "image_top1": "nhatho",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\nhatho\\0031_commcat_b5509a2892.jpg",
+   "gold": "nhatho",
+   "image_known": true,
+   "image_top1": "nhatho",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\buudien\\0006_wikimedi_5861ffe9c6.jpg",
+   "gold": "buudien",
+   "image_known": true,
+   "image_top1": "buudien",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\buudien\\0008_wikimedi_367c3bbb7f.jpg",
+   "gold": "buudien",
+   "image_known": true,
+   "image_top1": "buudien",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\buudien\\0015_commcat_cc066fd600.jpg",
+   "gold": "buudien",
+   "image_known": true,
+   "image_top1": "buudien",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\buudien\\0026_commcat_7b8b3cf2e7.jpg",
+   "gold": "buudien",
+   "image_known": false,
+   "image_top1": "dentranhungdao",
+   "base_ok": false,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\chobenthanh\\0019_commcat_e8507b4e48.jpg",
+   "gold": "chobenthanh",
+   "image_known": true,
+   "image_top1": "chobenthanh",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\chobenthanh\\0025_commcat_ccaa4972cb.jpg",
+   "gold": "chobenthanh",
+   "image_known": true,
+   "image_top1": "chobenthanh",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\chobenthanh\\0033_commcat_342472bbc8.jpg",
+   "gold": "chobenthanh",
+   "image_known": true,
+   "image_top1": "chobenthanh",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\chobenthanh\\0036_commcat_4343dfd72b.jpg",
+   "gold": "chobenthanh",
+   "image_known": true,
+   "image_top1": "chobenthanh",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\nguyenhue\\0013_commcat_469a5c0ff4.jpg",
+   "gold": "nguyenhue",
+   "image_known": false,
+   "image_top1": "congvienthuthiem",
+   "base_ok": false,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\nguyenhue\\0023_commcat_b28998b0ae.jpg",
+   "gold": "nguyenhue",
+   "image_known": true,
+   "image_top1": "nguyenhue",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\nguyenhue\\0024_commcat_ecc4d20b51.jpg",
+   "gold": "nguyenhue",
+   "image_known": true,
+   "image_top1": "nguyenhue",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\nhahat\\0015_commcat_ff6ebe05fa.jpg",
+   "gold": "nhahat",
+   "image_known": true,
+   "image_top1": "nhahat",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\nhahat\\0020_commcat_52647e7b74.jpg",
+   "gold": "nhahat",
+   "image_known": true,
+   "image_top1": "nhahat",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\nhahat\\0022_commcat_957bab73b9.jpg",
+   "gold": "nhahat",
+   "image_known": true,
+   "image_top1": "nhahat",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\nhahat\\0024_commcat_c5b34353fb.jpg",
+   "gold": "nhahat",
+   "image_known": true,
+   "image_top1": "nhahat",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\bennharong\\0017_commcat_911708e94f.jpg",
+   "gold": "bennharong",
+   "image_known": true,
+   "image_top1": "benbachdang",
+   "base_ok": false,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\bennharong\\0021_commcat_4f98f445f0.jpg",
+   "gold": "bennharong",
+   "image_known": true,
+   "image_top1": "bennharong",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\baotangchungtich\\0006_wikimedi_cf8fef7f6f.jpg",
+   "gold": "baotangchungtich",
+   "image_known": false,
+   "image_top1": "baotangchungtich",
+   "base_ok": false,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\baotangchungtich\\0007_wikimedi_972fb8f2ae.jpg",
+   "gold": "baotangchungtich",
+   "image_known": false,
+   "image_top1": "baotangchungtich",
+   "base_ok": false,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\baotangchungtich\\0020_commcat_ac17a0c1d5.jpg",
+   "gold": "baotangchungtich",
+   "image_known": true,
+   "image_top1": "baotangchungtich",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\landmark81\\0007_wikimedi_fc35d8901c.jpg",
+   "gold": "landmark81",
+   "image_known": true,
+   "image_top1": "landmark81",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\landmark81\\0013_commcat_feb18e3d8e.jpg",
+   "gold": "landmark81",
+   "image_known": true,
+   "image_top1": "landmark81",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\landmark81\\0018_commcat_acab2eacfe.jpg",
+   "gold": "landmark81",
+   "image_known": true,
+   "image_top1": "landmark81",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\bitexco\\0002_wikimedi_d819d16fca.jpg",
+   "gold": "bitexco",
+   "image_known": true,
+   "image_top1": "bitexco",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\bitexco\\0017_commcat_c61bac89a9.jpg",
+   "gold": "bitexco",
+   "image_known": true,
+   "image_top1": "bitexco",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\bitexco\\0023_commcat_ac0cca78ee.jpg",
+   "gold": "bitexco",
+   "image_known": true,
+   "image_top1": "bitexco",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\chuangochoang\\0013_commcat_51599813bc.jpg",
+   "gold": "chuangochoang",
+   "image_known": true,
+   "image_top1": "chuangochoang",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\chuangochoang\\0018_commcat_d90e833768.jpg",
+   "gold": "chuangochoang",
+   "image_known": false,
+   "image_top1": "chuabathienhau",
+   "base_ok": false,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\chuabathienhau\\0016_commcat_b058cca2ea.jpg",
+   "gold": "chuabathienhau",
+   "image_known": false,
+   "image_top1": "hoiquannhiphu",
+   "base_ok": false,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\chuabathienhau\\0021_commcat_798076e97b.jpg",
+   "gold": "chuabathienhau",
+   "image_known": false,
+   "image_top1": "hoiquannhiphu",
+   "base_ok": false,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\thaocamvien\\0019_commcat_68926f3cb6.jpg",
+   "gold": "thaocamvien",
+   "image_known": false,
+   "image_top1": "langongbachieu",
+   "base_ok": false,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\thaocamvien\\0022_commcat_a3656ca37d.jpg",
+   "gold": "thaocamvien",
+   "image_known": true,
+   "image_top1": "thaocamvien",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\diadaocuchi\\0008_wikimedi_d05f0c3743.jpg",
+   "gold": "diadaocuchi",
+   "image_known": true,
+   "image_top1": "diadaocuchi",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\diadaocuchi\\0018_commcat_f63e5e760e.jpg",
+   "gold": "diadaocuchi",
+   "image_known": true,
+   "image_top1": "diadaocuchi",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\baotanglichsu\\0018_commcat_ea0c516af8.jpg",
+   "gold": "baotanglichsu",
+   "image_known": true,
+   "image_top1": "baotanglichsu",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\baotanglichsu\\0024_commcat_7a65dff4d6.jpg",
+   "gold": "baotanglichsu",
+   "image_known": true,
+   "image_top1": "baotanglichsu",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\baotangtphcm\\0013_commcat_3269844ae9.jpg",
+   "gold": "baotangtphcm",
+   "image_known": true,
+   "image_top1": "baotangtphcm",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\baotangtphcm\\0024_commcat_1a1904187a.jpg",
+   "gold": "baotangtphcm",
+   "image_known": true,
+   "image_top1": "baotangtphcm",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\baotangmythuat\\0012_commcat_20dbacb6aa.jpg",
+   "gold": "baotangmythuat",
+   "image_known": true,
+   "image_top1": "baotangmythuat",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\baotangmythuat\\0013_commcat_56349950cf.jpg",
+   "gold": "baotangmythuat",
+   "image_known": true,
+   "image_top1": "baotangmythuat",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\baotangmythuat\\0018_commcat_b1057d05a7.jpg",
+   "gold": "baotangmythuat",
+   "image_known": true,
+   "image_top1": "baotangmythuat",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\baotangtonducthang\\0002_wikimedi_0032a5caa7.jpg",
+   "gold": "baotangtonducthang",
+   "image_known": true,
+   "image_top1": "baotangtonducthang",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\benbachdang\\0002_wikimedi_19d5af24cd.jpg",
+   "gold": "benbachdang",
+   "image_known": true,
+   "image_top1": "benbachdang",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\benbachdang\\0006_wikimedi_87ac143530.jpg",
+   "gold": "benbachdang",
+   "image_known": true,
+   "image_top1": "benbachdang",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\benbachdang\\0016_commcat_54809f8b66.jpg",
+   "gold": "benbachdang",
+   "image_known": true,
+   "image_top1": "benbachdang",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\cotcothungu\\0003_wikimedi_f5769ac35a.jpg",
+   "gold": "cotcothungu",
+   "image_known": true,
+   "image_top1": "landmark81",
+   "base_ok": false,
+   "mention_ok": false
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\nhathotandinh\\0007_wikimedi_bc7e41024f.jpg",
+   "gold": "nhathotandinh",
+   "image_known": false,
+   "image_top1": "nhatho",
+   "base_ok": false,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\nhathotandinh\\0019_commcat_35961d867a.jpg",
+   "gold": "nhathotandinh",
+   "image_known": true,
+   "image_top1": "nhathotandinh",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\chuavinhnghiem\\0012_commcat_8a63d8d4b0.jpg",
+   "gold": "chuavinhnghiem",
+   "image_known": false,
+   "image_top1": "chuavinhnghiem",
+   "base_ok": false,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\chuavinhnghiem\\0014_commcat_c36ed4c1e8.jpg",
+   "gold": "chuavinhnghiem",
+   "image_known": true,
+   "image_top1": "chuavinhnghiem",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\chuavinhnghiem\\0021_commcat_c9632648a0.jpg",
+   "gold": "chuavinhnghiem",
+   "image_known": true,
+   "image_top1": "chuavinhnghiem",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\vietnamquoctu\\0022_commcat_5bf570a736.jpg",
+   "gold": "vietnamquoctu",
+   "image_known": true,
+   "image_top1": "vietnamquoctu",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\vietnamquoctu\\0023_commcat_18dd38e7c7.jpg",
+   "gold": "vietnamquoctu",
+   "image_known": true,
+   "image_top1": "vietnamquoctu",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\chuagiaclam\\0003_wikimedi_9eeecfedb4.jpg",
+   "gold": "chuagiaclam",
+   "image_known": true,
+   "image_top1": "chuagiaclam",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\chuagiaclam\\0005_wikimedi_db57e569e9.jpg",
+   "gold": "chuagiaclam",
+   "image_known": false,
+   "image_top1": "chuagiaclam",
+   "base_ok": false,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\chuagiaclam\\0008_wikimedi_92d6dbdcde.jpg",
+   "gold": "chuagiaclam",
+   "image_known": true,
+   "image_top1": "chuagiaclam",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\chobinhtay\\0018_commcat_7423fd73a9.jpg",
+   "gold": "chobinhtay",
+   "image_known": false,
+   "image_top1": "chobinhtay",
+   "base_ok": false,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\chobinhtay\\0023_commcat_6d157ce27d.jpg",
+   "gold": "chobinhtay",
+   "image_known": false,
+   "image_top1": "bitexco",
+   "base_ok": false,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\hoiquannghiaan\\0017_commcat_f29739d3ac.jpg",
+   "gold": "hoiquannghiaan",
+   "image_known": false,
+   "image_top1": "hoiquannghiaan",
+   "base_ok": false,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\hoiquanonlang\\0001_wikimedi_1c60f4537d.jpg",
+   "gold": "hoiquanonlang",
+   "image_known": true,
+   "image_top1": "hoiquanonlang",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\hoiquanonlang\\0020_commcat_8cac5843f1.jpg",
+   "gold": "hoiquanonlang",
+   "image_known": true,
+   "image_top1": "hoiquanonlang",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\phodongy\\0003_commcat_8dfa1e2c42.jpg",
+   "gold": "phodongy",
+   "image_known": true,
+   "image_top1": "phodongy",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\phodongy\\0012_commcat_8835e0187d.jpg",
+   "gold": "phodongy",
+   "image_known": false,
+   "image_top1": "buudien",
+   "base_ok": false,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\pholongden\\0001_webimg_1d1beb2a0f.jpg",
+   "gold": "pholongden",
+   "image_known": true,
+   "image_top1": "pholongden",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\nhathochatam\\0009_wikimedi_cffe5da764.jpg",
+   "gold": "nhathochatam",
+   "image_known": true,
+   "image_top1": "nhathohuyensi",
+   "base_ok": false,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\nhathochatam\\0014_commcat_273b4d15b8.jpg",
+   "gold": "nhathochatam",
+   "image_known": true,
+   "image_top1": "nhathochatam",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\caumong\\0004_wikimedi_1c9e767565.jpg",
+   "gold": "caumong",
+   "image_known": true,
+   "image_top1": "caumong",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\caumong\\0009_commcat_8a4097cb58.jpg",
+   "gold": "caumong",
+   "image_known": true,
+   "image_top1": "caumong",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\caumong\\0014_commcat_c27d90a46e.jpg",
+   "gold": "caumong",
+   "image_known": true,
+   "image_top1": "caumong",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\caubason\\0013_commcat_ef9d4c4947.jpg",
+   "gold": "caubason",
+   "image_known": true,
+   "image_top1": "caubason",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\caubason\\0019_commcat_da7f601183.jpg",
+   "gold": "caubason",
+   "image_known": true,
+   "image_top1": "caubason",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\suoitien\\0019_commcat_6b438bd9be.jpg",
+   "gold": "suoitien",
+   "image_known": true,
+   "image_top1": "suoitien",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\suoitien\\0022_commcat_e2c3e09bc8.jpg",
+   "gold": "suoitien",
+   "image_known": false,
+   "image_top1": "langongbachieu",
+   "base_ok": false,
+   "mention_ok": false
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\chuabuulong\\0015_commcat_9b065105dd.jpg",
+   "gold": "chuabuulong",
+   "image_known": true,
+   "image_top1": "chuabuulong",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\chuabuulong\\0020_commcat_9774fcf582.jpg",
+   "gold": "chuabuulong",
+   "image_known": true,
+   "image_top1": "chuabuulong",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\hobannguyet\\0004_wikimedi_992f5b3994.jpg",
+   "gold": "hobannguyet",
+   "image_known": false,
+   "image_top1": "kenhnhieuloc",
+   "base_ok": false,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\hobannguyet\\0009_wikimedi_27307938bc.jpg",
+   "gold": "hobannguyet",
+   "image_known": true,
+   "image_top1": "hobannguyet",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\damsen\\0001_wikimedi_7a87d84e82.jpg",
+   "gold": "damsen",
+   "image_known": true,
+   "image_top1": "damsen",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\damsen\\0015_commcat_76edf2eb7f.jpg",
+   "gold": "damsen",
+   "image_known": true,
+   "image_top1": "damsen",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\congviengiadinh\\0002_wikimedi_21301dc532.jpg",
+   "gold": "congviengiadinh",
+   "image_known": false,
+   "image_top1": "congvientaodan",
+   "base_ok": false,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\congviengiadinh\\0013_commcat_27f498a222.jpg",
+   "gold": "congviengiadinh",
+   "image_known": true,
+   "image_top1": "congviengiadinh",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\trusoubndtphcm\\0013_commcat_645e4a156f.jpg",
+   "gold": "trusoubndtphcm",
+   "image_known": true,
+   "image_top1": "trusoubndtphcm",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\trusoubndtphcm\\0017_commcat_84b1a8ba65.jpg",
+   "gold": "trusoubndtphcm",
+   "image_known": true,
+   "image_top1": "trusoubndtphcm",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\trusoubndtphcm\\0020_commcat_7766a50e25.jpg",
+   "gold": "trusoubndtphcm",
+   "image_known": true,
+   "image_top1": "trusoubndtphcm",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\hoconrua\\0013_commcat_86fabb0abc.jpg",
+   "gold": "hoconrua",
+   "image_known": true,
+   "image_top1": "hoconrua",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\hoconrua\\0016_commcat_18a85acc6f.jpg",
+   "gold": "hoconrua",
+   "image_known": true,
+   "image_top1": "hoconrua",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\langongbachieu\\0017_commcat_d394c871b1.jpg",
+   "gold": "langongbachieu",
+   "image_known": false,
+   "image_top1": "langongbachieu",
+   "base_ok": false,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\langongbachieu\\0018_commcat_76d909ed1e.jpg",
+   "gold": "langongbachieu",
+   "image_known": true,
+   "image_top1": "langongbachieu",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\langongbachieu\\0021_commcat_4806ea189a.jpg",
+   "gold": "langongbachieu",
+   "image_known": true,
+   "image_top1": "langongbachieu",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\chuaxaloi\\0005_wikimedi_ee324c9aa8.jpg",
+   "gold": "chuaxaloi",
+   "image_known": false,
+   "image_top1": "chuavinhnghiem",
+   "base_ok": false,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\chuaxaloi\\0011_commcat_7fabaa8b69.jpg",
+   "gold": "chuaxaloi",
+   "image_known": true,
+   "image_top1": "chuaxaloi",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\chuaxaloi\\0023_commcat_b325629335.jpg",
+   "gold": "chuaxaloi",
+   "image_known": true,
+   "image_top1": "chuaxaloi",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\nhathohuyensi\\0015_commcat_19880e616e.jpg",
+   "gold": "nhathohuyensi",
+   "image_known": true,
+   "image_top1": "nhathohuyensi",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\nhathohuyensi\\0020_commcat_0386602bc2.jpg",
+   "gold": "nhathohuyensi",
+   "image_known": true,
+   "image_top1": "nhathohuyensi",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\denmariamman\\0006_wikimedi_c0fa5581c4.jpg",
+   "gold": "denmariamman",
+   "image_known": true,
+   "image_top1": "denmariamman",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\denmariamman\\0008_wikimedi_4ab800977b.jpg",
+   "gold": "denmariamman",
+   "image_known": true,
+   "image_top1": "denmariamman",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\denmariamman\\0011_commcat_a6350ef602.jpg",
+   "gold": "denmariamman",
+   "image_known": true,
+   "image_top1": "denmariamman",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\chotandinh\\0002_wikimedi_cac97d1104.jpg",
+   "gold": "chotandinh",
+   "image_known": true,
+   "image_top1": "chotandinh",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\baotangphununambo\\0002_webimg_708c3ff961.jpg",
+   "gold": "baotangphununambo",
+   "image_known": true,
+   "image_top1": "baotangmythuat",
+   "base_ok": false,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\congvientaodan\\0009_commcat_d7165ea49f.jpg",
+   "gold": "congvientaodan",
+   "image_known": false,
+   "image_top1": "congvientaodan",
+   "base_ok": false,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\congvientaodan\\0010_commcat_09ad2a34d9.jpg",
+   "gold": "congvientaodan",
+   "image_known": true,
+   "image_top1": "congvientaodan",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\congvientaodan\\0018_commcat_d16fbda69a.jpg",
+   "gold": "congvientaodan",
+   "image_known": false,
+   "image_top1": "diadaocuchi",
+   "base_ok": false,
+   "mention_ok": false
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\congvientaodan\\0020_commcat_4bc81bfe1a.jpg",
+   "gold": "congvientaodan",
+   "image_known": false,
+   "image_top1": "congvientaodan",
+   "base_ok": false,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\chuagiacvien\\0001_commcat_fd2b166cec.jpg",
+   "gold": "chuagiacvien",
+   "image_known": false,
+   "image_top1": "chuagiacvien",
+   "base_ok": false,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\chuagiacvien\\0002_commcat_ec2ed17c6a.jpg",
+   "gold": "chuagiacvien",
+   "image_known": false,
+   "image_top1": "chuagiacvien",
+   "base_ok": false,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\chuagiacvien\\0003_commcat_6d9ac1d20d.jpg",
+   "gold": "chuagiacvien",
+   "image_known": true,
+   "image_top1": "chuagiacvien",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\chuagiacvien\\0005_commcat_6283f14829.jpg",
+   "gold": "chuagiacvien",
+   "image_known": true,
+   "image_top1": "chuagiacvien",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\chuagiacvien\\0008_commcat_a598688f3b.jpg",
+   "gold": "chuagiacvien",
+   "image_known": false,
+   "image_top1": "chuagiacvien",
+   "base_ok": false,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\chuagiacvien\\0009_commcat_fb71f95364.jpg",
+   "gold": "chuagiacvien",
+   "image_known": true,
+   "image_top1": "chuagiacvien",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\chuagiacvien\\0011_commcat_e4c73e2882.jpg",
+   "gold": "chuagiacvien",
+   "image_known": false,
+   "image_top1": "chuagiacvien",
+   "base_ok": false,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\chuagiacvien\\0012_commcat_3a94d92184.jpg",
+   "gold": "chuagiacvien",
+   "image_known": false,
+   "image_top1": "chuagiacvien",
+   "base_ok": false,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\chuagiacvien\\0015_commcat_0d9c20060b.jpg",
+   "gold": "chuagiacvien",
+   "image_known": false,
+   "image_top1": "chuabathienhau",
+   "base_ok": false,
+   "mention_ok": false
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\chuaphungson\\0014_commcat_31b1db6d23.jpg",
+   "gold": "chuaphungson",
+   "image_known": true,
+   "image_top1": "chuaphungson",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\khachsancontinental\\0014_commcat_7eade866c2.jpg",
+   "gold": "khachsancontinental",
+   "image_known": true,
+   "image_top1": "khachsancontinental",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\khachsancontinental\\0016_commcat_bc919b7602.jpg",
+   "gold": "khachsancontinental",
+   "image_known": true,
+   "image_top1": "khachsancontinental",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\khachsancontinental\\0019_commcat_bed15c7a12.jpg",
+   "gold": "khachsancontinental",
+   "image_known": true,
+   "image_top1": "khachsancontinental",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\khachsancontinental\\0023_commcat_fe03309760.jpg",
+   "gold": "khachsancontinental",
+   "image_known": true,
+   "image_top1": "khachsancontinental",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\khachsanrex\\0001_commcat_920cbb0b1b.jpg",
+   "gold": "khachsanrex",
+   "image_known": false,
+   "image_top1": "khachsanrex",
+   "base_ok": false,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\khachsanrex\\0007_commcat_e4b3c5c87f.jpg",
+   "gold": "khachsanrex",
+   "image_known": true,
+   "image_top1": "khachsanrex",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\khachsanrex\\0009_commcat_dd2cfea257.jpg",
+   "gold": "khachsanrex",
+   "image_known": true,
+   "image_top1": "khachsanrex",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\khachsanrex\\0010_commcat_ce5138652a.jpg",
+   "gold": "khachsanrex",
+   "image_known": true,
+   "image_top1": "khachsanrex",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\hoiquannhiphu\\0004_commcat_e2f93bb75c.jpg",
+   "gold": "hoiquannhiphu",
+   "image_known": true,
+   "image_top1": "hoiquannhiphu",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\gasaigon\\0002_commcat_f8ecd30ac4.jpg",
+   "gold": "gasaigon",
+   "image_known": false,
+   "image_top1": "damsen",
+   "base_ok": false,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\gasaigon\\0006_commcat_856cb3c3c1.jpg",
+   "gold": "gasaigon",
+   "image_known": true,
+   "image_top1": "gasaigon",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\gasaigon\\0010_commcat_2db85c5687.jpg",
+   "gold": "gasaigon",
+   "image_known": true,
+   "image_top1": "gasaigon",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\khachsancaravelle\\0003_commcat_154812d921.jpg",
+   "gold": "khachsancaravelle",
+   "image_known": true,
+   "image_top1": "khachsancaravelle",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\kenhnhieuloc\\0002_commcat_279dbbcddd.jpg",
+   "gold": "kenhnhieuloc",
+   "image_known": true,
+   "image_top1": "kenhnhieuloc",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\kenhnhieuloc\\0004_commcat_e2a6473b37.jpg",
+   "gold": "kenhnhieuloc",
+   "image_known": true,
+   "image_top1": "kenhnhieuloc",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\kenhnhieuloc\\0009_commcat_aa984f6d56.jpg",
+   "gold": "kenhnhieuloc",
+   "image_known": true,
+   "image_top1": "kenhnhieuloc",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\kenhnhieuloc\\0025_commcat_0a9e34380e.jpg",
+   "gold": "kenhnhieuloc",
+   "image_known": true,
+   "image_top1": "kenhnhieuloc",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\rungsaccangio\\0010_commcat_8bf8e4aa9f.jpg",
+   "gold": "rungsaccangio",
+   "image_known": true,
+   "image_top1": "rungsaccangio",
+   "base_ok": true,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\rungsaccangio\\0014_commcat_0fcb21f1c2.jpg",
+   "gold": "rungsaccangio",
+   "image_known": false,
+   "image_top1": "rungsaccangio",
+   "base_ok": false,
+   "mention_ok": true
+  },
+  {
+   "file": "vqa_dataset\\data\\images\\rungsaccangio\\0015_commcat_f55576bab5.jpg",
+   "gold": "rungsaccangio",
+   "image_known": true,
+   "image_top1": "rungsaccangio",
+   "base_ok": true,
+   "mention_ok": true
+  }
+ ]
+}

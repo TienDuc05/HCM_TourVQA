@@ -1,0 +1,1491 @@
+{
+  "description": "Tập kiểm thử tầng hỏi đáp (QA). Mỗi mục là một câu hỏi được DIỄN ĐẠT LẠI bằng từ ngữ khác so với câu hỏi gốc trong vqa_dataset.json, nhưng cùng ý nghĩa và cùng đáp án. Mục đích: đo khả năng tổng quát hoá của tầng truy hồi — nếu chỉ so khớp từ vựng, nhiều câu ở đây sẽ trượt; tầng RAG ngữ nghĩa mới bắt được. KHÔNG dùng tập này để tinh chỉnh tham số (chỉ dùng để báo cáo kết quả cuối). | Cập nhật: mở rộng phủ toàn bộ 50 địa danh. Với các địa danh dùng bộ câu hỏi mẫu, paraphrase được xoay vòng qua nhiều biến thể diễn đạt. Mục có trường accept_qa_ids nghĩa là có nhiều đáp án hợp lệ do dữ liệu gốc trùng nội dung.",
+  "created": "2026-09-05",
+  "num_items": 212,
+  "items": [
+    {
+      "id": "p001",
+      "landmark_id": "dinhdoclap",
+      "gold_qa_id": "dinhdoclap_nhan_dien_1",
+      "category": "nhan_dien",
+      "question": "Toà nhà này tên gọi là gì vậy?"
+    },
+    {
+      "id": "p002",
+      "landmark_id": "dinhdoclap",
+      "gold_qa_id": "dinhdoclap_mo_ta_2",
+      "category": "mo_ta",
+      "question": "Người nào đã vẽ bản thiết kế cho công trình này?"
+    },
+    {
+      "id": "p003",
+      "landmark_id": "dinhdoclap",
+      "gold_qa_id": "dinhdoclap_kien_thuc_nen_1",
+      "category": "kien_thuc_nen",
+      "question": "Nơi này liên quan tới biến cố nào trong lịch sử dân tộc?"
+    },
+    {
+      "id": "p004",
+      "landmark_id": "dinhdoclap",
+      "gold_qa_id": "dinhdoclap_kien_thuc_nen_2",
+      "category": "kien_thuc_nen",
+      "question": "Thời kỳ trước giải phóng, toà nhà phục vụ mục đích gì?"
+    },
+    {
+      "id": "p005",
+      "landmark_id": "dinhdoclap",
+      "gold_qa_id": "dinhdoclap_nhan_dien_2",
+      "category": "nhan_dien",
+      "question": "Địa điểm này thuộc địa bàn quận mấy?"
+    },
+    {
+      "id": "p006",
+      "landmark_id": "nhatho",
+      "gold_qa_id": "nhatho_nhan_dien_1",
+      "category": "nhan_dien",
+      "question": "Cho biết tên của công trình xuất hiện trong hình?"
+    },
+    {
+      "id": "p007",
+      "landmark_id": "nhatho",
+      "gold_qa_id": "nhatho_mo_ta_1",
+      "category": "mo_ta",
+      "question": "Nhìn bề ngoài, chi tiết nào của công trình dễ nhận ra nhất?"
+    },
+    {
+      "id": "p008",
+      "landmark_id": "nhatho",
+      "gold_qa_id": "nhatho_kien_thuc_nen_1",
+      "category": "kien_thuc_nen",
+      "question": "Người ta bắt đầu và kết thúc việc xây dựng vào lúc nào?"
+    },
+    {
+      "id": "p009",
+      "landmark_id": "nhatho",
+      "gold_qa_id": "nhatho_kien_thuc_nen_2",
+      "category": "kien_thuc_nen",
+      "question": "Vật liệu xây mặt tiền có xuất xứ từ quốc gia nào?"
+    },
+    {
+      "id": "p010",
+      "landmark_id": "nhatho",
+      "gold_qa_id": "nhatho_mo_ta_2",
+      "category": "mo_ta",
+      "question": "Lối kiến trúc của nhà thờ thuộc trường phái nào?"
+    },
+    {
+      "id": "p011",
+      "landmark_id": "buudien",
+      "gold_qa_id": "buudien_kien_thuc_nen_1",
+      "category": "kien_thuc_nen",
+      "question": "Toà nhà này hoàn thành trong giai đoạn nào?"
+    },
+    {
+      "id": "p012",
+      "landmark_id": "buudien",
+      "gold_qa_id": "buudien_mo_ta_1",
+      "category": "mo_ta",
+      "question": "Bước vào bên trong sẽ thấy gì đáng chú ý?"
+    },
+    {
+      "id": "p013",
+      "landmark_id": "buudien",
+      "gold_qa_id": "buudien_nhan_dien_2",
+      "category": "nhan_dien",
+      "question": "Kế bên toà nhà này là công trình nổi tiếng nào?"
+    },
+    {
+      "id": "p014",
+      "landmark_id": "buudien",
+      "gold_qa_id": "buudien_kien_thuc_nen_2",
+      "category": "kien_thuc_nen",
+      "question": "Ngày nay nơi này còn dùng để làm gì không?"
+    },
+    {
+      "id": "p015",
+      "landmark_id": "buudien",
+      "gold_qa_id": "buudien_mo_ta_2",
+      "category": "mo_ta",
+      "question": "Toà nhà xây theo lối của nước nào?"
+    },
+    {
+      "id": "p016",
+      "landmark_id": "chobenthanh",
+      "gold_qa_id": "chobenthanh_mo_ta_1",
+      "category": "mo_ta",
+      "question": "Dấu hiệu nào ở lối vào giúp người ta nhận ra ngôi chợ?"
+    },
+    {
+      "id": "p017",
+      "landmark_id": "chobenthanh",
+      "gold_qa_id": "chobenthanh_kien_thuc_nen_1",
+      "category": "kien_thuc_nen",
+      "question": "Ngôi chợ này có từ thời gian nào?"
+    },
+    {
+      "id": "p018",
+      "landmark_id": "chobenthanh",
+      "gold_qa_id": "chobenthanh_mo_ta_2",
+      "category": "mo_ta",
+      "question": "Du khách có thể mua được những gì ở đây?"
+    },
+    {
+      "id": "p019",
+      "landmark_id": "chobenthanh",
+      "gold_qa_id": "chobenthanh_kien_thuc_nen_2",
+      "category": "kien_thuc_nen",
+      "question": "Cửa nào của chợ có gắn đồng hồ lớn?"
+    },
+    {
+      "id": "p020",
+      "landmark_id": "chobenthanh",
+      "gold_qa_id": "chobenthanh_nhan_dien_2",
+      "category": "nhan_dien",
+      "question": "Ngôi chợ toạ lạc tại quận nào?"
+    },
+    {
+      "id": "p021",
+      "landmark_id": "bennharong",
+      "gold_qa_id": "bennharong_kien_thuc_nen_1",
+      "category": "kien_thuc_nen",
+      "question": "Sự kiện quan trọng nào từng diễn ra tại nơi này?"
+    },
+    {
+      "id": "p022",
+      "landmark_id": "bennharong",
+      "gold_qa_id": "bennharong_mo_ta_1",
+      "category": "mo_ta",
+      "question": "Trên nóc công trình có hình gì đặc biệt?"
+    },
+    {
+      "id": "p023",
+      "landmark_id": "bennharong",
+      "gold_qa_id": "bennharong_nhan_dien_2",
+      "category": "nhan_dien",
+      "question": "Bây giờ nơi này được sử dụng làm gì?"
+    },
+    {
+      "id": "p024",
+      "landmark_id": "bennharong",
+      "gold_qa_id": "bennharong_kien_thuc_nen_2",
+      "category": "kien_thuc_nen",
+      "question": "Công trình có tuổi đời từ năm bao nhiêu?"
+    },
+    {
+      "id": "p025",
+      "landmark_id": "bennharong",
+      "gold_qa_id": "bennharong_mo_ta_2",
+      "category": "mo_ta",
+      "question": "Toà nhà nằm sát con sông tên gì?"
+    },
+    {
+      "id": "p026",
+      "landmark_id": "landmark81",
+      "gold_qa_id": "landmark81_mo_ta_1",
+      "category": "mo_ta",
+      "question": "Cao ốc này gồm tất cả mấy tầng?"
+    },
+    {
+      "id": "p027",
+      "landmark_id": "landmark81",
+      "gold_qa_id": "landmark81_kien_thuc_nen_2",
+      "category": "kien_thuc_nen",
+      "question": "Toà tháp cao bao nhiêu mét?"
+    },
+    {
+      "id": "p028",
+      "landmark_id": "landmark81",
+      "gold_qa_id": "landmark81_kien_thuc_nen_1",
+      "category": "kien_thuc_nen",
+      "question": "Công trình khánh thành năm nào?"
+    },
+    {
+      "id": "p029",
+      "landmark_id": "landmark81",
+      "gold_qa_id": "landmark81_mo_ta_2",
+      "category": "mo_ta",
+      "question": "Toà nhà thuộc dự án bất động sản nào?"
+    },
+    {
+      "id": "p030",
+      "landmark_id": "landmark81",
+      "gold_qa_id": "landmark81_nhan_dien_2",
+      "category": "nhan_dien",
+      "question": "Cao ốc này ở khu vực nào của thành phố?"
+    },
+    {
+      "id": "p031",
+      "landmark_id": "bitexco",
+      "gold_qa_id": "bitexco_mo_ta_1",
+      "category": "mo_ta",
+      "question": "Hình dáng toà nhà mô phỏng theo vật gì?"
+    },
+    {
+      "id": "p032",
+      "landmark_id": "bitexco",
+      "gold_qa_id": "bitexco_mo_ta_2",
+      "category": "mo_ta",
+      "question": "Bộ phận nhô hẳn ra ngoài ở lưng chừng toà nhà dùng để làm gì?"
+    },
+    {
+      "id": "p033",
+      "landmark_id": "bitexco",
+      "gold_qa_id": "bitexco_kien_thuc_nen_2",
+      "category": "kien_thuc_nen",
+      "question": "Chỗ ngắm cảnh trên cao có tên gọi là gì?"
+    },
+    {
+      "id": "p034",
+      "landmark_id": "bitexco",
+      "gold_qa_id": "bitexco_kien_thuc_nen_1",
+      "category": "kien_thuc_nen",
+      "question": "Toà tháp được đưa vào sử dụng từ năm nào?"
+    },
+    {
+      "id": "p035",
+      "landmark_id": "bitexco",
+      "gold_qa_id": "bitexco_nhan_dien_2",
+      "category": "nhan_dien",
+      "question": "Cao ốc này thuộc quận nào?"
+    },
+    {
+      "id": "p036",
+      "landmark_id": "chuabathienhau",
+      "gold_qa_id": "chuabathienhau_mo_ta_2",
+      "category": "mo_ta",
+      "question": "Ngôi chùa này thờ ai?"
+    },
+    {
+      "id": "p037",
+      "landmark_id": "chuabathienhau",
+      "gold_qa_id": "chuabathienhau_kien_thuc_nen_1",
+      "category": "kien_thuc_nen",
+      "question": "Chùa có niên đại từ khoảng thời gian nào?"
+    },
+    {
+      "id": "p038",
+      "landmark_id": "chuabathienhau",
+      "gold_qa_id": "chuabathienhau_kien_thuc_nen_2",
+      "category": "kien_thuc_nen",
+      "question": "Vị thần được thờ ở đây che chở cho những ai?"
+    },
+    {
+      "id": "p039",
+      "landmark_id": "chuabathienhau",
+      "gold_qa_id": "chuabathienhau_mo_ta_1",
+      "category": "mo_ta",
+      "question": "Kiến trúc chùa mang dấu ấn của nhóm dân cư nào?"
+    },
+    {
+      "id": "p040",
+      "landmark_id": "chuabathienhau",
+      "gold_qa_id": "chuabathienhau_nhan_dien_2",
+      "category": "nhan_dien",
+      "question": "Chùa toạ lạc ở khu nào trong thành phố?"
+    },
+    {
+      "id": "p041",
+      "landmark_id": "thaocamvien",
+      "gold_qa_id": "thaocamvien_kien_thuc_nen_1",
+      "category": "kien_thuc_nen",
+      "question": "Nơi này ra đời vào năm nào?"
+    },
+    {
+      "id": "p042",
+      "landmark_id": "thaocamvien",
+      "gold_qa_id": "thaocamvien_kien_thuc_nen_2",
+      "category": "kien_thuc_nen",
+      "question": "So với các vườn thú khác trên thế giới thì nơi này thế nào?"
+    },
+    {
+      "id": "p043",
+      "landmark_id": "thaocamvien",
+      "gold_qa_id": "thaocamvien_mo_ta_1",
+      "category": "mo_ta",
+      "question": "Nơi đây đóng vai trò gì với các loài sinh vật?"
+    },
+    {
+      "id": "p044",
+      "landmark_id": "thaocamvien",
+      "gold_qa_id": "thaocamvien_nhan_dien_2",
+      "category": "nhan_dien",
+      "question": "Đây thuộc kiểu địa điểm tham quan nào?"
+    },
+    {
+      "id": "p045",
+      "landmark_id": "thaocamvien",
+      "gold_qa_id": "thaocamvien_mo_ta_2",
+      "category": "mo_ta",
+      "question": "Cư dân thành phố hay tới đây để làm gì?"
+    },
+    {
+      "id": "p046",
+      "landmark_id": "diadaocuchi",
+      "gold_qa_id": "diadaocuchi_mo_ta_1",
+      "category": "mo_ta",
+      "question": "Hệ thống hầm ngầm dài tổng cộng bao nhiêu?"
+    },
+    {
+      "id": "p047",
+      "landmark_id": "diadaocuchi",
+      "gold_qa_id": "diadaocuchi_mo_ta_2",
+      "category": "mo_ta",
+      "question": "Ngày xưa người ta dùng đường hầm vào việc gì?"
+    },
+    {
+      "id": "p048",
+      "landmark_id": "diadaocuchi",
+      "gold_qa_id": "diadaocuchi_kien_thuc_nen_2",
+      "category": "kien_thuc_nen",
+      "question": "Ai là người tạo ra hệ thống hầm này?"
+    },
+    {
+      "id": "p049",
+      "landmark_id": "diadaocuchi",
+      "gold_qa_id": "diadaocuchi_kien_thuc_nen_1",
+      "category": "kien_thuc_nen",
+      "question": "Công trình ngầm bắt đầu hình thành trong giai đoạn lịch sử nào?"
+    },
+    {
+      "id": "p050",
+      "landmark_id": "diadaocuchi",
+      "gold_qa_id": "diadaocuchi_nhan_dien_2",
+      "category": "nhan_dien",
+      "question": "Di tích nằm ở huyện nào?"
+    },
+    {
+      "id": "p051",
+      "landmark_id": "nhahat",
+      "gold_qa_id": "nhahat_kien_thuc_nen_2",
+      "category": "kien_thuc_nen",
+      "question": "Công trình còn có tên gọi dân gian nào khác?"
+    },
+    {
+      "id": "p052",
+      "landmark_id": "nhahat",
+      "gold_qa_id": "nhahat_mo_ta_1",
+      "category": "mo_ta",
+      "question": "Toà nhà thiết kế theo trường phái kiến trúc gì?"
+    },
+    {
+      "id": "p053",
+      "landmark_id": "nhahat",
+      "gold_qa_id": "nhahat_kien_thuc_nen_1",
+      "category": "kien_thuc_nen",
+      "question": "Việc thi công diễn ra trong những năm nào?"
+    },
+    {
+      "id": "p054",
+      "landmark_id": "nhahat",
+      "gold_qa_id": "nhahat_mo_ta_2",
+      "category": "mo_ta",
+      "question": "Nơi đây tổ chức những hoạt động gì?"
+    },
+    {
+      "id": "p055",
+      "landmark_id": "nhahat",
+      "gold_qa_id": "nhahat_nhan_dien_2",
+      "category": "nhan_dien",
+      "question": "Toà nhà nằm ở đầu tuyến phố nào?"
+    },
+    {
+      "id": "p056",
+      "landmark_id": "baotangchungtich",
+      "gold_qa_id": "baotangchungtich_mo_ta_2",
+      "category": "mo_ta",
+      "question": "Chủ đề đặc biệt nào được bảo tàng nhấn mạnh?"
+    },
+    {
+      "id": "p057",
+      "landmark_id": "baotangchungtich",
+      "gold_qa_id": "baotangchungtich_kien_thuc_nen_1",
+      "category": "kien_thuc_nen",
+      "question": "Bảo tàng đi vào hoạt động từ năm nào?"
+    },
+    {
+      "id": "p058",
+      "landmark_id": "baotangchungtich",
+      "gold_qa_id": "baotangchungtich_mo_ta_1",
+      "category": "mo_ta",
+      "question": "Bên trong bảo tàng có những gì?"
+    },
+    {
+      "id": "p059",
+      "landmark_id": "baotangchungtich",
+      "gold_qa_id": "baotangchungtich_kien_thuc_nen_2",
+      "category": "kien_thuc_nen",
+      "question": "Phần lớn người tới tham quan là ai?"
+    },
+    {
+      "id": "p060",
+      "landmark_id": "baotangchungtich",
+      "gold_qa_id": "baotangchungtich_nhan_dien_2",
+      "category": "nhan_dien",
+      "question": "Bảo tàng thuộc địa bàn quận mấy?"
+    },
+    {
+      "id": "p061",
+      "landmark_id": "nguyenhue",
+      "gold_qa_id": "nguyenhue_nhan_dien_2",
+      "category": "nhan_dien",
+      "question": "Con phố này chạy từ đâu tới đâu?"
+    },
+    {
+      "id": "p062",
+      "landmark_id": "nguyenhue",
+      "gold_qa_id": "nguyenhue_mo_ta_2",
+      "category": "mo_ta",
+      "question": "Chiều dài con phố khoảng bao nhiêu?"
+    },
+    {
+      "id": "p063",
+      "landmark_id": "nguyenhue",
+      "gold_qa_id": "nguyenhue_kien_thuc_nen_1",
+      "category": "kien_thuc_nen",
+      "question": "Phố đi bộ đưa vào sử dụng từ năm nào?"
+    },
+    {
+      "id": "p064",
+      "landmark_id": "nguyenhue",
+      "gold_qa_id": "nguyenhue_kien_thuc_nen_2",
+      "category": "kien_thuc_nen",
+      "question": "Dịp Tết nơi đây có hoạt động gì?"
+    },
+    {
+      "id": "p065",
+      "landmark_id": "chuangochoang",
+      "gold_qa_id": "chuangochoang_nhan_dien_2",
+      "category": "nhan_dien",
+      "question": "Chùa còn được gọi bằng tên nào nữa?"
+    },
+    {
+      "id": "p066",
+      "landmark_id": "chuangochoang",
+      "gold_qa_id": "chuangochoang_mo_ta_1",
+      "category": "mo_ta",
+      "question": "Phần mái chùa trông như thế nào?"
+    },
+    {
+      "id": "p067",
+      "landmark_id": "chuangochoang",
+      "gold_qa_id": "chuangochoang_mo_ta_2",
+      "category": "mo_ta",
+      "question": "Ngôi chùa này thờ ai?"
+    },
+    {
+      "id": "p068",
+      "landmark_id": "chuangochoang",
+      "gold_qa_id": "chuangochoang_kien_thuc_nen_2",
+      "category": "kien_thuc_nen",
+      "question": "Chùa theo hệ tín ngưỡng nào?"
+    },
+    {
+      "id": "p069",
+      "landmark_id": "baotanglichsu",
+      "gold_qa_id": "baotanglichsu_nhan_dien_2",
+      "category": "nhan_dien",
+      "question": "Bảo tàng nằm bên trong khuôn viên nào?"
+    },
+    {
+      "id": "p070",
+      "landmark_id": "baotanglichsu",
+      "gold_qa_id": "baotanglichsu_mo_ta_1",
+      "category": "mo_ta",
+      "question": "Toà nhà xây theo lối kiến trúc gì?"
+    },
+    {
+      "id": "p071",
+      "landmark_id": "baotanglichsu",
+      "gold_qa_id": "baotanglichsu_mo_ta_2",
+      "category": "mo_ta",
+      "question": "Bên trong trưng bày những thứ gì?"
+    },
+    {
+      "id": "p072",
+      "landmark_id": "baotanglichsu",
+      "gold_qa_id": "baotanglichsu_kien_thuc_nen_1",
+      "category": "kien_thuc_nen",
+      "question": "Công trình có từ năm bao nhiêu?"
+    },
+    {
+      "id": "p073",
+      "landmark_id": "nhathotandinh",
+      "gold_qa_id": "nhathotandinh_nhan_dien_1",
+      "category": "nhan_dien",
+      "question": "Cho biết tên công trình trong hình?"
+    },
+    {
+      "id": "p074",
+      "landmark_id": "nhathotandinh",
+      "gold_qa_id": "nhathotandinh_mo_ta_1",
+      "category": "mo_ta",
+      "question": "Nhà thờ nổi bật nhờ tông màu gì?"
+    },
+    {
+      "id": "p075",
+      "landmark_id": "nhathotandinh",
+      "gold_qa_id": "nhathotandinh_kien_thuc_nen_1",
+      "category": "kien_thuc_nen",
+      "question": "Công trình hoàn tất vào thời điểm nào?"
+    },
+    {
+      "id": "p076",
+      "landmark_id": "nhathotandinh",
+      "gold_qa_id": "nhathotandinh_kien_thuc_nen_2",
+      "category": "kien_thuc_nen",
+      "question": "Lối kiến trúc ở đây thuộc trường phái nào?"
+    },
+    {
+      "id": "p077",
+      "landmark_id": "baotangmythuat",
+      "gold_qa_id": "baotangmythuat_nhan_dien_2",
+      "category": "nhan_dien",
+      "question": "Trước kia toà nhà là nhà riêng của ai?"
+    },
+    {
+      "id": "p078",
+      "landmark_id": "baotangmythuat",
+      "gold_qa_id": "baotangmythuat_mo_ta_2",
+      "category": "mo_ta",
+      "question": "Bức tranh nào nổi tiếng nhất được trưng bày ở đây?"
+    },
+    {
+      "id": "p079",
+      "landmark_id": "baotangmythuat",
+      "gold_qa_id": "baotangmythuat_kien_thuc_nen_1",
+      "category": "kien_thuc_nen",
+      "question": "Toà nhà hoàn thành vào năm nào?"
+    },
+    {
+      "id": "p080",
+      "landmark_id": "baotangmythuat",
+      "gold_qa_id": "baotangmythuat_kien_thuc_nen_2",
+      "category": "kien_thuc_nen",
+      "question": "Từ khi nào nơi đây bắt đầu đón khách tham quan?"
+    },
+    {
+      "id": "p081",
+      "landmark_id": "chobinhtay",
+      "gold_qa_id": "chobinhtay_nhan_dien_2",
+      "category": "nhan_dien",
+      "question": "Ngôi chợ này dân gian hay gọi là gì?"
+    },
+    {
+      "id": "p082",
+      "landmark_id": "chobinhtay",
+      "gold_qa_id": "chobinhtay_mo_ta_1",
+      "category": "mo_ta",
+      "question": "Dấu hiệu nào ở lối vào giúp nhận ra ngôi chợ?"
+    },
+    {
+      "id": "p083",
+      "landmark_id": "chobinhtay",
+      "gold_qa_id": "chobinhtay_kien_thuc_nen_1",
+      "category": "kien_thuc_nen",
+      "question": "Ai đã bỏ vốn dựng nên ngôi chợ?"
+    },
+    {
+      "id": "p084",
+      "landmark_id": "chobinhtay",
+      "gold_qa_id": "chobinhtay_kien_thuc_nen_2",
+      "category": "kien_thuc_nen",
+      "question": "Việc thi công diễn ra trong những năm nào?"
+    },
+    {
+      "id": "p085",
+      "landmark_id": "chuavinhnghiem",
+      "gold_qa_id": "chuavinhnghiem_nhan_dien_2",
+      "category": "nhan_dien",
+      "question": "Chùa toạ lạc trên tuyến đường nào?"
+    },
+    {
+      "id": "p086",
+      "landmark_id": "chuavinhnghiem",
+      "gold_qa_id": "chuavinhnghiem_mo_ta_1",
+      "category": "mo_ta",
+      "question": "Ngọn tháp lớn nhất trong chùa cao bao nhiêu?"
+    },
+    {
+      "id": "p087",
+      "landmark_id": "chuavinhnghiem",
+      "gold_qa_id": "chuavinhnghiem_kien_thuc_nen_1",
+      "category": "kien_thuc_nen",
+      "question": "Việc xây chùa kéo dài từ năm nào tới năm nào?"
+    },
+    {
+      "id": "p088",
+      "landmark_id": "chuavinhnghiem",
+      "gold_qa_id": "chuavinhnghiem_kien_thuc_nen_2",
+      "category": "kien_thuc_nen",
+      "question": "Người nào vẽ bản thiết kế cho ngôi chùa?"
+    },
+    {
+      "id": "p089",
+      "landmark_id": "chuagiaclam",
+      "gold_qa_id": "chuagiaclam_nhan_dien_2",
+      "category": "nhan_dien",
+      "question": "Chùa thuộc địa bàn quận nào?"
+    },
+    {
+      "id": "p090",
+      "landmark_id": "chuagiaclam",
+      "gold_qa_id": "chuagiaclam_mo_ta_2",
+      "category": "mo_ta",
+      "question": "Ngày trước chùa mang tên gì?"
+    },
+    {
+      "id": "p091",
+      "landmark_id": "chuagiaclam",
+      "gold_qa_id": "chuagiaclam_kien_thuc_nen_1",
+      "category": "kien_thuc_nen",
+      "question": "Ngôi chùa có từ năm bao nhiêu?"
+    },
+    {
+      "id": "p092",
+      "landmark_id": "chuagiaclam",
+      "gold_qa_id": "chuagiaclam_kien_thuc_nen_2",
+      "category": "kien_thuc_nen",
+      "question": "Ai là người sáng lập ra chùa?"
+    },
+    {
+      "id": "p093",
+      "landmark_id": "chuaxaloi",
+      "gold_qa_id": "chuaxaloi_nhan_dien_2",
+      "category": "nhan_dien",
+      "question": "Chùa nằm trên địa bàn quận mấy?"
+    },
+    {
+      "id": "p094",
+      "landmark_id": "chuaxaloi",
+      "gold_qa_id": "chuaxaloi_mo_ta_1",
+      "category": "mo_ta",
+      "question": "Ngọn tháp chuông cao chừng bao nhiêu mét?"
+    },
+    {
+      "id": "p095",
+      "landmark_id": "chuaxaloi",
+      "gold_qa_id": "chuaxaloi_mo_ta_2",
+      "category": "mo_ta",
+      "question": "Tên gọi của chùa bắt nguồn từ đâu?"
+    },
+    {
+      "id": "p096",
+      "landmark_id": "chuaxaloi",
+      "gold_qa_id": "chuaxaloi_kien_thuc_nen_2",
+      "category": "kien_thuc_nen",
+      "question": "Người nào thiết kế công trình này?"
+    },
+    {
+      "id": "p097",
+      "landmark_id": "baotangtphcm",
+      "gold_qa_id": "baotangtphcm_nhan_dien_2",
+      "category": "nhan_dien",
+      "question": "Muốn tới bảo tàng thì đi số nhà mấy, đường gì?"
+    },
+    {
+      "id": "p098",
+      "landmark_id": "baotangtphcm",
+      "gold_qa_id": "baotangtphcm_mo_ta_1",
+      "category": "mo_ta",
+      "question": "Người nào đã vẽ bản thiết kế cho toà nhà này?"
+    },
+    {
+      "id": "p099",
+      "landmark_id": "baotangtphcm",
+      "gold_qa_id": "baotangtphcm_mo_ta_2",
+      "category": "mo_ta",
+      "question": "Lúc mới dựng, công trình dự định dùng vào việc gì?"
+    },
+    {
+      "id": "p100",
+      "landmark_id": "baotangtphcm",
+      "gold_qa_id": "baotangtphcm_kien_thuc_nen_2",
+      "category": "kien_thuc_nen",
+      "question": "Dưới chính quyền Sài Gòn trước 1975, nơi này mang tên gì?"
+    },
+    {
+      "id": "p101",
+      "landmark_id": "baotangtonducthang",
+      "gold_qa_id": "baotangtonducthang_mo_ta_1",
+      "category": "mo_ta",
+      "question": "Nội dung trưng bày ở đây xoay quanh nhân vật nào?"
+    },
+    {
+      "id": "p102",
+      "landmark_id": "baotangtonducthang",
+      "gold_qa_id": "baotangtonducthang_mo_ta_2",
+      "category": "mo_ta",
+      "question": "Số lượng hiện vật đang lưu giữ ở đây là bao nhiêu?"
+    },
+    {
+      "id": "p103",
+      "landmark_id": "baotangtonducthang",
+      "gold_qa_id": "baotangtonducthang_kien_thuc_nen_1",
+      "category": "kien_thuc_nen",
+      "question": "Nơi này ra đời vào năm nào?"
+    },
+    {
+      "id": "p104",
+      "landmark_id": "baotangtonducthang",
+      "gold_qa_id": "baotangtonducthang_kien_thuc_nen_2",
+      "category": "kien_thuc_nen",
+      "question": "Toà nhà chính xưa kia là nhà của ai?"
+    },
+    {
+      "id": "p105",
+      "landmark_id": "benbachdang",
+      "gold_qa_id": "benbachdang_nhan_dien_2",
+      "category": "nhan_dien",
+      "question": "Nơi này nằm dọc theo con sông nào?"
+    },
+    {
+      "id": "p106",
+      "landmark_id": "benbachdang",
+      "gold_qa_id": "benbachdang_mo_ta_2",
+      "category": "mo_ta",
+      "question": "Dịp lễ Tết mọi người hay ra đây để làm gì?"
+    },
+    {
+      "id": "p107",
+      "landmark_id": "benbachdang",
+      "gold_qa_id": "benbachdang_kien_thuc_nen_1",
+      "category": "kien_thuc_nen",
+      "question": "Dưới triều Nguyễn, bến này mang tên gì?"
+    },
+    {
+      "id": "p108",
+      "landmark_id": "benbachdang",
+      "gold_qa_id": "benbachdang_kien_thuc_nen_2",
+      "category": "kien_thuc_nen",
+      "question": "Cái tên Bạch Đằng được dùng cho nơi này từ khi nào?"
+    },
+    {
+      "id": "p109",
+      "landmark_id": "cotcothungu",
+      "gold_qa_id": "cotcothungu_mo_ta_1",
+      "category": "mo_ta",
+      "question": "Lúc đầu công trình này được dùng vào mục đích gì?"
+    },
+    {
+      "id": "p110",
+      "landmark_id": "cotcothungu",
+      "gold_qa_id": "cotcothungu_mo_ta_2",
+      "category": "mo_ta",
+      "question": "Chiều cao của cột là bao nhiêu?"
+    },
+    {
+      "id": "p111",
+      "landmark_id": "cotcothungu",
+      "gold_qa_id": "cotcothungu_kien_thuc_nen_1",
+      "category": "kien_thuc_nen",
+      "question": "Người Pháp dựng công trình này năm nào?"
+    },
+    {
+      "id": "p112",
+      "landmark_id": "cotcothungu",
+      "gold_qa_id": "cotcothungu_kien_thuc_nen_2",
+      "category": "kien_thuc_nen",
+      "question": "Công trình được công nhận là di tích từ năm nào?"
+    },
+    {
+      "id": "p113",
+      "landmark_id": "vietnamquoctu",
+      "gold_qa_id": "vietnamquoctu_nhan_dien_2",
+      "category": "nhan_dien",
+      "question": "Địa chỉ của ngôi chùa này ở đâu?"
+    },
+    {
+      "id": "p114",
+      "landmark_id": "vietnamquoctu",
+      "gold_qa_id": "vietnamquoctu_mo_ta_1",
+      "category": "mo_ta",
+      "question": "Hạng mục kiến trúc nào ở chùa gây ấn tượng nhất?"
+    },
+    {
+      "id": "p115",
+      "landmark_id": "vietnamquoctu",
+      "gold_qa_id": "vietnamquoctu_kien_thuc_nen_1",
+      "category": "kien_thuc_nen",
+      "question": "Lễ động thổ xây chùa diễn ra vào ngày nào?"
+    },
+    {
+      "id": "p116",
+      "landmark_id": "vietnamquoctu",
+      "gold_qa_id": "vietnamquoctu_kien_thuc_nen_2",
+      "category": "kien_thuc_nen",
+      "question": "Vị hòa thượng nào sáng lập ngôi chùa?"
+    },
+    {
+      "id": "p117",
+      "landmark_id": "hoiquannghiaan",
+      "gold_qa_id": "hoiquannghiaan_nhan_dien_2",
+      "category": "nhan_dien",
+      "question": "Số nhà của hội quán là bao nhiêu?"
+    },
+    {
+      "id": "p118",
+      "landmark_id": "hoiquannghiaan",
+      "gold_qa_id": "hoiquannghiaan_mo_ta_1",
+      "category": "mo_ta",
+      "question": "Ở đây chủ yếu thờ vị nào?"
+    },
+    {
+      "id": "p119",
+      "landmark_id": "hoiquannghiaan",
+      "gold_qa_id": "hoiquannghiaan_kien_thuc_nen_1",
+      "category": "kien_thuc_nen",
+      "question": "Những người nào đã lập ra nơi này?"
+    },
+    {
+      "id": "p120",
+      "landmark_id": "hoiquannghiaan",
+      "gold_qa_id": "hoiquannghiaan_kien_thuc_nen_2",
+      "category": "kien_thuc_nen",
+      "question": "Năm nào hội quán được xếp hạng di tích quốc gia?"
+    },
+    {
+      "id": "p121",
+      "landmark_id": "hoiquanonlang",
+      "gold_qa_id": "hoiquanonlang_mo_ta_1",
+      "category": "mo_ta",
+      "question": "Nơi này thờ vị thần nào là chính?"
+    },
+    {
+      "id": "p122",
+      "landmark_id": "hoiquanonlang",
+      "gold_qa_id": "hoiquanonlang_mo_ta_2",
+      "category": "mo_ta",
+      "question": "Phần mái của công trình trông như thế nào?"
+    },
+    {
+      "id": "p123",
+      "landmark_id": "hoiquanonlang",
+      "gold_qa_id": "hoiquanonlang_kien_thuc_nen_1",
+      "category": "kien_thuc_nen",
+      "question": "Hội quán có từ năm bao nhiêu?"
+    },
+    {
+      "id": "p124",
+      "landmark_id": "hoiquanonlang",
+      "gold_qa_id": "hoiquanonlang_kien_thuc_nen_2",
+      "category": "kien_thuc_nen",
+      "question": "Cái tên Ôn Lăng bắt nguồn từ đâu?"
+    },
+    {
+      "id": "p125",
+      "landmark_id": "phodongy",
+      "gold_qa_id": "phodongy_nhan_dien_2",
+      "category": "nhan_dien",
+      "question": "Khu phố này bao gồm những tuyến đường nào?"
+    },
+    {
+      "id": "p126",
+      "landmark_id": "phodongy",
+      "gold_qa_id": "phodongy_mo_ta_1",
+      "category": "mo_ta",
+      "question": "Các cửa hàng ở đây chủ yếu bán thứ gì?"
+    },
+    {
+      "id": "p127",
+      "landmark_id": "phodongy",
+      "gold_qa_id": "phodongy_mo_ta_2",
+      "category": "mo_ta",
+      "question": "Con đường được đặt theo tên nhân vật nào?"
+    },
+    {
+      "id": "p128",
+      "landmark_id": "phodongy",
+      "gold_qa_id": "phodongy_kien_thuc_nen_1",
+      "category": "kien_thuc_nen",
+      "question": "Ngày xưa tuyến đường này là gì?"
+    },
+    {
+      "id": "p129",
+      "landmark_id": "pholongden",
+      "gold_qa_id": "pholongden_mo_ta_1",
+      "category": "mo_ta",
+      "question": "Tại sao người ta gọi nơi đây là phố đèn lồng?"
+    },
+    {
+      "id": "p130",
+      "landmark_id": "pholongden",
+      "gold_qa_id": "pholongden_mo_ta_2",
+      "category": "mo_ta",
+      "question": "Thời điểm nào trong năm con phố nhộn nhịp nhất?"
+    },
+    {
+      "id": "p131",
+      "landmark_id": "pholongden",
+      "gold_qa_id": "pholongden_kien_thuc_nen_1",
+      "category": "kien_thuc_nen",
+      "question": "Con đường mang tên của nhân vật lịch sử nào?"
+    },
+    {
+      "id": "p132",
+      "landmark_id": "pholongden",
+      "gold_qa_id": "pholongden_kien_thuc_nen_2",
+      "category": "kien_thuc_nen",
+      "question": "Người ta bắt đầu gọi đây là phố đèn lồng từ bao giờ?"
+    },
+    {
+      "id": "p133",
+      "landmark_id": "nhathochatam",
+      "gold_qa_id": "nhathochatam_nhan_dien_2",
+      "category": "nhan_dien",
+      "question": "Nhà thờ có số nhà bao nhiêu, trên đường nào?"
+    },
+    {
+      "id": "p134",
+      "landmark_id": "nhathochatam",
+      "gold_qa_id": "nhathochatam_mo_ta_1",
+      "category": "mo_ta",
+      "question": "Lối kiến trúc của nhà thờ có điểm gì khác lạ?"
+    },
+    {
+      "id": "p135",
+      "landmark_id": "nhathochatam",
+      "gold_qa_id": "nhathochatam_mo_ta_2",
+      "category": "mo_ta",
+      "question": "Cái tên Cha Tam xuất phát từ đâu?"
+    },
+    {
+      "id": "p136",
+      "landmark_id": "nhathochatam",
+      "gold_qa_id": "nhathochatam_kien_thuc_nen_1",
+      "category": "kien_thuc_nen",
+      "question": "Nhà thờ được cung hiến vào năm nào?"
+    },
+    {
+      "id": "p137",
+      "landmark_id": "caumong",
+      "gold_qa_id": "caumong_nhan_dien_2",
+      "category": "nhan_dien",
+      "question": "Cây cầu này bắc ngang con kênh nào?"
+    },
+    {
+      "id": "p138",
+      "landmark_id": "caumong",
+      "gold_qa_id": "caumong_mo_ta_1",
+      "category": "mo_ta",
+      "question": "Tên gọi Mống của cầu có ý nghĩa gì?"
+    },
+    {
+      "id": "p139",
+      "landmark_id": "caumong",
+      "gold_qa_id": "caumong_mo_ta_2",
+      "category": "mo_ta",
+      "question": "Chiều dài cây cầu là bao nhiêu?"
+    },
+    {
+      "id": "p140",
+      "landmark_id": "caumong",
+      "gold_qa_id": "caumong_kien_thuc_nen_1",
+      "category": "kien_thuc_nen",
+      "question": "Công ty nào đã đầu tư xây cây cầu này?"
+    },
+    {
+      "id": "p141",
+      "landmark_id": "caubason",
+      "gold_qa_id": "caubason_mo_ta_1",
+      "category": "mo_ta",
+      "question": "Cây cầu này có kết cấu kiểu gì?"
+    },
+    {
+      "id": "p142",
+      "landmark_id": "caubason",
+      "gold_qa_id": "caubason_mo_ta_2",
+      "category": "mo_ta",
+      "question": "Tổng chiều dài cây cầu là bao nhiêu?"
+    },
+    {
+      "id": "p143",
+      "landmark_id": "caubason",
+      "gold_qa_id": "caubason_kien_thuc_nen_1",
+      "category": "kien_thuc_nen",
+      "question": "Cầu chính thức thông xe vào năm nào?"
+    },
+    {
+      "id": "p144",
+      "landmark_id": "caubason",
+      "gold_qa_id": "caubason_kien_thuc_nen_2",
+      "category": "kien_thuc_nen",
+      "question": "Trước khi mang tên Ba Son, cầu được gọi là gì?"
+    },
+    {
+      "id": "p145",
+      "landmark_id": "suoitien",
+      "gold_qa_id": "suoitien_nhan_dien_2",
+      "category": "nhan_dien",
+      "question": "Khu du lịch này có địa chỉ ở đâu?"
+    },
+    {
+      "id": "p146",
+      "landmark_id": "suoitien",
+      "gold_qa_id": "suoitien_mo_ta_1",
+      "category": "mo_ta",
+      "question": "Các công trình ở đây lấy cảm hứng từ đâu?"
+    },
+    {
+      "id": "p147",
+      "landmark_id": "suoitien",
+      "gold_qa_id": "suoitien_mo_ta_2",
+      "category": "mo_ta",
+      "question": "Biển nhân tạo ở đây có điều gì đáng chú ý?"
+    },
+    {
+      "id": "p148",
+      "landmark_id": "suoitien",
+      "gold_qa_id": "suoitien_kien_thuc_nen_1",
+      "category": "kien_thuc_nen",
+      "question": "Nơi này khởi đầu từ năm nào và từ cơ sở gì?"
+    },
+    {
+      "id": "p149",
+      "landmark_id": "chuabuulong",
+      "gold_qa_id": "chuabuulong_mo_ta_1",
+      "category": "mo_ta",
+      "question": "Ngôi tháp lớn trong chùa tên là gì và cao bao nhiêu?"
+    },
+    {
+      "id": "p150",
+      "landmark_id": "chuabuulong",
+      "gold_qa_id": "chuabuulong_mo_ta_2",
+      "category": "mo_ta",
+      "question": "Phong cách kiến trúc của chùa lấy cảm hứng từ những nước nào?"
+    },
+    {
+      "id": "p151",
+      "landmark_id": "chuabuulong",
+      "gold_qa_id": "chuabuulong_kien_thuc_nen_1",
+      "category": "kien_thuc_nen",
+      "question": "Người nào lập ra ngôi chùa và vào năm nào?"
+    },
+    {
+      "id": "p152",
+      "landmark_id": "chuabuulong",
+      "gold_qa_id": "chuabuulong_kien_thuc_nen_2",
+      "category": "kien_thuc_nen",
+      "question": "Chùa theo hệ phái nào của đạo Phật?"
+    },
+    {
+      "id": "p153",
+      "landmark_id": "causanhsao",
+      "gold_qa_id": "causanhsao_nhan_dien_2",
+      "category": "nhan_dien",
+      "question": "Cây cầu nằm trong khu nào của thành phố?"
+    },
+    {
+      "id": "p154",
+      "landmark_id": "causanhsao",
+      "gold_qa_id": "causanhsao_mo_ta_1",
+      "category": "mo_ta",
+      "question": "Cái tên Ánh Sao đến từ đâu?"
+    },
+    {
+      "id": "p155",
+      "landmark_id": "causanhsao",
+      "gold_qa_id": "causanhsao_kien_thuc_nen_1",
+      "category": "kien_thuc_nen",
+      "question": "Cây cầu nối hai khu nào với nhau?"
+    },
+    {
+      "id": "p156",
+      "landmark_id": "causanhsao",
+      "gold_qa_id": "causanhsao_kien_thuc_nen_2",
+      "category": "kien_thuc_nen",
+      "question": "Cầu bắt đầu thi công vào thời điểm nào?"
+    },
+    {
+      "id": "p157",
+      "landmark_id": "hobannguyet",
+      "gold_qa_id": "hobannguyet_nhan_dien_2",
+      "category": "nhan_dien",
+      "question": "Hồ này nằm trong khu đô thị nào?"
+    },
+    {
+      "id": "p158",
+      "landmark_id": "hobannguyet",
+      "gold_qa_id": "hobannguyet_mo_ta_1",
+      "category": "mo_ta",
+      "question": "Khu hồ được quy hoạch theo hình mẫu của nơi nào?"
+    },
+    {
+      "id": "p159",
+      "landmark_id": "hobannguyet",
+      "gold_qa_id": "hobannguyet_mo_ta_2",
+      "category": "mo_ta",
+      "question": "Các toà nhà quanh hồ được sắp xếp ra sao?"
+    },
+    {
+      "id": "p160",
+      "landmark_id": "hobannguyet",
+      "gold_qa_id": "hobannguyet_kien_thuc_nen_1",
+      "category": "kien_thuc_nen",
+      "question": "Diện tích khu hồ là bao nhiêu?"
+    },
+    {
+      "id": "p161",
+      "landmark_id": "damsen",
+      "gold_qa_id": "damsen_mo_ta_1",
+      "category": "mo_ta",
+      "question": "Diện tích của công viên là bao nhiêu hecta?"
+    },
+    {
+      "id": "p162",
+      "landmark_id": "damsen",
+      "gold_qa_id": "damsen_mo_ta_2",
+      "category": "mo_ta",
+      "question": "Hòn non bộ ở đây cao bao nhiêu và có gì bên trong?"
+    },
+    {
+      "id": "p163",
+      "landmark_id": "damsen",
+      "gold_qa_id": "damsen_kien_thuc_nen_1",
+      "category": "kien_thuc_nen",
+      "question": "Khu đất này trước 1975 trông như thế nào?"
+    },
+    {
+      "id": "p164",
+      "landmark_id": "damsen",
+      "gold_qa_id": "damsen_kien_thuc_nen_2",
+      "category": "kien_thuc_nen",
+      "question": "Công viên bắt đầu đón khách từ năm nào?"
+    },
+    {
+      "id": "p165",
+      "landmark_id": "congviengiadinh",
+      "gold_qa_id": "congviengiadinh_nhan_dien_2",
+      "category": "nhan_dien",
+      "question": "Lối vào chính của công viên nằm ở đường nào?"
+    },
+    {
+      "id": "p166",
+      "landmark_id": "congviengiadinh",
+      "gold_qa_id": "congviengiadinh_mo_ta_1",
+      "category": "mo_ta",
+      "question": "Trong công viên có khoảng bao nhiêu cây?"
+    },
+    {
+      "id": "p167",
+      "landmark_id": "congviengiadinh",
+      "gold_qa_id": "congviengiadinh_kien_thuc_nen_1",
+      "category": "kien_thuc_nen",
+      "question": "Ngày trước khu đất này là sân gì?"
+    },
+    {
+      "id": "p168",
+      "landmark_id": "congviengiadinh",
+      "gold_qa_id": "congviengiadinh_kien_thuc_nen_2",
+      "category": "kien_thuc_nen",
+      "question": "Công viên chính thức được thành lập năm nào?"
+    },
+    {
+      "id": "p169",
+      "landmark_id": "trusoubndtphcm",
+      "gold_qa_id": "trusoubndtphcm_nhan_dien_2",
+      "category": "nhan_dien",
+      "question": "Toà nhà này có số nhà bao nhiêu, trên đường nào?"
+    },
+    {
+      "id": "p170",
+      "landmark_id": "trusoubndtphcm",
+      "gold_qa_id": "trusoubndtphcm_mo_ta_1",
+      "category": "mo_ta",
+      "question": "Kiến trúc toà nhà được mô phỏng theo công trình ở Pháp nào?"
+    },
+    {
+      "id": "p171",
+      "landmark_id": "trusoubndtphcm",
+      "gold_qa_id": "trusoubndtphcm_kien_thuc_nen_1",
+      "category": "kien_thuc_nen",
+      "question": "Việc xây dựng toà nhà kéo dài từ năm nào đến năm nào?"
+    },
+    {
+      "id": "p172",
+      "landmark_id": "trusoubndtphcm",
+      "gold_qa_id": "trusoubndtphcm_kien_thuc_nen_2",
+      "category": "kien_thuc_nen",
+      "question": "Người Pháp gọi toà nhà này bằng tên gì?"
+    },
+    {
+      "id": "p173",
+      "landmark_id": "hoconrua",
+      "gold_qa_id": "hoconrua_nhan_dien_2",
+      "category": "nhan_dien",
+      "question": "Hồ nằm ở ngã giao của những con đường nào?"
+    },
+    {
+      "id": "p174",
+      "landmark_id": "hoconrua",
+      "gold_qa_id": "hoconrua_mo_ta_1",
+      "category": "mo_ta",
+      "question": "Ngọn tháp giữa hồ cao chừng bao nhiêu?"
+    },
+    {
+      "id": "p175",
+      "landmark_id": "hoconrua",
+      "gold_qa_id": "hoconrua_kien_thuc_nen_1",
+      "category": "kien_thuc_nen",
+      "question": "Dưới triều Nguyễn, vị trí này từng là gì?"
+    },
+    {
+      "id": "p176",
+      "landmark_id": "hoconrua",
+      "gold_qa_id": "hoconrua_kien_thuc_nen_2",
+      "category": "kien_thuc_nen",
+      "question": "Công trình người Pháp dựng ở đây năm 1878 là gì?"
+    },
+    {
+      "id": "p177",
+      "landmark_id": "langongbachieu",
+      "gold_qa_id": "langongbachieu_mo_ta_1",
+      "category": "mo_ta",
+      "question": "Nơi này thờ nhân vật lịch sử nào?"
+    },
+    {
+      "id": "p178",
+      "landmark_id": "langongbachieu",
+      "gold_qa_id": "langongbachieu_mo_ta_2",
+      "category": "mo_ta",
+      "question": "Khu lăng được bố cục gồm những hạng mục nào?"
+    },
+    {
+      "id": "p179",
+      "landmark_id": "langongbachieu",
+      "gold_qa_id": "langongbachieu_kien_thuc_nen_1",
+      "category": "kien_thuc_nen",
+      "question": "Tên gọi Bà Chiểu của lăng bắt nguồn từ đâu?"
+    },
+    {
+      "id": "p180",
+      "landmark_id": "langongbachieu",
+      "gold_qa_id": "langongbachieu_kien_thuc_nen_2",
+      "category": "kien_thuc_nen",
+      "question": "Lăng được công nhận di tích quốc gia vào năm nào?"
+    },
+    {
+      "id": "p181",
+      "landmark_id": "nhathohuyensi",
+      "gold_qa_id": "nhathohuyensi_mo_ta_1",
+      "category": "mo_ta",
+      "question": "Mặt tiền nhà thờ được ốp bằng vật liệu gì?"
+    },
+    {
+      "id": "p182",
+      "landmark_id": "nhathohuyensi",
+      "gold_qa_id": "nhathohuyensi_mo_ta_2",
+      "category": "mo_ta",
+      "question": "Tên gọi Huyện Sỹ có nguồn gốc từ đâu?"
+    },
+    {
+      "id": "p183",
+      "landmark_id": "nhathohuyensi",
+      "gold_qa_id": "nhathohuyensi_kien_thuc_nen_1",
+      "category": "kien_thuc_nen",
+      "question": "Nhà thờ khởi công và khánh thành vào những năm nào?"
+    },
+    {
+      "id": "p184",
+      "landmark_id": "nhathohuyensi",
+      "gold_qa_id": "nhathohuyensi_kien_thuc_nen_2",
+      "category": "kien_thuc_nen",
+      "question": "Người nào vẽ thiết kế nhà thờ?"
+    },
+    {
+      "id": "p185",
+      "landmark_id": "denmariamman",
+      "gold_qa_id": "denmariamman_nhan_dien_2",
+      "category": "nhan_dien",
+      "question": "Địa chỉ của ngôi đền là gì?"
+    },
+    {
+      "id": "p186",
+      "landmark_id": "denmariamman",
+      "gold_qa_id": "denmariamman_mo_ta_1",
+      "category": "mo_ta",
+      "question": "Nữ thần được thờ ở đây là ai?"
+    },
+    {
+      "id": "p187",
+      "landmark_id": "denmariamman",
+      "gold_qa_id": "denmariamman_mo_ta_2",
+      "category": "mo_ta",
+      "question": "Ngọn tháp ở cổng đền cao khoảng bao nhiêu?"
+    },
+    {
+      "id": "p188",
+      "landmark_id": "denmariamman",
+      "gold_qa_id": "denmariamman_kien_thuc_nen_1",
+      "category": "kien_thuc_nen",
+      "question": "Cộng đồng nào đã dựng nên ngôi đền?"
+    },
+    {
+      "id": "p189",
+      "landmark_id": "chotandinh",
+      "gold_qa_id": "chotandinh_mo_ta_1",
+      "category": "mo_ta",
+      "question": "Mặt trước của chợ trông như thế nào?"
+    },
+    {
+      "id": "p190",
+      "landmark_id": "chotandinh",
+      "gold_qa_id": "chotandinh_mo_ta_2",
+      "category": "mo_ta",
+      "question": "Người ta hay đến chợ này để mua gì?"
+    },
+    {
+      "id": "p191",
+      "landmark_id": "chotandinh",
+      "gold_qa_id": "chotandinh_kien_thuc_nen_1",
+      "category": "kien_thuc_nen",
+      "question": "Trước kia chợ mang tên gì?"
+    },
+    {
+      "id": "p192",
+      "landmark_id": "chotandinh",
+      "gold_qa_id": "chotandinh_kien_thuc_nen_2",
+      "category": "kien_thuc_nen",
+      "question": "Ngôi chợ hiện nay khánh thành ngày nào?"
+    },
+    {
+      "id": "p193",
+      "landmark_id": "baotangphununambo",
+      "gold_qa_id": "baotangphununambo_nhan_dien_2",
+      "category": "nhan_dien",
+      "question": "Bảo tàng có số nhà bao nhiêu, trên đường nào?"
+    },
+    {
+      "id": "p194",
+      "landmark_id": "baotangphununambo",
+      "gold_qa_id": "baotangphununambo_mo_ta_2",
+      "category": "mo_ta",
+      "question": "Bộ sưu tập đặc sắc nhất của bảo tàng là gì?"
+    },
+    {
+      "id": "p195",
+      "landmark_id": "baotangphununambo",
+      "gold_qa_id": "baotangphununambo_kien_thuc_nen_1",
+      "category": "kien_thuc_nen",
+      "question": "Bảo tàng được hình thành từ đâu?"
+    },
+    {
+      "id": "p196",
+      "landmark_id": "baotangphununambo",
+      "gold_qa_id": "baotangphununambo_kien_thuc_nen_2",
+      "category": "kien_thuc_nen",
+      "question": "Tổng số hiện vật bảo tàng đang quản lý là bao nhiêu?"
+    },
+    {
+      "id": "p197",
+      "landmark_id": "nhathothuduc",
+      "gold_qa_id": "nhathothuduc_nhan_dien_2",
+      "category": "nhan_dien",
+      "question": "Nhà thờ toạ lạc trên tuyến đường nào?"
+    },
+    {
+      "id": "p198",
+      "landmark_id": "nhathothuduc",
+      "gold_qa_id": "nhathothuduc_mo_ta_1",
+      "category": "mo_ta",
+      "question": "Nhà thờ được xây theo lối kiến trúc gì?"
+    },
+    {
+      "id": "p199",
+      "landmark_id": "nhathothuduc",
+      "gold_qa_id": "nhathothuduc_kien_thuc_nen_1",
+      "category": "kien_thuc_nen",
+      "question": "Công trình này có từ năm bao nhiêu?"
+    },
+    {
+      "id": "p200",
+      "landmark_id": "nhathothuduc",
+      "gold_qa_id": "nhathothuduc_kien_thuc_nen_2",
+      "category": "kien_thuc_nen",
+      "question": "Hai cánh của nhà thờ được xây thêm vào khoảng thời gian nào?"
+    },
+    {
+      "id": "p201",
+      "landmark_id": "baotangaodai",
+      "gold_qa_id": "baotangaodai_mo_ta_1",
+      "category": "mo_ta",
+      "question": "Ở đây có khoảng bao nhiêu chiếc áo dài được trưng bày?"
+    },
+    {
+      "id": "p202",
+      "landmark_id": "baotangaodai",
+      "gold_qa_id": "baotangaodai_mo_ta_2",
+      "category": "mo_ta",
+      "question": "Lối kiến trúc của bảo tàng lấy cảm hứng từ đâu?"
+    },
+    {
+      "id": "p203",
+      "landmark_id": "baotangaodai",
+      "gold_qa_id": "baotangaodai_kien_thuc_nen_1",
+      "category": "kien_thuc_nen",
+      "question": "Người nào lập ra bảo tàng này?"
+    },
+    {
+      "id": "p204",
+      "landmark_id": "baotangaodai",
+      "gold_qa_id": "baotangaodai_kien_thuc_nen_2",
+      "category": "kien_thuc_nen",
+      "question": "Bảo tàng mở cửa đón khách lần đầu vào ngày nào?"
+    },
+    {
+      "id": "p205",
+      "landmark_id": "congvienthuthiem",
+      "gold_qa_id": "congvienthuthiem_nhan_dien_2",
+      "category": "nhan_dien",
+      "question": "Công viên kéo dài bao xa dọc bờ sông?"
+    },
+    {
+      "id": "p206",
+      "landmark_id": "congvienthuthiem",
+      "gold_qa_id": "congvienthuthiem_mo_ta_1",
+      "category": "mo_ta",
+      "question": "Trong công viên có những khu vui chơi, cảnh quan gì?"
+    },
+    {
+      "id": "p207",
+      "landmark_id": "congvienthuthiem",
+      "gold_qa_id": "congvienthuthiem_kien_thuc_nen_1",
+      "category": "kien_thuc_nen",
+      "question": "Công viên chính thức mở cửa từ ngày nào?"
+    },
+    {
+      "id": "p208",
+      "landmark_id": "congvienthuthiem",
+      "gold_qa_id": "congvienthuthiem_kien_thuc_nen_2",
+      "category": "kien_thuc_nen",
+      "question": "Kinh phí xây dựng công viên là bao nhiêu và lấy từ đâu?"
+    },
+    {
+      "id": "p209",
+      "landmark_id": "namthiennhattru",
+      "gold_qa_id": "namthiennhattru_mo_ta_1",
+      "category": "mo_ta",
+      "question": "Ngôi chùa được xây phỏng theo chùa nào?"
+    },
+    {
+      "id": "p210",
+      "landmark_id": "namthiennhattru",
+      "gold_qa_id": "namthiennhattru_mo_ta_2",
+      "category": "mo_ta",
+      "question": "Cột chống của chùa làm từ chất liệu gì?"
+    },
+    {
+      "id": "p211",
+      "landmark_id": "namthiennhattru",
+      "gold_qa_id": "namthiennhattru_kien_thuc_nen_1",
+      "category": "kien_thuc_nen",
+      "question": "Vị hòa thượng nào đã lập nên chùa?"
+    },
+    {
+      "id": "p212",
+      "landmark_id": "namthiennhattru",
+      "gold_qa_id": "namthiennhattru_kien_thuc_nen_2",
+      "category": "kien_thuc_nen",
+      "question": "Người nào thiết kế ngôi chùa?"
+    }
+  ]
+}

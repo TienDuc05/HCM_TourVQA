@@ -1,0 +1,291 @@
+{
+ "description": "V5.16: tên ngắn / tên gọi khác người dùng hay gõ trong câu hỏi (so khớp không dấu, theo ranh giới từ). Dùng cho ai_engine.question_mentions(): câu hỏi nêu tên địa danh nằm trong top-5 nhận diện ảnh thì dùng địa danh đó khi ảnh bị từ chối/nhận sang nơi khác. Tránh tên dễ trùng (vd 'Thiên Hậu' — Hội quán Ôn Lăng cũng thờ Thiên Hậu).",
+ "aliases": {
+  "dinhdoclap": [
+   "Dinh Độc Lập",
+   "Dinh Thống Nhất",
+   "Independence Palace",
+   "Reunification Palace"
+  ],
+  "nhatho": [
+   "Nhà thờ Đức Bà",
+   "Nhà thờ Lớn Sài Gòn",
+   "Vương cung thánh đường Chính tòa Đức Bà",
+   "Notre Dame"
+  ],
+  "buudien": [
+   "Bưu điện Sài Gòn",
+   "Bưu điện trung tâm",
+   "Bưu điện Thành phố",
+   "Central Post Office"
+  ],
+  "chobenthanh": [
+   "Chợ Bến Thành",
+   "Ben Thanh Market"
+  ],
+  "nguyenhue": [
+   "Phố đi bộ Nguyễn Huệ",
+   "phố đi bộ",
+   "đường Nguyễn Huệ",
+   "Nguyen Hue"
+  ],
+  "nhahat": [
+   "Nhà hát Thành phố",
+   "Nhà hát Lớn",
+   "Opera House"
+  ],
+  "bennharong": [
+   "Bến Nhà Rồng",
+   "Nhà Rồng",
+   "Bảo tàng Hồ Chí Minh"
+  ],
+  "baotangchungtich": [
+   "Bảo tàng Chứng tích Chiến tranh",
+   "Bảo tàng Chứng tích",
+   "War Remnants"
+  ],
+  "landmark81": [
+   "Landmark 81",
+   "Landmark81",
+   "Vincom Landmark"
+  ],
+  "bitexco": [
+   "Bitexco",
+   "Saigon Skydeck"
+  ],
+  "chuangochoang": [
+   "Chùa Ngọc Hoàng",
+   "Phước Hải Tự",
+   "chùa Phước Hải",
+   "Jade Emperor"
+  ],
+  "chuabathienhau": [
+   "Chùa Bà Thiên Hậu",
+   "Chùa Bà Chợ Lớn",
+   "Tuệ Thành hội quán"
+  ],
+  "thaocamvien": [
+   "Thảo Cầm Viên",
+   "Sở thú Sài Gòn",
+   "Saigon Zoo"
+  ],
+  "diadaocuchi": [
+   "Địa đạo Củ Chi",
+   "Cu Chi Tunnels"
+  ],
+  "baotanglichsu": [
+   "Bảo tàng Lịch sử",
+   "History Museum"
+  ],
+  "baotangtphcm": [
+   "Bảo tàng Thành phố Hồ Chí Minh",
+   "Bảo tàng Thành phố",
+   "Bảo tàng TP.HCM",
+   "Dinh Gia Long"
+  ],
+  "baotangmythuat": [
+   "Bảo tàng Mỹ thuật",
+   "Museum of Fine Arts"
+  ],
+  "baotangtonducthang": [
+   "Bảo tàng Tôn Đức Thắng"
+  ],
+  "benbachdang": [
+   "Bến Bạch Đằng",
+   "công viên Bạch Đằng"
+  ],
+  "cotcothungu": [
+   "Cột cờ Thủ Ngữ"
+  ],
+  "nhathotandinh": [
+   "Nhà thờ Tân Định",
+   "nhà thờ màu hồng"
+  ],
+  "chuavinhnghiem": [
+   "Chùa Vĩnh Nghiêm"
+  ],
+  "vietnamquoctu": [
+   "Việt Nam Quốc Tự"
+  ],
+  "chuagiaclam": [
+   "Chùa Giác Lâm"
+  ],
+  "chobinhtay": [
+   "Chợ Bình Tây",
+   "Chợ Lớn Mới",
+   "Binh Tay Market"
+  ],
+  "hoiquannghiaan": [
+   "Hội quán Nghĩa An",
+   "Miếu Quan Đế"
+  ],
+  "hoiquanonlang": [
+   "Hội quán Ôn Lăng"
+  ],
+  "phodongy": [
+   "Phố Đông y",
+   "phố Hải Thượng Lãn Ông",
+   "phố thuốc bắc"
+  ],
+  "pholongden": [
+   "Phố lồng đèn",
+   "phố đèn lồng",
+   "phố Lương Nhữ Học"
+  ],
+  "nhathochatam": [
+   "Nhà thờ Cha Tam"
+  ],
+  "caumong": [
+   "Cầu Mống"
+  ],
+  "caubason": [
+   "Cầu Ba Son",
+   "Cầu Thủ Thiêm 2"
+  ],
+  "congvienthuthiem": [
+   "Công viên bờ sông Thủ Thiêm",
+   "công viên Thủ Thiêm",
+   "Thu Thiem Riverside Park"
+  ],
+  "baotangaodai": [
+   "Bảo tàng Áo dài",
+   "Ao Dai Museum"
+  ],
+  "suoitien": [
+   "Suối Tiên"
+  ],
+  "chuabuulong": [
+   "Chùa Bửu Long",
+   "Thiền viện Bửu Long"
+  ],
+  "causanhsao": [
+   "Cầu Ánh Sao",
+   "Starlight Bridge"
+  ],
+  "hobannguyet": [
+   "Hồ Bán Nguyệt",
+   "Crescent Lake"
+  ],
+  "damsen": [
+   "Đầm Sen"
+  ],
+  "congviengiadinh": [
+   "Công viên Gia Định"
+  ],
+  "trusoubndtphcm": [
+   "Trụ sở Ủy ban nhân dân",
+   "Trụ sở UBND",
+   "Ủy ban nhân dân Thành phố",
+   "UBND Thành phố",
+   "Dinh xã Tây",
+   "City Hall"
+  ],
+  "hoconrua": [
+   "Hồ Con Rùa",
+   "Công trường Quốc tế"
+  ],
+  "langongbachieu": [
+   "Lăng Ông Bà Chiểu",
+   "Lăng Ông",
+   "Lăng Lê Văn Duyệt",
+   "Lăng Tả quân"
+  ],
+  "chuaxaloi": [
+   "Chùa Xá Lợi"
+  ],
+  "nhathohuyensi": [
+   "Nhà thờ Huyện Sỹ",
+   "Nhà thờ Huyện Sĩ"
+  ],
+  "denmariamman": [
+   "Đền Mariamman",
+   "Đền Bà Ấn"
+  ],
+  "chotandinh": [
+   "Chợ Tân Định"
+  ],
+  "baotangphununambo": [
+   "Bảo tàng Phụ nữ Nam Bộ",
+   "Bảo tàng Phụ nữ"
+  ],
+  "nhathothuduc": [
+   "Nhà thờ Thủ Đức"
+  ],
+  "namthiennhattru": [
+   "Nam Thiên Nhất Trụ",
+   "chùa Một Cột Thủ Đức"
+  ],
+  "dentranhungdao": [
+   "Đền thờ Trần Hưng Đạo",
+   "Đền Trần Hưng Đạo",
+   "Đền Đức Thánh Trần",
+   "Tran Hung Dao Temple"
+  ],
+  "congvientaodan": [
+   "Công viên Tao Đàn",
+   "Vườn Tao Đàn",
+   "Công viên Văn hóa Tao Đàn",
+   "Tao Dan Park"
+  ],
+  "chuagiacvien": [
+   "Chùa Giác Viên",
+   "Tổ đình Giác Viên",
+   "Chùa Hố Đất",
+   "Giac Vien Pagoda"
+  ],
+  "congvienlethirieng": [
+   "Công viên Lê Thị Riêng",
+   "Công viên Văn hóa Lê Thị Riêng",
+   "Le Thi Rieng Park"
+  ],
+  "chuaphungson": [
+   "Chùa Phụng Sơn",
+   "Phụng Sơn Tự",
+   "Chùa Gò",
+   "Phung Son Pagoda"
+  ],
+  "khachsancontinental": [
+   "Khách sạn Continental",
+   "Continental Saigon",
+   "Hotel Continental",
+   "Đại Lục Lữ Quán"
+  ],
+  "khachsanrex": [
+   "Khách sạn Rex",
+   "Rex Hotel",
+   "Rex Sài Gòn"
+  ],
+  "hoiquannhiphu": [
+   "Hội quán Nhị Phủ",
+   "Miếu Nhị Phủ",
+   "Chùa Ông Bổn",
+   "Nhi Phu Temple"
+  ],
+  "gasaigon": [
+   "Ga Sài Gòn",
+   "Ga Hòa Hưng",
+   "ga xe lửa Sài Gòn",
+   "Saigon Railway Station"
+  ],
+  "khachsancaravelle": [
+   "Khách sạn Caravelle",
+   "Caravelle Sài Gòn",
+   "Caravelle Hotel",
+   "Khách sạn Độc Lập"
+  ],
+  "kenhnhieuloc": [
+   "Kênh Nhiêu Lộc",
+   "Kênh Nhiêu Lộc – Thị Nghè",
+   "Kênh Nhiêu Lộc - Thị Nghè",
+   "rạch Thị Nghè",
+   "Nhieu Loc canal"
+  ],
+  "rungsaccangio": [
+   "Rừng Sác",
+   "Rừng Sác Cần Giờ",
+   "Rừng ngập mặn Cần Giờ",
+   "Khu dự trữ sinh quyển Cần Giờ",
+   "Can Gio mangrove"
+  ]
+ }
+}

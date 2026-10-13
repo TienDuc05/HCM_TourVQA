@@ -1,0 +1,480 @@
+{
+  "version": "5.7",
+  "known_test_images": 141,
+  "closed_set_top1": 0.8581560283687943,
+  "top1_known_accuracy": 0.7446808510638298,
+  "top1_known_accuracy_ci95": [
+    0.6668825936842737,
+    0.8094998820685486
+  ],
+  "top5_recall": 0.9716312056737588,
+  "known_rejected_rate": 0.22695035460992907,
+  "known_misidentified_rate": 0.028368794326241134,
+  "unknown_test_images": 93,
+  "unknown_detection_recall": 0.7849462365591398,
+  "unknown_false_positive_rate": 0.21505376344086022,
+  "unknown_false_positive_rate_ci95": [
+    0.14374913397362912,
+    0.30896540192829725
+  ],
+  "balanced": 0.7648135438114847,
+  "auto_or_suggest_top3": 0.9219858156028369,
+  "auto_or_suggest_top5": 0.950354609929078,
+  "auroc_score": 0.8028673835125448,
+  "auroc_margin": 0.8376420346221307,
+  "reject_reasons_unknown": {
+    "margin_too_small": 70,
+    "accepted": 20,
+    "closer_to_background": 3
+  },
+  "reject_reasons_known": {
+    "accepted": 109,
+    "margin_too_small": 31,
+    "closer_to_background": 1
+  },
+  "thresholds": {
+    "fusion_weight": 1.0,
+    "accept_score": 0.518515,
+    "accept_margin": 0.060428,
+    "require_agreement": false,
+    "zero_shot_score": 0.245,
+    "zero_shot_margin": 0.01,
+    "background_margin": -0.015005
+  },
+  "thresholds_source": "calibrated",
+  "thresholds_warnings": [],
+  "legacy_v56": {
+    "known_test_images": 141,
+    "closed_set_top1": 0.8439716312056738,
+    "top1_known_accuracy": 0.5602836879432624,
+    "top1_known_accuracy_ci95": [
+      0.4778339400634833,
+      0.6395356554118499
+    ],
+    "top5_recall": 0.9645390070921985,
+    "known_rejected_rate": 0.40425531914893614,
+    "known_misidentified_rate": 0.03546099290780142,
+    "unknown_test_images": 93,
+    "unknown_detection_recall": 0.7634408602150538,
+    "unknown_false_positive_rate": 0.23655913978494625,
+    "unknown_false_positive_rate_ci95": [
+      0.16172548448287755,
+      0.3322936147472054
+    ],
+    "balanced": 0.6618622740791581,
+    "auto_or_suggest_top3": 0.9078014184397163,
+    "auto_or_suggest_top5": 0.9290780141843972
+  },
+  "unknown_sets": {
+    "validation_images": 170,
+    "validation_landmarks": 42,
+    "test_images": 93,
+    "test_landmarks": 21,
+    "overlap": []
+  },
+  "errors": [],
+  "per_class": {
+    "dinhdoclap": {
+      "landmark": "Dinh Độc Lập",
+      "correct": 4,
+      "total": 4,
+      "accuracy": 1.0
+    },
+    "nhatho": {
+      "landmark": "Nhà thờ Đức Bà Sài Gòn",
+      "correct": 4,
+      "total": 4,
+      "accuracy": 1.0
+    },
+    "buudien": {
+      "landmark": "Bưu điện trung tâm Sài Gòn",
+      "correct": 3,
+      "total": 4,
+      "accuracy": 0.75
+    },
+    "chobenthanh": {
+      "landmark": "Chợ Bến Thành",
+      "correct": 4,
+      "total": 4,
+      "accuracy": 1.0
+    },
+    "nguyenhue": {
+      "landmark": "Phố đi bộ Nguyễn Huệ",
+      "correct": 2,
+      "total": 3,
+      "accuracy": 0.6666666666666666
+    },
+    "nhahat": {
+      "landmark": "Nhà hát Thành phố Hồ Chí Minh",
+      "correct": 4,
+      "total": 4,
+      "accuracy": 1.0
+    },
+    "bennharong": {
+      "landmark": "Bến Nhà Rồng",
+      "correct": 1,
+      "total": 2,
+      "accuracy": 0.5
+    },
+    "baotangchungtich": {
+      "landmark": "Bảo tàng Chứng tích Chiến tranh",
+      "correct": 1,
+      "total": 3,
+      "accuracy": 0.3333333333333333
+    },
+    "landmark81": {
+      "landmark": "Landmark 81",
+      "correct": 3,
+      "total": 3,
+      "accuracy": 1.0
+    },
+    "bitexco": {
+      "landmark": "Bitexco Financial Tower",
+      "correct": 3,
+      "total": 3,
+      "accuracy": 1.0
+    },
+    "chuangochoang": {
+      "landmark": "Chùa Ngọc Hoàng",
+      "correct": 1,
+      "total": 2,
+      "accuracy": 0.5
+    },
+    "chuabathienhau": {
+      "landmark": "Chùa Bà Thiên Hậu",
+      "correct": 0,
+      "total": 2,
+      "accuracy": 0.0
+    },
+    "thaocamvien": {
+      "landmark": "Thảo Cầm Viên Sài Gòn",
+      "correct": 1,
+      "total": 2,
+      "accuracy": 0.5
+    },
+    "diadaocuchi": {
+      "landmark": "Địa đạo Củ Chi",
+      "correct": 2,
+      "total": 2,
+      "accuracy": 1.0
+    },
+    "baotanglichsu": {
+      "landmark": "Bảo tàng Lịch sử Thành phố Hồ Chí Minh",
+      "correct": 2,
+      "total": 2,
+      "accuracy": 1.0
+    },
+    "baotangtphcm": {
+      "landmark": "Bảo tàng Thành phố Hồ Chí Minh",
+      "correct": 2,
+      "total": 2,
+      "accuracy": 1.0
+    },
+    "baotangmythuat": {
+      "landmark": "Bảo tàng Mỹ thuật Thành phố Hồ Chí Minh",
+      "correct": 3,
+      "total": 3,
+      "accuracy": 1.0
+    },
+    "baotangtonducthang": {
+      "landmark": "Bảo tàng Tôn Đức Thắng",
+      "correct": 1,
+      "total": 1,
+      "accuracy": 1.0
+    },
+    "benbachdang": {
+      "landmark": "Bến Bạch Đằng",
+      "correct": 3,
+      "total": 3,
+      "accuracy": 1.0
+    },
+    "cotcothungu": {
+      "landmark": "Cột cờ Thủ Ngữ",
+      "correct": 0,
+      "total": 1,
+      "accuracy": 0.0
+    },
+    "nhathotandinh": {
+      "landmark": "Nhà thờ Tân Định",
+      "correct": 1,
+      "total": 2,
+      "accuracy": 0.5
+    },
+    "chuavinhnghiem": {
+      "landmark": "Chùa Vĩnh Nghiêm",
+      "correct": 2,
+      "total": 3,
+      "accuracy": 0.6666666666666666
+    },
+    "vietnamquoctu": {
+      "landmark": "Việt Nam Quốc Tự",
+      "correct": 2,
+      "total": 2,
+      "accuracy": 1.0
+    },
+    "chuagiaclam": {
+      "landmark": "Chùa Giác Lâm",
+      "correct": 2,
+      "total": 3,
+      "accuracy": 0.6666666666666666
+    },
+    "chobinhtay": {
+      "landmark": "Chợ Bình Tây",
+      "correct": 0,
+      "total": 2,
+      "accuracy": 0.0
+    },
+    "hoiquannghiaan": {
+      "landmark": "Hội quán Nghĩa An",
+      "correct": 0,
+      "total": 1,
+      "accuracy": 0.0
+    },
+    "hoiquanonlang": {
+      "landmark": "Hội quán Ôn Lăng",
+      "correct": 2,
+      "total": 2,
+      "accuracy": 1.0
+    },
+    "phodongy": {
+      "landmark": "Phố Đông y Hải Thượng Lãn Ông",
+      "correct": 1,
+      "total": 2,
+      "accuracy": 0.5
+    },
+    "pholongden": {
+      "landmark": "Phố lồng đèn Lương Nhữ Học",
+      "correct": 1,
+      "total": 1,
+      "accuracy": 1.0
+    },
+    "nhathochatam": {
+      "landmark": "Nhà thờ Cha Tam",
+      "correct": 1,
+      "total": 2,
+      "accuracy": 0.5
+    },
+    "caumong": {
+      "landmark": "Cầu Mống",
+      "correct": 3,
+      "total": 3,
+      "accuracy": 1.0
+    },
+    "caubason": {
+      "landmark": "Cầu Ba Son",
+      "correct": 2,
+      "total": 2,
+      "accuracy": 1.0
+    },
+    "suoitien": {
+      "landmark": "Khu du lịch Suối Tiên",
+      "correct": 1,
+      "total": 2,
+      "accuracy": 0.5
+    },
+    "chuabuulong": {
+      "landmark": "Chùa Bửu Long",
+      "correct": 2,
+      "total": 2,
+      "accuracy": 1.0
+    },
+    "hobannguyet": {
+      "landmark": "Hồ Bán Nguyệt",
+      "correct": 1,
+      "total": 2,
+      "accuracy": 0.5
+    },
+    "damsen": {
+      "landmark": "Công viên Văn hóa Đầm Sen",
+      "correct": 2,
+      "total": 2,
+      "accuracy": 1.0
+    },
+    "congviengiadinh": {
+      "landmark": "Công viên Gia Định",
+      "correct": 1,
+      "total": 2,
+      "accuracy": 0.5
+    },
+    "trusoubndtphcm": {
+      "landmark": "Trụ sở Ủy ban Nhân dân Thành phố Hồ Chí Minh",
+      "correct": 3,
+      "total": 3,
+      "accuracy": 1.0
+    },
+    "hoconrua": {
+      "landmark": "Hồ Con Rùa",
+      "correct": 2,
+      "total": 2,
+      "accuracy": 1.0
+    },
+    "langongbachieu": {
+      "landmark": "Lăng Ông Bà Chiểu",
+      "correct": 2,
+      "total": 3,
+      "accuracy": 0.6666666666666666
+    },
+    "chuaxaloi": {
+      "landmark": "Chùa Xá Lợi",
+      "correct": 2,
+      "total": 3,
+      "accuracy": 0.6666666666666666
+    },
+    "nhathohuyensi": {
+      "landmark": "Nhà thờ Huyện Sỹ",
+      "correct": 2,
+      "total": 2,
+      "accuracy": 1.0
+    },
+    "denmariamman": {
+      "landmark": "Đền Mariamman",
+      "correct": 3,
+      "total": 3,
+      "accuracy": 1.0
+    },
+    "chotandinh": {
+      "landmark": "Chợ Tân Định",
+      "correct": 1,
+      "total": 1,
+      "accuracy": 1.0
+    },
+    "baotangphununambo": {
+      "landmark": "Bảo tàng Phụ nữ Nam Bộ",
+      "correct": 0,
+      "total": 1,
+      "accuracy": 0.0
+    },
+    "congvientaodan": {
+      "landmark": "Công viên Tao Đàn",
+      "correct": 1,
+      "total": 4,
+      "accuracy": 0.25
+    },
+    "chuagiacvien": {
+      "landmark": "Chùa Giác Viên",
+      "correct": 3,
+      "total": 9,
+      "accuracy": 0.3333333333333333
+    },
+    "chuaphungson": {
+      "landmark": "Chùa Phụng Sơn",
+      "correct": 1,
+      "total": 1,
+      "accuracy": 1.0
+    },
+    "khachsancontinental": {
+      "landmark": "Khách sạn Continental",
+      "correct": 4,
+      "total": 4,
+      "accuracy": 1.0
+    },
+    "khachsanrex": {
+      "landmark": "Khách sạn Rex",
+      "correct": 3,
+      "total": 4,
+      "accuracy": 0.75
+    },
+    "hoiquannhiphu": {
+      "landmark": "Hội quán Nhị Phủ",
+      "correct": 1,
+      "total": 1,
+      "accuracy": 1.0
+    },
+    "gasaigon": {
+      "landmark": "Ga Sài Gòn",
+      "correct": 2,
+      "total": 3,
+      "accuracy": 0.6666666666666666
+    },
+    "khachsancaravelle": {
+      "landmark": "Khách sạn Caravelle",
+      "correct": 1,
+      "total": 1,
+      "accuracy": 1.0
+    },
+    "kenhnhieuloc": {
+      "landmark": "Kênh Nhiêu Lộc – Thị Nghè",
+      "correct": 4,
+      "total": 4,
+      "accuracy": 1.0
+    },
+    "rungsaccangio": {
+      "landmark": "Rừng Sác Cần Giờ",
+      "correct": 2,
+      "total": 3,
+      "accuracy": 0.6666666666666666
+    }
+  },
+  "by_group": {
+    "old_50": {
+      "known_test_images": 107,
+      "closed_set_top1": 0.8411214953271028,
+      "top1_known_accuracy": 0.7757009345794392,
+      "top1_known_accuracy_ci95": [
+        0.6879055661077256,
+        0.8443855592459322
+      ],
+      "top5_recall": 0.9813084112149533,
+      "known_rejected_rate": 0.18691588785046728,
+      "known_misidentified_rate": 0.037383177570093455,
+      "auto_or_suggest_top3": 0.9252336448598131,
+      "auto_or_suggest_top5": 0.9532710280373832
+    },
+    "new_v534": {
+      "known_test_images": 34,
+      "closed_set_top1": 0.9117647058823529,
+      "top1_known_accuracy": 0.6470588235294118,
+      "top1_known_accuracy_ci95": [
+        0.4791365883001342,
+        0.7851228510470394
+      ],
+      "top5_recall": 0.9411764705882353,
+      "known_rejected_rate": 0.35294117647058826,
+      "known_misidentified_rate": 0.0,
+      "auto_or_suggest_top3": 0.9117647058823529,
+      "auto_or_suggest_top5": 0.9411764705882353
+    }
+  },
+  "top_confusions": [
+    {
+      "true": "bennharong",
+      "pred": "benbachdang",
+      "count": 1
+    },
+    {
+      "true": "cotcothungu",
+      "pred": "landmark81",
+      "count": 1
+    },
+    {
+      "true": "nhathochatam",
+      "pred": "nhathohuyensi",
+      "count": 1
+    },
+    {
+      "true": "baotangphununambo",
+      "pred": "baotangmythuat",
+      "count": 1
+    }
+  ],
+  "unknown_mapped_to": {
+    "buudien": 2,
+    "baotangchungtich": 2,
+    "dinhdoclap": 1,
+    "chobenthanh": 1,
+    "landmark81": 1,
+    "bitexco": 1,
+    "chuangochoang": 1,
+    "chuabathienhau": 1,
+    "diadaocuchi": 1,
+    "baotangtphcm": 1,
+    "benbachdang": 1,
+    "chuavinhnghiem": 1,
+    "vietnamquoctu": 1,
+    "chuagiaclam": 1,
+    "phodongy": 1,
+    "chuabuulong": 1,
+    "congviengiadinh": 1,
+    "trusoubndtphcm": 1
+  }
+}

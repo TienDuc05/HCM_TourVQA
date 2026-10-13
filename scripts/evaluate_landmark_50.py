@@ -1,0 +1,256 @@
+"""
+evaluate_landmark_50.py — Benchmark nhận diện địa danh trên tập TEST (V5.7).
+
+  - ảnh đã biết : phần 'test' trong split_manifest.json (chưa từng vào index,
+                  chưa từng dùng để hiệu chỉnh)
+  - ảnh lạ      : vqa_dataset/data/unknown_test/ (địa danh KHÁC hẳn với
+                  unknown_validation/ — script kiểm tra tự động)
+
+Chạy HAI luật trên CÙNG một tập Test để có bảng trước/sau cho báo cáo:
+  - V5.6 (cũ)  : tái hiện nguyên văn luật bootstrap cũ, ngưỡng cố định
+  - V5.7 (mới) : luật hợp nhất, ngưỡng đọc từ artifacts/threshold_calibration.json
+
+Cách chạy:
+    python scripts/evaluate_landmark_50.py
+"""
+
+import argparse
+import json
+import shutil
+import sys
+from collections import Counter
+from pathlib import Path
+
+import numpy as np
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import recog_common as rc  # noqa: E402
+
+rc.ensure_utf8()
+
+from recognition_core import (  # noqa: E402
+    CALIBRATION_VERSION,
+    auroc,
+    decide_batch,
+    legacy_v56_decide,
+    unknown_files,
+    wilson_ci,
+)
+
+
+def summarize(pred_k, known_k, top5_k, y, known_u):
+    n, m = len(y), len(known_u)
+    correct = (pred_k == y)
+    acc_open = int((correct & known_k).sum())
+    rej_u = int((~known_u).sum()) if m else 0
+    top5 = int(sum(int(y[i]) in top5_k[i] for i in range(n)))
+    out = {
+        "known_test_images": int(n),
+        "closed_set_top1": float(correct.mean()) if n else None,
+        "top1_known_accuracy": acc_open / n if n else None,
+        "top1_known_accuracy_ci95": wilson_ci(acc_open, n),
+        "top5_recall": top5 / n if n else None,
+        "known_rejected_rate": float((~known_k).mean()) if n else None,
+        "known_misidentified_rate": float((known_k & ~correct).mean()) if n else None,
+        "unknown_test_images": int(m),
+        "unknown_detection_recall": rej_u / m if m else None,
+        "unknown_false_positive_rate": (m - rej_u) / m if m else None,
+        "unknown_false_positive_rate_ci95": wilson_ci(m - rej_u, m) if m else (None, None),
+    }
+    if m and n:
+        out["balanced"] = (out["top1_known_accuracy"] + out["unknown_detection_recall"]) / 2
+    # V5.24: ảnh bị từ chối vẫn hiện N nút gợi ý "Là …?" (top-N của ảnh) — tỉ lệ ảnh đã biết được
+    # TỰ nhận đúng HOẶC có địa danh đúng nằm trong các nút gợi ý (người dùng bấm 1 lần).
+    for k in (3, 5):
+        hit = [bool(known_k[i] and correct[i]) or (not known_k[i] and int(y[i]) in top5_k[i][:k])
+               for i in range(n)]
+        out[f"auto_or_suggest_top{k}"] = float(np.mean(hit)) if n else None
+    return out
+
+
+def fmt(x, nd=4):
+    return "—" if x is None else f"{x:.{nd}f}"
+
+
+def main():
+    ap = argparse.ArgumentParser(description="Benchmark nhận diện trên tập Test.")
+    ap.add_argument("--no-cache", action="store_true", help="Bỏ qua cache đặc trưng, chạy lại CLIP.")
+    args = ap.parse_args()
+
+    import ai_engine
+
+    th, info = ai_engine.RECOG_THRESHOLDS, ai_engine.RECOG_THRESHOLD_INFO
+    L = ai_engine.LANDMARKS
+    n_cls = len(L)
+
+    print("=" * 78)
+    print(f"LANDMARK RECOGNITION BENCHMARK V{CALIBRATION_VERSION} • HELD-OUT TEST")
+    print("=" * 78)
+
+    rows = rc.split_rows("test", L)
+    if not rows:
+        print("Không có ảnh Test. Chạy scripts/split_dataset.py trước.")
+        return 2
+    idx = ai_engine.load_image_index()
+    if idx is None:
+        print("[DỪNG] Chưa có image index. Chạy scripts/build_image_index.py trước.")
+        return 2
+
+    # ---- Kiểm tra rò rỉ ----
+    un = rc.unknown_split_report()
+    if un["overlap"]:
+        print(f"[DỪNG] Rò rỉ: địa danh có ảnh ở cả unknown_validation/ và unknown_test/: {un['overlap']}")
+        print("Chạy lại: python scripts/collect_unknown_test.py")
+        return 2
+    indexed = {m.get("file") for m in idx[1]}
+    test_rel = {str(p.relative_to(rc.ROOT)).replace("\\", "/") for _, p in rows}
+    leaked = sorted(indexed & test_rel)
+    if leaked:
+        print(f"[DỪNG] {len(leaked)} ảnh Test đang nằm trong image index (vd {leaked[0]}).")
+        print("Chạy lại scripts/build_image_index.py sau scripts/split_dataset.py.")
+        return 2
+
+    print(f"Ngưỡng V5.7: nguồn = {info['source']}"
+          + (f" (hiệu chỉnh lúc {info.get('calibrated_at')})" if info["source"] == "calibrated" else ""))
+    print(f"  w={th['fusion_weight']}  T={th['accept_score']:.4f}  M={th['accept_margin']:.4f}  "
+          f"đồng thuận={'có' if th['require_agreement'] else 'không'}  "
+          f"B={'tắt' if th.get('background_margin') is None else round(th['background_margin'], 4)}")
+    for w in info["warnings"]:
+        print(f"  [CẢNH BÁO] {w}")
+    if info["env_overrides"]:
+        print(f"  [CẢNH BÁO] Đang bị biến môi trường ghi đè: {info['env_overrides']}")
+    if info["source"] != "calibrated":
+        print("  [CẢNH BÁO] Chưa hiệu chỉnh -> số liệu V5.7 dưới đây CHƯA đưa vào báo cáo được.")
+
+    print(f"\nẢnh Test đã biết: {len(rows)} | ảnh Test ngoài phạm vi: {un['test_images']} "
+          f"({un['test_landmarks']} địa danh)")
+    print("Trích đặc trưng CLIP...")
+    fk = rc.extract_features(rows, "test_known", use_cache=not args.no_cache, label="đã biết")
+    unk_items = [(-1, p) for p in unknown_files(rc.UNKNOWN_TEST)]
+    fu = rc.extract_features(unk_items, "test_unknown", use_cache=not args.no_cache,
+                             label="ngoài phạm vi") if unk_items else None
+    errors = fk["errors"] + (fu["errors"] if fu else [])
+    for e in errors:
+        print(f"  BỎ QUA {e['file']}: {e['error']}")
+
+    y = fk["y"]
+    Rk = rc.retrieval_R(fk)
+    Ru = rc.retrieval_R(fu) if fu else None
+
+    # ---- V5.7 ----
+    dk = decide_batch(Rk, fk["Z"], th)
+    du = decide_batch(Ru, fu["Z"], th) if fu else None
+    known_u = du["known"] if du else np.zeros(0, dtype=bool)
+    new = summarize(dk["pred"], dk["known"], [list(o[:5]) for o in dk["order"]], y, known_u)
+    new["auroc_score"] = auroc(dk["score"], du["score"]) if du else None
+    new["auroc_margin"] = auroc(dk["margin"], du["margin"]) if du else None
+    new["reject_reasons_unknown"] = dict(Counter(du["reason"].tolist())) if du else {}
+    new["reject_reasons_known"] = dict(Counter(dk["reason"].tolist()))
+
+    # V5.34: số liệu riêng 50 địa danh cũ / 12 địa danh mới (cùng ngưỡng, cùng lượt chạy;
+    # tỉ lệ nhận nhầm ảnh lạ là chung nên không tách)
+    spec = rc.ROOT / "vqa_dataset" / "data" / "metadata" / "new_landmarks_v534.json"
+    new_ids = {x["id"] for x in json.loads(spec.read_text(encoding="utf-8"))["landmarks"]} if spec.exists() else set()
+    by_group = {}
+    for name, want_new in (("old_50", False), ("new_v534", True)):
+        mask = np.array([(L[int(c)]["id"] in new_ids) == want_new for c in y], dtype=bool)
+        if mask.any():
+            s = summarize(dk["pred"][mask], dk["known"][mask], [list(dk["order"][i][:5]) for i in np.where(mask)[0]],
+                          y[mask], np.zeros(0, dtype=bool))
+            by_group[name] = {k: v for k, v in s.items() if not k.startswith("unknown")}
+
+    # ---- V5.6 (đối chứng) ----
+    # Luật V5.6 không biết lớp nền -> chỉ đưa ảnh Reference của 50 địa danh
+    known_ref = idx[2] < n_cls
+    labels = idx[2][known_ref]
+    ids = [x["id"] for x in L]
+    old_k = [legacy_v56_decide(fk["SIMS"][i][known_ref], fk["Z"][i], labels, n_cls, class_ids=ids)
+             for i in range(len(y))]
+    old_u = [legacy_v56_decide(fu["SIMS"][i][known_ref], fu["Z"][i], labels, n_cls, class_ids=ids)
+             for i in range(len(fu["Z"]))] if fu else []
+    old = summarize(np.array([o[0] for o in old_k]), np.array([o[1] for o in old_k], dtype=bool),
+                    [o[2] for o in old_k], y, np.array([o[1] for o in old_u], dtype=bool))
+
+    # ---- Theo lớp (V5.7) ----
+    per_class = {}
+    for ci in sorted(set(y.tolist())):
+        mask = y == ci
+        ok = int(((dk["pred"] == ci) & dk["known"] & mask).sum())
+        per_class[L[ci]["id"]] = {"landmark": L[ci]["landmark"], "correct": ok,
+                                  "total": int(mask.sum()), "accuracy": ok / int(mask.sum())}
+    confusions = Counter()
+    for i in range(len(y)):
+        if dk["known"][i] and dk["pred"][i] != y[i]:
+            confusions[(L[y[i]]["id"], L[int(dk["pred"][i])]["id"])] += 1
+    fp_targets = Counter(L[int(dk["pred"][i])]["id"] for i in range(len(known_u)) if known_u[i])
+
+    out = rc.ARTIFACTS / "benchmark_landmark_50.json"
+    if out.exists():
+        try:
+            prev = json.loads(out.read_text(encoding="utf-8"))
+            if prev.get("version") != CALIBRATION_VERSION:
+                shutil.copy2(out, out.with_name("benchmark_landmark_50.v56_backup.json"))
+        except Exception:
+            pass
+
+    report = {
+        "version": CALIBRATION_VERSION,
+        **new,  # giữ các khoá cũ ở cấp ngoài cùng để code/báo cáo cũ vẫn đọc được
+        "thresholds": th,
+        "thresholds_source": info["source"],
+        "thresholds_warnings": info["warnings"],
+        "legacy_v56": old,
+        "unknown_sets": un,
+        "errors": errors,
+        "per_class": per_class,
+        "by_group": by_group,
+        "top_confusions": [{"true": a, "pred": b, "count": c} for (a, b), c in confusions.most_common(10)],
+        "unknown_mapped_to": dict(fp_targets.most_common()),
+    }
+    rc.ARTIFACTS.mkdir(parents=True, exist_ok=True)
+    out.write_text(json.dumps(report, ensure_ascii=False, indent=2, default=float), encoding="utf-8")
+
+    def ci(t):
+        return "" if not t or t[0] is None else f" [{t[0]:.2f}–{t[1]:.2f}]"
+
+    print("\n" + "-" * 78)
+    print(f"{'Chỉ số (trên Test)':<34}{'V5.6 cũ':>14}{'V5.7 mới':>14}")
+    print("-" * 78)
+    rows_out = [
+        ("Top-1 closed-set (bỏ qua từ chối)", "closed_set_top1"),
+        ("Top-1 known accuracy", "top1_known_accuracy"),
+        ("Top-5 recall", "top5_recall"),
+        ("Ảnh đã biết bị từ chối oan", "known_rejected_rate"),
+        ("Ảnh đã biết bị nhận SAI lớp", "known_misidentified_rate"),
+        ("Unknown detection recall", "unknown_detection_recall"),
+        ("Unknown false-positive rate", "unknown_false_positive_rate"),
+        ("Điểm cân bằng", "balanced"),
+        ("Tự nhận đúng / đúng trong 3 gợi ý", "auto_or_suggest_top3"),
+        ("Tự nhận đúng / đúng trong 5 gợi ý", "auto_or_suggest_top5"),
+    ]
+    for name, k in rows_out:
+        print(f"{name:<34}{fmt(old.get(k)):>14}{fmt(new.get(k)):>14}")
+    print("-" * 78)
+    print(f"Khoảng tin cậy 95% (V5.7): Top-1{ci(new['top1_known_accuracy_ci95'])}, "
+          f"FPR{ci(new['unknown_false_positive_rate_ci95'])}")
+    if new["auroc_score"] is not None:
+        print(f"AUROC V5.7 (không phụ thuộc ngưỡng): điểm {new['auroc_score']:.4f} | "
+              f"margin {new['auroc_margin']:.4f}")
+    for name, g in by_group.items():
+        print(f"[{name}] {g['known_test_images']} ảnh: tự nhận đúng {fmt(g['top1_known_accuracy'])}"
+              f"{ci(g['top1_known_accuracy_ci95'])}, nhận sai lớp {fmt(g['known_misidentified_rate'])}, "
+              f"top-5 {fmt(g['top5_recall'])}, tự nhận/5 gợi ý {fmt(g['auto_or_suggest_top5'])}")
+    if fp_targets:
+        print("Ảnh lạ bị nhận nhầm thành:", ", ".join(f"{k}×{v}" for k, v in fp_targets.most_common(5)))
+    print(f"\nKiểm tra tái lập: Top-1 V5.6 tính lại = {fmt(old['top1_known_accuracy'])} "
+          f"trên {len(y)} ảnh. Nếu split và index giữ nguyên như lần chạy 15/9 (47 ảnh Test) "
+          "thì số này phải đúng bằng 0.5106.")
+    print("Report:", out)
+    if info["source"] != "calibrated":
+        print("[CẢNH BÁO] Cột V5.7 đang dùng ngưỡng MẶC ĐỊNH — chạy calibrate trước khi lấy số liệu.")
+    print("=" * 78)
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

@@ -1,0 +1,452 @@
+{
+ "description": "V5.36 (9/10/2026): +48 cặp hỏi–đáp bổ sung cho 8 địa danh thêm ở V5.34 (không đổi nhận diện) để kho đạt +300 cặp so với V5.29. Chỉ bổ sung cho địa danh V5.34 vì tập giữ riêng / tập phát triển chỉ gồm 50 địa danh gốc; tránh câu hỏi 'năm nào / khi nào' cho mốc phụ (bài học V5.35: câu có mốc năm mới làm luật mốc thời gian chọn sai). Nguồn: chính các bài vi.wikipedia đã lưu ở V5.34 (cùng revid), chép sang wiki_sources_v536/. Kiểm tra nguyên văn lần đầu 47/48: đổi câu \"Sau cải tạo bao nhiêu người được giảm ngập?\" (\"bao nhiêu người\" bị định tuyến sang câu hỏi đếm người trong ảnh). Bỏ chi tiết tự mâu thuẫn: số loài thực vật Cần Giờ (150 / 220), chiều dài hai đường ven kênh, vốn giai đoạn 2 kênh Nhiêu Lộc (495 / 524 triệu USD), số phòng Caravelle (13 căn/tầng nhưng 43 căn). Phép thử nhanh V5.34 (câu tự diễn đạt lại) phát hiện 2 câu mới chen vào câu hỏi tự nhiên (\"Diện tích công viên là bao nhiêu?\" -> câu 20% dịch vụ; \"Con kênh này dài mấy km?\" -> câu lưu vực 33 km²) -> đổi chữ 2 câu hỏi; phép thử đó từ đây không còn khách quan.",
+ "landmarks": [],
+ "extra_qa": [
+  {
+   "id": "kenhnhieuloc",
+   "qa": [
+    {
+     "category": "mo_ta",
+     "question": "Lưu vực thoát nước của kênh Nhiêu Lộc gồm những gì?",
+     "answer": "Khoảng 33 km², gồm kênh chính, cống bao thu gom nước thải hai bờ và các công trình tiêu thoát nước đô thị.",
+     "evidence": [
+      "Lưu vực Nhiêu Lộc – Thị Nghè rộng khoảng 33 km², gồm kênh chính, cống bao thu gom nước thải hai bờ và các công trình tiêu thoát nước đô thị."
+     ]
+    },
+    {
+     "category": "mo_ta",
+     "question": "Kênh Nhiêu Lộc có những chi lưu nào?",
+     "answer": "Rạch Xuyên Tâm (nối kênh với sông Vàm Thuật), rạch Văn Thánh và rạch Phan Văn Hân.",
+     "evidence": [
+      "Lưu vực của kênh gồm kênh chính, các chi lưu như rạch Xuyên Tâm và rạch Văn Thánh",
+      "xếp rạch Xuyên Tâm và rạch Phan Văn Hân vào nhóm \"chi lưu Nhiêu Lộc - Thị Nghè\"",
+      "Rạch Xuyên Tâm nối từ kênh Nhiêu Lộc – Thị Nghè đến sông Vàm Thuật."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Ngày xưa kênh dùng để làm gì?",
+     "answer": "Trước khi giao thông đường bộ phát triển, kênh là tuyến chở hàng giữa các chợ Thị Nghè, Ông Tạ và Hòa Hưng; dưới thời Nguyễn còn là đường thoát nước, phòng tuyến quân sự và ranh giới của Sài Gòn.",
+     "evidence": [
+      "Trước khi giao thông đường bộ phát triển, kênh Nhiêu Lộc – Thị Nghè là tuyến vận chuyển hàng hóa giữa các khu chợ Thị Nghè, Ông Tạ và Hòa Hưng.",
+      "Võ Dao Chi và Trần Quang Đạo mô tả Nhiêu Lộc – Thị Nghè là tuyến thoát nước ra sông Sài Gòn, phòng tuyến quân sự dưới thời Nguyễn và ranh giới của Sài Gòn."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Lũy Bán Bích liên quan gì đến rạch Thị Nghè?",
+     "answer": "Năm 1772, Nguyễn Cửu Đàm cho đắp lũy Bán Bích dài hơn 8 km, nối hai đầu rạch Bến Nghé và rạch Thị Nghè.",
+     "evidence": [
+      "Năm 1772, Nguyễn Cửu Đàm cho đắp lũy Bán Bích, dài hơn 8 km, nối hai đầu rạch Bến Nghé và rạch Thị Nghè."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Thời chính quyền Sài Gòn kênh còn có tên gì?",
+     "answer": "Kênh Trương Minh Giảng, vì chảy qua cây cầu cùng tên.",
+     "evidence": [
+      "Trong thời chính quyền Sài Gòn, kênh còn có tên kênh Trương Minh Giảng vì chảy qua cây cầu cùng tên."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Sự cố cá chết trên kênh xảy ra thế nào?",
+     "answer": "Giữa tháng 5 năm 2016, hơn 70 tấn cá chết do ô nhiễm hữu cơ và khí độc sau mưa lớn đầu mùa; năm 2018 hai trạm quan trắc tự động được lắp trên kênh.",
+     "evidence": [
+      "Giữa tháng 5 năm 2016, hơn 70 tấn cá chết trên kênh do ô nhiễm hữu cơ và khí độc sau mưa lớn đầu mùa.",
+      "Năm 2018, hai trạm quan trắc tự động được triển khai tại khu vực cầu số 1 ở thượng nguồn và cầu Điện Biên Phủ ở hạ nguồn."
+     ]
+    },
+    {
+     "category": "mo_ta",
+     "question": "Dự án cải tạo kênh đã làm những gì?",
+     "answer": "Nạo vét khoảng 1,05 triệu m³ bùn đất, gia cố 18 km bờ kênh bằng tấm bê tông và lắp 9 km cống thu nước thải đường kính 2,5–3 m.",
+     "evidence": [
+      "Các hạng mục trên tuyến kênh gồm nạo vét khoảng 1,05 triệu m³ bùn đất và gia cố 18 km bờ kênh bằng tấm bản bê tông.",
+      "dự án lắp 9 km cống thu nước thải có đường kính 2,5–3 m bằng công nghệ khoan ngầm kích cống"
+     ]
+    },
+    {
+     "category": "mo_ta",
+     "question": "Cải tạo kênh giúp giảm ngập cho bao nhiêu hộ dân?",
+     "answer": "96.000 hộ gia đình, khoảng 400.000 người; 240.000 hộ với khoảng 1,2 triệu người có hệ thống thu gom nước thải tập trung.",
+     "evidence": [
+      "Sau giai đoạn này, tình trạng ngập giảm đối với 96.000 hộ gia đình, khoảng 400.000 người; 240.000 hộ gia đình với khoảng 1,2 triệu người có hệ thống thu gom nước thải tập trung."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Giai đoạn 2 của dự án kênh Nhiêu Lộc làm gì?",
+     "answer": "Xây nhà máy xử lý nước thải thu gom từ lưu vực Nhiêu Lộc – Thị Nghè và một phần Quận 2 cũ, công suất thiết kế 480.000 m³/ngày đêm.",
+     "evidence": [
+      "Giai đoạn này bao gồm nhà máy xử lý lượng nước thải thu gom từ lưu vực Nhiêu Lộc – Thị Nghè và một phần Quận 2 cũ",
+      "Nhà máy xử lý nước thải có công suất thiết kế 480.000 m³/ngày đêm"
+     ]
+    },
+    {
+     "category": "mo_ta",
+     "question": "Có cầu đi bộ qua kênh không?",
+     "answer": "Có, tháng 6 năm 2024 một cầu đi bộ bắc qua kênh ở đoạn giữa cầu Điện Biên Phủ và cầu Thị Nghè hoàn thành.",
+     "evidence": [
+      "Đến tháng 6 năm 2024, một cầu đi bộ bắc qua kênh đoạn giữa cầu Điện Biên Phủ và cầu Thị Nghè hoàn thành sau khoảng 6 tháng thi công."
+     ]
+    },
+    {
+     "category": "mo_ta",
+     "question": "Thuyền du lịch trên kênh có vướng cầu thấp không?",
+     "answer": "Có, các cầu Thị Nghè 1, Điện Biên Phủ 1 và 2, Trần Khánh Dư và Lê Văn Sỹ có tĩnh không thấp; các vị trí này có cảnh báo và báo hiệu giao thông.",
+     "evidence": [
+      "Năm 2024, Sở Giao thông Vận tải Thành phố Hồ Chí Minh nêu các cầu Thị Nghè 1, Điện Biên Phủ 1 và 2, Trần Khánh Dư và Lê Văn Sỹ là những vị trí có chiều cao tĩnh không thấp trên tuyến du lịch nội đô Nhiêu Lộc – Thị Nghè; các vị trí này có hệ thống cảnh báo và báo hiệu giao thông để bảo đảm lưu thông an toàn."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "congvienlethirieng",
+   "qa": [
+    {
+     "category": "kien_thuc_nen",
+     "question": "Bà Lê Thị Riêng hy sinh thế nào?",
+     "answer": "Bà bị xử bắn sau khi bị giam tại Chí Hòa trong Tết Mậu Thân 1968 và từng được an táng tại khu nghĩa địa này.",
+     "evidence": [
+      "Công viên mang tên Lê Thị Riêng, người bị xử bắn sau khi bị giam tại Chí Hòa trong Tết Mậu Thân 1968; trước đó bà từng phụ trách Ban Phụ vận Khu ủy Sài Gòn - Gia Định. Bà từng được an táng tại khu nghĩa địa này."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Để xây công viên phải giải tỏa những gì?",
+     "answer": "Giải tỏa Nghĩa địa Đô Thành và quy tập hài cốt, đồng thời giải tỏa 83 hộ dân để mở đường từ Cách Mạng Tháng Tám đến cư xá Bắc Hải, nay là đường Trường Sơn.",
+     "evidence": [
+      "chính quyền Thành phố Hồ Chí Minh giải tỏa, quy tập hài cốt trong nghĩa địa cũ và cải tạo khu đất thành công viên văn hóa.",
+      "quá trình thi công bao gồm việc giải tỏa 83 hộ dân để mở tuyến đường mới từ Cách Mạng Tháng Tám đến cư xá Bắc Hải, nay là đường Trường Sơn."
+     ]
+    },
+    {
+     "category": "mo_ta",
+     "question": "Trong công viên có những công trình tưởng niệm nào?",
+     "answer": "Nhà truyền thống, nhà bia ghi danh liệt sĩ quận 10 cũ, bia tưởng niệm liệt sĩ Tết Mậu Thân 1968 và bia tưởng niệm Trần Phú.",
+     "evidence": [
+      "Khu vực trung tâm công viên có nhà truyền thống, nhà bia ghi danh liệt sĩ quận 10 cũ và bia tưởng niệm các liệt sĩ hy sinh trong Tết Mậu Thân 1968.",
+      "Thành phố Hồ Chí Minh khánh thành bia tưởng niệm Trần Phú tại Công viên Văn hóa Lê Thị Riêng."
+     ]
+    },
+    {
+     "category": "mo_ta",
+     "question": "Bia Trần Phú trong công viên trông thế nào?",
+     "answer": "Bia tạc bằng đá hoa cương, có chân dung Trần Phú và câu nói của ông trước lúc hy sinh.",
+     "evidence": [
+      "Bia được tạc bằng đá hoa cương, có chân dung Trần Phú và câu nói của ông trước lúc hy sinh."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Việc tìm hài cốt liệt sĩ trong công viên diễn ra ra sao?",
+     "answer": "Cuối tháng 6 năm 2026, đào thăm dò phát hiện một rãnh dài khoảng 25 m, rộng khoảng 3 m với 5 bộ hài cốt; tháng 7 năm 2026 xác định được danh tính liệt sĩ Huỳnh Văn Quên.",
+     "evidence": [
+      "Cuối tháng 6 năm 2026, lực lượng chức năng đào thăm dò tại điểm A và phát hiện một rãnh dài khoảng 25 m, rộng khoảng 3 m; bước đầu tìm thấy 5 bộ hài cốt cùng tăng, võng bộ đội và một số mẫu xương vụn.",
+      "Đến tháng 7 năm 2026, công tác tìm kiếm và quy tập được triển khai tại công viên; trong đợt này, danh tính một liệt sĩ được xác định là Huỳnh Văn Quên."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Tượng Địa Tạng trong nghĩa trang cũ giờ ở đâu?",
+     "answer": "Tượng do nhà điêu khắc Mai Lân làm bằng đá Italia đen, đặt trong nghĩa trang từ đầu thập niên 1970; ngày 23 tháng 8 năm 1986 tượng được di dời về Quan Âm tu viện ở Biên Hòa, Đồng Nai.",
+     "evidence": [
+      "Đầu thập niên 1970, Hội Phật tử Long Hoa Sài Gòn dựng một miếu nhỏ và đặt tượng Địa Tạng trong nghĩa trang. Tượng do nhà điêu khắc Mai Lân thực hiện, bằng đá Italia đen",
+      "Ngày 23 tháng 8 năm 1986, tượng được di dời về Quan Âm tu viện ở Biên Hòa, Đồng Nai."
+     ]
+    },
+    {
+     "category": "mo_ta",
+     "question": "Công viên có những dịch vụ kinh doanh nào?",
+     "answer": "Năm 2026 khoảng 20% diện tích được khai thác cho khu vui chơi trẻ em, nhà sách và quầy ăn uống.",
+     "evidence": [
+      "Năm 2026, khoảng 20% diện tích công viên được khai thác cho các hoạt động dịch vụ và kinh doanh như khu vui chơi trẻ em, nhà sách và quầy hàng ăn uống."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Công viên có từng bị đề xuất đổi thành công viên chuyên đề không?",
+     "answer": "Có, nhưng năm 2013 Ủy ban nhân dân Thành phố không chấp thuận và yêu cầu xử lý sai phạm; quận 10 cũ sau đó tháo dỡ một số công trình, quầy tạm để trồng thêm cây xanh.",
+     "evidence": [
+      "Năm 2013, Ủy ban nhân dân Thành phố Hồ Chí Minh không chấp thuận đề xuất chuyển Công viên Văn hóa Lê Thị Riêng thành công viên chuyên đề và giao xử lý các sai phạm trong khuôn viên công viên.",
+      "Ủy ban nhân dân quận 10 cũ sau đó yêu cầu tháo dỡ một số công trình, quầy tạm và hạng mục dịch vụ để cải tạo, trồng thêm cây xanh."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rungsaccangio",
+   "qa": [
+    {
+     "category": "mo_ta",
+     "question": "Rừng Cần Giờ có những loài bò sát quý hiếm nào?",
+     "answer": "11 loài bò sát có tên trong sách đỏ Việt Nam như tắc kè, kỳ đà nước, trăn đất, trăn gấm, rắn hổ chúa, vích và cá sấu hoa cà.",
+     "evidence": [
+      "Trong đó có 11 loài bò sát có tên trong sách đỏ Việt Nam như: tắc kè (gekko gekko), kỳ đà nước (varanus salvator), trăn đất (python molurus), trăn gấm (python reticulatus), rắn cạp nong (bungarus fasciatus), rắn hổ mang (naja naja), rắn hổ chúa (ophiophagus hannah), vích (chelonia mydas), cá sấu hoa cà (crocodylus porosus)..."
+     ]
+    },
+    {
+     "category": "mo_ta",
+     "question": "Ở Rừng Sác có bao nhiêu loài cá?",
+     "answer": "Trên 130 loài cá, cùng trên 700 loài động vật thủy sinh không xương sống.",
+     "evidence": [
+      "khu hệ động vật thủy sinh không xương sống với trên 700 loài, khu hệ cá trên 130 loài"
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Ai trồng lại rừng Cần Giờ?",
+     "answer": "Năm 1979 thành phố lập Lâm trường Duyên Hải để khôi phục hệ sinh thái ngập mặn; lực lượng thanh niên xung phong thành phố và nhân dân Cần Giờ góp công rất lớn.",
+     "evidence": [
+      "năm 1979 UBND thành phố Hồ Chí Minh phát động chiến dịch trồng lại rừng Cần Giờ, thành lập Lâm trường Duyên Hải (đóng tại Cần Giờ, thuộc Ty Lâm nghiệp) với nhiệm vụ khôi phục lại hệ sinh thái ngập mặn.",
+      "Sự khôi phục và phát triển cũng như bảo vệ của khu rừng này ghi nhận sự đóng góp rất lớn của lực lượng thanh niên xung phong thành phố Hồ Chi Minh và nhân dân Cần Giờ."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Bao nhiêu chiến sĩ đặc công Rừng Sác đã hy sinh?",
+     "answer": "Trong hơn 1.000 lính có 860 người hy sinh; 542 chiến sĩ đến nay vẫn chưa tìm thấy thi hài.",
+     "evidence": [
+      "Trong tổng số hơn 1.000 lính thì có đến 860 đã hy sinh (trong đó 767 người hy sinh từ năm 1966 tới 1975), trong đó có 542 chiến sĩ đến nay vẫn chưa tìm thi hài."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Khu du lịch Vàm Sát được thế giới công nhận gì?",
+     "answer": "Tháng 2/2003, Vàm Sát được công nhận là một trong hai khu du lịch sinh thái phát triển bền vững của thế giới ở Việt Nam.",
+     "evidence": [
+      "tháng 2/2003 đã được chức du lịch thế giới cũng công nhận khu du lịch Vàm Sát là một trong hai khu du lịch sinh thái phát triển bền vững của thế giới ở nước ta."
+     ]
+    },
+    {
+     "category": "mo_ta",
+     "question": "Vì sao hệ sinh thái rừng Cần Giờ đặc biệt?",
+     "answer": "Đây là hệ sinh thái trung gian giữa thủy vực và trên cạn, giữa nước ngọt và nước mặn; rừng nhận nhiều phù sa từ sông Đồng Nai cùng ảnh hưởng của biển và thủy triều.",
+     "evidence": [
+      "Rừng ngập mặn Cần Giờ có điều kiện môi trường rất đặc biệt, là hệ sinh thái trung gian giữa hệ sinh thái thủy vực với hệ sinh thái trên cạn, hệ sinh thái nước ngọt và hệ sinh thái nước mặn.",
+      "Rừng Cần Giờ nhận một lượng lớn phù sa từ sông Đồng Nai, cùng với ảnh hưởng của biển kế cận và các đợt thủy triều"
+     ]
+    },
+    {
+     "category": "mo_ta",
+     "question": "Rừng Cần Giờ có giáp biển không?",
+     "answer": "Có, phía Nam giáp biển Đông với nước trong xanh, bờ cát mịn; khu sinh thái ven biển đang được xây dựng thành khu du lịch hiện đại.",
+     "evidence": [
+      "Tiếp giáp về phía Nam của rừng Cần Giờ là biển Đông. Biển Đông trong xanh, bờ cát mịn, với không khí thoáng mát với một khu sinh thái, đang được xây dựng trở thành khu du lịch hiện đại."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dentranhungdao",
+   "qa": [
+    {
+     "category": "mo_ta",
+     "question": "Linh vật trước cổng đền là gì?",
+     "answer": "Hiện chỉ có tượng ông Hổ (cọp), linh vật bản địa của người Việt; đôi sư tử đá Trung Quốc trước đây đã bị xem là linh vật ngoại lai và đưa ra khỏi đền.",
+     "evidence": [
+      "Hai bên chân cột có đặt đôi tượng kỳ lân bằng đá cẩm thạch trắng, thực chất đây là tượng Sư tử đá Trung Quốc nhưng nay đã được rà soát xem là linh vật ngoại lai và đã trục xuất khỏi đền.",
+      "Hiện nay tại Đền Trần Hưng Đạo không trưng bày tượng Sư tử hay kỳ lân mà chỉ có tượng ông Hổ (cọp) vốn là linh vật bản địa của người Việt."
+     ]
+    },
+    {
+     "category": "mo_ta",
+     "question": "Mặt trong cổng đền có chữ gì?",
+     "answer": "Bốn chữ triện \"Trần Triều Hiển Thánh\".",
+     "evidence": [
+      "Mặt trong của cổng, ở trên cao có bốn chữ triện: \"Trần Triều Hiển Thánh\""
+     ]
+    },
+    {
+     "category": "mo_ta",
+     "question": "Trong sân đền có tượng gì?",
+     "answer": "Ở đầu sân có một pho tượng Trần Hưng Đạo bằng xi măng cốt sắt.",
+     "evidence": [
+      "Ở đầu sân, có đặt một pho tượng Trần Hưng Đạo bằng xi măng cốt sắt."
+     ]
+    },
+    {
+     "category": "mo_ta",
+     "question": "Tiền điện của đền bày những gì?",
+     "answer": "Tàn lọng, đồ bát bửu, đôi hạc, ngựa hồng, ngựa bạch, xương sườn cá ông dài gần 3 m, cùng nhiều tác phẩm chạm gỗ sơn son thiếp vàng.",
+     "evidence": [
+      "Tiền điện được bày trí đẹp đẽ và trang nghiêm với tàn lọng, đồ bát bửu, đôi hạc, ngựa hồng, ngựa bạch, xương sườn cá ông (cong vút, dài gần 3 m), v.v...Ngoài ra, ở đây còn có nhiều tác phẩm chạm gỗ, được sơn son thiếp vàng rất mỹ thuật"
+     ]
+    },
+    {
+     "category": "mo_ta",
+     "question": "Bức hoành phi trên tượng Trần Hưng Đạo ghi gì?",
+     "answer": "\"Nam Quốc Cơ Công\" (Công trạng xây dựng nền móng nước Nam), hai bên có chữ \"Đại nghĩa\" và \"Chí trung\".",
+     "evidence": [
+      "Phía trên pho tượng là bức hoành phi, giữa có thêu mấy chữ Hán (phiên âm): \"Nam Quốc Cơ Công\" (Công trạng xây dựng nền móng nước Nam).",
+      "phía trái có thêm 2 chữ \"Đại nghĩa\" (vì Nghĩa lớn), và phía phải có thêm hai chữ \"Chí trung\" (Hết lòng Trung)."
+     ]
+    },
+    {
+     "category": "mo_ta",
+     "question": "Nhà trưng bày lịch sử đời Trần ở đền có gì?",
+     "answer": "Nằm bên phải sân đền, trưng bày một số hiện vật như văn bản, bản đồ, đoạn trích bài hịch tướng sĩ của Trần Hưng Đạo.",
+     "evidence": [
+      "bên phải sân đền (ngoài cổng nhìn vào) còn có nhà \"Trưng bày lịch sử đời Trần\" được xây kiên cố. Bên trong ngôi nhà trưng bày một số hiện vật, như văn bản, bản đồ, đoạn trích bài hịch tướng sĩ của Trần Hưng Đạo."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chuagiacvien",
+   "qa": [
+    {
+     "category": "nhan_dien",
+     "question": "Chùa Giác Viên cách chùa Giác Lâm bao xa?",
+     "answer": "Khoảng 2 km; thời trùng tu chùa Giác Lâm, gỗ được đỗ ở bến nay là chỗ chùa Giác Viên rồi chở về Giác Lâm bằng xe trâu.",
+     "evidence": [
+      "rồi đỗ ở bến mà sau này là vị trí của chùa Giác Viên ngày nay.",
+      "Sau khi cưa xẻ, những cây ván được đưa về chùa Giác Lâm (cách đó khoảng 2 km) bằng xe trâu."
+     ]
+    },
+    {
+     "category": "mo_ta",
+     "question": "Bàn thờ Tổ ở chùa Giác Viên có tượng ai?",
+     "answer": "Ba tượng chân dung của ba vị trụ trì: Tiên Giác-Hải Tịnh, Như Nhu-Chân Không và Như Phòng-Hoằng Nghĩa.",
+     "evidence": [
+      "Ngoài ra, ở bàn thờ Tổ, có ba tượng chân dung của ba vị trụ trì là: Tiên Giác-Hải Tịnh, Như Nhu-Chân Không, và Như Phòng-Hoằng Nghĩa."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Cây mai cổ ở chùa Giác Viên có nguồn gốc từ đâu?",
+     "answer": "Theo sách Gia Định xưa, gốc mai này lấy giống từ cây mai của ông Mạc Cửu đem từ Trung Quốc sang Việt Nam.",
+     "evidence": [
+      "Theo Gia Định xưa, thì gốc mai này \"nguyên lấy giống cây mai của ông Mạc Cửu đem từ Trung Quốc sang Việt Nam\"."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Chùa Giác Viên từng có cơ sở học tập gì?",
+     "answer": "Cơ sở học tập khoa ứng phú, do Hòa thượng Tiên Giác-Hải Tịnh cho đặt tại chùa năm 1852.",
+     "evidence": [
+      "Năm Nhâm Tý (1852), ông hương đăng già",
+      "đồng thời cho đặt cơ sở học tập khoa ứng phú tại đó."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chuaphungson",
+   "qa": [
+    {
+     "category": "mo_ta",
+     "question": "Bên trong chùa Phụng Sơn chia làm mấy khu?",
+     "answer": "Hai khu: phía trước là chính điện, cách một sân lộ thiên, phía sau là nhà giảng; hai bên sân có đông lang và tây lang.",
+     "evidence": [
+      "Bên trong chùa chia ra hai khu rõ rệt, phía trước là chính điện, cách một sân lộ thiên, phía sau là nhà giảng.",
+      "Hai bên sân lộ thiên có đông lang và tây lang, nối liền hai nơi."
+     ]
+    },
+    {
+     "category": "mo_ta",
+     "question": "Chùa Phụng Sơn có những pho tượng quý nào?",
+     "answer": "Bộ Di Đà Tam Tôn, bộ Ngũ Hiền thượng, pho tượng Phật bằng đá và tượng Tiêu Diện.",
+     "evidence": [
+      "Có nhiều pho tượng quý như bộ Di Đà Tam Tôn, bộ Ngũ Hiền thượng kỳ thú, pho tượng Phật bằng đá, tượng Tiêu Diện..."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Chùa Phụng Sơn đã trùng tu những lần nào?",
+     "answer": "Am lá được xây cất lại năm 1904; sau đó có hai lần trùng tu lớn: thời hòa thượng Huệ Minh trụ trì (1904 - 1915) và năm 1960.",
+     "evidence": [
+      "Năm 1904, am lá được xây cất lại. Và kể từ đó cho đến nay, chùa có hai lần trùng tu lớn, đó là vào thời hòa thượng Huệ Minh trụ trì (1904 -1915) và vào năm 1960."
+     ]
+    },
+    {
+     "category": "mo_ta",
+     "question": "Cảnh quanh chùa Phụng Sơn ngày nay thế nào?",
+     "answer": "Khuôn viên bị lấn chiếm, hào nước bị rác lấp cạn và bàu sen bị thu hẹp bởi nhà cửa quanh bờ, nên chùa mất đi nhiều vẻ đẹp thiên nhiên.",
+     "evidence": [
+      "Nay khuôn viên chùa đã bị lấn chiếm, hào nước bị rác rưởi lấp cạn và bàu sen bị thu hẹp lại bởi các căn nhà mọc lên quanh bờ. Vì vậy, chùa đã mất đi nhiều vẻ đẹp thiên nhiên"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hoiquannhiphu",
+   "qa": [
+    {
+     "category": "kien_thuc_nen",
+     "question": "Hội quán Nhị Phủ liên quan gì đến hội quán Ôn Lăng và Hà Chương?",
+     "answer": "Về sau nhóm Tuyền Châu lập thêm Hội quán Ôn Lăng (1740), nhóm Chương Châu lập Hội quán Hà Chương (1809), cách miếu Nhị Phủ không xa.",
+     "evidence": [
+      "Về sau, nhóm Tuyền Châu lập thêm Hội quán Ôn Lăng vào năm 1740, nhóm Chương Châu lập thêm Hội quán Hà Chương vào năm 1809, cách không xa khu vực miếu Nhị Phủ."
+     ]
+    },
+    {
+     "category": "mo_ta",
+     "question": "Khám thờ ông Bổn có gì đặc biệt?",
+     "answer": "Làm bằng gỗ năm 1894, sơn son thiếp vàng, chạm lưỡng long tranh châu, ngô đồng, phượng, lân, xen hoa văn đồng tiền, chữ thọ, tôm, cua, cá.",
+     "evidence": [
+      "nổi bật và giá trị hơn cả là khám thờ ông Bổn, có niên đại 1894, được làm bằng gỗ, sơn son thiếp vàng, chạm trổ đề tài lưỡng long tranh châu, ngô đồng, phượng, lân... xen kẽ hoa văn đồng tiền, chữ thọ, tôm, cua, cá"
+     ]
+    },
+    {
+     "category": "mo_ta",
+     "question": "Ngoài ông Bổn, hội quán còn thờ những ai?",
+     "answer": "Ngọc Hoàng Thượng đế, Quảng Trạch Tôn Vương, Quảng Đại Tôn Vương, Thái Tuế, Quan Công, Bồ-tát Quan Thế Âm, Chúa Sanh nương nương, Hoa Phấn phu nhân và nhiều vị thần khác.",
+     "evidence": [
+      "Nhị Phủ còn thờ Ngọc Hoàng Thượng đế, Quảng Trạch Tôn Vương, Quảng Đại Tôn Vương, Thái Tuế, Quan Công, Bồ-tát Quan Thế Âm, Chúa Sanh nương nương, Hoa Phấn phu nhân, cùng rất nhiều vị thần khác."
+     ]
+    },
+    {
+     "category": "mo_ta",
+     "question": "Cột trong hội quán cao bao nhiêu?",
+     "answer": "Có cột gỗ cao đến 7m, chân cột kê trên đế đá chạm trổ; công trình kết hợp điêu khắc gỗ, đá và gạch ngói.",
+     "evidence": [
+      "kết hợp điêu khắc gỗ, đá và gạch ngói, như những vòm cửa bằng đá, những hàng cột gỗ to, có cột cao đến 7m, chân cột kê trên các chân đế bằng đá chạm trổ mỹ thuật"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "khachsancaravelle",
+   "qa": [
+    {
+     "category": "kien_thuc_nen",
+     "question": "Nước nào từng đặt đại sứ quán trong khách sạn Caravelle?",
+     "answer": "Úc và New Zealand từng thuê một căn trong tòa cao ốc làm đại sứ quán; tầng bảy là đại sứ quán của Úc.",
+     "evidence": [
+      "chính phủ New Zealand, và Úc đã từng mướn một căn trong tòa cao ốc làm đại sứ quán.",
+      "Tầng bảy là đại sứ quán của Úc."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Ai góp vốn xây khách sạn Caravelle?",
+     "answer": "Hãng Catinat Foncier mua lại khu đất và cho góp vốn, trong đó có hãng hàng không Air France và Giáo hội Công giáo Việt Nam.",
+     "evidence": [
+      "Vào giữa thế kỷ XX thời Việt Nam Cộng hòa hãng Catinat Foncier mua lại và cho phá tòa nhà cũ đi để xây cất doanh sở thương mại mới. Vì không đủ vốn nên Catinat Foncier cho góp vốn, trong số đó có hãng hàng không Air France và cả Giáo hội Công giáo Việt Nam."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Vì sao tòa nhà năm 1959 của Caravelle không bị phá?",
+     "answer": "Sau năm 1992 ban quản lý mới muốn phá xây lại, nhưng Giáo hội Công giáo Việt Nam — một cổ đông lớn — phản đối; cuối cùng cao ốc 24 tầng mới được xây (hoàn tất 1997) còn tòa nhà năm 1959 được giữ nguyên.",
+     "evidence": [
+      "Năm 1992 dưới một hợp đồng liên doanh",
+      "Ban quản lý mới đề nghị phá tòa nhà cũ, xây lại mới nhưng Giáo hội Công giáo Việt Nam - với tư cách là một cổ đông lớn - phản đối",
+      "Kết cục việc xây cất cao ốc 24 tầng mới được thực hiện (hoàn tất 1997) nhưng tòa nhà năm 1959 vẫn giữ nguyên."
+     ]
+    },
+    {
+     "category": "mo_ta",
+     "question": "Tầng tám của khách sạn Caravelle xưa có gì?",
+     "answer": "Quán Jerome, với thang máy, máy lạnh, nước nóng, điện thoại; tầng tám và chín là nhà hàng.",
+     "evidence": [
+      "lầu thứ 8 có quán Jerome có thang máy, máy lạnh, nước nóng, điện thoại.",
+      "Tầng tám và chín là nhà hàng."
+     ]
+    }
+   ]
+  }
+ ]
+}

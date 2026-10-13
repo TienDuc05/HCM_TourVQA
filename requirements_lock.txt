@@ -1,0 +1,17 @@
+# Phiên bản CHÍNH XÁC của môi trường đã đo mọi số liệu trong README (Python 3.12, Windows, CPU).
+# Cài: python -m pip install -r requirements_lock.txt --extra-index-url https://download.pytorch.org/whl/cpu
+# requirements_web.txt = khoảng phiên bản tối thiểu; file này = tái lập đúng từng bit.
+Flask==3.1.3
+Pillow==12.3.0
+numpy==2.5.2
+requests==2.34.2
+torch==2.14.0+cpu
+torchvision==0.29.0+cpu
+transformers==5.14.1
+accelerate==1.14.0
+sentence-transformers==6.0.1
+huggingface_hub==1.27.0
+tokenizers==0.22.2
+safetensors==0.8.0
+scikit-learn==1.9.0
+scipy==1.18.1

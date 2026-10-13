@@ -1,0 +1,49 @@
+{
+ "validation": {
+  "fp32": {
+   "thresholds": {
+    "fusion_weight": 0.5,
+    "accept_score": 0.737475,
+    "accept_margin": 0.085204,
+    "require_agreement": false,
+    "background_margin": -0.048339
+   },
+   "known_acc": 0.7786,
+   "known_acc_ci": [
+    0.7,
+    0.841
+   ],
+   "false_reject": 0.1908,
+   "closed_set_top1": 0.8931,
+   "fpr": 0.1,
+   "balanced": 0.8393,
+   "auroc_score": 0.8707,
+   "auroc_margin": 0.8731,
+   "z_gap_vs_cache": 0.0
+  },
+  "int8": {
+   "thresholds": {
+    "fusion_weight": 0.5,
+    "accept_score": 0.579981,
+    "accept_margin": 0.088215,
+    "require_agreement": false,
+    "background_margin": -0.049497
+   },
+   "known_acc": 0.7557,
+   "known_acc_ci": [
+    0.676,
+    0.821
+   ],
+   "false_reject": 0.2137,
+   "closed_set_top1": 0.8779,
+   "fpr": 0.1,
+   "balanced": 0.8279,
+   "auroc_score": 0.8489,
+   "auroc_margin": 0.8612
+  }
+ },
+ "known_acc_drop": 0.0229,
+ "rule": "dùng int8 khi nhận đúng Validation (FPR <= 0.1) giảm <= 0.01",
+ "adopt": false,
+ "dino_model": "artifacts/dinov2_ft"
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "dinhdoclap",
+    "landmark": "Dinh Độc Lập",
+    "district": "Quận 1",
+    "category_group": "Di tích lịch sử",
+    "type": "Di tích lịch sử cấp quốc gia đặc biệt",
+    "description": "Dinh Độc Lập (còn gọi là Dinh Thống Nhất) là công trình kiến trúc từng là nơi làm việc của chính quyền Việt Nam Cộng hòa, gắn liền với sự kiện 30/4/1975. Công trình mang phong cách kiến trúc hiện đại thập niên 1960, hiện là di tích lịch sử và điểm tham quan tại trung tâm TP.HCM.",
+    "image_file": "dinhdoclap.jpg",
+    "source": "https://vi.wikipedia.org/wiki/Dinh_Độc_Lập"
+  },
+  {
+    "id": "nhatho",
+    "landmark": "Nhà thờ Đức Bà Sài Gòn",
+    "district": "Quận 1",
+    "category_group": "Kiến trúc tôn giáo",
+    "type": "Nhà thờ Công giáo",
+    "description": "Nhà thờ Đức Bà là công trình kiến trúc Roman kết hợp Gothic được xây dựng cuối thế kỷ 19 dưới thời Pháp thuộc. Nổi bật với hai tháp chuông cao và mặt tiền bằng gạch đỏ nhập từ Pháp, đây là một trong những biểu tượng kiến trúc của trung tâm TP.HCM.",
+    "image_file": "nhatho.jpg",
+    "source": "https://vi.wikipedia.org/wiki/Nhà_thờ_Đức_Bà_Sài_Gòn"
+  },
+  {
+    "id": "chobenthanh",
+    "landmark": "Chợ Bến Thành",
+    "district": "Quận 1",
+    "category_group": "Chợ truyền thống",
+    "type": "Biểu tượng thương mại thành phố",
+    "description": "Chợ Bến Thành là một trong những chợ lâu đời và nổi tiếng nhất tại TP.HCM, xây dựng từ đầu thế kỷ 20. Với tháp đồng hồ ở cổng chính, chợ là điểm bán các mặt hàng lưu niệm, ẩm thực, vải vóc và cũng là biểu tượng du lịch quen thuộc của thành phố.",
+    "image_file": "chobenthanh.jpg",
+    "source": "https://vi.wikipedia.org/wiki/Chợ_Bến_Thành"
+  }
+]

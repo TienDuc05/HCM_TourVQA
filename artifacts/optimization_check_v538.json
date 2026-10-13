@@ -1,0 +1,45 @@
+{
+  "version": "V5.38",
+  "checks": [
+    {
+      "landmark_id": "dinhdoclap",
+      "answer_source": "fast_intent_qa",
+      "answer": "Đây là Dinh Độc Lập. Quận 1. Kiến trúc hiện đại theo phong cách thập niên 1960. Ngày 1 tháng 7 năm 1962, do Tổng thống Ngô Đình Diệm cho xây sau khi dinh cũ thời Pháp bị hư hại vì vụ đánh bom của hai phi công."
+    },
+    {
+      "landmark_id": "nhatho",
+      "answer_source": "fast_intent_qa",
+      "answer": "Đây là Nhà thờ Đức Bà Sài Gòn. Hai tháp chuông cao và mặt tiền bằng gạch đỏ. Kiến trúc Roman kết hợp Gothic. Khởi công năm 1877, hoàn thành năm 1880."
+    },
+    {
+      "landmark_id": "chobenthanh",
+      "answer_source": "fast_intent_qa",
+      "answer": "Đây là Chợ Bến Thành. Quận 1. Tháp đồng hồ ở cổng chính. Từ năm 1912 đến 1914."
+    },
+    {
+      "check": "restoration",
+      "answer": "Nhà thờ Đức Bà đang trùng tu lớn từ tháng 7/2017. Theo báo Dân trí (21/3/2026), du khách có thể tham quan và chụp ảnh bên ngoài; bên trong vẫn duy trì sinh hoạt tôn giáo. Linh mục phụ trách cho biết công trình khó hoàn thành trong năm 2027. Nhà thờ không bán vé tham quan.",
+      "source": "verified_practical_kb"
+    },
+    {
+      "check": "statue_architect",
+      "answer": "Mình đã nhận diện đây là Nhà thờ Đức Bà Sài Gòn, nhưng nguồn dữ liệu hiện tại chưa có thông tin đủ chắc để trả lời câu hỏi này. Bạn có thể thử hỏi cụ thể hơn về cách tham quan, vé, thời gian mở cửa, đường đi, lịch sử hoặc kiến trúc.",
+      "source": "general_question_unresolved"
+    }
+  ],
+  "timing": {
+    "uncached_median_seconds": 0.225328,
+    "cached_median_seconds": 0.035023,
+    "speedup": 6.43,
+    "cached_first_seconds": 0.232215,
+    "cache": {
+      "size": 1,
+      "limit": 64,
+      "hits": 5,
+      "misses": 1
+    },
+    "samples_per_mode": 5,
+    "scope": "same test image, identity question, warm CPU, offline; excludes cold start"
+  },
+  "benchmark_recomputed": false
+}

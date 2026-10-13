@@ -1,0 +1,110 @@
+{
+ "description": "Tập HIỆU CHỈNH câu ngoài kho (V5.16): 16 câu cùng loại nhưng khác cách hỏi với qa_eval_out_of_kb.json, dùng để chọn ngưỡng RAG_ALT_MIN cho khoá phụ (qa_alt_questions.json). KHÔNG dùng để báo cáo. Mở rộng lần 2 (V5.16): +10 câu về mùa/thời điểm/dịp, để kiểm tra khoá phụ kiểu '…có từ năm nào?'.",
+ "created": "2026-09-27",
+ "questions": [
+  {
+   "id": "c01",
+   "question": "Người cao tuổi mua vé có được giảm không?"
+  },
+  {
+   "id": "c02",
+   "question": "Có bán vé combo cho gia đình không?"
+  },
+  {
+   "id": "c03",
+   "question": "Chiều mấy giờ thì ngừng đón khách?"
+  },
+  {
+   "id": "c04",
+   "question": "Ngày lễ có mở cửa bình thường không?"
+  },
+  {
+   "id": "c05",
+   "question": "Gửi xe máy ở đây bao nhiêu tiền?"
+  },
+  {
+   "id": "c06",
+   "question": "Có chỗ nào mua nước uống bên trong không?"
+  },
+  {
+   "id": "c07",
+   "question": "Có được mang giá ba chân vào chụp ảnh không?"
+  },
+  {
+   "id": "c08",
+   "question": "Có được hút thuốc ở khu vực này không?"
+  },
+  {
+   "id": "c09",
+   "question": "Đi xe buýt số mấy thì tới được đây?"
+  },
+  {
+   "id": "c10",
+   "question": "Gần đây có quán cà phê nào view đẹp không?"
+  },
+  {
+   "id": "c11",
+   "question": "Nên dành bao nhiêu thời gian để tham quan hết?"
+  },
+  {
+   "id": "c12",
+   "question": "Đến đây vào buổi sáng sớm có gì hay không?"
+  },
+  {
+   "id": "c13",
+   "question": "Tháng mấy thì thời tiết đi chơi ở đây dễ chịu nhất?"
+  },
+  {
+   "id": "c14",
+   "question": "Có tour tham quan có người thuyết minh không?"
+  },
+  {
+   "id": "c15",
+   "question": "Chụp ảnh cưới ở đây có phải xin phép không?"
+  },
+  {
+   "id": "c16",
+   "question": "Mùa mưa đến đây có bất tiện gì không?"
+  },
+  {
+   "id": "c17",
+   "question": "Mùa hè đến đây có nóng lắm không?"
+  },
+  {
+   "id": "c18",
+   "question": "Dịp cuối năm đến đây có gì đặc biệt không?"
+  },
+  {
+   "id": "c19",
+   "question": "Năm nay ở đây có sự kiện gì mới không?"
+  },
+  {
+   "id": "c20",
+   "question": "Buổi trưa đến đây có bị nắng gắt không?"
+  },
+  {
+   "id": "c21",
+   "question": "Có nên đi vào dịp nghỉ lễ không?"
+  },
+  {
+   "id": "c22",
+   "question": "Mấy năm gần đây nơi này có thay đổi gì không?"
+  },
+  {
+   "id": "c23",
+   "question": "Đi vào mùa nào thì ít người nhất?"
+  },
+  {
+   "id": "c24",
+   "question": "Thời điểm nào trong ngày chụp ảnh đẹp nhất?"
+  },
+  {
+   "id": "c25",
+   "question": "Có lễ hội nào vào mùa xuân không?"
+  },
+  {
+   "id": "c26",
+   "question": "Trẻ nhỏ đi cùng có an toàn không?"
+  }
+ ]
+}

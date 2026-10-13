@@ -1,0 +1,1209 @@
+{
+ "description": "V5.16 (27/9): 2-3 cách hỏi khác cho mỗi câu Q&A của vqa_dataset.json (khoá phụ cùng trỏ một đáp án), dùng cho tầng so khớp nhanh và RAG. Viết theo biến đổi cố định (đổi chủ ngữ, đổi từ hỏi, văn nói). Người viết ĐÃ xem tập kiểm thử -> đã tự động loại mọi cách hỏi có độ giống >= 0,75 với câu trong qa_eval_paraphrase.json / qa_eval_heldout_v516.json của cùng địa danh. Tập độc lập (qa_test_independent.json) mới là thước đo sạch.",
+ "items": {
+  "dinhdoclap_nhan_dien_1": [
+   "Nơi này tên gọi là gì?",
+   "Toà nhà này là dinh nào vậy?",
+   "Cho mình biết tên công trình này"
+  ],
+  "dinhdoclap_nhan_dien_2": [
+   "Dinh Độc Lập ở quận mấy?",
+   "Công trình này thuộc quận nào?"
+  ],
+  "dinhdoclap_mo_ta_1": [
+   "Dinh Độc Lập được xây theo phong cách gì?",
+   "Kiến trúc của dinh thuộc trường phái nào?",
+   "Kiểu kiến trúc của toà nhà là gì?"
+  ],
+  "dinhdoclap_mo_ta_2": [
+   "Ai vẽ thiết kế Dinh Độc Lập?",
+   "Kiến trúc sư của dinh là ai vậy?",
+   "Dinh do kiến trúc sư nào thiết kế?"
+  ],
+  "dinhdoclap_kien_thuc_nen_1": [
+   "Sự kiện lịch sử nổi tiếng nào diễn ra ở dinh?",
+   "Dinh gắn với ngày lịch sử nào?",
+   "Nơi này có ý nghĩa lịch sử gì?"
+  ],
+  "dinhdoclap_kien_thuc_nen_2": [
+   "Trước năm 1975 dinh có chức năng gì?",
+   "Dinh từng là nơi làm việc của ai?",
+   "Ngày xưa toà nhà này dùng vào việc gì?"
+  ],
+  "nhatho_nhan_dien_1": [
+   "Đây là nhà thờ nào vậy?",
+   "Tên của nhà thờ này là gì?"
+  ],
+  "nhatho_nhan_dien_2": [
+   "Nhà thờ Đức Bà thuộc đạo nào?",
+   "Công trình này của tôn giáo gì?"
+  ],
+  "nhatho_mo_ta_1": [
+   "Nhà thờ Đức Bà có gì nổi bật về kiến trúc?",
+   "Nhìn bên ngoài nhà thờ có đặc điểm gì dễ nhận ra?"
+  ],
+  "nhatho_mo_ta_2": [
+   "Nhà thờ Đức Bà được xây theo kiểu kiến trúc gì?",
+   "Phong cách kiến trúc của nhà thờ là gì?"
+  ],
+  "nhatho_kien_thuc_nen_1": [
+   "Nhà thờ được khởi công và hoàn thành khi nào?",
+   "Nhà thờ có từ năm bao nhiêu?"
+  ],
+  "nhatho_kien_thuc_nen_2": [
+   "Gạch đỏ của nhà thờ lấy từ đâu?",
+   "Vật liệu gạch của nhà thờ có nguồn gốc từ nước nào?"
+  ],
+  "buudien_nhan_dien_1": [
+   "Đây là bưu điện nào?",
+   "Tên của toà nhà này là gì?"
+  ],
+  "buudien_nhan_dien_2": [
+   "Gần bưu điện có công trình nổi tiếng nào?",
+   "Bên cạnh bưu điện là nhà thờ nào?"
+  ],
+  "buudien_mo_ta_1": [
+   "Bên trong bưu điện có gì đẹp?",
+   "Nội thất bưu điện có điểm gì đặc biệt?",
+   "Vào trong bưu điện nên xem gì?"
+  ],
+  "buudien_mo_ta_2": [
+   "Bưu điện được xây theo phong cách kiến trúc gì?",
+   "Kiến trúc bưu điện chịu ảnh hưởng của nước nào?"
+  ],
+  "buudien_kien_thuc_nen_1": [
+   "Bưu điện xây năm nào?",
+   "Bưu điện trung tâm có từ bao giờ?",
+   "Toà nhà bưu điện được xây trong những năm nào?"
+  ],
+  "buudien_kien_thuc_nen_2": [
+   "Bưu điện bây giờ còn hoạt động không?",
+   "Hiện nay toà nhà này dùng để làm gì?"
+  ],
+  "buudien_kien_thuc_nen_3": [
+   "Bưu điện do kiến trúc sư nào thiết kế?",
+   "Người vẽ bản thiết kế bưu điện là ai?"
+  ],
+  "chobenthanh_nhan_dien_1": [
+   "Đây là chợ nào vậy?",
+   "Ngôi chợ này tên gì?"
+  ],
+  "chobenthanh_nhan_dien_2": [
+   "Chợ Bến Thành ở quận mấy?",
+   "Chợ này thuộc quận nào?"
+  ],
+  "chobenthanh_mo_ta_1": [
+   "Dấu hiệu dễ nhận ra chợ Bến Thành là gì?",
+   "Ở cổng chợ có công trình gì nổi bật?"
+  ],
+  "chobenthanh_mo_ta_2": [
+   "Đi chợ Bến Thành mua được gì?",
+   "Chợ bán những gì?",
+   "Ở chợ có những mặt hàng nào?"
+  ],
+  "chobenthanh_kien_thuc_nen_1": [
+   "Chợ có từ khi nào?",
+   "Chợ được xây trong những năm nào?"
+  ],
+  "chobenthanh_kien_thuc_nen_2": [
+   "Cổng chính có đồng hồ của chợ tên là gì?",
+   "Cổng nào của chợ có tháp đồng hồ?"
+  ],
+  "nguyenhue_nhan_dien_1": [
+   "Đây là con phố nào?",
+   "Tên của con đường này là gì?"
+  ],
+  "nguyenhue_nhan_dien_2": [
+   "Phố đi bộ Nguyễn Huệ bắt đầu và kết thúc ở đâu?",
+   "Hai đầu phố đi bộ là gì?"
+  ],
+  "nguyenhue_mo_ta_1": [
+   "Phố đi bộ có gì đặc biệt?",
+   "Con phố này khác đường thường ở chỗ nào?"
+  ],
+  "nguyenhue_mo_ta_2": [
+   "Phố đi bộ dài bao nhiêu?",
+   "Chiều dài phố Nguyễn Huệ là bao nhiêu mét?"
+  ],
+  "nguyenhue_kien_thuc_nen_1": [
+   "Phố đi bộ Nguyễn Huệ mở từ năm nào?",
+   "Phố đi bộ có từ bao giờ?",
+   "Phố đi bộ được khánh thành khi nào?"
+  ],
+  "nguyenhue_kien_thuc_nen_2": [
+   "Tết ở phố đi bộ có gì?",
+   "Dịp Tết phố Nguyễn Huệ tổ chức hoạt động gì?",
+   "Sự kiện nổi tiếng ở phố đi bộ là gì?"
+  ],
+  "nhahat_nhan_dien_1": [
+   "Đây là nhà hát nào?",
+   "Tên của toà nhà này là gì vậy?"
+  ],
+  "nhahat_nhan_dien_2": [
+   "Nhà hát nằm trên đường nào?",
+   "Nhà hát Thành phố ở đâu?"
+  ],
+  "nhahat_mo_ta_1": [
+   "Kiến trúc nhà hát theo phong cách gì?"
+  ],
+  "nhahat_mo_ta_2": [
+   "Nhà hát dùng để làm gì?",
+   "Ở nhà hát thường diễn ra hoạt động gì?"
+  ],
+  "nhahat_kien_thuc_nen_1": [
+   "Nhà hát xây năm nào?",
+   "Nhà hát có từ bao giờ?",
+   "Nhà hát được xây trong những năm nào?"
+  ],
+  "nhahat_kien_thuc_nen_2": [
+   "Nhà hát còn tên gọi nào khác?",
+   "Người ta còn gọi nhà hát là gì?"
+  ],
+  "bennharong_nhan_dien_1": [
+   "Đây là bến nào?",
+   "Tên của công trình ven sông này là gì?"
+  ],
+  "bennharong_nhan_dien_2": [
+   "Bến Nhà Rồng bây giờ là gì?",
+   "Hiện nay toà nhà được dùng làm gì?"
+  ],
+  "bennharong_mo_ta_1": [
+   "Trên nóc Bến Nhà Rồng có gì?",
+   "Vì sao gọi là Nhà Rồng?",
+   "Mái nhà có trang trí gì đặc biệt?"
+  ],
+  "bennharong_mo_ta_2": [
+   "Bến Nhà Rồng ở cạnh sông nào?",
+   "Công trình này nằm ven sông gì?"
+  ],
+  "bennharong_kien_thuc_nen_1": [
+   "Bến Nhà Rồng có ý nghĩa lịch sử gì?",
+   "Bác Hồ ra đi tìm đường cứu nước từ đâu và khi nào?",
+   "Sự kiện gì xảy ra ở Bến Nhà Rồng năm 1911?"
+  ],
+  "bennharong_kien_thuc_nen_2": [
+   "Bến Nhà Rồng xây năm nào?",
+   "Công trình có từ bao giờ?"
+  ],
+  "baotangchungtich_nhan_dien_1": [
+   "Đây là bảo tàng nào?",
+   "Tên của bảo tàng này là gì?"
+  ],
+  "baotangchungtich_nhan_dien_2": [
+   "Bảo tàng Chứng tích Chiến tranh ở quận mấy?",
+   "Bảo tàng thuộc quận nào?"
+  ],
+  "baotangchungtich_mo_ta_1": [
+   "Bảo tàng trưng bày gì?",
+   "Vào bảo tàng Chứng tích sẽ xem những gì?",
+   "Nội dung trưng bày của bảo tàng là gì?"
+  ],
+  "baotangchungtich_mo_ta_2": [
+   "Bảo tàng có khu trưng bày đặc biệt về gì?"
+  ],
+  "baotangchungtich_kien_thuc_nen_1": [
+   "Bảo tàng Chứng tích Chiến tranh có từ năm nào?",
+   "Bảo tàng thành lập khi nào?"
+  ],
+  "baotangchungtich_kien_thuc_nen_2": [
+   "Ai hay đến bảo tàng này?",
+   "Khách tham quan chủ yếu là người nước ngoài hay trong nước?"
+  ],
+  "landmark81_nhan_dien_1": [
+   "Đây là toà nhà nào?",
+   "Tên của toà tháp này là gì?"
+  ],
+  "landmark81_nhan_dien_2": [
+   "Landmark 81 ở đâu?",
+   "Toà tháp nằm ở quận nào?"
+  ],
+  "landmark81_mo_ta_1": [
+   "Landmark 81 có mấy tầng?",
+   "Số tầng của toà nhà là bao nhiêu?"
+  ],
+  "landmark81_mo_ta_2": [
+   "Landmark 81 thuộc khu đô thị gì?",
+   "Toà nhà nằm trong khu dân cư nào?"
+  ],
+  "landmark81_kien_thuc_nen_1": [
+   "Landmark 81 xây xong năm nào?",
+   "Toà tháp được khánh thành khi nào?"
+  ],
+  "landmark81_kien_thuc_nen_2": [
+   "Toà nhà cao mấy mét?"
+  ],
+  "bitexco_nhan_dien_1": [
+   "Đây là toà nhà nào?",
+   "Tên của toà tháp này là gì?"
+  ],
+  "bitexco_nhan_dien_2": [
+   "Bitexco ở quận mấy?",
+   "Toà tháp Bitexco nằm ở đâu?"
+  ],
+  "bitexco_mo_ta_1": [
+   "Hình dáng toà Bitexco giống cái gì?",
+   "Ý tưởng thiết kế toà nhà là gì?"
+  ],
+  "bitexco_mo_ta_2": [
+   "Cái phần nhô ra trên toà nhà là gì?",
+   "Tầng 52 của Bitexco có gì?",
+   "Bitexco có sân đỗ trực thăng không?"
+  ],
+  "bitexco_kien_thuc_nen_1": [
+   "Bitexco xây xong năm nào?",
+   "Toà nhà khánh thành khi nào?"
+  ],
+  "bitexco_kien_thuc_nen_2": [
+   "Tầng quan sát của Bitexco tên là gì?",
+   "Lên đâu để ngắm thành phố từ Bitexco?"
+  ],
+  "chuangochoang_nhan_dien_1": [
+   "Đây là chùa nào vậy?",
+   "Tên của ngôi chùa này là gì?"
+  ],
+  "chuangochoang_nhan_dien_2": [
+   "Chùa Ngọc Hoàng tên chữ Hán là gì?",
+   "Tên khác của chùa là gì?"
+  ],
+  "chuangochoang_mo_ta_1": [
+   "Mái chùa Ngọc Hoàng trông thế nào?",
+   "Chùa có nét kiến trúc gì đặc sắc?"
+  ],
+  "chuangochoang_mo_ta_2": [
+   "Chùa Ngọc Hoàng thờ ai?",
+   "Vị thần chính của chùa là ai?"
+  ],
+  "chuangochoang_kien_thuc_nen_1": [
+   "Chùa Ngọc Hoàng xây năm nào?",
+   "Chùa có từ bao giờ?"
+  ],
+  "chuangochoang_kien_thuc_nen_2": [
+   "Chùa Ngọc Hoàng thuộc đạo gì?",
+   "Chùa theo tôn giáo nào?"
+  ],
+  "chuabathienhau_nhan_dien_1": [
+   "Đây là chùa nào vậy?",
+   "Tên của ngôi chùa này là gì?"
+  ],
+  "chuabathienhau_nhan_dien_2": [
+   "Chùa Bà Thiên Hậu ở đâu?",
+   "Chùa thuộc quận nào?"
+  ],
+  "chuabathienhau_mo_ta_1": [
+   "Chùa Bà Thiên Hậu do người gốc ở đâu xây?",
+   "Kiến trúc chùa mang nét của người Hoa vùng nào?"
+  ],
+  "chuabathienhau_mo_ta_2": [
+   "Chùa Bà Thiên Hậu thờ ai?",
+   "Vị thần chính của chùa là ai?"
+  ],
+  "chuabathienhau_kien_thuc_nen_1": [
+   "Chùa Bà Thiên Hậu xây năm nào?",
+   "Chùa có từ bao giờ?"
+  ],
+  "chuabathienhau_kien_thuc_nen_2": [
+   "Bà Thiên Hậu phù hộ cho ai?",
+   "Người ta cầu Bà Thiên Hậu để được gì?"
+  ],
+  "thaocamvien_nhan_dien_1": [
+   "Đây là vườn thú nào?",
+   "Tên của nơi này là gì?"
+  ],
+  "thaocamvien_nhan_dien_2": [
+   "Thảo Cầm Viên là nơi như thế nào?",
+   "Nơi này thuộc loại hình gì?"
+  ],
+  "thaocamvien_mo_ta_1": [
+   "Thảo Cầm Viên có vai trò gì với động vật?",
+   "Vườn thú giúp bảo tồn gì?"
+  ],
+  "thaocamvien_mo_ta_2": [
+   "Người dân đến Thảo Cầm Viên để làm gì?",
+   "Cuối tuần người ta hay đến đây làm gì?"
+  ],
+  "thaocamvien_kien_thuc_nen_1": [
+   "Thảo Cầm Viên có từ năm nào?",
+   "Vườn thú thành lập khi nào?"
+  ],
+  "thaocamvien_kien_thuc_nen_2": [
+   "Thảo Cầm Viên có gì đặc biệt so với các vườn thú khác trên thế giới?",
+   "Vườn thú này lâu đời cỡ nào?"
+  ],
+  "diadaocuchi_nhan_dien_1": [
+   "Đây là di tích gì?",
+   "Tên của khu di tích này là gì?"
+  ],
+  "diadaocuchi_nhan_dien_2": [
+   "Địa đạo Củ Chi ở đâu?",
+   "Địa đạo thuộc huyện nào?"
+  ],
+  "diadaocuchi_mo_ta_1": [
+   "Địa đạo Củ Chi dài bao nhiêu?",
+   "Các đường hầm dài tổng cộng mấy km?"
+  ],
+  "diadaocuchi_mo_ta_2": [
+   "Địa đạo dùng để làm gì?",
+   "Ngày xưa đường hầm có công dụng gì?"
+  ],
+  "diadaocuchi_kien_thuc_nen_1": [
+   "Địa đạo có từ khi nào?"
+  ],
+  "diadaocuchi_kien_thuc_nen_2": [
+   "Ai đào địa đạo Củ Chi?",
+   "Địa đạo do ai làm ra?"
+  ],
+  "baotanglichsu_nhan_dien_1": [
+   "Đây là bảo tàng nào?",
+   "Tên của bảo tàng này là gì?"
+  ],
+  "baotanglichsu_nhan_dien_2": [
+   "Bảo tàng Lịch sử nằm trong đâu?",
+   "Bảo tàng ở trong khu vườn nào?"
+  ],
+  "baotanglichsu_mo_ta_1": [
+   "Kiến trúc bảo tàng Lịch sử theo phong cách gì?",
+   "Toà nhà bảo tàng có kiểu kiến trúc nào?"
+  ],
+  "baotanglichsu_mo_ta_2": [
+   "Bảo tàng Lịch sử trưng bày gì?",
+   "Trong bảo tàng có những hiện vật gì?"
+  ],
+  "baotanglichsu_kien_thuc_nen_1": [
+   "Bảo tàng Lịch sử xây năm nào?",
+   "Toà nhà bảo tàng có từ bao giờ?"
+  ],
+  "baotanglichsu_kien_thuc_nen_2": [
+   "Bảo tàng Lịch sử ở quận mấy?",
+   "Bảo tàng thuộc quận nào?"
+  ],
+  "nhathotandinh_nhan_dien_1": [
+   "Đây là nhà thờ nào vậy?",
+   "Tên của nhà thờ màu hồng này là gì?"
+  ],
+  "nhathotandinh_nhan_dien_2": [
+   "Nhà thờ Tân Định ở quận mấy?",
+   "Nhà thờ thuộc quận nào?"
+  ],
+  "nhathotandinh_mo_ta_1": [
+   "Vì sao nhà thờ Tân Định nổi tiếng về màu sắc?"
+  ],
+  "nhathotandinh_mo_ta_2": [
+   "Tháp chuông nhà thờ Tân Định cao mấy mét?",
+   "Tháp chuông cao bao nhiêu?"
+  ],
+  "nhathotandinh_kien_thuc_nen_1": [
+   "Nhà thờ Tân Định xây năm nào?",
+   "Nhà thờ khánh thành khi nào?",
+   "Nhà thờ có từ bao giờ?"
+  ],
+  "nhathotandinh_kien_thuc_nen_2": [
+   "Nhà thờ Tân Định được xây theo kiểu kiến trúc gì?",
+   "Phong cách của nhà thờ là gì?"
+  ],
+  "baotangmythuat_nhan_dien_1": [
+   "Đây là bảo tàng nào?",
+   "Tên của toà nhà này là gì?"
+  ],
+  "baotangmythuat_nhan_dien_2": [
+   "Bảo tàng Mỹ thuật trước đây là nhà của ai?",
+   "Chủ nhân đầu tiên của toà nhà là ai?",
+   "Toà nhà do ai xây làm nhà ở?"
+  ],
+  "baotangmythuat_mo_ta_1": [
+   "Kiến trúc bảo tàng Mỹ thuật theo phong cách gì?",
+   "Toà nhà kết hợp những phong cách nào?"
+  ],
+  "baotangmythuat_mo_ta_2": [
+   "Bức tranh quý nhất ở bảo tàng là gì?"
+  ],
+  "baotangmythuat_kien_thuc_nen_1": [
+   "Toà nhà bảo tàng Mỹ thuật xây năm nào?",
+   "Dinh thự được xây xong khi nào?"
+  ],
+  "baotangmythuat_kien_thuc_nen_2": [
+   "Bảo tàng Mỹ thuật mở cửa từ năm nào?",
+   "Toà nhà trở thành bảo tàng khi nào?"
+  ],
+  "chobinhtay_nhan_dien_1": [
+   "Đây là chợ nào vậy?",
+   "Tên của ngôi chợ này là gì?"
+  ],
+  "chobinhtay_nhan_dien_2": [
+   "Chợ Bình Tây còn gọi là gì?",
+   "Người ta còn gọi chợ này bằng tên nào?"
+  ],
+  "chobinhtay_mo_ta_1": [
+   "Cổng chợ Bình Tây có gì đặc biệt?",
+   "Dấu hiệu nhận ra chợ Bình Tây là gì?"
+  ],
+  "chobinhtay_mo_ta_2": [
+   "Chợ Bình Tây được xây theo phong cách gì?",
+   "Kiến trúc chợ kết hợp những gì?"
+  ],
+  "chobinhtay_kien_thuc_nen_1": [
+   "Ai xây chợ Bình Tây?",
+   "Chợ do ai bỏ tiền ra xây?",
+   "Người lập ra chợ Bình Tây là ai?"
+  ],
+  "chobinhtay_kien_thuc_nen_2": [
+   "Chợ Bình Tây xây năm nào?",
+   "Chợ có từ bao giờ?"
+  ],
+  "chuavinhnghiem_nhan_dien_1": [
+   "Đây là chùa nào vậy?",
+   "Tên của ngôi chùa này là gì?"
+  ],
+  "chuavinhnghiem_nhan_dien_2": [
+   "Chùa Vĩnh Nghiêm ở đường nào?",
+   "Chùa nằm ở đâu?"
+  ],
+  "chuavinhnghiem_mo_ta_1": [
+   "Tháp của chùa Vĩnh Nghiêm cao mấy tầng?",
+   "Bảo tháp Quán Thế Âm cao bao nhiêu?"
+  ],
+  "chuavinhnghiem_mo_ta_2": [
+   "Chùa Vĩnh Nghiêm theo kiến trúc gì?",
+   "Kiểu kiến trúc của chùa là gì?"
+  ],
+  "chuavinhnghiem_kien_thuc_nen_1": [
+   "Chùa Vĩnh Nghiêm xây năm nào?",
+   "Chùa có từ bao giờ?"
+  ],
+  "chuavinhnghiem_kien_thuc_nen_2": [
+   "Ai thiết kế chùa Vĩnh Nghiêm?",
+   "Kiến trúc sư của chùa là ai?"
+  ],
+  "chuagiaclam_nhan_dien_1": [
+   "Đây là chùa nào vậy?",
+   "Tên của ngôi chùa này là gì?"
+  ],
+  "chuagiaclam_nhan_dien_2": [
+   "Chùa Giác Lâm ở quận mấy?",
+   "Chùa nằm ở đâu?"
+  ],
+  "chuagiaclam_mo_ta_1": [
+   "Chùa Giác Lâm có bố cục thế nào?",
+   "Kiến trúc chùa được sắp xếp theo kiểu gì?"
+  ],
+  "chuagiaclam_mo_ta_2": [
+   "Chùa Giác Lâm còn có tên nào khác?",
+   "Tên cũ của chùa là gì?"
+  ],
+  "chuagiaclam_kien_thuc_nen_1": [
+   "Chùa Giác Lâm xây năm nào?",
+   "Chùa có từ bao giờ?"
+  ],
+  "chuagiaclam_kien_thuc_nen_2": [
+   "Ai lập ra chùa Giác Lâm?",
+   "Người xây chùa là ai?"
+  ],
+  "chuaxaloi_nhan_dien_1": [
+   "Đây là chùa nào vậy?",
+   "Tên của ngôi chùa này là gì?"
+  ],
+  "chuaxaloi_nhan_dien_2": [
+   "Chùa Xá Lợi ở quận mấy?",
+   "Chùa nằm ở đâu?"
+  ],
+  "chuaxaloi_mo_ta_1": [
+   "Tháp chuông chùa Xá Lợi có mấy tầng?",
+   "Tháp của chùa cao bao nhiêu mét?"
+  ],
+  "chuaxaloi_mo_ta_2": [
+   "Tại sao chùa tên Xá Lợi?",
+   "Chùa được đặt tên Xá Lợi vì lý do gì?"
+  ],
+  "chuaxaloi_kien_thuc_nen_1": [
+   "Chùa Xá Lợi xây năm nào?",
+   "Chùa có từ bao giờ?"
+  ],
+  "chuaxaloi_kien_thuc_nen_2": [
+   "Ai thiết kế chùa Xá Lợi?",
+   "Kiến trúc sư của chùa là ai?"
+  ],
+  "baotangtphcm_nhan_dien_1": [
+   "Đây là bảo tàng nào?",
+   "Tên của toà nhà này là gì?"
+  ],
+  "baotangtphcm_nhan_dien_2": [
+   "Bảo tàng Thành phố ở đâu?",
+   "Bảo tàng nằm trên đường nào?"
+  ],
+  "baotangtphcm_mo_ta_1": [
+   "Ai thiết kế Bảo tàng Thành phố?",
+   "Kiến trúc sư của toà nhà là ai?"
+  ],
+  "baotangtphcm_mo_ta_2": [
+   "Toà nhà ban đầu định dùng để làm gì?",
+   "Mục đích xây toà nhà lúc đầu là gì?"
+  ],
+  "baotangtphcm_kien_thuc_nen_1": [
+   "Toà nhà bảo tàng xây năm nào?",
+   "Toà nhà có từ bao giờ?"
+  ],
+  "baotangtphcm_kien_thuc_nen_2": [
+   "Toà nhà từng có tên gọi gì trước năm 1975?",
+   "Dinh Gia Long là toà nhà nào?"
+  ],
+  "baotangtonducthang_nhan_dien_1": [
+   "Đây là bảo tàng gì?",
+   "Tên của bảo tàng này là gì?"
+  ],
+  "baotangtonducthang_nhan_dien_2": [
+   "Bảo tàng Tôn Đức Thắng ở đâu?",
+   "Bảo tàng nằm ở đường nào?"
+  ],
+  "baotangtonducthang_mo_ta_1": [
+   "Bảo tàng Tôn Đức Thắng trưng bày về gì?",
+   "Nội dung chính của bảo tàng là gì?"
+  ],
+  "baotangtonducthang_mo_ta_2": [
+   "Số hiện vật của bảo tàng là bao nhiêu?"
+  ],
+  "baotangtonducthang_kien_thuc_nen_1": [
+   "Bảo tàng Tôn Đức Thắng có từ năm nào?",
+   "Bảo tàng ra đời khi nào?"
+  ],
+  "baotangtonducthang_kien_thuc_nen_2": [
+   "Toà nhà bảo tàng trước đây là nhà của ai?",
+   "Trước khi làm bảo tàng, khối nhà chính dùng làm gì?"
+  ],
+  "benbachdang_nhan_dien_1": [
+   "Đây là bến sông nào?",
+   "Tên của nơi này là gì?"
+  ],
+  "benbachdang_nhan_dien_2": [
+   "Bến Bạch Đằng ở đâu?",
+   "Bến nằm ven sông nào?"
+  ],
+  "benbachdang_mo_ta_1": [
+   "Bến Bạch Đằng dài bao nhiêu?",
+   "Công viên ven sông dài mấy km?"
+  ],
+  "benbachdang_mo_ta_2": [
+   "Người ta hay đến Bến Bạch Đằng làm gì?",
+   "Dịp lễ Tết ở Bến Bạch Đằng có gì?"
+  ],
+  "benbachdang_kien_thuc_nen_1": [
+   "Thời xưa Bến Bạch Đằng tên là gì?",
+   "Dưới thời vua Nguyễn bến này gọi là gì?"
+  ],
+  "benbachdang_kien_thuc_nen_2": [
+   "Tên Bạch Đằng được đặt từ khi nào?",
+   "Bến mang tên Bạch Đằng từ năm nào?"
+  ],
+  "cotcothungu_nhan_dien_1": [
+   "Đây là cột cờ nào?",
+   "Tên của công trình này là gì?"
+  ],
+  "cotcothungu_nhan_dien_2": [
+   "Cột cờ Thủ Ngữ ở đâu?",
+   "Cột cờ nằm ở đường nào?"
+  ],
+  "cotcothungu_mo_ta_1": [
+   "Cột cờ Thủ Ngữ ban đầu dùng làm gì?",
+   "Mục đích xây cột cờ là gì?"
+  ],
+  "cotcothungu_mo_ta_2": [
+   "Cột cờ cao mấy mét?"
+  ],
+  "cotcothungu_kien_thuc_nen_1": [
+   "Cột cờ Thủ Ngữ xây năm nào?",
+   "Cột cờ có từ bao giờ?"
+  ],
+  "cotcothungu_kien_thuc_nen_2": [
+   "Cột cờ được công nhận di tích khi nào?",
+   "Cột cờ là di tích cấp gì?"
+  ],
+  "vietnamquoctu_nhan_dien_1": [
+   "Đây là chùa nào vậy?"
+  ],
+  "vietnamquoctu_nhan_dien_2": [
+   "Việt Nam Quốc Tự ở đâu?",
+   "Chùa nằm ở đường nào?"
+  ],
+  "vietnamquoctu_mo_ta_1": [
+   "Việt Nam Quốc Tự có công trình gì nổi bật?",
+   "Ngôi tháp của chùa có mấy tầng?"
+  ],
+  "vietnamquoctu_mo_ta_2": [
+   "Ai thiết kế Việt Nam Quốc Tự?",
+   "Kiến trúc sư của chùa là ai?"
+  ],
+  "vietnamquoctu_kien_thuc_nen_1": [
+   "Việt Nam Quốc Tự xây năm nào?",
+   "Chùa được khởi công khi nào?"
+  ],
+  "vietnamquoctu_kien_thuc_nen_2": [
+   "Ai lập ra Việt Nam Quốc Tự?",
+   "Vị hòa thượng khai sơn chùa là ai?"
+  ],
+  "hoiquannghiaan_nhan_dien_1": [
+   "Đây là hội quán nào?",
+   "Tên của công trình này là gì?"
+  ],
+  "hoiquannghiaan_nhan_dien_2": [
+   "Hội quán Nghĩa An ở đâu?",
+   "Hội quán nằm ở đường nào?"
+  ],
+  "hoiquannghiaan_mo_ta_1": [
+   "Hội quán Nghĩa An thờ ai?",
+   "Vị thần chính của hội quán là ai?"
+  ],
+  "hoiquannghiaan_mo_ta_2": [
+   "Hội quán Nghĩa An có kiến trúc thế nào?",
+   "Phong cách của hội quán là gì?"
+  ],
+  "hoiquannghiaan_kien_thuc_nen_1": [
+   "Ai lập ra hội quán Nghĩa An?",
+   "Hội quán do người gốc ở đâu xây?"
+  ],
+  "hoiquannghiaan_kien_thuc_nen_2": [
+   "Hội quán Nghĩa An là di tích quốc gia từ năm nào?"
+  ],
+  "hoiquanonlang_nhan_dien_1": [
+   "Đây là hội quán nào?",
+   "Tên của công trình này là gì?"
+  ],
+  "hoiquanonlang_nhan_dien_2": [
+   "Hội quán Ôn Lăng ở đâu?",
+   "Hội quán nằm ở đường nào?"
+  ],
+  "hoiquanonlang_mo_ta_1": [
+   "Hội quán Ôn Lăng thờ ai?",
+   "Vị thần chính của hội quán là ai?"
+  ],
+  "hoiquanonlang_mo_ta_2": [
+   "Mái hội quán Ôn Lăng trông ra sao?",
+   "Trên nóc hội quán có trang trí gì?"
+  ],
+  "hoiquanonlang_kien_thuc_nen_1": [
+   "Hội quán Ôn Lăng xây năm nào?"
+  ],
+  "hoiquanonlang_kien_thuc_nen_2": [
+   "Ôn Lăng nghĩa là gì?",
+   "Tên hội quán có ý nghĩa gì?"
+  ],
+  "phodongy_nhan_dien_1": [
+   "Đây là phố nào?",
+   "Tên của khu phố này là gì?"
+  ],
+  "phodongy_nhan_dien_2": [
+   "Phố Đông y gồm những đường nào?",
+   "Khu phố thuốc bắc nằm trên các đường nào?"
+  ],
+  "phodongy_mo_ta_1": [
+   "Phố Hải Thượng Lãn Ông bán gì?",
+   "Khu phố này nổi tiếng với mặt hàng nào?"
+  ],
+  "phodongy_mo_ta_2": [
+   "Hải Thượng Lãn Ông là ai?",
+   "Tên đường được đặt theo danh y nào?"
+  ],
+  "phodongy_kien_thuc_nen_1": [
+   "Trước khi thành đường, nơi đây là gì?"
+  ],
+  "phodongy_kien_thuc_nen_2": [
+   "Phố Đông y có danh hiệu gì?"
+  ],
+  "pholongden_nhan_dien_1": [
+   "Đây là phố gì?",
+   "Tên của con phố này là gì?"
+  ],
+  "pholongden_nhan_dien_2": [
+   "Phố lồng đèn ở đâu?",
+   "Phố lồng đèn thuộc quận nào?"
+  ],
+  "pholongden_mo_ta_1": [
+   "Tại sao có tên phố lồng đèn?"
+  ],
+  "pholongden_mo_ta_2": [
+   "Phố lồng đèn vui nhất vào dịp gì?",
+   "Nên đến phố lồng đèn vào mùa nào?"
+  ],
+  "pholongden_kien_thuc_nen_1": [
+   "Lương Nhữ Học là ai?",
+   "Tên đường Lương Nhữ Học lấy theo nhân vật nào?"
+  ],
+  "pholongden_kien_thuc_nen_2": [
+   "Cái tên phố lồng đèn có từ bao giờ?",
+   "Từ khi nào con đường được gọi là phố đèn lồng?"
+  ],
+  "nhathochatam_nhan_dien_1": [
+   "Đây là nhà thờ nào vậy?",
+   "Tên của nhà thờ này là gì?"
+  ],
+  "nhathochatam_nhan_dien_2": [
+   "Nhà thờ Cha Tam ở đâu?",
+   "Nhà thờ nằm ở đường nào?"
+  ],
+  "nhathochatam_mo_ta_1": [
+   "Kiến trúc nhà thờ Cha Tam có gì lạ?",
+   "Nhà thờ kết hợp kiến trúc phương Tây với văn hóa nào?"
+  ],
+  "nhathochatam_mo_ta_2": [
+   "Tại sao gọi là nhà thờ Cha Tam?",
+   "Cha Tam là ai?"
+  ],
+  "nhathochatam_kien_thuc_nen_1": [
+   "Nhà thờ Cha Tam xây năm nào?",
+   "Nhà thờ có từ bao giờ?"
+  ],
+  "nhathochatam_kien_thuc_nen_2": [
+   "Nhà thờ Cha Tam dành cho giáo dân nào?",
+   "Ai là giáo dân chính của nhà thờ?"
+  ],
+  "caumong_nhan_dien_1": [
+   "Đây là cầu nào vậy?",
+   "Tên của cây cầu này là gì?"
+  ],
+  "caumong_nhan_dien_2": [
+   "Cầu Mống bắc qua đâu?",
+   "Cầu nối những quận nào?"
+  ],
+  "caumong_mo_ta_1": [
+   "Tại sao gọi là cầu Mống?",
+   "Tên cầu Mống có ý nghĩa gì?"
+  ],
+  "caumong_mo_ta_2": [
+   "Cầu Mống dài bao nhiêu?",
+   "Chiều dài cầu là mấy mét?"
+  ],
+  "caumong_kien_thuc_nen_1": [
+   "Ai xây cầu Mống?",
+   "Cầu do ai bỏ tiền ra làm?"
+  ],
+  "caumong_kien_thuc_nen_2": [
+   "Vì sao cầu Mống bị tháo ra?",
+   "Cầu từng bị dỡ để làm gì?"
+  ],
+  "caubason_nhan_dien_1": [
+   "Đây là cầu nào vậy?",
+   "Tên của cây cầu này là gì?"
+  ],
+  "caubason_nhan_dien_2": [
+   "Cầu Ba Son nối đâu với đâu?",
+   "Cầu bắc qua sông nào?"
+  ],
+  "caubason_mo_ta_1": [
+   "Cầu Ba Son thuộc kiểu cầu nào?",
+   "Kết cấu của cầu Ba Son là gì?"
+  ],
+  "caubason_mo_ta_2": [
+   "Cầu Ba Son dài mấy mét?"
+  ],
+  "caubason_kien_thuc_nen_1": [
+   "Cầu Ba Son xây xong năm nào?",
+   "Cầu được đưa vào sử dụng khi nào?"
+  ],
+  "caubason_kien_thuc_nen_2": [
+   "Trước đây cầu Ba Son tên gì?",
+   "Cầu từng có tên nào khác?"
+  ],
+  "suoitien_nhan_dien_1": [
+   "Đây là khu du lịch nào?",
+   "Tên của nơi này là gì?"
+  ],
+  "suoitien_nhan_dien_2": [
+   "Suối Tiên nằm ở đâu?",
+   "Khu du lịch ở đường nào?"
+  ],
+  "suoitien_mo_ta_1": [
+   "Suối Tiên có chủ đề gì?",
+   "Các công trình ở Suối Tiên dựa theo truyền thuyết nào?"
+  ],
+  "suoitien_mo_ta_2": [
+   "Biển Tiên Đồng là gì?",
+   "Biển nhân tạo ở Suối Tiên có gì đặc biệt?"
+  ],
+  "suoitien_kien_thuc_nen_1": [
+   "Suối Tiên có từ năm nào?",
+   "Khu du lịch ra đời khi nào?"
+  ],
+  "suoitien_kien_thuc_nen_2": [
+   "Suối Tiên rộng mấy héc-ta?",
+   "Diện tích khu du lịch là bao nhiêu?"
+  ],
+  "chuabuulong_nhan_dien_1": [
+   "Đây là chùa nào vậy?",
+   "Tên của ngôi chùa này là gì?"
+  ],
+  "chuabuulong_nhan_dien_2": [
+   "Chùa Bửu Long ở đâu?",
+   "Chùa nằm ở đường nào?"
+  ],
+  "chuabuulong_mo_ta_1": [
+   "Chùa Bửu Long có công trình gì nổi bật?",
+   "Bảo tháp của chùa cao bao nhiêu?"
+  ],
+  "chuabuulong_mo_ta_2": [
+   "Kiến trúc chùa Bửu Long giống chùa nước nào?",
+   "Chùa mang phong cách kiến trúc gì?"
+  ],
+  "chuabuulong_kien_thuc_nen_1": [
+   "Chùa Bửu Long có từ năm nào?",
+   "Ai lập ra chùa?"
+  ],
+  "chuabuulong_kien_thuc_nen_2": [
+   "Chùa Bửu Long theo phái nào?",
+   "Chùa thuộc Phật giáo Nam tông hay Bắc tông?"
+  ],
+  "causanhsao_nhan_dien_1": [
+   "Đây là cầu nào vậy?",
+   "Tên của cây cầu này là gì?"
+  ],
+  "causanhsao_nhan_dien_2": [
+   "Cầu Ánh Sao ở đâu?",
+   "Cầu nằm ở khu nào?"
+  ],
+  "causanhsao_mo_ta_1": [
+   "Tại sao gọi là cầu Ánh Sao?"
+  ],
+  "causanhsao_mo_ta_2": [
+   "Cầu Ánh Sao dài bao nhiêu?",
+   "Chiều dài cầu là mấy mét?"
+  ],
+  "causanhsao_kien_thuc_nen_1": [
+   "Cầu Ánh Sao nối đâu với đâu?",
+   "Hai đầu cầu Ánh Sao là khu gì?"
+  ],
+  "causanhsao_kien_thuc_nen_2": [
+   "Cầu Ánh Sao xây năm nào?",
+   "Cầu có từ bao giờ?"
+  ],
+  "hobannguyet_nhan_dien_1": [
+   "Đây là hồ nào vậy?",
+   "Tên của hồ này là gì?"
+  ],
+  "hobannguyet_nhan_dien_2": [
+   "Hồ Bán Nguyệt ở khu nào?"
+  ],
+  "hobannguyet_mo_ta_1": [
+   "Hồ Bán Nguyệt thiết kế giống nơi nào?",
+   "Ý tưởng quy hoạch khu hồ lấy từ đâu?"
+  ],
+  "hobannguyet_mo_ta_2": [
+   "Các toà nhà quanh hồ bố trí thế nào?",
+   "Nhà thấp và nhà cao quanh hồ được xếp ra sao?"
+  ],
+  "hobannguyet_kien_thuc_nen_1": [
+   "Hồ Bán Nguyệt rộng bao nhiêu?",
+   "Diện tích khu hồ là mấy héc-ta?"
+  ],
+  "hobannguyet_kien_thuc_nen_2": [
+   "Qua cầu Ánh Sao từ hồ sẽ tới đâu?",
+   "Hồ Bán Nguyệt thông với khu nào?"
+  ],
+  "damsen_nhan_dien_1": [
+   "Đây là công viên nào vậy?",
+   "Tên của nơi này là gì?"
+  ],
+  "damsen_nhan_dien_2": [
+   "Đầm Sen ở đâu?",
+   "Công viên nằm ở đường nào?"
+  ],
+  "damsen_mo_ta_1": [
+   "Đầm Sen rộng bao nhiêu?",
+   "Diện tích công viên là mấy héc-ta?"
+  ],
+  "damsen_mo_ta_2": [
+   "Hòn non bộ ở Đầm Sen cao bao nhiêu?",
+   "Trong hòn non bộ có gì?"
+  ],
+  "damsen_kien_thuc_nen_1": [
+   "Trước đây Đầm Sen là gì?",
+   "Khu đất công viên ngày trước ra sao?"
+  ],
+  "damsen_kien_thuc_nen_2": [
+   "Đầm Sen mở cửa từ năm nào?",
+   "Công viên hoạt động từ khi nào?"
+  ],
+  "congviengiadinh_nhan_dien_1": [
+   "Đây là công viên nào vậy?",
+   "Tên của công viên này là gì?"
+  ],
+  "congviengiadinh_nhan_dien_2": [
+   "Cổng chính công viên Gia Định ở đâu?",
+   "Công viên có cổng trên đường nào?"
+  ],
+  "congviengiadinh_mo_ta_1": [
+   "Công viên Gia Định có nhiều cây không?",
+   "Số cây xanh trong công viên là bao nhiêu?"
+  ],
+  "congviengiadinh_mo_ta_2": [
+   "Xung quanh công viên là các đường gì?"
+  ],
+  "congviengiadinh_kien_thuc_nen_1": [
+   "Công viên Gia Định trước đây là gì?",
+   "Ngày xưa khu đất này dùng vào việc gì?"
+  ],
+  "congviengiadinh_kien_thuc_nen_2": [
+   "Công viên Gia Định có từ năm nào?",
+   "Công viên ra đời khi nào?"
+  ],
+  "trusoubndtphcm_nhan_dien_1": [
+   "Đây là toà nhà nào?",
+   "Tên của công trình này là gì?"
+  ],
+  "trusoubndtphcm_nhan_dien_2": [
+   "Trụ sở UBND ở đâu?",
+   "Toà nhà nằm trên đường nào?"
+  ],
+  "trusoubndtphcm_mo_ta_1": [
+   "Trụ sở UBND giống toà nhà nào ở Paris?",
+   "Toà nhà lấy mẫu từ công trình nào?"
+  ],
+  "trusoubndtphcm_mo_ta_2": [
+   "Mặt tiền toà nhà có những phong cách gì?",
+   "Kiến trúc mặt ngoài kết hợp những trường phái nào?"
+  ],
+  "trusoubndtphcm_kien_thuc_nen_1": [
+   "Trụ sở UBND xây năm nào?",
+   "Toà nhà có từ bao giờ?"
+  ],
+  "trusoubndtphcm_kien_thuc_nen_2": [
+   "Thời Pháp toà nhà tên là gì?",
+   "Tên cũ của toà nhà là gì?"
+  ],
+  "hoconrua_nhan_dien_1": [
+   "Đây là hồ nào vậy?",
+   "Tên của nơi này là gì?"
+  ],
+  "hoconrua_nhan_dien_2": [
+   "Hồ Con Rùa ở đâu?",
+   "Hồ nằm ở ngã mấy đường nào?"
+  ],
+  "hoconrua_mo_ta_1": [
+   "Tháp ở Hồ Con Rùa cao bao nhiêu?",
+   "Công trình giữa hồ cao mấy mét?"
+  ],
+  "hoconrua_mo_ta_2": [
+   "Quanh Hồ Con Rùa có gì?",
+   "Người ta đến Hồ Con Rùa để làm gì?"
+  ],
+  "hoconrua_kien_thuc_nen_1": [
+   "Ngày xưa Hồ Con Rùa là gì?",
+   "Thời thành Bát Quái nơi này là gì?"
+  ],
+  "hoconrua_kien_thuc_nen_2": [
+   "Người Pháp từng xây gì ở Hồ Con Rùa?",
+   "Tháp nước ở Hồ Con Rùa có từ bao giờ?"
+  ],
+  "langongbachieu_nhan_dien_1": [
+   "Tên của công trình này là gì?"
+  ],
+  "langongbachieu_nhan_dien_2": [
+   "Lăng Ông Bà Chiểu ở đâu?",
+   "Lăng nằm ở đường nào?"
+  ],
+  "langongbachieu_mo_ta_1": [
+   "Lăng Ông Bà Chiểu thờ ai?",
+   "Lăng của ai?"
+  ],
+  "langongbachieu_mo_ta_2": [
+   "Lăng Ông gồm những khu nào?",
+   "Quần thể lăng có những hạng mục gì?"
+  ],
+  "langongbachieu_kien_thuc_nen_1": [
+   "Tại sao gọi là Lăng Ông Bà Chiểu?",
+   "Tên Bà Chiểu từ đâu mà có?"
+  ],
+  "langongbachieu_kien_thuc_nen_2": [
+   "Lăng Ông là di tích quốc gia từ năm nào?",
+   "Lăng được xếp hạng di tích khi nào?"
+  ],
+  "nhathohuyensi_nhan_dien_1": [
+   "Tên của nhà thờ này là gì?"
+  ],
+  "nhathohuyensi_nhan_dien_2": [
+   "Nhà thờ Huyện Sỹ ở đâu?",
+   "Nhà thờ nằm ở đường nào?"
+  ],
+  "nhathohuyensi_mo_ta_1": [
+   "Nhà thờ Huyện Sỹ ốp đá gì?"
+  ],
+  "nhathohuyensi_mo_ta_2": [
+   "Tại sao gọi là nhà thờ Huyện Sỹ?",
+   "Huyện Sỹ là ai?"
+  ],
+  "nhathohuyensi_kien_thuc_nen_1": [
+   "Nhà thờ Huyện Sỹ xây năm nào?",
+   "Nhà thờ có từ bao giờ?"
+  ],
+  "nhathohuyensi_kien_thuc_nen_2": [
+   "Ai thiết kế nhà thờ Huyện Sỹ?",
+   "Người vẽ nhà thờ là ai?"
+  ],
+  "denmariamman_nhan_dien_1": [
+   "Đây là đền nào vậy?",
+   "Tên của ngôi đền này là gì?"
+  ],
+  "denmariamman_nhan_dien_2": [
+   "Đền Mariamman ở đâu?",
+   "Đền nằm ở đường nào?"
+  ],
+  "denmariamman_mo_ta_1": [
+   "Đền Mariamman thờ ai?",
+   "Vị thần chính của đền là ai?"
+  ],
+  "denmariamman_mo_ta_2": [
+   "Cổng tháp của đền cao mấy mét?"
+  ],
+  "denmariamman_kien_thuc_nen_1": [
+   "Ai xây đền Mariamman?",
+   "Đền do cộng đồng nào lập ra?"
+  ],
+  "denmariamman_kien_thuc_nen_2": [
+   "Đền Mariamman thuộc đạo gì?",
+   "Đền theo tôn giáo nào?"
+  ],
+  "chotandinh_nhan_dien_1": [
+   "Đây là chợ nào vậy?",
+   "Tên của ngôi chợ này là gì?"
+  ],
+  "chotandinh_nhan_dien_2": [
+   "Chợ Tân Định ở đâu?",
+   "Chợ nằm ở đường nào?"
+  ],
+  "chotandinh_mo_ta_1": [
+   "Mặt tiền chợ Tân Định trông thế nào?",
+   "Chợ Tân Định có mấy tháp ở mặt trước?"
+  ],
+  "chotandinh_mo_ta_2": [
+   "Chợ Tân Định bán gì nhiều nhất?",
+   "Chợ Tân Định nổi tiếng về mặt hàng nào?"
+  ],
+  "chotandinh_kien_thuc_nen_1": [
+   "Chợ Tân Định trước đây tên gì?",
+   "Chợ từng mang tên nào?"
+  ],
+  "chotandinh_kien_thuc_nen_2": [
+   "Chợ Tân Định xây năm nào?",
+   "Chợ có từ bao giờ?"
+  ],
+  "baotangphununambo_nhan_dien_1": [
+   "Tên của bảo tàng này là gì?"
+  ],
+  "baotangphununambo_nhan_dien_2": [
+   "Bảo tàng Phụ nữ Nam Bộ ở đâu?",
+   "Bảo tàng nằm ở đường nào?"
+  ],
+  "baotangphununambo_mo_ta_1": [
+   "Nội dung chính của bảo tàng là gì?"
+  ],
+  "baotangphununambo_mo_ta_2": [
+   "Bảo tàng có bộ sưu tập áo dài không?",
+   "Hiện vật nổi bật nhất của bảo tàng là gì?"
+  ],
+  "baotangphununambo_kien_thuc_nen_1": [
+   "Bảo tàng Phụ nữ Nam Bộ có từ năm nào?",
+   "Trước khi thành bảo tàng, nơi này là gì?"
+  ],
+  "baotangphununambo_kien_thuc_nen_2": [
+   "Bảo tàng có bao nhiêu hiện vật?",
+   "Số hiện vật của bảo tàng là bao nhiêu?"
+  ],
+  "namthiennhattru_nhan_dien_1": [
+   "Đây là chùa nào vậy?",
+   "Tên của ngôi chùa này là gì?"
+  ],
+  "namthiennhattru_nhan_dien_2": [
+   "Chùa Nam Thiên Nhất Trụ ở đâu?",
+   "Chùa nằm ở đường nào?"
+  ],
+  "namthiennhattru_mo_ta_1": [
+   "Chùa Nam Thiên Nhất Trụ giống chùa nào?",
+   "Chùa Một Cột Thủ Đức mô phỏng theo đâu?"
+  ],
+  "namthiennhattru_mo_ta_2": [
+   "Trụ chùa làm bằng gì?",
+   "Chùa được xây bằng vật liệu gì?"
+  ],
+  "namthiennhattru_kien_thuc_nen_1": [
+   "Ai xây chùa Nam Thiên Nhất Trụ?",
+   "Chùa do vị sư nào lập?"
+  ],
+  "namthiennhattru_kien_thuc_nen_2": [
+   "Ai thiết kế chùa Nam Thiên Nhất Trụ?",
+   "Kiến trúc sư của chùa là ai?"
+  ],
+  "nhathothuduc_nhan_dien_1": [
+   "Đây là nhà thờ nào vậy?",
+   "Tên của nhà thờ này là gì?"
+  ],
+  "nhathothuduc_nhan_dien_2": [
+   "Nhà thờ Thủ Đức ở đâu?",
+   "Nhà thờ nằm ở đường nào?"
+  ],
+  "nhathothuduc_mo_ta_1": [
+   "Kiểu kiến trúc của nhà thờ là gì?"
+  ],
+  "nhathothuduc_mo_ta_2": [
+   "Nhà thờ Thủ Đức có mặt bằng hình gì?",
+   "Vì sao nhà thờ có hình Thánh Giá?"
+  ],
+  "nhathothuduc_kien_thuc_nen_1": [
+   "Nhà thờ Thủ Đức xây năm nào?",
+   "Nhà thờ có từ bao giờ?"
+  ],
+  "nhathothuduc_kien_thuc_nen_2": [
+   "Nhà thờ Thủ Đức được mở rộng khi nào?",
+   "Hai cánh nhà thờ xây thêm năm nào?"
+  ],
+  "baotangaodai_nhan_dien_1": [
+   "Tên của bảo tàng này là gì?"
+  ],
+  "baotangaodai_nhan_dien_2": [
+   "Bảo tàng Áo dài ở đâu?",
+   "Bảo tàng nằm ở đường nào?"
+  ],
+  "baotangaodai_mo_ta_1": [
+   "Bảo tàng Áo dài có bao nhiêu chiếc áo dài?",
+   "Số mẫu áo dài trưng bày là bao nhiêu?"
+  ],
+  "baotangaodai_mo_ta_2": [
+   "Kiến trúc Bảo tàng Áo dài có gì hay?",
+   "Bảo tàng được xây theo kiểu nhà gì?"
+  ],
+  "baotangaodai_kien_thuc_nen_1": [
+   "Ai lập ra Bảo tàng Áo dài?",
+   "Người sáng lập bảo tàng là ai?"
+  ],
+  "baotangaodai_kien_thuc_nen_2": [
+   "Bảo tàng Áo dài mở cửa từ năm nào?",
+   "Bảo tàng ra đời khi nào?"
+  ],
+  "congvienthuthiem_nhan_dien_1": [
+   "Đây là công viên nào vậy?",
+   "Tên của nơi này là gì?"
+  ],
+  "congvienthuthiem_nhan_dien_2": [
+   "Công viên bờ sông Thủ Thiêm dài bao nhiêu?",
+   "Công viên nằm dọc đoạn sông nào?"
+  ],
+  "congvienthuthiem_mo_ta_1": [
+   "Công viên Thủ Thiêm có gì chơi?",
+   "Trong công viên có những khu nào?"
+  ],
+  "congvienthuthiem_mo_ta_2": [
+   "Đứng ở công viên nhìn thấy gì?",
+   "Từ công viên ngắm được cảnh gì?"
+  ],
+  "congvienthuthiem_kien_thuc_nen_1": [
+   "Công viên Thủ Thiêm mở cửa năm nào?",
+   "Công viên có từ bao giờ?"
+  ],
+  "congvienthuthiem_kien_thuc_nen_2": [
+   "Làm công viên tốn bao nhiêu tiền?",
+   "Kinh phí xây công viên là bao nhiêu?"
+  ],
+  "nhatho_kien_thuc_nen_3": [
+   "Nhà thờ Đức Bà do kiến trúc sư nào thiết kế?",
+   "Người vẽ đồ án nhà thờ là ai?"
+  ],
+  "baotangtonducthang_kien_thuc_nen_3": [
+   "Toà nhà mới của bảo tàng khánh thành năm nào?",
+   "Bảo tàng được xây lại khi nào?"
+  ]
+ }
+}

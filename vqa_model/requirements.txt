@@ -1,0 +1,10 @@
+# Baseline BLIP chạy trong môi trường GPU RIÊNG (.venv_gpu), không dùng Python của web:
+#   python -m venv --system-site-packages .venv_gpu
+#   .venv_gpu\Scripts\python.exe -m pip install --no-cache-dir torch==2.14.0+cu126 torchvision==0.29.0+cu126 --index-url https://download.pytorch.org/whl/cu126
+# (--system-site-packages: transformers, Pillow, numpy lấy từ Python hệ thống; chỉ torch bản CUDA
+#  nằm trong venv. Web giữ torch bản CPU — nếu thấy CUDA, open_world_engine.py chuyển sang Qwen3-VL.)
+torch>=2.1.0          # bản CUDA, xem lệnh trên
+torchvision>=0.16.0
+transformers>=4.40.0
+Pillow>=10.0.0
+numpy

@@ -1,0 +1,4842 @@
+[
+  {
+    "id": "dinhdoclap_nhan_dien_1",
+    "landmark": "Dinh Độc Lập",
+    "image_file": "dinhdoclap.jpg",
+    "category": "nhan_dien",
+    "question": "Công trình trong ảnh tên là gì?",
+    "answer": "Đây là Dinh Độc Lập, còn gọi là Dinh Thống Nhất."
+  },
+  {
+    "id": "dinhdoclap_nhan_dien_2",
+    "landmark": "Dinh Độc Lập",
+    "image_file": "dinhdoclap.jpg",
+    "category": "nhan_dien",
+    "question": "Dinh Độc Lập nằm ở quận nào của TP.HCM?",
+    "answer": "Quận 1."
+  },
+  {
+    "id": "dinhdoclap_mo_ta_1",
+    "landmark": "Dinh Độc Lập",
+    "image_file": "dinhdoclap.jpg",
+    "category": "mo_ta",
+    "question": "Phong cách kiến trúc của công trình trong ảnh là gì?",
+    "answer": "Kiến trúc hiện đại theo phong cách thập niên 1960."
+  },
+  {
+    "id": "dinhdoclap_mo_ta_2",
+    "landmark": "Dinh Độc Lập",
+    "image_file": "dinhdoclap.jpg",
+    "category": "mo_ta",
+    "question": "Ai là kiến trúc sư thiết kế công trình này?",
+    "answer": "Kiến trúc sư Ngô Viết Thụ."
+  },
+  {
+    "id": "dinhdoclap_kien_thuc_nen_1",
+    "landmark": "Dinh Độc Lập",
+    "image_file": "dinhdoclap.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Dinh Độc Lập gắn liền với sự kiện lịch sử nào?",
+    "answer": "Sự kiện thống nhất đất nước ngày 30/4/1975."
+  },
+  {
+    "id": "dinhdoclap_kien_thuc_nen_2",
+    "landmark": "Dinh Độc Lập",
+    "image_file": "dinhdoclap.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Trước 1975, công trình này dùng để làm gì?",
+    "answer": "Nơi làm việc của chính quyền Việt Nam Cộng hòa."
+  },
+  {
+    "id": "nhatho_nhan_dien_1",
+    "landmark": "Nhà thờ Đức Bà Sài Gòn",
+    "image_file": "nhatho.jpg",
+    "category": "nhan_dien",
+    "question": "Bức ảnh này chụp địa danh nào?",
+    "answer": "Đây là Nhà thờ Đức Bà Sài Gòn."
+  },
+  {
+    "id": "nhatho_nhan_dien_2",
+    "landmark": "Nhà thờ Đức Bà Sài Gòn",
+    "image_file": "nhatho.jpg",
+    "category": "nhan_dien",
+    "question": "Đây là công trình thuộc tôn giáo nào?",
+    "answer": "Công giáo."
+  },
+  {
+    "id": "nhatho_mo_ta_1",
+    "landmark": "Nhà thờ Đức Bà Sài Gòn",
+    "image_file": "nhatho.jpg",
+    "category": "mo_ta",
+    "question": "Đặc điểm kiến trúc nổi bật trong ảnh là gì?",
+    "answer": "Hai tháp chuông cao và mặt tiền bằng gạch đỏ."
+  },
+  {
+    "id": "nhatho_mo_ta_2",
+    "landmark": "Nhà thờ Đức Bà Sài Gòn",
+    "image_file": "nhatho.jpg",
+    "category": "mo_ta",
+    "question": "Nhà thờ mang phong cách kiến trúc nào?",
+    "answer": "Kiến trúc Roman kết hợp Gothic."
+  },
+  {
+    "id": "nhatho_kien_thuc_nen_1",
+    "landmark": "Nhà thờ Đức Bà Sài Gòn",
+    "image_file": "nhatho.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Nhà thờ được xây dựng vào thời gian nào?",
+    "answer": "Khởi công năm 1877, hoàn thành năm 1880."
+  },
+  {
+    "id": "nhatho_kien_thuc_nen_2",
+    "landmark": "Nhà thờ Đức Bà Sài Gòn",
+    "image_file": "nhatho.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Gạch xây mặt tiền nhà thờ được nhập từ đâu?",
+    "answer": "Nhập khẩu từ Pháp."
+  },
+  {
+    "id": "buudien_nhan_dien_1",
+    "landmark": "Bưu điện trung tâm Sài Gòn",
+    "image_file": "buudien.jpg",
+    "category": "nhan_dien",
+    "question": "Công trình trong ảnh là gì?",
+    "answer": "Bưu điện trung tâm Sài Gòn."
+  },
+  {
+    "id": "buudien_nhan_dien_2",
+    "landmark": "Bưu điện trung tâm Sài Gòn",
+    "image_file": "buudien.jpg",
+    "category": "nhan_dien",
+    "question": "Công trình nào nằm ngay cạnh Bưu điện trung tâm?",
+    "answer": "Nhà thờ Đức Bà Sài Gòn."
+  },
+  {
+    "id": "buudien_mo_ta_1",
+    "landmark": "Bưu điện trung tâm Sài Gòn",
+    "image_file": "buudien.jpg",
+    "category": "mo_ta",
+    "question": "Đặc điểm kiến trúc nổi bật bên trong toà nhà là gì?",
+    "answer": "Mái vòm lớn và bản đồ lịch sử Sài Gòn khổ lớn."
+  },
+  {
+    "id": "buudien_mo_ta_2",
+    "landmark": "Bưu điện trung tâm Sài Gòn",
+    "image_file": "buudien.jpg",
+    "category": "mo_ta",
+    "question": "Công trình mang phong cách kiến trúc của nước nào?",
+    "answer": "Phong cách kiến trúc Pháp."
+  },
+  {
+    "id": "buudien_kien_thuc_nen_1",
+    "landmark": "Bưu điện trung tâm Sài Gòn",
+    "image_file": "buudien.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Bưu điện được xây dựng trong khoảng thời gian nào?",
+    "answer": "Từ năm 1886 đến 1891."
+  },
+  {
+    "id": "buudien_kien_thuc_nen_2",
+    "landmark": "Bưu điện trung tâm Sài Gòn",
+    "image_file": "buudien.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Công trình hiện còn được sử dụng với chức năng gì?",
+    "answer": "Vẫn hoạt động như một bưu điện."
+  },
+  {
+    "id": "chobenthanh_nhan_dien_1",
+    "landmark": "Chợ Bến Thành",
+    "image_file": "chobenthanh.jpg",
+    "category": "nhan_dien",
+    "question": "Đây là địa danh nào?",
+    "answer": "Đây là Chợ Bến Thành, TP. Hồ Chí Minh."
+  },
+  {
+    "id": "chobenthanh_nhan_dien_2",
+    "landmark": "Chợ Bến Thành",
+    "image_file": "chobenthanh.jpg",
+    "category": "nhan_dien",
+    "question": "Chợ Bến Thành nằm ở quận nào?",
+    "answer": "Quận 1."
+  },
+  {
+    "id": "chobenthanh_mo_ta_1",
+    "landmark": "Chợ Bến Thành",
+    "image_file": "chobenthanh.jpg",
+    "category": "mo_ta",
+    "question": "Công trình nào ở cổng chính giúp nhận diện ngôi chợ này?",
+    "answer": "Tháp đồng hồ ở cổng chính."
+  },
+  {
+    "id": "chobenthanh_mo_ta_2",
+    "landmark": "Chợ Bến Thành",
+    "image_file": "chobenthanh.jpg",
+    "category": "mo_ta",
+    "question": "Chợ thường bán những mặt hàng gì?",
+    "answer": "Đồ lưu niệm, ẩm thực, vải vóc."
+  },
+  {
+    "id": "chobenthanh_kien_thuc_nen_1",
+    "landmark": "Chợ Bến Thành",
+    "image_file": "chobenthanh.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Chợ Bến Thành được xây dựng trong khoảng thời gian nào?",
+    "answer": "Từ năm 1912 đến 1914."
+  },
+  {
+    "id": "chobenthanh_kien_thuc_nen_2",
+    "landmark": "Chợ Bến Thành",
+    "image_file": "chobenthanh.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Cổng có tháp đồng hồ của chợ gọi là cổng gì?",
+    "answer": "Cổng Nam."
+  },
+  {
+    "id": "nguyenhue_nhan_dien_1",
+    "landmark": "Phố đi bộ Nguyễn Huệ",
+    "image_file": "nguyenhue.jpg",
+    "category": "nhan_dien",
+    "question": "Đây là địa điểm nào tại TP.HCM?",
+    "answer": "Phố đi bộ Nguyễn Huệ."
+  },
+  {
+    "id": "nguyenhue_nhan_dien_2",
+    "landmark": "Phố đi bộ Nguyễn Huệ",
+    "image_file": "nguyenhue.jpg",
+    "category": "nhan_dien",
+    "question": "Phố đi bộ này nối liền hai điểm nào?",
+    "answer": "Trụ sở UBND TP.HCM và sông Sài Gòn."
+  },
+  {
+    "id": "nguyenhue_mo_ta_1",
+    "landmark": "Phố đi bộ Nguyễn Huệ",
+    "image_file": "nguyenhue.jpg",
+    "category": "mo_ta",
+    "question": "Không gian trong ảnh có đặc điểm gì?",
+    "answer": "Là phố đi bộ rộng, không có xe cộ lưu thông."
+  },
+  {
+    "id": "nguyenhue_mo_ta_2",
+    "landmark": "Phố đi bộ Nguyễn Huệ",
+    "image_file": "nguyenhue.jpg",
+    "category": "mo_ta",
+    "question": "Phố đi bộ Nguyễn Huệ dài khoảng bao nhiêu mét?",
+    "answer": "Khoảng 670 mét."
+  },
+  {
+    "id": "nguyenhue_kien_thuc_nen_1",
+    "landmark": "Phố đi bộ Nguyễn Huệ",
+    "image_file": "nguyenhue.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Phố đi bộ Nguyễn Huệ khánh thành năm nào?",
+    "answer": "Năm 2015."
+  },
+  {
+    "id": "nguyenhue_kien_thuc_nen_2",
+    "landmark": "Phố đi bộ Nguyễn Huệ",
+    "image_file": "nguyenhue.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Nơi đây thường tổ chức sự kiện gì vào dịp Tết?",
+    "answer": "Đường hoa và countdown năm mới."
+  },
+  {
+    "id": "nhahat_nhan_dien_1",
+    "landmark": "Nhà hát Thành phố Hồ Chí Minh",
+    "image_file": "nhahat.jpg",
+    "category": "nhan_dien",
+    "question": "Công trình trong ảnh là gì?",
+    "answer": "Nhà hát Thành phố Hồ Chí Minh."
+  },
+  {
+    "id": "nhahat_nhan_dien_2",
+    "landmark": "Nhà hát Thành phố Hồ Chí Minh",
+    "image_file": "nhahat.jpg",
+    "category": "nhan_dien",
+    "question": "Nhà hát nằm ở đầu con đường nào?",
+    "answer": "Đầu đường Đồng Khởi."
+  },
+  {
+    "id": "nhahat_mo_ta_1",
+    "landmark": "Nhà hát Thành phố Hồ Chí Minh",
+    "image_file": "nhahat.jpg",
+    "category": "mo_ta",
+    "question": "Công trình mang phong cách kiến trúc nào?",
+    "answer": "Kiến trúc Gothic - Baroque của Pháp."
+  },
+  {
+    "id": "nhahat_mo_ta_2",
+    "landmark": "Nhà hát Thành phố Hồ Chí Minh",
+    "image_file": "nhahat.jpg",
+    "category": "mo_ta",
+    "question": "Công trình này được dùng vào mục đích gì?",
+    "answer": "Biểu diễn nghệ thuật."
+  },
+  {
+    "id": "nhahat_kien_thuc_nen_1",
+    "landmark": "Nhà hát Thành phố Hồ Chí Minh",
+    "image_file": "nhahat.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Nhà hát được xây dựng trong khoảng thời gian nào?",
+    "answer": "Từ năm 1898 đến 1900."
+  },
+  {
+    "id": "nhahat_kien_thuc_nen_2",
+    "landmark": "Nhà hát Thành phố Hồ Chí Minh",
+    "image_file": "nhahat.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Nhà hát còn được gọi bằng tên nào khác?",
+    "answer": "Nhà hát Lớn Sài Gòn."
+  },
+  {
+    "id": "bennharong_nhan_dien_1",
+    "landmark": "Bến Nhà Rồng",
+    "image_file": "bennharong.jpg",
+    "category": "nhan_dien",
+    "question": "Đây là địa danh nào?",
+    "answer": "Đây là Bến Nhà Rồng."
+  },
+  {
+    "id": "bennharong_nhan_dien_2",
+    "landmark": "Bến Nhà Rồng",
+    "image_file": "bennharong.jpg",
+    "category": "nhan_dien",
+    "question": "Hiện nay công trình này là gì?",
+    "answer": "Bảo tàng Hồ Chí Minh - chi nhánh TP.HCM."
+  },
+  {
+    "id": "bennharong_mo_ta_1",
+    "landmark": "Bến Nhà Rồng",
+    "image_file": "bennharong.jpg",
+    "category": "mo_ta",
+    "question": "Điểm đặc trưng trên mái toà nhà là gì?",
+    "answer": "Hai con rồng theo thế lưỡng long chầu nguyệt."
+  },
+  {
+    "id": "bennharong_mo_ta_2",
+    "landmark": "Bến Nhà Rồng",
+    "image_file": "bennharong.jpg",
+    "category": "mo_ta",
+    "question": "Công trình nằm bên cạnh dòng sông nào?",
+    "answer": "Sông Sài Gòn."
+  },
+  {
+    "id": "bennharong_kien_thuc_nen_1",
+    "landmark": "Bến Nhà Rồng",
+    "image_file": "bennharong.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Bến Nhà Rồng gắn với sự kiện lịch sử nào?",
+    "answer": "Ngày 5/6/1911, Nguyễn Tất Thành ra đi tìm đường cứu nước."
+  },
+  {
+    "id": "bennharong_kien_thuc_nen_2",
+    "landmark": "Bến Nhà Rồng",
+    "image_file": "bennharong.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Bến Nhà Rồng được xây dựng vào năm nào?",
+    "answer": "Năm 1863."
+  },
+  {
+    "id": "baotangchungtich_nhan_dien_1",
+    "landmark": "Bảo tàng Chứng tích Chiến tranh",
+    "image_file": "baotangchungtich.jpg",
+    "category": "nhan_dien",
+    "question": "Đây là địa danh nào?",
+    "answer": "Bảo tàng Chứng tích Chiến tranh."
+  },
+  {
+    "id": "baotangchungtich_nhan_dien_2",
+    "landmark": "Bảo tàng Chứng tích Chiến tranh",
+    "image_file": "baotangchungtich.jpg",
+    "category": "nhan_dien",
+    "question": "Bảo tàng nằm ở quận nào?",
+    "answer": "Quận 3."
+  },
+  {
+    "id": "baotangchungtich_mo_ta_1",
+    "landmark": "Bảo tàng Chứng tích Chiến tranh",
+    "image_file": "baotangchungtich.jpg",
+    "category": "mo_ta",
+    "question": "Bảo tàng trưng bày những nội dung gì?",
+    "answer": "Hiện vật, hình ảnh về hậu quả chiến tranh Việt Nam."
+  },
+  {
+    "id": "baotangchungtich_mo_ta_2",
+    "landmark": "Bảo tàng Chứng tích Chiến tranh",
+    "image_file": "baotangchungtich.jpg",
+    "category": "mo_ta",
+    "question": "Bảo tàng đặc biệt trưng bày về vấn đề gì?",
+    "answer": "Hậu quả của chất độc da cam."
+  },
+  {
+    "id": "baotangchungtich_kien_thuc_nen_1",
+    "landmark": "Bảo tàng Chứng tích Chiến tranh",
+    "image_file": "baotangchungtich.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Bảo tàng được thành lập vào năm nào?",
+    "answer": "Năm 1975."
+  },
+  {
+    "id": "baotangchungtich_kien_thuc_nen_2",
+    "landmark": "Bảo tàng Chứng tích Chiến tranh",
+    "image_file": "baotangchungtich.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Bảo tàng này thu hút chủ yếu đối tượng khách nào?",
+    "answer": "Khách du lịch quốc tế."
+  },
+  {
+    "id": "landmark81_nhan_dien_1",
+    "landmark": "Landmark 81",
+    "image_file": "landmark81.jpg",
+    "category": "nhan_dien",
+    "question": "Toà nhà trong ảnh tên là gì?",
+    "answer": "Landmark 81."
+  },
+  {
+    "id": "landmark81_nhan_dien_2",
+    "landmark": "Landmark 81",
+    "image_file": "landmark81.jpg",
+    "category": "nhan_dien",
+    "question": "Landmark 81 nằm ở khu vực nào?",
+    "answer": "Bình Thạnh, bên sông Sài Gòn."
+  },
+  {
+    "id": "landmark81_mo_ta_1",
+    "landmark": "Landmark 81",
+    "image_file": "landmark81.jpg",
+    "category": "mo_ta",
+    "question": "Toà nhà có bao nhiêu tầng?",
+    "answer": "81 tầng."
+  },
+  {
+    "id": "landmark81_mo_ta_2",
+    "landmark": "Landmark 81",
+    "image_file": "landmark81.jpg",
+    "category": "mo_ta",
+    "question": "Toà nhà nằm trong khu đô thị nào?",
+    "answer": "Khu đô thị Vinhomes Central Park."
+  },
+  {
+    "id": "landmark81_kien_thuc_nen_1",
+    "landmark": "Landmark 81",
+    "image_file": "landmark81.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Landmark 81 hoàn thành vào năm nào?",
+    "answer": "Năm 2018."
+  },
+  {
+    "id": "landmark81_kien_thuc_nen_2",
+    "landmark": "Landmark 81",
+    "image_file": "landmark81.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Chiều cao của Landmark 81 là bao nhiêu?",
+    "answer": "461,2 mét."
+  },
+  {
+    "id": "bitexco_nhan_dien_1",
+    "landmark": "Bitexco Financial Tower",
+    "image_file": "bitexco.jpg",
+    "category": "nhan_dien",
+    "question": "Toà nhà trong ảnh tên là gì?",
+    "answer": "Bitexco Financial Tower."
+  },
+  {
+    "id": "bitexco_nhan_dien_2",
+    "landmark": "Bitexco Financial Tower",
+    "image_file": "bitexco.jpg",
+    "category": "nhan_dien",
+    "question": "Toà nhà này nằm ở quận nào?",
+    "answer": "Quận 1."
+  },
+  {
+    "id": "bitexco_mo_ta_1",
+    "landmark": "Bitexco Financial Tower",
+    "image_file": "bitexco.jpg",
+    "category": "mo_ta",
+    "question": "Thiết kế toà nhà lấy cảm hứng từ hình ảnh gì?",
+    "answer": "Búp sen."
+  },
+  {
+    "id": "bitexco_mo_ta_2",
+    "landmark": "Bitexco Financial Tower",
+    "image_file": "bitexco.jpg",
+    "category": "mo_ta",
+    "question": "Điểm đặc biệt nhô ra ở tầng 52 là gì?",
+    "answer": "Sân đáp trực thăng."
+  },
+  {
+    "id": "bitexco_kien_thuc_nen_1",
+    "landmark": "Bitexco Financial Tower",
+    "image_file": "bitexco.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Bitexco Financial Tower hoàn thành vào năm nào?",
+    "answer": "Năm 2010."
+  },
+  {
+    "id": "bitexco_kien_thuc_nen_2",
+    "landmark": "Bitexco Financial Tower",
+    "image_file": "bitexco.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Đài quan sát trên đỉnh toà nhà tên là gì?",
+    "answer": "Saigon Skydeck."
+  },
+  {
+    "id": "chuangochoang_nhan_dien_1",
+    "landmark": "Chùa Ngọc Hoàng",
+    "image_file": "chuangochoang.jpg",
+    "category": "nhan_dien",
+    "question": "Đây là ngôi chùa nào?",
+    "answer": "Chùa Ngọc Hoàng."
+  },
+  {
+    "id": "chuangochoang_nhan_dien_2",
+    "landmark": "Chùa Ngọc Hoàng",
+    "image_file": "chuangochoang.jpg",
+    "category": "nhan_dien",
+    "question": "Chùa còn có tên gọi khác là gì?",
+    "answer": "Phước Hải Tự."
+  },
+  {
+    "id": "chuangochoang_mo_ta_1",
+    "landmark": "Chùa Ngọc Hoàng",
+    "image_file": "chuangochoang.jpg",
+    "category": "mo_ta",
+    "question": "Kiến trúc mái của chùa có đặc điểm gì?",
+    "answer": "Mái ngói cong, nhiều tượng gỗ chạm khắc tinh xảo."
+  },
+  {
+    "id": "chuangochoang_mo_ta_2",
+    "landmark": "Chùa Ngọc Hoàng",
+    "image_file": "chuangochoang.jpg",
+    "category": "mo_ta",
+    "question": "Chùa thờ vị thần nào?",
+    "answer": "Ngọc Hoàng Thượng đế."
+  },
+  {
+    "id": "chuangochoang_kien_thuc_nen_1",
+    "landmark": "Chùa Ngọc Hoàng",
+    "image_file": "chuangochoang.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Chùa Ngọc Hoàng được xây dựng vào khoảng thời gian nào?",
+    "answer": "Đầu thế kỷ 20."
+  },
+  {
+    "id": "chuangochoang_kien_thuc_nen_2",
+    "landmark": "Chùa Ngọc Hoàng",
+    "image_file": "chuangochoang.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Chùa theo tín ngưỡng nào?",
+    "answer": "Đạo giáo."
+  },
+  {
+    "id": "chuabathienhau_nhan_dien_1",
+    "landmark": "Chùa Bà Thiên Hậu",
+    "image_file": "chuabathienhau.jpg",
+    "category": "nhan_dien",
+    "question": "Đây là ngôi chùa nào?",
+    "answer": "Chùa Bà Thiên Hậu."
+  },
+  {
+    "id": "chuabathienhau_nhan_dien_2",
+    "landmark": "Chùa Bà Thiên Hậu",
+    "image_file": "chuabathienhau.jpg",
+    "category": "nhan_dien",
+    "question": "Chùa nằm ở khu vực nào của TP.HCM?",
+    "answer": "Khu vực Chợ Lớn, Quận 5."
+  },
+  {
+    "id": "chuabathienhau_mo_ta_1",
+    "landmark": "Chùa Bà Thiên Hậu",
+    "image_file": "chuabathienhau.jpg",
+    "category": "mo_ta",
+    "question": "Chùa mang đặc trưng kiến trúc của cộng đồng nào?",
+    "answer": "Cộng đồng người Hoa gốc Quảng Đông."
+  },
+  {
+    "id": "chuabathienhau_mo_ta_2",
+    "landmark": "Chùa Bà Thiên Hậu",
+    "image_file": "chuabathienhau.jpg",
+    "category": "mo_ta",
+    "question": "Chùa thờ vị thần nào?",
+    "answer": "Thiên Hậu Thánh Mẫu."
+  },
+  {
+    "id": "chuabathienhau_kien_thuc_nen_1",
+    "landmark": "Chùa Bà Thiên Hậu",
+    "image_file": "chuabathienhau.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Chùa được xây dựng vào khoảng năm nào?",
+    "answer": "Khoảng năm 1760."
+  },
+  {
+    "id": "chuabathienhau_kien_thuc_nen_2",
+    "landmark": "Chùa Bà Thiên Hậu",
+    "image_file": "chuabathienhau.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Thiên Hậu Thánh Mẫu là vị thần bảo hộ cho ai?",
+    "answer": "Người đi biển."
+  },
+  {
+    "id": "thaocamvien_nhan_dien_1",
+    "landmark": "Thảo Cầm Viên Sài Gòn",
+    "image_file": "thaocamvien.jpg",
+    "category": "nhan_dien",
+    "question": "Đây là địa điểm nào?",
+    "answer": "Thảo Cầm Viên Sài Gòn."
+  },
+  {
+    "id": "thaocamvien_nhan_dien_2",
+    "landmark": "Thảo Cầm Viên Sài Gòn",
+    "image_file": "thaocamvien.jpg",
+    "category": "nhan_dien",
+    "question": "Đây là loại hình địa điểm gì?",
+    "answer": "Vườn thú và vườn thực vật."
+  },
+  {
+    "id": "thaocamvien_mo_ta_1",
+    "landmark": "Thảo Cầm Viên Sài Gòn",
+    "image_file": "thaocamvien.jpg",
+    "category": "mo_ta",
+    "question": "Nơi đây có chức năng gì đối với động thực vật?",
+    "answer": "Bảo tồn nhiều loài động thực vật."
+  },
+  {
+    "id": "thaocamvien_mo_ta_2",
+    "landmark": "Thảo Cầm Viên Sài Gòn",
+    "image_file": "thaocamvien.jpg",
+    "category": "mo_ta",
+    "question": "Nơi đây thường được người dân dùng để làm gì?",
+    "answer": "Không gian giải trí, tham quan cuối tuần."
+  },
+  {
+    "id": "thaocamvien_kien_thuc_nen_1",
+    "landmark": "Thảo Cầm Viên Sài Gòn",
+    "image_file": "thaocamvien.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Thảo Cầm Viên thành lập vào năm nào?",
+    "answer": "Năm 1864."
+  },
+  {
+    "id": "thaocamvien_kien_thuc_nen_2",
+    "landmark": "Thảo Cầm Viên Sài Gòn",
+    "image_file": "thaocamvien.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Thảo Cầm Viên có vị trí như thế nào trong lịch sử thế giới?",
+    "answer": "Một trong những vườn thú lâu đời nhất còn hoạt động."
+  },
+  {
+    "id": "diadaocuchi_nhan_dien_1",
+    "landmark": "Địa đạo Củ Chi",
+    "image_file": "diadaocuchi.jpg",
+    "category": "nhan_dien",
+    "question": "Đây là di tích nào?",
+    "answer": "Địa đạo Củ Chi."
+  },
+  {
+    "id": "diadaocuchi_nhan_dien_2",
+    "landmark": "Địa đạo Củ Chi",
+    "image_file": "diadaocuchi.jpg",
+    "category": "nhan_dien",
+    "question": "Địa đạo nằm ở khu vực nào của TP.HCM?",
+    "answer": "Huyện Củ Chi."
+  },
+  {
+    "id": "diadaocuchi_mo_ta_1",
+    "landmark": "Địa đạo Củ Chi",
+    "image_file": "diadaocuchi.jpg",
+    "category": "mo_ta",
+    "question": "Địa đạo có tổng chiều dài khoảng bao nhiêu?",
+    "answer": "Hơn 200km."
+  },
+  {
+    "id": "diadaocuchi_mo_ta_2",
+    "landmark": "Địa đạo Củ Chi",
+    "image_file": "diadaocuchi.jpg",
+    "category": "mo_ta",
+    "question": "Hệ thống đường hầm được dùng để làm gì?",
+    "answer": "Trú ẩn, sinh hoạt và chiến đấu."
+  },
+  {
+    "id": "diadaocuchi_kien_thuc_nen_1",
+    "landmark": "Địa đạo Củ Chi",
+    "image_file": "diadaocuchi.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Địa đạo được đào từ thời kỳ nào?",
+    "answer": "Từ thời kháng chiến chống Pháp, mở rộng trong kháng chiến chống Mỹ."
+  },
+  {
+    "id": "diadaocuchi_kien_thuc_nen_2",
+    "landmark": "Địa đạo Củ Chi",
+    "image_file": "diadaocuchi.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Ai là người đã đào hệ thống địa đạo này?",
+    "answer": "Quân và dân Củ Chi."
+  },
+  {
+    "id": "baotanglichsu_nhan_dien_1",
+    "landmark": "Bảo tàng Lịch sử Thành phố Hồ Chí Minh",
+    "image_file": "baotanglichsu.jpg",
+    "category": "nhan_dien",
+    "question": "Đây là công trình nào?",
+    "answer": "Bảo tàng Lịch sử Thành phố Hồ Chí Minh."
+  },
+  {
+    "id": "baotanglichsu_nhan_dien_2",
+    "landmark": "Bảo tàng Lịch sử Thành phố Hồ Chí Minh",
+    "image_file": "baotanglichsu.jpg",
+    "category": "nhan_dien",
+    "question": "Bảo tàng nằm trong khuôn viên của địa điểm nào?",
+    "answer": "Thảo Cầm Viên Sài Gòn."
+  },
+  {
+    "id": "baotanglichsu_mo_ta_1",
+    "landmark": "Bảo tàng Lịch sử Thành phố Hồ Chí Minh",
+    "image_file": "baotanglichsu.jpg",
+    "category": "mo_ta",
+    "question": "Bảo tàng mang phong cách kiến trúc nào?",
+    "answer": "Kiến trúc Đông Dương pha trộn Pháp - Á."
+  },
+  {
+    "id": "baotanglichsu_mo_ta_2",
+    "landmark": "Bảo tàng Lịch sử Thành phố Hồ Chí Minh",
+    "image_file": "baotanglichsu.jpg",
+    "category": "mo_ta",
+    "question": "Bảo tàng trưng bày những nội dung gì?",
+    "answer": "Hiện vật khảo cổ và lịch sử văn hoá các dân tộc Việt Nam."
+  },
+  {
+    "id": "baotanglichsu_kien_thuc_nen_1",
+    "landmark": "Bảo tàng Lịch sử Thành phố Hồ Chí Minh",
+    "image_file": "baotanglichsu.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Bảo tàng được xây dựng vào năm nào?",
+    "answer": "Năm 1929."
+  },
+  {
+    "id": "baotanglichsu_kien_thuc_nen_2",
+    "landmark": "Bảo tàng Lịch sử Thành phố Hồ Chí Minh",
+    "image_file": "baotanglichsu.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Bảo tàng nằm ở quận nào?",
+    "answer": "Quận 1."
+  },
+  {
+    "id": "nhathotandinh_nhan_dien_1",
+    "landmark": "Nhà thờ Tân Định",
+    "image_file": "nhathotandinh.jpg",
+    "category": "nhan_dien",
+    "question": "Đây là công trình nào?",
+    "answer": "Đây là Nhà thờ Tân Định."
+  },
+  {
+    "id": "nhathotandinh_nhan_dien_2",
+    "landmark": "Nhà thờ Tân Định",
+    "image_file": "nhathotandinh.jpg",
+    "category": "nhan_dien",
+    "question": "Nhà thờ nằm ở quận nào?",
+    "answer": "Quận 3."
+  },
+  {
+    "id": "nhathotandinh_mo_ta_1",
+    "landmark": "Nhà thờ Tân Định",
+    "image_file": "nhathotandinh.jpg",
+    "category": "mo_ta",
+    "question": "Màu sắc đặc trưng của nhà thờ là gì?",
+    "answer": "Màu hồng, phủ cả mặt tiền lẫn tháp chuông."
+  },
+  {
+    "id": "nhathotandinh_mo_ta_2",
+    "landmark": "Nhà thờ Tân Định",
+    "image_file": "nhathotandinh.jpg",
+    "category": "mo_ta",
+    "question": "Tháp chuông chính cao khoảng bao nhiêu?",
+    "answer": "Khoảng 58 mét."
+  },
+  {
+    "id": "nhathotandinh_kien_thuc_nen_1",
+    "landmark": "Nhà thờ Tân Định",
+    "image_file": "nhathotandinh.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Nhà thờ được khánh thành vào thời gian nào?",
+    "answer": "Tháng 12 năm 1876, sau khi khởi công năm 1870."
+  },
+  {
+    "id": "nhathotandinh_kien_thuc_nen_2",
+    "landmark": "Nhà thờ Tân Định",
+    "image_file": "nhathotandinh.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Nhà thờ mang phong cách kiến trúc nào?",
+    "answer": "Kiến trúc Roman kết hợp yếu tố Gothic."
+  },
+  {
+    "id": "baotangmythuat_nhan_dien_1",
+    "landmark": "Bảo tàng Mỹ thuật Thành phố Hồ Chí Minh",
+    "image_file": "baotangmythuat.jpg",
+    "category": "nhan_dien",
+    "question": "Đây là công trình nào?",
+    "answer": "Đây là Bảo tàng Mỹ thuật Thành phố Hồ Chí Minh."
+  },
+  {
+    "id": "baotangmythuat_nhan_dien_2",
+    "landmark": "Bảo tàng Mỹ thuật Thành phố Hồ Chí Minh",
+    "image_file": "baotangmythuat.jpg",
+    "category": "nhan_dien",
+    "question": "Toà nhà ban đầu là dinh thự của ai?",
+    "answer": "Thương gia Hui Bon Hoa, thường được gọi là chú Hỏa."
+  },
+  {
+    "id": "baotangmythuat_mo_ta_1",
+    "landmark": "Bảo tàng Mỹ thuật Thành phố Hồ Chí Minh",
+    "image_file": "baotangmythuat.jpg",
+    "category": "mo_ta",
+    "question": "Toà nhà mang phong cách kiến trúc nào?",
+    "answer": "Kết hợp giữa phong cách Á Đông và châu Âu."
+  },
+  {
+    "id": "baotangmythuat_mo_ta_2",
+    "landmark": "Bảo tàng Mỹ thuật Thành phố Hồ Chí Minh",
+    "image_file": "baotangmythuat.jpg",
+    "category": "mo_ta",
+    "question": "Tác phẩm nổi tiếng nào được lưu giữ tại đây?",
+    "answer": "Bức sơn mài Vườn xuân Bắc Trung Nam."
+  },
+  {
+    "id": "baotangmythuat_kien_thuc_nen_1",
+    "landmark": "Bảo tàng Mỹ thuật Thành phố Hồ Chí Minh",
+    "image_file": "baotangmythuat.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Toà nhà được xây dựng trong khoảng thời gian nào?",
+    "answer": "Thiết kế năm 1929, hoàn thành năm 1934."
+  },
+  {
+    "id": "baotangmythuat_kien_thuc_nen_2",
+    "landmark": "Bảo tàng Mỹ thuật Thành phố Hồ Chí Minh",
+    "image_file": "baotangmythuat.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Nơi này chính thức mở cửa làm bảo tàng từ năm nào?",
+    "answer": "Năm 1992."
+  },
+  {
+    "id": "chobinhtay_nhan_dien_1",
+    "landmark": "Chợ Bình Tây",
+    "image_file": "chobinhtay.jpg",
+    "category": "nhan_dien",
+    "question": "Đây là địa danh nào?",
+    "answer": "Đây là Chợ Bình Tây."
+  },
+  {
+    "id": "chobinhtay_nhan_dien_2",
+    "landmark": "Chợ Bình Tây",
+    "image_file": "chobinhtay.jpg",
+    "category": "nhan_dien",
+    "question": "Chợ Bình Tây còn có tên gọi nào khác?",
+    "answer": "Chợ Lớn Mới."
+  },
+  {
+    "id": "chobinhtay_mo_ta_1",
+    "landmark": "Chợ Bình Tây",
+    "image_file": "chobinhtay.jpg",
+    "category": "mo_ta",
+    "question": "Chi tiết nào ở cổng chính giúp nhận ra ngôi chợ?",
+    "answer": "Tháp đồng hồ."
+  },
+  {
+    "id": "chobinhtay_mo_ta_2",
+    "landmark": "Chợ Bình Tây",
+    "image_file": "chobinhtay.jpg",
+    "category": "mo_ta",
+    "question": "Chợ mang phong cách kiến trúc nào?",
+    "answer": "Kiến trúc Á Đông kết hợp kỹ thuật xây dựng phương Tây."
+  },
+  {
+    "id": "chobinhtay_kien_thuc_nen_1",
+    "landmark": "Chợ Bình Tây",
+    "image_file": "chobinhtay.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Ai là người bỏ tiền xây dựng ngôi chợ?",
+    "answer": "Thương nhân người Hoa Quách Đàm."
+  },
+  {
+    "id": "chobinhtay_kien_thuc_nen_2",
+    "landmark": "Chợ Bình Tây",
+    "image_file": "chobinhtay.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Chợ được xây dựng trong khoảng thời gian nào?",
+    "answer": "Từ năm 1928 đến năm 1930."
+  },
+  {
+    "id": "chuavinhnghiem_nhan_dien_1",
+    "landmark": "Chùa Vĩnh Nghiêm",
+    "image_file": "chuavinhnghiem.jpg",
+    "category": "nhan_dien",
+    "question": "Đây là ngôi chùa nào?",
+    "answer": "Đây là Chùa Vĩnh Nghiêm."
+  },
+  {
+    "id": "chuavinhnghiem_nhan_dien_2",
+    "landmark": "Chùa Vĩnh Nghiêm",
+    "image_file": "chuavinhnghiem.jpg",
+    "category": "nhan_dien",
+    "question": "Chùa nằm trên con đường nào?",
+    "answer": "Đường Nam Kỳ Khởi Nghĩa, Quận 3."
+  },
+  {
+    "id": "chuavinhnghiem_mo_ta_1",
+    "landmark": "Chùa Vĩnh Nghiêm",
+    "image_file": "chuavinhnghiem.jpg",
+    "category": "mo_ta",
+    "question": "Bảo tháp Quán Thế Âm có mấy tầng?",
+    "answer": "Bảy tầng, cao khoảng 32 mét."
+  },
+  {
+    "id": "chuavinhnghiem_mo_ta_2",
+    "landmark": "Chùa Vĩnh Nghiêm",
+    "image_file": "chuavinhnghiem.jpg",
+    "category": "mo_ta",
+    "question": "Chùa xây theo lối kiến trúc nào?",
+    "answer": "Lối chùa cổ miền Bắc, nhưng dùng vật liệu và kỹ thuật hiện đại."
+  },
+  {
+    "id": "chuavinhnghiem_kien_thuc_nen_1",
+    "landmark": "Chùa Vĩnh Nghiêm",
+    "image_file": "chuavinhnghiem.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Chùa được xây dựng trong khoảng thời gian nào?",
+    "answer": "Khởi công năm 1964, hoàn thành các hạng mục chính năm 1971."
+  },
+  {
+    "id": "chuavinhnghiem_kien_thuc_nen_2",
+    "landmark": "Chùa Vĩnh Nghiêm",
+    "image_file": "chuavinhnghiem.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Ai là kiến trúc sư thiết kế chùa?",
+    "answer": "Kiến trúc sư Nguyễn Bá Lăng."
+  },
+  {
+    "id": "chuagiaclam_nhan_dien_1",
+    "landmark": "Chùa Giác Lâm",
+    "image_file": "chuagiaclam.jpg",
+    "category": "nhan_dien",
+    "question": "Đây là ngôi chùa nào?",
+    "answer": "Đây là Chùa Giác Lâm."
+  },
+  {
+    "id": "chuagiaclam_nhan_dien_2",
+    "landmark": "Chùa Giác Lâm",
+    "image_file": "chuagiaclam.jpg",
+    "category": "nhan_dien",
+    "question": "Chùa nằm ở quận nào?",
+    "answer": "Quận Tân Bình."
+  },
+  {
+    "id": "chuagiaclam_mo_ta_1",
+    "landmark": "Chùa Giác Lâm",
+    "image_file": "chuagiaclam.jpg",
+    "category": "mo_ta",
+    "question": "Chùa được bố trí theo lối kiến trúc nào?",
+    "answer": "Kiến trúc chữ Tam, gồm ba dãy nhà ngang nối liền nhau."
+  },
+  {
+    "id": "chuagiaclam_mo_ta_2",
+    "landmark": "Chùa Giác Lâm",
+    "image_file": "chuagiaclam.jpg",
+    "category": "mo_ta",
+    "question": "Chùa từng có những tên gọi nào khác?",
+    "answer": "Sơn Can, Cẩm Sơn và Cẩm Đệm."
+  },
+  {
+    "id": "chuagiaclam_kien_thuc_nen_1",
+    "landmark": "Chùa Giác Lâm",
+    "image_file": "chuagiaclam.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Chùa được xây dựng vào năm nào?",
+    "answer": "Năm 1744, dưới thời chúa Nguyễn Phúc Khoát."
+  },
+  {
+    "id": "chuagiaclam_kien_thuc_nen_2",
+    "landmark": "Chùa Giác Lâm",
+    "image_file": "chuagiaclam.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Ai là người đứng ra xây dựng chùa?",
+    "answer": "Cư sĩ Lý Thụy Long, người Minh Hương."
+  },
+  {
+    "id": "chuaxaloi_nhan_dien_1",
+    "landmark": "Chùa Xá Lợi",
+    "image_file": "chuaxaloi.jpg",
+    "category": "nhan_dien",
+    "question": "Đây là ngôi chùa nào?",
+    "answer": "Đây là Chùa Xá Lợi."
+  },
+  {
+    "id": "chuaxaloi_nhan_dien_2",
+    "landmark": "Chùa Xá Lợi",
+    "image_file": "chuaxaloi.jpg",
+    "category": "nhan_dien",
+    "question": "Chùa nằm ở quận nào?",
+    "answer": "Quận 3."
+  },
+  {
+    "id": "chuaxaloi_mo_ta_1",
+    "landmark": "Chùa Xá Lợi",
+    "image_file": "chuaxaloi.jpg",
+    "category": "mo_ta",
+    "question": "Tháp chuông của chùa cao bao nhiêu?",
+    "answer": "Khoảng 32 mét, gồm bảy tầng."
+  },
+  {
+    "id": "chuaxaloi_mo_ta_2",
+    "landmark": "Chùa Xá Lợi",
+    "image_file": "chuaxaloi.jpg",
+    "category": "mo_ta",
+    "question": "Vì sao chùa có tên là Xá Lợi?",
+    "answer": "Vì chùa được xây để thờ xá lợi Phật tổ."
+  },
+  {
+    "id": "chuaxaloi_kien_thuc_nen_1",
+    "landmark": "Chùa Xá Lợi",
+    "image_file": "chuaxaloi.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Chùa được xây dựng trong khoảng thời gian nào?",
+    "answer": "Khởi công ngày 5/8/1956, hoàn thành ngày 2/5/1958."
+  },
+  {
+    "id": "chuaxaloi_kien_thuc_nen_2",
+    "landmark": "Chùa Xá Lợi",
+    "image_file": "chuaxaloi.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Ai là kiến trúc sư thiết kế chùa?",
+    "answer": "Kiến trúc sư Trần Văn Đường và Đỗ Bá Vinh."
+  },
+  {
+    "id": "baotangtphcm_nhan_dien_1",
+    "landmark": "Bảo tàng Thành phố Hồ Chí Minh",
+    "image_file": "baotangtphcm.jpg",
+    "category": "nhan_dien",
+    "question": "Đây là công trình nào?",
+    "answer": "Đây là Bảo tàng Thành phố Hồ Chí Minh."
+  },
+  {
+    "id": "baotangtphcm_nhan_dien_2",
+    "landmark": "Bảo tàng Thành phố Hồ Chí Minh",
+    "image_file": "baotangtphcm.jpg",
+    "category": "nhan_dien",
+    "question": "Bảo tàng nằm ở địa chỉ nào?",
+    "answer": "Số 65 đường Lý Tự Trọng, phường Sài Gòn (Quận 1 cũ)."
+  },
+  {
+    "id": "baotangtphcm_mo_ta_1",
+    "landmark": "Bảo tàng Thành phố Hồ Chí Minh",
+    "image_file": "baotangtphcm.jpg",
+    "category": "mo_ta",
+    "question": "Ai là kiến trúc sư thiết kế toà nhà?",
+    "answer": "Kiến trúc sư người Pháp Alfred Foulhoux."
+  },
+  {
+    "id": "baotangtphcm_mo_ta_2",
+    "landmark": "Bảo tàng Thành phố Hồ Chí Minh",
+    "image_file": "baotangtphcm.jpg",
+    "category": "mo_ta",
+    "question": "Ban đầu toà nhà được xây để làm gì?",
+    "answer": "Để làm Bảo tàng Thương mại trưng bày sản phẩm Nam Kỳ, nhưng sau đó được dùng làm dinh Phó Toàn quyền Đông Dương."
+  },
+  {
+    "id": "baotangtphcm_kien_thuc_nen_1",
+    "landmark": "Bảo tàng Thành phố Hồ Chí Minh",
+    "image_file": "baotangtphcm.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Toà nhà được xây dựng trong khoảng thời gian nào?",
+    "answer": "Khởi công năm 1885, hoàn thành năm 1890."
+  },
+  {
+    "id": "baotangtphcm_kien_thuc_nen_2",
+    "landmark": "Bảo tàng Thành phố Hồ Chí Minh",
+    "image_file": "baotangtphcm.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Thời Việt Nam Cộng hòa toà nhà được gọi là gì?",
+    "answer": "Dinh Gia Long."
+  },
+  {
+    "id": "baotangtonducthang_nhan_dien_1",
+    "landmark": "Bảo tàng Tôn Đức Thắng",
+    "image_file": "baotangtonducthang.jpg",
+    "category": "nhan_dien",
+    "question": "Đây là bảo tàng nào?",
+    "answer": "Đây là Bảo tàng Tôn Đức Thắng."
+  },
+  {
+    "id": "baotangtonducthang_nhan_dien_2",
+    "landmark": "Bảo tàng Tôn Đức Thắng",
+    "image_file": "baotangtonducthang.jpg",
+    "category": "nhan_dien",
+    "question": "Bảo tàng nằm trên con đường nào?",
+    "answer": "Số 5 đường Tôn Đức Thắng, phường Sài Gòn (Quận 1 cũ)."
+  },
+  {
+    "id": "baotangtonducthang_mo_ta_1",
+    "landmark": "Bảo tàng Tôn Đức Thắng",
+    "image_file": "baotangtonducthang.jpg",
+    "category": "mo_ta",
+    "question": "Bảo tàng trưng bày về chủ đề gì?",
+    "answer": "Cuộc đời và sự nghiệp cách mạng của Chủ tịch Tôn Đức Thắng."
+  },
+  {
+    "id": "baotangtonducthang_mo_ta_2",
+    "landmark": "Bảo tàng Tôn Đức Thắng",
+    "image_file": "baotangtonducthang.jpg",
+    "category": "mo_ta",
+    "question": "Bảo tàng lưu giữ bao nhiêu hiện vật?",
+    "answer": "Hơn 16.500 hiện vật, tư liệu, phim tư liệu; khoảng 1.000 hiện vật, tài liệu, hình ảnh được trưng bày."
+  },
+  {
+    "id": "baotangtonducthang_kien_thuc_nen_1",
+    "landmark": "Bảo tàng Tôn Đức Thắng",
+    "image_file": "baotangtonducthang.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Bảo tàng được thành lập vào năm nào?",
+    "answer": "Năm 1988, nhân kỷ niệm 100 năm ngày sinh Chủ tịch Tôn Đức Thắng; đổi tên thành Bảo tàng Tôn Đức Thắng năm 1990."
+  },
+  {
+    "id": "baotangtonducthang_kien_thuc_nen_2",
+    "landmark": "Bảo tàng Tôn Đức Thắng",
+    "image_file": "baotangtonducthang.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Trước đây khối nhà chính của bảo tàng là gì?",
+    "answer": "Tư dinh của Trần Thiện Khiêm, Thủ tướng chính quyền Việt Nam Cộng hòa."
+  },
+  {
+    "id": "benbachdang_nhan_dien_1",
+    "landmark": "Bến Bạch Đằng",
+    "image_file": "benbachdang.jpg",
+    "category": "nhan_dien",
+    "question": "Đây là địa danh nào?",
+    "answer": "Đây là Bến Bạch Đằng."
+  },
+  {
+    "id": "benbachdang_nhan_dien_2",
+    "landmark": "Bến Bạch Đằng",
+    "image_file": "benbachdang.jpg",
+    "category": "nhan_dien",
+    "question": "Bến Bạch Đằng nằm bên dòng sông nào?",
+    "answer": "Bờ tây sông Sài Gòn, số 2 đường Tôn Đức Thắng."
+  },
+  {
+    "id": "benbachdang_mo_ta_1",
+    "landmark": "Bến Bạch Đằng",
+    "image_file": "benbachdang.jpg",
+    "category": "mo_ta",
+    "question": "Công viên bến sông dài khoảng bao nhiêu?",
+    "answer": "Khoảng 1,3 km."
+  },
+  {
+    "id": "benbachdang_mo_ta_2",
+    "landmark": "Bến Bạch Đằng",
+    "image_file": "benbachdang.jpg",
+    "category": "mo_ta",
+    "question": "Người dân thường đến đây vào dịp nào?",
+    "answer": "Để vui chơi và ngắm pháo hoa mỗi dịp lễ, Tết."
+  },
+  {
+    "id": "benbachdang_kien_thuc_nen_1",
+    "landmark": "Bến Bạch Đằng",
+    "image_file": "benbachdang.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Thời nhà Nguyễn khu vực này được gọi là gì?",
+    "answer": "Bến Ngự, tức bến sông dành cho vua."
+  },
+  {
+    "id": "benbachdang_kien_thuc_nen_2",
+    "landmark": "Bến Bạch Đằng",
+    "image_file": "benbachdang.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Tên gọi Bến Bạch Đằng có từ năm nào?",
+    "answer": "Năm 1955, khi hai đường Le Myre de Vilers và Argonne được nhập làm một."
+  },
+  {
+    "id": "cotcothungu_nhan_dien_1",
+    "landmark": "Cột cờ Thủ Ngữ",
+    "image_file": "cotcothungu.jpg",
+    "category": "nhan_dien",
+    "question": "Đây là công trình nào?",
+    "answer": "Đây là Cột cờ Thủ Ngữ."
+  },
+  {
+    "id": "cotcothungu_nhan_dien_2",
+    "landmark": "Cột cờ Thủ Ngữ",
+    "image_file": "cotcothungu.jpg",
+    "category": "nhan_dien",
+    "question": "Cột cờ nằm trên con đường nào?",
+    "answer": "Đường Tôn Đức Thắng, phường Sài Gòn (Quận 1 cũ), bên sông Sài Gòn."
+  },
+  {
+    "id": "cotcothungu_mo_ta_1",
+    "landmark": "Cột cờ Thủ Ngữ",
+    "image_file": "cotcothungu.jpg",
+    "category": "mo_ta",
+    "question": "Chức năng ban đầu của cột cờ là gì?",
+    "answer": "Làm cột tín hiệu cho tàu bè ra vào luồng lạch Sài Gòn – Gia Định; tên ban đầu là Mât des signaux (Cột tín hiệu)."
+  },
+  {
+    "id": "cotcothungu_mo_ta_2",
+    "landmark": "Cột cờ Thủ Ngữ",
+    "image_file": "cotcothungu.jpg",
+    "category": "mo_ta",
+    "question": "Cột cờ cao bao nhiêu mét?",
+    "answer": "Khi được dựng lại bằng sắt giai đoạn 1890–1910, cột cao 35 mét."
+  },
+  {
+    "id": "cotcothungu_kien_thuc_nen_1",
+    "landmark": "Cột cờ Thủ Ngữ",
+    "image_file": "cotcothungu.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Cột cờ được xây dựng vào năm nào?",
+    "answer": "Tháng 10 năm 1865, do người Pháp xây."
+  },
+  {
+    "id": "cotcothungu_kien_thuc_nen_2",
+    "landmark": "Cột cờ Thủ Ngữ",
+    "image_file": "cotcothungu.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Cột cờ được xếp hạng di tích vào năm nào?",
+    "answer": "Năm 2016, di tích lịch sử cấp Thành phố Hồ Chí Minh."
+  },
+  {
+    "id": "vietnamquoctu_nhan_dien_1",
+    "landmark": "Việt Nam Quốc Tự",
+    "image_file": "vietnamquoctu.jpg",
+    "category": "nhan_dien",
+    "question": "Đây là ngôi chùa nào?",
+    "answer": "Đây là Việt Nam Quốc Tự."
+  },
+  {
+    "id": "vietnamquoctu_nhan_dien_2",
+    "landmark": "Việt Nam Quốc Tự",
+    "image_file": "vietnamquoctu.jpg",
+    "category": "nhan_dien",
+    "question": "Chùa nằm trên con đường nào?",
+    "answer": "Số 244 đường Ba Tháng Hai, phường Hòa Hưng (Quận 10 cũ)."
+  },
+  {
+    "id": "vietnamquoctu_mo_ta_1",
+    "landmark": "Việt Nam Quốc Tự",
+    "image_file": "vietnamquoctu.jpg",
+    "category": "mo_ta",
+    "question": "Công trình nổi bật nhất của chùa là gì?",
+    "answer": "Ngôi tháp Việt Nam Quốc Tự 7 tầng mái cong."
+  },
+  {
+    "id": "vietnamquoctu_mo_ta_2",
+    "landmark": "Việt Nam Quốc Tự",
+    "image_file": "vietnamquoctu.jpg",
+    "category": "mo_ta",
+    "question": "Ai là kiến trúc sư vẽ đồ án chùa?",
+    "answer": "Kiến trúc sư Ngô Viết Thụ."
+  },
+  {
+    "id": "vietnamquoctu_kien_thuc_nen_1",
+    "landmark": "Việt Nam Quốc Tự",
+    "image_file": "vietnamquoctu.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Chùa được đặt đá xây dựng khi nào?",
+    "answer": "Ngày 26 tháng 4 năm 1964."
+  },
+  {
+    "id": "vietnamquoctu_kien_thuc_nen_2",
+    "landmark": "Việt Nam Quốc Tự",
+    "image_file": "vietnamquoctu.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Ai là người khai sơn chùa?",
+    "answer": "Hòa thượng Thích Tâm Giác."
+  },
+  {
+    "id": "hoiquannghiaan_nhan_dien_1",
+    "landmark": "Hội quán Nghĩa An",
+    "image_file": "hoiquannghiaan.jpg",
+    "category": "nhan_dien",
+    "question": "Đây là công trình nào?",
+    "answer": "Đây là Hội quán Nghĩa An, còn gọi là Miếu Quan Đế hay Chùa Ông."
+  },
+  {
+    "id": "hoiquannghiaan_nhan_dien_2",
+    "landmark": "Hội quán Nghĩa An",
+    "image_file": "hoiquannghiaan.jpg",
+    "category": "nhan_dien",
+    "question": "Hội quán nằm ở địa chỉ nào?",
+    "answer": "Số 678 đường Nguyễn Trãi, phường Chợ Lớn (Quận 5 cũ)."
+  },
+  {
+    "id": "hoiquannghiaan_mo_ta_1",
+    "landmark": "Hội quán Nghĩa An",
+    "image_file": "hoiquannghiaan.jpg",
+    "category": "mo_ta",
+    "question": "Vị thần được thờ chính ở đây là ai?",
+    "answer": "Quan Vũ (Quan Công), nhân vật thời Tam Quốc."
+  },
+  {
+    "id": "hoiquannghiaan_mo_ta_2",
+    "landmark": "Hội quán Nghĩa An",
+    "image_file": "hoiquannghiaan.jpg",
+    "category": "mo_ta",
+    "question": "Hội quán mang phong cách kiến trúc nào?",
+    "answer": "Phong cách Triều Châu, bố cục hình chữ khẩu, màu đỏ chủ đạo, trang trí chạm đá, chạm gỗ, ghép mảnh sành sứ."
+  },
+  {
+    "id": "hoiquannghiaan_kien_thuc_nen_1",
+    "landmark": "Hội quán Nghĩa An",
+    "image_file": "hoiquannghiaan.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Hội quán do cộng đồng nào lập nên?",
+    "answer": "Cộng đồng người Tiều (Triều Châu) và người Hẹ, khoảng cuối thế kỷ 18."
+  },
+  {
+    "id": "hoiquannghiaan_kien_thuc_nen_2",
+    "landmark": "Hội quán Nghĩa An",
+    "image_file": "hoiquannghiaan.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Hội quán được công nhận di tích cấp quốc gia năm nào?",
+    "answer": "Năm 1993."
+  },
+  {
+    "id": "hoiquanonlang_nhan_dien_1",
+    "landmark": "Hội quán Ôn Lăng",
+    "image_file": "hoiquanonlang.jpg",
+    "category": "nhan_dien",
+    "question": "Đây là công trình nào?",
+    "answer": "Đây là Hội quán Ôn Lăng, thường gọi là chùa Quan Âm."
+  },
+  {
+    "id": "hoiquanonlang_nhan_dien_2",
+    "landmark": "Hội quán Ôn Lăng",
+    "image_file": "hoiquanonlang.jpg",
+    "category": "nhan_dien",
+    "question": "Hội quán nằm trên con đường nào?",
+    "answer": "Số 12 đường Lão Tử, phường Chợ Lớn (Quận 5 cũ)."
+  },
+  {
+    "id": "hoiquanonlang_mo_ta_1",
+    "landmark": "Hội quán Ôn Lăng",
+    "image_file": "hoiquanonlang.jpg",
+    "category": "mo_ta",
+    "question": "Vị thần được thờ chính ở hội quán là ai?",
+    "answer": "Thiên Hậu Thánh mẫu; sau này hội quán thờ thêm Quan Âm Bồ tát."
+  },
+  {
+    "id": "hoiquanonlang_mo_ta_2",
+    "landmark": "Hội quán Ôn Lăng",
+    "image_file": "hoiquanonlang.jpg",
+    "category": "mo_ta",
+    "question": "Mái hội quán có đặc điểm gì?",
+    "answer": "Mái ngói ống, bờ nóc uốn cong, đầu đao cong vút gắn các mô hình tòa thành bằng gốm theo phong cách Phúc Kiến."
+  },
+  {
+    "id": "hoiquanonlang_kien_thuc_nen_1",
+    "landmark": "Hội quán Ôn Lăng",
+    "image_file": "hoiquanonlang.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Hội quán được xây dựng năm nào?",
+    "answer": "Năm 1740, do người Hoa gốc Tuyền Châu, Phúc Kiến lập nên."
+  },
+  {
+    "id": "hoiquanonlang_kien_thuc_nen_2",
+    "landmark": "Hội quán Ôn Lăng",
+    "image_file": "hoiquanonlang.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Tên Ôn Lăng có nghĩa là gì?",
+    "answer": "Ôn Lăng là tên cổ của phủ Tuyền Châu ở Phúc Kiến, quê của những người lập hội quán."
+  },
+  {
+    "id": "phodongy_nhan_dien_1",
+    "landmark": "Phố Đông y Hải Thượng Lãn Ông",
+    "image_file": "phodongy.jpg",
+    "category": "nhan_dien",
+    "question": "Đây là khu phố nào?",
+    "answer": "Đây là phố Đông y Hải Thượng Lãn Ông ở Chợ Lớn."
+  },
+  {
+    "id": "phodongy_nhan_dien_2",
+    "landmark": "Phố Đông y Hải Thượng Lãn Ông",
+    "image_file": "phodongy.jpg",
+    "category": "nhan_dien",
+    "question": "Khu phố gồm những con đường nào?",
+    "answer": "Các đường Hải Thượng Lãn Ông, Lương Nhữ Học, Triệu Quang Phục, phường Chợ Lớn (Quận 5 cũ)."
+  },
+  {
+    "id": "phodongy_mo_ta_1",
+    "landmark": "Phố Đông y Hải Thượng Lãn Ông",
+    "image_file": "phodongy.jpg",
+    "category": "mo_ta",
+    "question": "Khu phố này chuyên buôn bán mặt hàng gì?",
+    "answer": "Dược liệu Đông y, với hàng trăm cửa hàng, hiệu thuốc y học cổ truyền nằm san sát."
+  },
+  {
+    "id": "phodongy_mo_ta_2",
+    "landmark": "Phố Đông y Hải Thượng Lãn Ông",
+    "image_file": "phodongy.jpg",
+    "category": "mo_ta",
+    "question": "Tên đường Hải Thượng Lãn Ông được đặt theo ai?",
+    "answer": "Danh y Lê Hữu Trác (1724–1791), hiệu Hải Thượng Lãn Ông."
+  },
+  {
+    "id": "phodongy_kien_thuc_nen_1",
+    "landmark": "Phố Đông y Hải Thượng Lãn Ông",
+    "image_file": "phodongy.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Trước kia con đường này vốn là gì?",
+    "answer": "Một con rạch tự nhiên, từng là tuyến đường thủy quan trọng của Chợ Lớn."
+  },
+  {
+    "id": "phodongy_kien_thuc_nen_2",
+    "landmark": "Phố Đông y Hải Thượng Lãn Ông",
+    "image_file": "phodongy.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Khu Hải Thượng Lãn Ông được công nhận là gì vào năm 2010?",
+    "answer": "Khu phố cổ nhất của thành phố (tháng 7 năm 2010)."
+  },
+  {
+    "id": "pholongden_nhan_dien_1",
+    "landmark": "Phố lồng đèn Lương Nhữ Học",
+    "image_file": "pholongden.jpg",
+    "category": "nhan_dien",
+    "question": "Đây là con phố nào?",
+    "answer": "Đây là phố lồng đèn Lương Nhữ Học."
+  },
+  {
+    "id": "pholongden_nhan_dien_2",
+    "landmark": "Phố lồng đèn Lương Nhữ Học",
+    "image_file": "pholongden.jpg",
+    "category": "nhan_dien",
+    "question": "Phố lồng đèn nằm ở khu vực nào?",
+    "answer": "Đường Lương Nhữ Học ở khu Chợ Lớn (Quận 5 cũ)."
+  },
+  {
+    "id": "pholongden_mo_ta_1",
+    "landmark": "Phố lồng đèn Lương Nhữ Học",
+    "image_file": "pholongden.jpg",
+    "category": "mo_ta",
+    "question": "Vì sao con đường được gọi là phố đèn lồng?",
+    "answer": "Vì nơi đây buôn bán rất nhiều đèn lồng vào dịp Trung thu."
+  },
+  {
+    "id": "pholongden_mo_ta_2",
+    "landmark": "Phố lồng đèn Lương Nhữ Học",
+    "image_file": "pholongden.jpg",
+    "category": "mo_ta",
+    "question": "Phố đông vui nhất vào dịp nào trong năm?",
+    "answer": "Dịp Tết Trung thu, khi các cửa hàng bày bán đèn lồng."
+  },
+  {
+    "id": "pholongden_kien_thuc_nen_1",
+    "landmark": "Phố lồng đèn Lương Nhữ Học",
+    "image_file": "pholongden.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Tên đường Lương Nhữ Học được đặt theo ai?",
+    "answer": "Theo Lương Như Hộc (1420–1501), quan nhà Lê sơ được tôn là ông tổ nghề khắc ván in; tên đường bị ghi sai thành Lương Nhữ Học."
+  },
+  {
+    "id": "pholongden_kien_thuc_nen_2",
+    "landmark": "Phố lồng đèn Lương Nhữ Học",
+    "image_file": "pholongden.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Tên gọi phố đèn lồng xuất hiện từ khi nào?",
+    "answer": "Từ cuối thập niên 2010, do báo chí thường gọi như vậy."
+  },
+  {
+    "id": "nhathochatam_nhan_dien_1",
+    "landmark": "Nhà thờ Cha Tam",
+    "image_file": "nhathochatam.jpg",
+    "category": "nhan_dien",
+    "question": "Đây là nhà thờ nào?",
+    "answer": "Đây là Nhà thờ Cha Tam (Nhà thờ Thánh Phanxicô Xaviê)."
+  },
+  {
+    "id": "nhathochatam_nhan_dien_2",
+    "landmark": "Nhà thờ Cha Tam",
+    "image_file": "nhathochatam.jpg",
+    "category": "nhan_dien",
+    "question": "Nhà thờ nằm ở địa chỉ nào?",
+    "answer": "Số 25 đường Học Lạc, phường Chợ Lớn (Quận 5 cũ)."
+  },
+  {
+    "id": "nhathochatam_mo_ta_1",
+    "landmark": "Nhà thờ Cha Tam",
+    "image_file": "nhathochatam.jpg",
+    "category": "mo_ta",
+    "question": "Kiến trúc nhà thờ có gì đặc biệt?",
+    "answer": "Kiến trúc Gothic kết hợp văn hóa Hoa: cổng tam quan, tên nhà thờ ghi bằng chữ Hán, mái ngói âm dương, đầu đao cong."
+  },
+  {
+    "id": "nhathochatam_mo_ta_2",
+    "landmark": "Nhà thờ Cha Tam",
+    "image_file": "nhathochatam.jpg",
+    "category": "mo_ta",
+    "question": "Vì sao nhà thờ được gọi là Cha Tam?",
+    "answer": "Theo tên linh mục Pierre d'Assou, tên Hoa là Đàm Á Tố, đọc âm Việt là Cha Tam – người đứng ra xây dựng và là cha sở đầu tiên."
+  },
+  {
+    "id": "nhathochatam_kien_thuc_nen_1",
+    "landmark": "Nhà thờ Cha Tam",
+    "image_file": "nhathochatam.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Nhà thờ được khánh thành năm nào?",
+    "answer": "Lễ cung hiến ngày 10 tháng 1 năm 1902; viên đá đầu tiên đặt ngày 3 tháng 12 năm 1900."
+  },
+  {
+    "id": "nhathochatam_kien_thuc_nen_2",
+    "landmark": "Nhà thờ Cha Tam",
+    "image_file": "nhathochatam.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Nhà thờ được xây để phục vụ cộng đồng nào?",
+    "answer": "Người Việt gốc Hoa theo đạo Công giáo ở Chợ Lớn."
+  },
+  {
+    "id": "caumong_nhan_dien_1",
+    "landmark": "Cầu Mống",
+    "image_file": "caumong.jpg",
+    "category": "nhan_dien",
+    "question": "Đây là cây cầu nào?",
+    "answer": "Đây là Cầu Mống."
+  },
+  {
+    "id": "caumong_nhan_dien_2",
+    "landmark": "Cầu Mống",
+    "image_file": "caumong.jpg",
+    "category": "nhan_dien",
+    "question": "Cầu bắc qua dòng kênh nào?",
+    "answer": "Kênh Bến Nghé, nối Quận 1 và Quận 4 (cũ)."
+  },
+  {
+    "id": "caumong_mo_ta_1",
+    "landmark": "Cầu Mống",
+    "image_file": "caumong.jpg",
+    "category": "mo_ta",
+    "question": "Vì sao cầu có tên là cầu Mống?",
+    "answer": "Vì cầu làm theo kiểu vồng mống (hình cầu vồng); tên tiếng Pháp là Arc-en-ciel, nghĩa là cầu vồng."
+  },
+  {
+    "id": "caumong_mo_ta_2",
+    "landmark": "Cầu Mống",
+    "image_file": "caumong.jpg",
+    "category": "mo_ta",
+    "question": "Cầu dài bao nhiêu mét?",
+    "answer": "Khoảng 128 mét, rộng 5,2 mét, xây bằng thép."
+  },
+  {
+    "id": "caumong_kien_thuc_nen_1",
+    "landmark": "Cầu Mống",
+    "image_file": "caumong.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Ai bỏ vốn xây dựng cầu Mống?",
+    "answer": "Công ty vận tải hàng hải Messageries Maritimes của Pháp."
+  },
+  {
+    "id": "caumong_kien_thuc_nen_2",
+    "landmark": "Cầu Mống",
+    "image_file": "caumong.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Cầu từng bị tháo dỡ vì lý do gì?",
+    "answer": "Để thi công Đại lộ Đông – Tây và đường hầm sông Sài Gòn; sau đó cầu được lắp ghép lại theo nguyên bản."
+  },
+  {
+    "id": "caubason_nhan_dien_1",
+    "landmark": "Cầu Ba Son",
+    "image_file": "caubason.jpg",
+    "category": "nhan_dien",
+    "question": "Đây là cây cầu nào?",
+    "answer": "Đây là Cầu Ba Son."
+  },
+  {
+    "id": "caubason_nhan_dien_2",
+    "landmark": "Cầu Ba Son",
+    "image_file": "caubason.jpg",
+    "category": "nhan_dien",
+    "question": "Cầu nối hai bờ khu vực nào?",
+    "answer": "Bắc qua sông Sài Gòn, nối phường Sài Gòn (Quận 1 cũ) với phường An Khánh (Thủ Thiêm)."
+  },
+  {
+    "id": "caubason_mo_ta_1",
+    "landmark": "Cầu Ba Son",
+    "image_file": "caubason.jpg",
+    "category": "mo_ta",
+    "question": "Cầu thuộc loại cầu gì?",
+    "answer": "Cầu dây văng bất đối xứng, trụ tháp hình vòm cao 113 mét."
+  },
+  {
+    "id": "caubason_mo_ta_2",
+    "landmark": "Cầu Ba Son",
+    "image_file": "caubason.jpg",
+    "category": "mo_ta",
+    "question": "Cầu dài bao nhiêu?",
+    "answer": "Tổng chiều dài 1.465 mét, trong đó phần cầu dài 885,7 mét; quy mô 6 làn xe."
+  },
+  {
+    "id": "caubason_kien_thuc_nen_1",
+    "landmark": "Cầu Ba Son",
+    "image_file": "caubason.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Cầu hoàn thành năm nào?",
+    "answer": "Khởi công ngày 3/2/2015, hoàn thành đưa vào sử dụng tháng 4 năm 2022."
+  },
+  {
+    "id": "caubason_kien_thuc_nen_2",
+    "landmark": "Cầu Ba Son",
+    "image_file": "caubason.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Tên cũ của cầu là gì?",
+    "answer": "Cầu Thủ Thiêm 2; ngày 9/12/2022 được đặt tên Ba Son theo xưởng đóng tàu Ba Son xưa."
+  },
+  {
+    "id": "suoitien_nhan_dien_1",
+    "landmark": "Khu du lịch Suối Tiên",
+    "image_file": "suoitien.jpg",
+    "category": "nhan_dien",
+    "question": "Đây là địa điểm nào?",
+    "answer": "Đây là Khu Du lịch Văn hóa Suối Tiên."
+  },
+  {
+    "id": "suoitien_nhan_dien_2",
+    "landmark": "Khu du lịch Suối Tiên",
+    "image_file": "suoitien.jpg",
+    "category": "nhan_dien",
+    "question": "Suối Tiên nằm trên tuyến đường nào?",
+    "answer": "Số 120 Xa lộ Hà Nội, phường Tăng Nhơn Phú (Thành phố Thủ Đức cũ)."
+  },
+  {
+    "id": "suoitien_mo_ta_1",
+    "landmark": "Khu du lịch Suối Tiên",
+    "image_file": "suoitien.jpg",
+    "category": "mo_ta",
+    "question": "Công trình vui chơi ở đây gắn với chủ đề gì?",
+    "answer": "Lịch sử và truyền thuyết Việt Nam như Lạc Long Quân – Âu Cơ, Vua Hùng, Sơn Tinh – Thủy Tinh."
+  },
+  {
+    "id": "suoitien_mo_ta_2",
+    "landmark": "Khu du lịch Suối Tiên",
+    "image_file": "suoitien.jpg",
+    "category": "mo_ta",
+    "question": "Biển Tiên Đồng có gì đặc biệt?",
+    "answer": "Là biển nhân tạo đầu tiên ở Việt Nam."
+  },
+  {
+    "id": "suoitien_kien_thuc_nen_1",
+    "landmark": "Khu du lịch Suối Tiên",
+    "image_file": "suoitien.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Suối Tiên được hình thành từ khi nào?",
+    "answer": "Năm 1987, ban đầu là lâm trại nuôi trăn và sản xuất hàng thủ công mỹ nghệ của ông Đinh Văn Vui."
+  },
+  {
+    "id": "suoitien_kien_thuc_nen_2",
+    "landmark": "Khu du lịch Suối Tiên",
+    "image_file": "suoitien.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Khu du lịch rộng bao nhiêu?",
+    "answer": "Khoảng 105 ha với trên 150 công trình vui chơi giải trí."
+  },
+  {
+    "id": "chuabuulong_nhan_dien_1",
+    "landmark": "Chùa Bửu Long",
+    "image_file": "chuabuulong.jpg",
+    "category": "nhan_dien",
+    "question": "Đây là ngôi chùa nào?",
+    "answer": "Đây là Chùa Bửu Long (Thiền viện Tổ đình Bửu Long)."
+  },
+  {
+    "id": "chuabuulong_nhan_dien_2",
+    "landmark": "Chùa Bửu Long",
+    "image_file": "chuabuulong.jpg",
+    "category": "nhan_dien",
+    "question": "Chùa nằm trên con đường nào?",
+    "answer": "Số 81 đường Nguyễn Xiển, phường Long Bình, trên ngọn đồi bên sông Đồng Nai (Thành phố Thủ Đức cũ)."
+  },
+  {
+    "id": "chuabuulong_mo_ta_1",
+    "landmark": "Chùa Bửu Long",
+    "image_file": "chuabuulong.jpg",
+    "category": "mo_ta",
+    "question": "Công trình nổi bật nhất của chùa là gì?",
+    "answer": "Bảo tháp Gotama Cetiya cao 70 mét, nơi thờ xá lợi Phật."
+  },
+  {
+    "id": "chuabuulong_mo_ta_2",
+    "landmark": "Chùa Bửu Long",
+    "image_file": "chuabuulong.jpg",
+    "category": "mo_ta",
+    "question": "Kiến trúc chùa chịu ảnh hưởng từ đâu?",
+    "answer": "Kết hợp nét kiến trúc chùa Thái Lan, Ấn Độ với chùa thời Nguyễn."
+  },
+  {
+    "id": "chuabuulong_kien_thuc_nen_1",
+    "landmark": "Chùa Bửu Long",
+    "image_file": "chuabuulong.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Chùa được thành lập năm nào và bởi ai?",
+    "answer": "Năm 1942, do cư sĩ Võ Hà Thuật thành lập."
+  },
+  {
+    "id": "chuabuulong_kien_thuc_nen_2",
+    "landmark": "Chùa Bửu Long",
+    "image_file": "chuabuulong.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Chùa thuộc hệ phái Phật giáo nào?",
+    "answer": "Phật giáo nguyên thủy Nam tông."
+  },
+  {
+    "id": "causanhsao_nhan_dien_1",
+    "landmark": "Cầu Ánh Sao",
+    "image_file": "causanhsao.jpg",
+    "category": "nhan_dien",
+    "question": "Đây là cây cầu nào?",
+    "answer": "Đây là Cầu Ánh Sao."
+  },
+  {
+    "id": "causanhsao_nhan_dien_2",
+    "landmark": "Cầu Ánh Sao",
+    "image_file": "causanhsao.jpg",
+    "category": "nhan_dien",
+    "question": "Cầu nằm trong khu đô thị nào?",
+    "answer": "Khu đô thị Phú Mỹ Hưng (Quận 7 cũ), bắc qua rạch Thầy Tiêu."
+  },
+  {
+    "id": "causanhsao_mo_ta_1",
+    "landmark": "Cầu Ánh Sao",
+    "image_file": "causanhsao.jpg",
+    "category": "mo_ta",
+    "question": "Vì sao cầu có tên là Ánh Sao?",
+    "answer": "Vì mặt cầu gắn đèn LED chiếu ngược lên, tạo cảm giác bước đi trên muôn vì sao; hai bên hông có ánh sáng bảy màu và hệ thống phun nước."
+  },
+  {
+    "id": "causanhsao_mo_ta_2",
+    "landmark": "Cầu Ánh Sao",
+    "image_file": "causanhsao.jpg",
+    "category": "mo_ta",
+    "question": "Cầu dài bao nhiêu mét?",
+    "answer": "170 mét, mặt cầu rộng 8,3 mét."
+  },
+  {
+    "id": "causanhsao_kien_thuc_nen_1",
+    "landmark": "Cầu Ánh Sao",
+    "image_file": "causanhsao.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Cầu Ánh Sao nối những khu vực nào?",
+    "answer": "Khu Hồ Bán Nguyệt với khu Kênh Đào của Phú Mỹ Hưng."
+  },
+  {
+    "id": "causanhsao_kien_thuc_nen_2",
+    "landmark": "Cầu Ánh Sao",
+    "image_file": "causanhsao.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Cầu được xây dựng khi nào?",
+    "answer": "Khởi công tháng 5 năm 2009, đưa vào hoạt động khoảng cuối năm 2010."
+  },
+  {
+    "id": "hobannguyet_nhan_dien_1",
+    "landmark": "Hồ Bán Nguyệt",
+    "image_file": "hobannguyet.jpg",
+    "category": "nhan_dien",
+    "question": "Đây là địa danh nào?",
+    "answer": "Đây là Hồ Bán Nguyệt ở khu đô thị Phú Mỹ Hưng."
+  },
+  {
+    "id": "hobannguyet_nhan_dien_2",
+    "landmark": "Hồ Bán Nguyệt",
+    "image_file": "hobannguyet.jpg",
+    "category": "nhan_dien",
+    "question": "Hồ Bán Nguyệt thuộc khu đô thị nào?",
+    "answer": "Khu đô thị Phú Mỹ Hưng (Quận 7 cũ)."
+  },
+  {
+    "id": "hobannguyet_mo_ta_1",
+    "landmark": "Hồ Bán Nguyệt",
+    "image_file": "hobannguyet.jpg",
+    "category": "mo_ta",
+    "question": "Khu Hồ Bán Nguyệt được thiết kế mô phỏng theo đâu?",
+    "answer": "Vịnh Singapore."
+  },
+  {
+    "id": "hobannguyet_mo_ta_2",
+    "landmark": "Hồ Bán Nguyệt",
+    "image_file": "hobannguyet.jpg",
+    "category": "mo_ta",
+    "question": "Cách bố trí các toà nhà quanh hồ có gì đặc biệt?",
+    "answer": "Dọc đường cong của hồ, nhà thấp tầng ở phía trước, cao tầng ở phía sau để khai thác tầm nhìn cảnh quan."
+  },
+  {
+    "id": "hobannguyet_kien_thuc_nen_1",
+    "landmark": "Hồ Bán Nguyệt",
+    "image_file": "hobannguyet.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Khu Hồ Bán Nguyệt rộng bao nhiêu?",
+    "answer": "Hơn 10 ha."
+  },
+  {
+    "id": "hobannguyet_kien_thuc_nen_2",
+    "landmark": "Hồ Bán Nguyệt",
+    "image_file": "hobannguyet.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Hồ Bán Nguyệt nối với khu nào qua Cầu Ánh Sao?",
+    "answer": "Khu Kênh Đào, tạo thành phố đi bộ dài khoảng 1,5 km."
+  },
+  {
+    "id": "damsen_nhan_dien_1",
+    "landmark": "Công viên Văn hóa Đầm Sen",
+    "image_file": "damsen.jpg",
+    "category": "nhan_dien",
+    "question": "Đây là địa điểm nào?",
+    "answer": "Đây là Công viên Văn hóa Đầm Sen."
+  },
+  {
+    "id": "damsen_nhan_dien_2",
+    "landmark": "Công viên Văn hóa Đầm Sen",
+    "image_file": "damsen.jpg",
+    "category": "nhan_dien",
+    "question": "Công viên nằm trên con đường nào?",
+    "answer": "Đường Hòa Bình, phường Bình Thới (Quận 11 cũ)."
+  },
+  {
+    "id": "damsen_mo_ta_1",
+    "landmark": "Công viên Văn hóa Đầm Sen",
+    "image_file": "damsen.jpg",
+    "category": "mo_ta",
+    "question": "Công viên rộng bao nhiêu?",
+    "answer": "50 ha, trong đó 20% là mặt hồ và 60% là cây xanh, vườn hoa."
+  },
+  {
+    "id": "damsen_mo_ta_2",
+    "landmark": "Công viên Văn hóa Đầm Sen",
+    "image_file": "damsen.jpg",
+    "category": "mo_ta",
+    "question": "Hòn non bộ trong công viên có gì đặc biệt?",
+    "answer": "Cao 22 mét với nhiều thác ghềnh, hang động; hang lớn nhất được làm thành thủy cung."
+  },
+  {
+    "id": "damsen_kien_thuc_nen_1",
+    "landmark": "Công viên Văn hóa Đầm Sen",
+    "image_file": "damsen.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Trước năm 1975 khu đất này là gì?",
+    "answer": "Một khu đầm lầy bỏ hoang."
+  },
+  {
+    "id": "damsen_kien_thuc_nen_2",
+    "landmark": "Công viên Văn hóa Đầm Sen",
+    "image_file": "damsen.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Công viên bắt đầu đưa vào sử dụng từ năm nào?",
+    "answer": "Năm 1983 (khoảng 30 ha); từ năm 1989 do Công ty Dịch vụ Du lịch Phú Thọ quản lý."
+  },
+  {
+    "id": "congviengiadinh_nhan_dien_1",
+    "landmark": "Công viên Gia Định",
+    "image_file": "congviengiadinh.jpg",
+    "category": "nhan_dien",
+    "question": "Đây là công viên nào?",
+    "answer": "Đây là Công viên Gia Định."
+  },
+  {
+    "id": "congviengiadinh_nhan_dien_2",
+    "landmark": "Công viên Gia Định",
+    "image_file": "congviengiadinh.jpg",
+    "category": "nhan_dien",
+    "question": "Cổng chính của công viên nằm trên đường nào?",
+    "answer": "Đường Hoàng Minh Giám, phường Hạnh Thông (giáp ranh Gò Vấp – Phú Nhuận cũ)."
+  },
+  {
+    "id": "congviengiadinh_mo_ta_1",
+    "landmark": "Công viên Gia Định",
+    "image_file": "congviengiadinh.jpg",
+    "category": "mo_ta",
+    "question": "Công viên có bao nhiêu cây xanh?",
+    "answer": "Gần 700 cây thuộc nhiều chủng loại, được xem là lá phổi xanh của thành phố."
+  },
+  {
+    "id": "congviengiadinh_mo_ta_2",
+    "landmark": "Công viên Gia Định",
+    "image_file": "congviengiadinh.jpg",
+    "category": "mo_ta",
+    "question": "Công viên nằm gần những trục đường chính nào?",
+    "answer": "Đường Nguyễn Kiệm, Hoàng Minh Giám và Đặng Văn Sâm."
+  },
+  {
+    "id": "congviengiadinh_kien_thuc_nen_1",
+    "landmark": "Công viên Gia Định",
+    "image_file": "congviengiadinh.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Trước đây khu đất này được dùng làm gì?",
+    "answer": "Sân golf đầu tiên của Sài Gòn, quy hoạch từ năm 1950."
+  },
+  {
+    "id": "congviengiadinh_kien_thuc_nen_2",
+    "landmark": "Công viên Gia Định",
+    "image_file": "congviengiadinh.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Công viên Gia Định được thành lập năm nào?",
+    "answer": "Năm 1978, theo quyết định của UBND Thành phố giao khu sân golf cũ để xây dựng công viên."
+  },
+  {
+    "id": "trusoubndtphcm_nhan_dien_1",
+    "landmark": "Trụ sở Ủy ban Nhân dân Thành phố Hồ Chí Minh",
+    "image_file": "trusoubndtphcm.jpg",
+    "category": "nhan_dien",
+    "question": "Đây là công trình nào?",
+    "answer": "Đây là Trụ sở Ủy ban nhân dân Thành phố Hồ Chí Minh."
+  },
+  {
+    "id": "trusoubndtphcm_nhan_dien_2",
+    "landmark": "Trụ sở Ủy ban Nhân dân Thành phố Hồ Chí Minh",
+    "image_file": "trusoubndtphcm.jpg",
+    "category": "nhan_dien",
+    "question": "Toà nhà có địa chỉ ở đâu?",
+    "answer": "Số 86 đường Lê Thánh Tôn, phường Sài Gòn (Quận 1 cũ), ngay đầu đường Nguyễn Huệ hướng ra sông Sài Gòn."
+  },
+  {
+    "id": "trusoubndtphcm_mo_ta_1",
+    "landmark": "Trụ sở Ủy ban Nhân dân Thành phố Hồ Chí Minh",
+    "image_file": "trusoubndtphcm.jpg",
+    "category": "mo_ta",
+    "question": "Toà nhà mô phỏng theo công trình nào?",
+    "answer": "Tòa thị chính Paris, theo kiểu lầu chuông miền Bắc nước Pháp, tháp nhọn ở giữa."
+  },
+  {
+    "id": "trusoubndtphcm_mo_ta_2",
+    "landmark": "Trụ sở Ủy ban Nhân dân Thành phố Hồ Chí Minh",
+    "image_file": "trusoubndtphcm.jpg",
+    "category": "mo_ta",
+    "question": "Mặt đứng toà nhà pha trộn những phong cách nào?",
+    "answer": "Kiến trúc Baroque, trang trí kiểu Rococo, cửa sắt kiểu Art Nouveau, hàng cột thức Korinthos."
+  },
+  {
+    "id": "trusoubndtphcm_kien_thuc_nen_1",
+    "landmark": "Trụ sở Ủy ban Nhân dân Thành phố Hồ Chí Minh",
+    "image_file": "trusoubndtphcm.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Toà nhà được xây dựng khi nào?",
+    "answer": "Từ năm 1898 đến 1908, khánh thành năm 1909."
+  },
+  {
+    "id": "trusoubndtphcm_kien_thuc_nen_2",
+    "landmark": "Trụ sở Ủy ban Nhân dân Thành phố Hồ Chí Minh",
+    "image_file": "trusoubndtphcm.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Thời Pháp thuộc toà nhà có tên gọi là gì?",
+    "answer": "Hôtel de ville, tiếng Việt gọi là Dinh xã Tây; thời Việt Nam Cộng hòa gọi là Tòa đô chánh Sài Gòn."
+  },
+  {
+    "id": "hoconrua_nhan_dien_1",
+    "landmark": "Hồ Con Rùa",
+    "image_file": "hoconrua.jpg",
+    "category": "nhan_dien",
+    "question": "Đây là địa danh nào?",
+    "answer": "Đây là Hồ Con Rùa, tên chính thức là Công trường Quốc tế."
+  },
+  {
+    "id": "hoconrua_nhan_dien_2",
+    "landmark": "Hồ Con Rùa",
+    "image_file": "hoconrua.jpg",
+    "category": "nhan_dien",
+    "question": "Hồ Con Rùa nằm ở giao lộ nào?",
+    "answer": "Giao lộ Võ Văn Tần, Phạm Ngọc Thạch và Trần Cao Vân, phường Xuân Hòa (Quận 3 cũ)."
+  },
+  {
+    "id": "hoconrua_mo_ta_1",
+    "landmark": "Hồ Con Rùa",
+    "image_file": "hoconrua.jpg",
+    "category": "mo_ta",
+    "question": "Tháp chính ở giữa hồ cao bao nhiêu?",
+    "answer": "34 mét, với 5 cột bê tông dạng năm bàn tay xòe như cánh hoa."
+  },
+  {
+    "id": "hoconrua_mo_ta_2",
+    "landmark": "Hồ Con Rùa",
+    "image_file": "hoconrua.jpg",
+    "category": "mo_ta",
+    "question": "Khu vực quanh hồ có hoạt động gì?",
+    "answer": "Nhiều quán cà phê, hàng quán hoạt động gần như từ sáng đến đêm; là một trong những vòng xoay nhiều cây xanh nhất thành phố."
+  },
+  {
+    "id": "hoconrua_kien_thuc_nen_1",
+    "landmark": "Hồ Con Rùa",
+    "image_file": "hoconrua.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Thời nhà Nguyễn vị trí này là gì?",
+    "answer": "Cổng thành Khảm Khuyết của thành Bát Quái (năm 1790)."
+  },
+  {
+    "id": "hoconrua_kien_thuc_nen_2",
+    "landmark": "Hồ Con Rùa",
+    "image_file": "hoconrua.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Năm 1878 người Pháp đã xây gì tại đây?",
+    "answer": "Một tháp nước cung cấp nước uống cho cư dân; tháp bị phá bỏ năm 1921."
+  },
+  {
+    "id": "langongbachieu_nhan_dien_1",
+    "landmark": "Lăng Ông Bà Chiểu",
+    "image_file": "langongbachieu.jpg",
+    "category": "nhan_dien",
+    "question": "Đây là công trình nào?",
+    "answer": "Đây là Lăng Ông Bà Chiểu, tức Lăng Tả quân Lê Văn Duyệt."
+  },
+  {
+    "id": "langongbachieu_nhan_dien_2",
+    "landmark": "Lăng Ông Bà Chiểu",
+    "image_file": "langongbachieu.jpg",
+    "category": "nhan_dien",
+    "question": "Lăng nằm trên con đường nào?",
+    "answer": "Số 1 đường Vũ Tùng, phường Gia Định (Bình Thạnh cũ), cạnh chợ Bà Chiểu."
+  },
+  {
+    "id": "langongbachieu_mo_ta_1",
+    "landmark": "Lăng Ông Bà Chiểu",
+    "image_file": "langongbachieu.jpg",
+    "category": "mo_ta",
+    "question": "Lăng thờ ai?",
+    "answer": "Tả quân Lê Văn Duyệt (1764–1832) và phu nhân Đỗ Thị Phẫn."
+  },
+  {
+    "id": "langongbachieu_mo_ta_2",
+    "landmark": "Lăng Ông Bà Chiểu",
+    "image_file": "langongbachieu.jpg",
+    "category": "mo_ta",
+    "question": "Quần thể lăng gồm những phần nào?",
+    "answer": "Tam quan ghi \"Thượng Công Miếu\", nhà bia, khu mộ song táng và miếu thờ (tiền điện – trung điện – chính điện), hai dãy Đông lang và Tây lang."
+  },
+  {
+    "id": "langongbachieu_kien_thuc_nen_1",
+    "landmark": "Lăng Ông Bà Chiểu",
+    "image_file": "langongbachieu.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Vì sao lăng được gọi là Lăng Ông Bà Chiểu?",
+    "answer": "Vì khu di tích nằm giáp chợ Bà Chiểu."
+  },
+  {
+    "id": "langongbachieu_kien_thuc_nen_2",
+    "landmark": "Lăng Ông Bà Chiểu",
+    "image_file": "langongbachieu.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Di tích được xếp hạng cấp quốc gia năm nào?",
+    "answer": "Năm 1988; lễ hội Khai hạ – Cầu an tại lăng được đưa vào danh mục di sản văn hóa phi vật thể quốc gia năm 2022."
+  },
+  {
+    "id": "nhathohuyensi_nhan_dien_1",
+    "landmark": "Nhà thờ Huyện Sỹ",
+    "image_file": "nhathohuyensi.jpg",
+    "category": "nhan_dien",
+    "question": "Đây là nhà thờ nào?",
+    "answer": "Đây là Nhà thờ Huyện Sỹ (Nhà thờ Thánh Philipphê Tông đồ)."
+  },
+  {
+    "id": "nhathohuyensi_nhan_dien_2",
+    "landmark": "Nhà thờ Huyện Sỹ",
+    "image_file": "nhathohuyensi.jpg",
+    "category": "nhan_dien",
+    "question": "Nhà thờ nằm ở địa chỉ nào?",
+    "answer": "Số 1 đường Tôn Thất Tùng, phường Bến Thành (Quận 1 cũ)."
+  },
+  {
+    "id": "nhathohuyensi_mo_ta_1",
+    "landmark": "Nhà thờ Huyện Sỹ",
+    "image_file": "nhathohuyensi.jpg",
+    "category": "mo_ta",
+    "question": "Nhà thờ được ốp bằng loại đá gì?",
+    "answer": "Mặt tiền và các cột chính điện ốp đá hoa cương Biên Hòa, theo phong cách Gothic."
+  },
+  {
+    "id": "nhathohuyensi_mo_ta_2",
+    "landmark": "Nhà thờ Huyện Sỹ",
+    "image_file": "nhathohuyensi.jpg",
+    "category": "mo_ta",
+    "question": "Vì sao nhà thờ được gọi là Huyện Sỹ?",
+    "answer": "Vì ông Lê Phát Đạt, tức Huyện Sỹ, đã hiến đất và góp tiền xây nhà thờ."
+  },
+  {
+    "id": "nhathohuyensi_kien_thuc_nen_1",
+    "landmark": "Nhà thờ Huyện Sỹ",
+    "image_file": "nhathohuyensi.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Nhà thờ được xây dựng khi nào?",
+    "answer": "Khởi công năm 1902, khánh thành năm 1905."
+  },
+  {
+    "id": "nhathohuyensi_kien_thuc_nen_2",
+    "landmark": "Nhà thờ Huyện Sỹ",
+    "image_file": "nhathohuyensi.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Ai thiết kế nhà thờ?",
+    "answer": "Linh mục Bouttier."
+  },
+  {
+    "id": "denmariamman_nhan_dien_1",
+    "landmark": "Đền Mariamman",
+    "image_file": "denmariamman.jpg",
+    "category": "nhan_dien",
+    "question": "Đây là ngôi đền nào?",
+    "answer": "Đây là Đền Mariamman, người dân thường gọi là Đền Bà Ấn."
+  },
+  {
+    "id": "denmariamman_nhan_dien_2",
+    "landmark": "Đền Mariamman",
+    "image_file": "denmariamman.jpg",
+    "category": "nhan_dien",
+    "question": "Đền nằm trên con đường nào?",
+    "answer": "Số 45 đường Trương Định (Quận 1 cũ)."
+  },
+  {
+    "id": "denmariamman_mo_ta_1",
+    "landmark": "Đền Mariamman",
+    "image_file": "denmariamman.jpg",
+    "category": "mo_ta",
+    "question": "Đền thờ vị thần nào?",
+    "answer": "Nữ thần Mariamman của Ấn Độ giáo, vị thần của mùa màng bội thu, đất đai màu mỡ, sức khỏe."
+  },
+  {
+    "id": "denmariamman_mo_ta_2",
+    "landmark": "Đền Mariamman",
+    "image_file": "denmariamman.jpg",
+    "category": "mo_ta",
+    "question": "Tháp cổng của đền cao bao nhiêu?",
+    "answer": "Tháp Raja-gopuram cao khoảng 12 mét, có nhiều bức tượng."
+  },
+  {
+    "id": "denmariamman_kien_thuc_nen_1",
+    "landmark": "Đền Mariamman",
+    "image_file": "denmariamman.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Ai đã xây dựng ngôi đền?",
+    "answer": "Cộng đồng thương nhân người Tamil (Ấn Độ); người xây là Palaniappa Thevar từ Pattukkottai."
+  },
+  {
+    "id": "denmariamman_kien_thuc_nen_2",
+    "landmark": "Đền Mariamman",
+    "image_file": "denmariamman.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Đền thuộc tôn giáo nào?",
+    "answer": "Ấn Độ giáo (Hindu giáo)."
+  },
+  {
+    "id": "chotandinh_nhan_dien_1",
+    "landmark": "Chợ Tân Định",
+    "image_file": "chotandinh.jpg",
+    "category": "nhan_dien",
+    "question": "Đây là ngôi chợ nào?",
+    "answer": "Đây là Chợ Tân Định."
+  },
+  {
+    "id": "chotandinh_nhan_dien_2",
+    "landmark": "Chợ Tân Định",
+    "image_file": "chotandinh.jpg",
+    "category": "nhan_dien",
+    "question": "Chợ nằm trên con đường nào?",
+    "answer": "Số 314–336 đường Hai Bà Trưng, phường Tân Định (Quận 1 cũ)."
+  },
+  {
+    "id": "chotandinh_mo_ta_1",
+    "landmark": "Chợ Tân Định",
+    "image_file": "chotandinh.jpg",
+    "category": "mo_ta",
+    "question": "Mặt tiền chợ có đặc điểm gì?",
+    "answer": "Kiến trúc Pháp với ba tháp chuông: một tháp ở giữa và hai tháp hai bên."
+  },
+  {
+    "id": "chotandinh_mo_ta_2",
+    "landmark": "Chợ Tân Định",
+    "image_file": "chotandinh.jpg",
+    "category": "mo_ta",
+    "question": "Chợ nổi tiếng với mặt hàng gì?",
+    "answer": "Là vựa kinh doanh vải vụn lớn và rẻ nhất Sài Gòn; xưa còn nổi tiếng rau, thịt tươi ngon."
+  },
+  {
+    "id": "chotandinh_kien_thuc_nen_1",
+    "landmark": "Chợ Tân Định",
+    "image_file": "chotandinh.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Tên cũ của chợ là gì?",
+    "answer": "Chợ Phú Hòa, vì nằm trên địa bàn làng Phú Hòa cũ."
+  },
+  {
+    "id": "chotandinh_kien_thuc_nen_2",
+    "landmark": "Chợ Tân Định",
+    "image_file": "chotandinh.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Chợ mới được khánh thành khi nào?",
+    "answer": "Ngày 26 tháng 7 năm 1927."
+  },
+  {
+    "id": "baotangphununambo_nhan_dien_1",
+    "landmark": "Bảo tàng Phụ nữ Nam Bộ",
+    "image_file": "baotangphununambo.jpg",
+    "category": "nhan_dien",
+    "question": "Đây là bảo tàng nào?",
+    "answer": "Đây là Bảo tàng Phụ nữ Nam Bộ."
+  },
+  {
+    "id": "baotangphununambo_nhan_dien_2",
+    "landmark": "Bảo tàng Phụ nữ Nam Bộ",
+    "image_file": "baotangphununambo.jpg",
+    "category": "nhan_dien",
+    "question": "Bảo tàng nằm ở địa chỉ nào?",
+    "answer": "Số 202 đường Võ Thị Sáu, phường Xuân Hòa (Quận 3 cũ)."
+  },
+  {
+    "id": "baotangphununambo_mo_ta_1",
+    "landmark": "Bảo tàng Phụ nữ Nam Bộ",
+    "image_file": "baotangphununambo.jpg",
+    "category": "mo_ta",
+    "question": "Bảo tàng trưng bày về chủ đề gì?",
+    "answer": "Truyền thống xây dựng và bảo vệ Tổ quốc của phụ nữ Nam Bộ, qua 10 phòng trưng bày."
+  },
+  {
+    "id": "baotangphununambo_mo_ta_2",
+    "landmark": "Bảo tàng Phụ nữ Nam Bộ",
+    "image_file": "baotangphununambo.jpg",
+    "category": "mo_ta",
+    "question": "Bảo tàng có bộ sưu tập nào nổi bật?",
+    "answer": "Khoảng 200 chiếc áo dài truyền thống, phần lớn do người dân hiến tặng."
+  },
+  {
+    "id": "baotangphununambo_kien_thuc_nen_1",
+    "landmark": "Bảo tàng Phụ nữ Nam Bộ",
+    "image_file": "baotangphununambo.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Tiền thân của bảo tàng là gì?",
+    "answer": "Nhà truyền thống Phụ nữ Nam Bộ, thành lập ngày 29 tháng 4 năm 1985."
+  },
+  {
+    "id": "baotangphununambo_kien_thuc_nen_2",
+    "landmark": "Bảo tàng Phụ nữ Nam Bộ",
+    "image_file": "baotangphununambo.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Bảo tàng quản lý bao nhiêu hiện vật?",
+    "answer": "Khoảng 31.360 hiện vật, trong đó 929 hiện vật được trưng bày."
+  },
+  {
+    "id": "namthiennhattru_nhan_dien_1",
+    "landmark": "Chùa Nam Thiên Nhất Trụ",
+    "image_file": "namthiennhattru.jpg",
+    "category": "nhan_dien",
+    "question": "Đây là ngôi chùa nào?",
+    "answer": "Đây là Chùa Nam Thiên Nhất Trụ (chùa Một Cột Thủ Đức)."
+  },
+  {
+    "id": "namthiennhattru_nhan_dien_2",
+    "landmark": "Chùa Nam Thiên Nhất Trụ",
+    "image_file": "namthiennhattru.jpg",
+    "category": "nhan_dien",
+    "question": "Chùa nằm trên con đường nào?",
+    "answer": "Đường Đặng Văn Bi (Thành phố Thủ Đức cũ)."
+  },
+  {
+    "id": "namthiennhattru_mo_ta_1",
+    "landmark": "Chùa Nam Thiên Nhất Trụ",
+    "image_file": "namthiennhattru.jpg",
+    "category": "mo_ta",
+    "question": "Chùa có kiến trúc giống công trình nào?",
+    "answer": "Giống chùa Một Cột ở Hà Nội."
+  },
+  {
+    "id": "namthiennhattru_mo_ta_2",
+    "landmark": "Chùa Nam Thiên Nhất Trụ",
+    "image_file": "namthiennhattru.jpg",
+    "category": "mo_ta",
+    "question": "Trụ chùa được làm bằng vật liệu gì?",
+    "answer": "Xi măng cốt thép; mái lợp ngói uốn cong."
+  },
+  {
+    "id": "namthiennhattru_kien_thuc_nen_1",
+    "landmark": "Chùa Nam Thiên Nhất Trụ",
+    "image_file": "namthiennhattru.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Ai là người dựng chùa?",
+    "answer": "Hòa thượng Thích Trí Dũng, dựng ngày 8 tháng 4 năm 1958."
+  },
+  {
+    "id": "namthiennhattru_kien_thuc_nen_2",
+    "landmark": "Chùa Nam Thiên Nhất Trụ",
+    "image_file": "namthiennhattru.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Ai là kiến trúc sư thiết kế chùa?",
+    "answer": "Kiến trúc sư Nguyễn Gia Đức; chùa hoàn tất năm 1977."
+  },
+  {
+    "id": "nhathothuduc_nhan_dien_1",
+    "landmark": "Nhà thờ Thủ Đức",
+    "image_file": "nhathothuduc.jpg",
+    "category": "nhan_dien",
+    "question": "Đây là nhà thờ nào?",
+    "answer": "Đây là Nhà thờ Thủ Đức."
+  },
+  {
+    "id": "nhathothuduc_nhan_dien_2",
+    "landmark": "Nhà thờ Thủ Đức",
+    "image_file": "nhathothuduc.jpg",
+    "category": "nhan_dien",
+    "question": "Nhà thờ nằm trên con đường nào?",
+    "answer": "Đường Võ Văn Ngân (Thành phố Thủ Đức cũ)."
+  },
+  {
+    "id": "nhathothuduc_mo_ta_1",
+    "landmark": "Nhà thờ Thủ Đức",
+    "image_file": "nhathothuduc.jpg",
+    "category": "mo_ta",
+    "question": "Nhà thờ mang phong cách kiến trúc nào?",
+    "answer": "Phong cách Gothic."
+  },
+  {
+    "id": "nhathothuduc_mo_ta_2",
+    "landmark": "Nhà thờ Thủ Đức",
+    "image_file": "nhathothuduc.jpg",
+    "category": "mo_ta",
+    "question": "Mặt bằng nhà thờ có hình dạng gì?",
+    "answer": "Hình Thánh Giá, nhờ hai cánh được xây thêm giai đoạn 1931–1935."
+  },
+  {
+    "id": "nhathothuduc_kien_thuc_nen_1",
+    "landmark": "Nhà thờ Thủ Đức",
+    "image_file": "nhathothuduc.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Nhà thờ được xây dựng năm nào?",
+    "answer": "Năm 1889; đây được xem là nhà thờ lâu đời nhất vùng Thủ Đức."
+  },
+  {
+    "id": "nhathothuduc_kien_thuc_nen_2",
+    "landmark": "Nhà thờ Thủ Đức",
+    "image_file": "nhathothuduc.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Nhà thờ được mở rộng vào thời gian nào?",
+    "answer": "Giai đoạn 1931–1935, xây thêm hai cánh tạo hình Thánh Giá; trùng tu gần nhất năm 2013."
+  },
+  {
+    "id": "baotangaodai_nhan_dien_1",
+    "landmark": "Bảo tàng Áo dài",
+    "image_file": "baotangaodai.jpg",
+    "category": "nhan_dien",
+    "question": "Đây là bảo tàng nào?",
+    "answer": "Đây là Bảo tàng Áo dài."
+  },
+  {
+    "id": "baotangaodai_nhan_dien_2",
+    "landmark": "Bảo tàng Áo dài",
+    "image_file": "baotangaodai.jpg",
+    "category": "nhan_dien",
+    "question": "Bảo tàng nằm ở địa chỉ nào?",
+    "answer": "Số 206/19/30 Long Thuận, phường Long Phước (Thành phố Thủ Đức cũ)."
+  },
+  {
+    "id": "baotangaodai_mo_ta_1",
+    "landmark": "Bảo tàng Áo dài",
+    "image_file": "baotangaodai.jpg",
+    "category": "mo_ta",
+    "question": "Bảo tàng trưng bày bao nhiêu mẫu áo dài?",
+    "answer": "Hơn 300 mẫu áo dài từ các thời kỳ khác nhau."
+  },
+  {
+    "id": "baotangaodai_mo_ta_2",
+    "landmark": "Bảo tàng Áo dài",
+    "image_file": "baotangaodai.jpg",
+    "category": "mo_ta",
+    "question": "Kiến trúc bảo tàng có gì đặc biệt?",
+    "answer": "Giao thoa giữa phong cách nhà rường truyền thống Quảng Nam và nét vùng sông nước Nam Bộ."
+  },
+  {
+    "id": "baotangaodai_kien_thuc_nen_1",
+    "landmark": "Bảo tàng Áo dài",
+    "image_file": "baotangaodai.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Ai là người sáng lập bảo tàng?",
+    "answer": "Họa sĩ, nhà thiết kế Sĩ Hoàng."
+  },
+  {
+    "id": "baotangaodai_kien_thuc_nen_2",
+    "landmark": "Bảo tàng Áo dài",
+    "image_file": "baotangaodai.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Bảo tàng khai trương khi nào?",
+    "answer": "Ngày 22 tháng 1 năm 2014."
+  },
+  {
+    "id": "congvienthuthiem_nhan_dien_1",
+    "landmark": "Công viên bờ sông Sài Gòn Thủ Thiêm",
+    "image_file": "congvienthuthiem.jpg",
+    "category": "nhan_dien",
+    "question": "Đây là địa điểm nào?",
+    "answer": "Đây là Công viên bờ sông Sài Gòn ở Thủ Thiêm."
+  },
+  {
+    "id": "congvienthuthiem_nhan_dien_2",
+    "landmark": "Công viên bờ sông Sài Gòn Thủ Thiêm",
+    "image_file": "congvienthuthiem.jpg",
+    "category": "nhan_dien",
+    "question": "Công viên trải dài từ đâu đến đâu?",
+    "answer": "Khoảng 600 m dọc bờ sông Sài Gòn, từ cầu Ba Son (cầu Thủ Thiêm 2) về hướng đường hầm sông Sài Gòn."
+  },
+  {
+    "id": "congvienthuthiem_mo_ta_1",
+    "landmark": "Công viên bờ sông Sài Gòn Thủ Thiêm",
+    "image_file": "congvienthuthiem.jpg",
+    "category": "mo_ta",
+    "question": "Công viên có những hạng mục nào?",
+    "answer": "Khu sinh hoạt cộng đồng, sân đa năng, chuỗi bè nổi thủy sinh, công viên đá, đài phun nước và các cánh đồng hoa theo mùa."
+  },
+  {
+    "id": "congvienthuthiem_mo_ta_2",
+    "landmark": "Công viên bờ sông Sài Gòn Thủ Thiêm",
+    "image_file": "congvienthuthiem.jpg",
+    "category": "mo_ta",
+    "question": "Từ công viên có thể ngắm những gì?",
+    "answer": "Sông Sài Gòn và cầu Ba Son (cầu Thủ Thiêm 2); gần công viên còn có nhà thờ Thủ Thiêm và đình An Khánh."
+  },
+  {
+    "id": "congvienthuthiem_kien_thuc_nen_1",
+    "landmark": "Công viên bờ sông Sài Gòn Thủ Thiêm",
+    "image_file": "congvienthuthiem.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Công viên khánh thành khi nào?",
+    "answer": "Chiều 23 tháng 12 năm 2023."
+  },
+  {
+    "id": "congvienthuthiem_kien_thuc_nen_2",
+    "landmark": "Công viên bờ sông Sài Gòn Thủ Thiêm",
+    "image_file": "congvienthuthiem.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Công viên được đầu tư bao nhiêu tiền?",
+    "answer": "Khoảng 90 tỉ đồng, từ nguồn xã hội hóa."
+  },
+  {
+    "id": "buudien_kien_thuc_nen_3",
+    "landmark": "Bưu điện trung tâm Sài Gòn",
+    "image_file": "buudien.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Ai là người thiết kế Bưu điện trung tâm Sài Gòn?",
+    "answer": "Kiến trúc sư Marie-Alfred Foulhoux, kiến trúc sư trưởng của chính quyền thuộc địa. Công trình thường bị gán nhầm cho Gustave Eiffel."
+  },
+  {
+    "id": "nhatho_kien_thuc_nen_3",
+    "landmark": "Nhà thờ Đức Bà Sài Gòn",
+    "image_file": "nhatho.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Ai là người thiết kế Nhà thờ Đức Bà?",
+    "answer": "Kiến trúc sư J. Bourard: đồ án của ông được chọn trong cuộc thi thiết kế tháng 8 năm 1876 (vượt qua 17 đồ án khác), và ông cũng là người giám sát thi công."
+  },
+  {
+    "id": "baotangtonducthang_kien_thuc_nen_3",
+    "landmark": "Bảo tàng Tôn Đức Thắng",
+    "image_file": "baotangtonducthang.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Toà nhà bảo tàng hiện nay được xây dựng khi nào?",
+    "answer": "Công trình xây dựng mới của bảo tàng khánh thành ngày 3 tháng 1 năm 2025 (vốn khoảng 275 tỉ đồng, 4 tầng nổi và 1 tầng hầm); bảo tàng được thành lập từ năm 1988."
+  },
+  {
+    "id": "dentranhungdao_nhan_dien_1",
+    "landmark": "Đền thờ Trần Hưng Đạo",
+    "image_file": "dentranhungdao.jpg",
+    "category": "nhan_dien",
+    "question": "Đây là công trình nào?",
+    "answer": "Đây là Đền thờ Đức Thánh Trần Hưng Đạo."
+  },
+  {
+    "id": "dentranhungdao_nhan_dien_2",
+    "landmark": "Đền thờ Trần Hưng Đạo",
+    "image_file": "dentranhungdao.jpg",
+    "category": "nhan_dien",
+    "question": "Đền nằm ở địa chỉ nào?",
+    "answer": "Số 36 đường Võ Thị Sáu, phường Tân Định, Thành phố Hồ Chí Minh."
+  },
+  {
+    "id": "dentranhungdao_kien_thuc_nen_1",
+    "landmark": "Đền thờ Trần Hưng Đạo",
+    "image_file": "dentranhungdao.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Đền được xây dựng năm nào?",
+    "answer": "Năm 1932, trong khuôn viên của chùa Vạn An cũ."
+  },
+  {
+    "id": "dentranhungdao_kien_thuc_nen_2",
+    "landmark": "Đền thờ Trần Hưng Đạo",
+    "image_file": "dentranhungdao.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Ai thiết kế khi xây lại đền?",
+    "answer": "Kiến trúc sư Nguyễn Mạnh Bảo; Hội Bắc Việt tương tế khởi công xây lại đền năm 1957."
+  },
+  {
+    "id": "dentranhungdao_kien_thuc_nen_3",
+    "landmark": "Đền thờ Trần Hưng Đạo",
+    "image_file": "dentranhungdao.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Đền được xây lại xong khi nào?",
+    "answer": "Ngày 11 tháng 7 năm 1958."
+  },
+  {
+    "id": "dentranhungdao_mo_ta_1",
+    "landmark": "Đền thờ Trần Hưng Đạo",
+    "image_file": "dentranhungdao.jpg",
+    "category": "mo_ta",
+    "question": "Đền có mấy cổng vào?",
+    "answer": "Ba cổng: cổng chính ở giữa và hai cổng phụ ở hai bên."
+  },
+  {
+    "id": "dentranhungdao_mo_ta_2",
+    "landmark": "Đền thờ Trần Hưng Đạo",
+    "image_file": "dentranhungdao.jpg",
+    "category": "mo_ta",
+    "question": "Cổng chính của đền mở vào những ngày nào?",
+    "answer": "Chỉ mở vào ngày rằm, ngày 30 âm lịch hằng tháng và những ngày lễ hội lớn; ngày thường khách vào bằng cổng phụ."
+  },
+  {
+    "id": "dentranhungdao_mo_ta_3",
+    "landmark": "Đền thờ Trần Hưng Đạo",
+    "image_file": "dentranhungdao.jpg",
+    "category": "mo_ta",
+    "question": "Trên cổng chính có dòng chữ gì?",
+    "answer": "Bốn chữ Hán lớn, phiên âm là \"Hưng Đạo Đại Vương\"."
+  },
+  {
+    "id": "dentranhungdao_mo_ta_4",
+    "landmark": "Đền thờ Trần Hưng Đạo",
+    "image_file": "dentranhungdao.jpg",
+    "category": "mo_ta",
+    "question": "Đền thờ được xây theo hình gì?",
+    "answer": "Theo hình chữ \"đinh\" (丁), trên diện tích khoảng 200 m2."
+  },
+  {
+    "id": "dentranhungdao_mo_ta_5",
+    "landmark": "Đền thờ Trần Hưng Đạo",
+    "image_file": "dentranhungdao.jpg",
+    "category": "mo_ta",
+    "question": "Đền được xây bằng vật liệu gì?",
+    "answer": "Là căn nhà 5 gian xây bằng gỗ và bê tông cốt thép, mái lợp ngói vẩy cá."
+  },
+  {
+    "id": "dentranhungdao_mo_ta_6",
+    "landmark": "Đền thờ Trần Hưng Đạo",
+    "image_file": "dentranhungdao.jpg",
+    "category": "mo_ta",
+    "question": "Tượng Trần Hưng Đạo trong đền như thế nào?",
+    "answer": "Tượng bằng đồng cao 1,7 m, ngồi trên long ỷ, tay cầm quyển binh thư, bên cạnh có thanh kiếm bạc."
+  },
+  {
+    "id": "dentranhungdao_kien_thuc_nen_4",
+    "landmark": "Đền thờ Trần Hưng Đạo",
+    "image_file": "dentranhungdao.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Ai đúc tượng đồng Trần Hưng Đạo?",
+    "answer": "Nhóm thợ đúc đồng Ngũ Xã (Hà Nội), khởi công ngày 25 tháng 10 năm 1957 và khánh thành ngày 1 tháng 7 năm 1958."
+  },
+  {
+    "id": "dentranhungdao_mo_ta_7",
+    "landmark": "Đền thờ Trần Hưng Đạo",
+    "image_file": "dentranhungdao.jpg",
+    "category": "mo_ta",
+    "question": "Tiền điện thờ những vị tướng nào?",
+    "answer": "Các tướng lĩnh đời Trần như Trần Quang Khải, Trần Khánh Dư, Phạm Ngũ Lão, Yết Kiêu, Dã Tượng."
+  },
+  {
+    "id": "dentranhungdao_mo_ta_8",
+    "landmark": "Đền thờ Trần Hưng Đạo",
+    "image_file": "dentranhungdao.jpg",
+    "category": "mo_ta",
+    "question": "Phù điêu trong hậu cung khắc họa sự kiện gì?",
+    "answer": "Các sự kiện lớn đời Trần như Hội nghị Diên Hồng, Lời thề sông Hóa (1287) và Trận Bạch Đằng (1288)."
+  },
+  {
+    "id": "dentranhungdao_kien_thuc_nen_5",
+    "landmark": "Đền thờ Trần Hưng Đạo",
+    "image_file": "dentranhungdao.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Đền tổ chức lễ lớn vào những ngày nào?",
+    "answer": "Lễ giỗ Trần Hưng Đạo ngày 20 tháng 8 âm lịch và lễ sinh ngày 10 tháng chạp."
+  },
+  {
+    "id": "congvientaodan_nhan_dien_1",
+    "landmark": "Công viên Tao Đàn",
+    "image_file": "congvientaodan.jpg",
+    "category": "nhan_dien",
+    "question": "Đây là công viên nào?",
+    "answer": "Đây là Công viên Tao Đàn, còn gọi là Công viên Văn hóa Tao Đàn."
+  },
+  {
+    "id": "congvientaodan_nhan_dien_2",
+    "landmark": "Công viên Tao Đàn",
+    "image_file": "congvientaodan.jpg",
+    "category": "nhan_dien",
+    "question": "Công viên nằm ở quận nào?",
+    "answer": "Quận 1, Thành phố Hồ Chí Minh."
+  },
+  {
+    "id": "congvientaodan_nhan_dien_3",
+    "landmark": "Công viên Tao Đàn",
+    "image_file": "congvientaodan.jpg",
+    "category": "nhan_dien",
+    "question": "Công viên giáp những con đường nào?",
+    "answer": "Bốn tuyến đường: Nguyễn Thị Minh Khai, Huyền Trân Công Chúa, Nguyễn Du và Cách Mạng Tháng Tám."
+  },
+  {
+    "id": "congvientaodan_kien_thuc_nen_1",
+    "landmark": "Công viên Tao Đàn",
+    "image_file": "congvientaodan.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Trước đây khu đất công viên thuộc về đâu?",
+    "answer": "Thuộc khuôn viên Dinh Toàn quyền của Pháp."
+  },
+  {
+    "id": "congvientaodan_kien_thuc_nen_2",
+    "landmark": "Công viên Tao Đàn",
+    "image_file": "congvientaodan.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Thời Pháp khu vườn có tên là gì?",
+    "answer": "Tên chính thức là Jardin de la Ville; người Việt quen gọi là Vườn Ông Thượng hay Vườn Bồ-Rô."
+  },
+  {
+    "id": "congvientaodan_kien_thuc_nen_3",
+    "landmark": "Công viên Tao Đàn",
+    "image_file": "congvientaodan.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Năm 1869 người Pháp làm gì ở khu vườn?",
+    "answer": "Cho xây con đường Miss Clavell tách khu vườn khỏi Dinh Toàn quyền."
+  },
+  {
+    "id": "congvientaodan_kien_thuc_nen_4",
+    "landmark": "Công viên Tao Đàn",
+    "image_file": "congvientaodan.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Câu lạc bộ Thể thao Sài Gòn trong vườn được xây năm nào?",
+    "answer": "Năm 1902, gồm sân bóng đá, hồ bơi và sân quần vợt."
+  },
+  {
+    "id": "congvientaodan_kien_thuc_nen_5",
+    "landmark": "Công viên Tao Đàn",
+    "image_file": "congvientaodan.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Năm 1926 người Pháp xây gì ở góc vườn?",
+    "answer": "Viện Dục nhi (Institut de puériculture) để giáo dục trẻ em; thời Việt Nam Cộng hòa nơi này được dùng làm Bộ Y tế."
+  },
+  {
+    "id": "congvientaodan_kien_thuc_nen_6",
+    "landmark": "Công viên Tao Đàn",
+    "image_file": "congvientaodan.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Tên Vườn Tao Đàn có từ khi nào?",
+    "answer": "Sau khi người Pháp rút lui, Dinh Toàn quyền trở thành Phủ Tổng thống và vườn đổi tên là Vườn Tao Đàn."
+  },
+  {
+    "id": "congvientaodan_kien_thuc_nen_7",
+    "landmark": "Công viên Tao Đàn",
+    "image_file": "congvientaodan.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Sau năm 1975 công viên đổi tên thế nào?",
+    "answer": "Thành Công viên Văn hoá Tao Đàn, có khu dành riêng cho trẻ em chơi."
+  },
+  {
+    "id": "congvientaodan_mo_ta_1",
+    "landmark": "Công viên Tao Đàn",
+    "image_file": "congvientaodan.jpg",
+    "category": "mo_ta",
+    "question": "Công viên nổi bật với điều gì?",
+    "answer": "Có nhiều cây xanh; công viên còn là nơi trưng bày triển lãm hoa xuân mỗi dịp trước Tết Nguyên Đán."
+  },
+  {
+    "id": "congvientaodan_mo_ta_2",
+    "landmark": "Công viên Tao Đàn",
+    "image_file": "congvientaodan.jpg",
+    "category": "mo_ta",
+    "question": "Con đường nào chạy xuyên qua công viên?",
+    "answer": "Đường Trương Định, chia công viên làm hai phần."
+  },
+  {
+    "id": "congvientaodan_mo_ta_3",
+    "landmark": "Công viên Tao Đàn",
+    "image_file": "congvientaodan.jpg",
+    "category": "mo_ta",
+    "question": "Trong khuôn viên công viên còn có công trình gì?",
+    "answer": "Câu lạc bộ Văn hóa (Câu lạc bộ Thể thao Sài Gòn cũ) với một số cửa hàng và Cung Văn hóa Lao động Thành phố Hồ Chí Minh."
+  },
+  {
+    "id": "chuagiacvien_nhan_dien_1",
+    "landmark": "Chùa Giác Viên",
+    "image_file": "chuagiacvien.jpg",
+    "category": "nhan_dien",
+    "question": "Đây là ngôi chùa nào?",
+    "answer": "Đây là Chùa Giác Viên (tổ đình Giác Viên), còn có tên là chùa Hố Đất."
+  },
+  {
+    "id": "chuagiacvien_nhan_dien_2",
+    "landmark": "Chùa Giác Viên",
+    "image_file": "chuagiacvien.jpg",
+    "category": "nhan_dien",
+    "question": "Chùa nằm ở địa chỉ nào?",
+    "answer": "Số 161/35/20 đường Lạc Long Quân, phường Bình Thới (Phường 3, Quận 11 cũ), Thành phố Hồ Chí Minh."
+  },
+  {
+    "id": "chuagiacvien_nhan_dien_3",
+    "landmark": "Chùa Giác Viên",
+    "image_file": "chuagiacvien.jpg",
+    "category": "nhan_dien",
+    "question": "Vì sao chùa còn gọi là chùa Hố Đất?",
+    "answer": "Vì trước đây chùa ở bên rạch Hố Đất."
+  },
+  {
+    "id": "chuagiacvien_kien_thuc_nen_1",
+    "landmark": "Chùa Giác Viên",
+    "image_file": "chuagiacvien.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Chùa được công nhận di tích khi nào?",
+    "answer": "Ngày 7 tháng 1 năm 1993, chùa được công nhận là di tích lịch sử - văn hóa cấp quốc gia."
+  },
+  {
+    "id": "chuagiacvien_kien_thuc_nen_2",
+    "landmark": "Chùa Giác Viên",
+    "image_file": "chuagiacvien.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Chùa Giác Viên bắt nguồn từ đâu?",
+    "answer": "Từ cốc nhỏ của một ông hương đăng già trông coi việc cưa xẻ gỗ khi chùa Giác Lâm đại trùng tu (1798–1804); sau đó am được sửa thành chùa tên Viện Quan Âm."
+  },
+  {
+    "id": "chuagiacvien_kien_thuc_nen_3",
+    "landmark": "Chùa Giác Viên",
+    "image_file": "chuagiacvien.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Chùa được đổi tên thành Giác Viên năm nào?",
+    "answer": "Năm 1850, khi Hòa thượng Tiên Giác Hải Tịnh cho trùng tu viện thành chùa."
+  },
+  {
+    "id": "chuagiacvien_kien_thuc_nen_4",
+    "landmark": "Chùa Giác Viên",
+    "image_file": "chuagiacvien.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Năm 1852 ai được cử làm trụ trì chùa?",
+    "answer": "Thiền sư Minh Vi-Mật Hạnh, đệ tử của Hòa thượng Tiên Giác-Hải Tịnh."
+  },
+  {
+    "id": "chuagiacvien_mo_ta_1",
+    "landmark": "Chùa Giác Viên",
+    "image_file": "chuagiacvien.jpg",
+    "category": "mo_ta",
+    "question": "Chùa có bao nhiêu pho tượng?",
+    "answer": "153 pho tượng lớn nhỏ, đa số bằng gỗ, cùng 57 bao lam và 60 phù điêu."
+  },
+  {
+    "id": "chuagiacvien_mo_ta_2",
+    "landmark": "Chùa Giác Viên",
+    "image_file": "chuagiacvien.jpg",
+    "category": "mo_ta",
+    "question": "Kiến trúc chùa có gì đặc biệt?",
+    "answer": "Bộ sườn gỗ chạm trổ tinh vi, tiêu biểu cho kiến trúc cổ truyền tại miền Nam Việt Nam."
+  },
+  {
+    "id": "chuagiacvien_mo_ta_3",
+    "landmark": "Chùa Giác Viên",
+    "image_file": "chuagiacvien.jpg",
+    "category": "mo_ta",
+    "question": "Kiến trúc chùa giống chùa nào?",
+    "answer": "Tương tự chùa Giác Lâm: phật điện ở giữa, hai bên có hai dãy nhà."
+  },
+  {
+    "id": "chuagiacvien_kien_thuc_nen_5",
+    "landmark": "Chùa Giác Viên",
+    "image_file": "chuagiacvien.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Chùa được trùng tu lớn vào những năm nào?",
+    "answer": "Năm 1958, 1961 và 1962."
+  },
+  {
+    "id": "chuagiacvien_mo_ta_4",
+    "landmark": "Chùa Giác Viên",
+    "image_file": "chuagiacvien.jpg",
+    "category": "mo_ta",
+    "question": "Chánh điện thờ những tượng nào?",
+    "answer": "120 pho tượng, đáng chú ý có A Di Đà, Bồ Tát Di Lặc, Quán Thế Âm, Đại Thế Chí, Thập Điện Diêm Vương và Thập Bát La Hán."
+  },
+  {
+    "id": "chuagiacvien_mo_ta_5",
+    "landmark": "Chùa Giác Viên",
+    "image_file": "chuagiacvien.jpg",
+    "category": "mo_ta",
+    "question": "Chùa còn lưu giữ cổ vật gì đặc biệt?",
+    "answer": "Chiếc giá võng của triều Nguyễn tặng hòa thượng Tiên Giác-Hải Tịnh và một gốc mai cổ thụ."
+  },
+  {
+    "id": "chuagiacvien_kien_thuc_nen_6",
+    "landmark": "Chùa Giác Viên",
+    "image_file": "chuagiacvien.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Các cổ vật trong chùa có niên đại khoảng khi nào?",
+    "answer": "Hầu hết được chạm khắc vào thế kỷ 19 và đầu thế kỷ 20."
+  },
+  {
+    "id": "chuagiacvien_mo_ta_6",
+    "landmark": "Chùa Giác Viên",
+    "image_file": "chuagiacvien.jpg",
+    "category": "mo_ta",
+    "question": "Trong khuôn viên chùa còn có những gì?",
+    "answer": "Các dãy nhà phụ làm lớp học, trai đường, nhà bếp và khu tháp mộ."
+  },
+  {
+    "id": "congvienlethirieng_nhan_dien_1",
+    "landmark": "Công viên Văn hóa Lê Thị Riêng",
+    "image_file": "congvienlethirieng.jpg",
+    "category": "nhan_dien",
+    "question": "Đây là công viên nào?",
+    "answer": "Đây là Công viên Văn hóa Lê Thị Riêng."
+  },
+  {
+    "id": "congvienlethirieng_nhan_dien_2",
+    "landmark": "Công viên Văn hóa Lê Thị Riêng",
+    "image_file": "congvienlethirieng.jpg",
+    "category": "nhan_dien",
+    "question": "Công viên nằm ở đâu?",
+    "answer": "Ở phường Hòa Hưng (phía bắc Quận 10 cũ), giáp các đường Cách Mạng Tháng Tám, Bắc Hải và Trường Sơn."
+  },
+  {
+    "id": "congvienlethirieng_mo_ta_1",
+    "landmark": "Công viên Văn hóa Lê Thị Riêng",
+    "image_file": "congvienlethirieng.jpg",
+    "category": "mo_ta",
+    "question": "Công viên rộng bao nhiêu?",
+    "answer": "Khoảng 9 ha."
+  },
+  {
+    "id": "congvienlethirieng_kien_thuc_nen_1",
+    "landmark": "Công viên Văn hóa Lê Thị Riêng",
+    "image_file": "congvienlethirieng.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Công viên khánh thành khi nào?",
+    "answer": "Ngày 19 tháng 3 năm 1988."
+  },
+  {
+    "id": "congvienlethirieng_kien_thuc_nen_2",
+    "landmark": "Công viên Văn hóa Lê Thị Riêng",
+    "image_file": "congvienlethirieng.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Công viên được đặt theo tên ai?",
+    "answer": "Bà Lê Thị Riêng, cán bộ phụ vận của Khu ủy Sài Gòn – Gia Định, Phó hội trưởng Hội Liên hiệp phụ nữ giải phóng miền Nam."
+  },
+  {
+    "id": "congvienlethirieng_kien_thuc_nen_3",
+    "landmark": "Công viên Văn hóa Lê Thị Riêng",
+    "image_file": "congvienlethirieng.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Trước năm 1975 khu đất công viên là gì?",
+    "answer": "Thuộc Nghĩa địa Đô Thành, còn gọi là nghĩa địa Chí Hòa – Chợ Quán."
+  },
+  {
+    "id": "congvienlethirieng_mo_ta_2",
+    "landmark": "Công viên Văn hóa Lê Thị Riêng",
+    "image_file": "congvienlethirieng.jpg",
+    "category": "mo_ta",
+    "question": "Trong công viên có những gì?",
+    "answer": "Hồ nước, các gò đất thoai thoải, lối đi nội bộ, mảng cây xanh, nhà truyền thống và các bia tưởng niệm."
+  },
+  {
+    "id": "congvienlethirieng_mo_ta_3",
+    "landmark": "Công viên Văn hóa Lê Thị Riêng",
+    "image_file": "congvienlethirieng.jpg",
+    "category": "mo_ta",
+    "question": "Hồ nước trong công viên dùng để làm gì?",
+    "answer": "Hồ nhân tạo gần trung tâm công viên, thiết kế uốn cong, được dùng cho dịch vụ câu cá giải trí."
+  },
+  {
+    "id": "congvienlethirieng_mo_ta_4",
+    "landmark": "Công viên Văn hóa Lê Thị Riêng",
+    "image_file": "congvienlethirieng.jpg",
+    "category": "mo_ta",
+    "question": "Nhà truyền thống trong công viên trưng bày gì?",
+    "answer": "Tư liệu, hình ảnh và hiện vật về lịch sử đấu tranh của quân và dân Sài Gòn - Gia Định."
+  },
+  {
+    "id": "congvienlethirieng_kien_thuc_nen_4",
+    "landmark": "Công viên Văn hóa Lê Thị Riêng",
+    "image_file": "congvienlethirieng.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Bia tưởng niệm Trần Phú ở công viên có từ khi nào?",
+    "answer": "Khánh thành ngày 6 tháng 9 năm 2005; phần mộ Trần Phú được tìm thấy trong công viên đầu năm 1999."
+  },
+  {
+    "id": "congvienlethirieng_kien_thuc_nen_5",
+    "landmark": "Công viên Văn hóa Lê Thị Riêng",
+    "image_file": "congvienlethirieng.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Hài cốt Lý Tự Trọng được tìm thấy ở đây khi nào?",
+    "answer": "Ngày 26 tháng 4 năm 2011."
+  },
+  {
+    "id": "congvienlethirieng_mo_ta_5",
+    "landmark": "Công viên Văn hóa Lê Thị Riêng",
+    "image_file": "congvienlethirieng.jpg",
+    "category": "mo_ta",
+    "question": "Buổi sáng người dân thường làm gì ở công viên?",
+    "answer": "Tập thể dục dưới các hàng cây cổ thụ; hồ nước còn có dịch vụ câu cá giải trí."
+  },
+  {
+    "id": "congvienlethirieng_mo_ta_6",
+    "landmark": "Công viên Văn hóa Lê Thị Riêng",
+    "image_file": "congvienlethirieng.jpg",
+    "category": "mo_ta",
+    "question": "Công viên có khu vui chơi nào?",
+    "answer": "Khu vui chơi \"Thiên đường giải trí Thỏ Trắng\" có cổng trên đường Cách Mạng Tháng Tám; năm 2024 có thêm cụm trò chơi vận động miễn phí."
+  },
+  {
+    "id": "congvienlethirieng_mo_ta_7",
+    "landmark": "Công viên Văn hóa Lê Thị Riêng",
+    "image_file": "congvienlethirieng.jpg",
+    "category": "mo_ta",
+    "question": "Công viên có chợ phiên không?",
+    "answer": "Có Chợ phiên nông sản an toàn vào sáng Chủ nhật hằng tuần (thành phố chấp thuận duy trì từ tháng 1 năm 2018)."
+  },
+  {
+    "id": "congvienlethirieng_mo_ta_8",
+    "landmark": "Công viên Văn hóa Lê Thị Riêng",
+    "image_file": "congvienlethirieng.jpg",
+    "category": "mo_ta",
+    "question": "Đi đến công viên bằng phương tiện công cộng nào?",
+    "answer": "Bằng xe buýt; khu vực này cũng gần vị trí ga Lê Thị Riêng của tuyến metro số 2 Bến Thành - Tham Lương."
+  },
+  {
+    "id": "chuaphungson_nhan_dien_1",
+    "landmark": "Chùa Phụng Sơn",
+    "image_file": "chuaphungson.jpg",
+    "category": "nhan_dien",
+    "question": "Đây là chùa nào?",
+    "answer": "Đây là Chùa Phụng Sơn (Phụng Sơn Tự), còn gọi là chùa Gò."
+  },
+  {
+    "id": "chuaphungson_nhan_dien_2",
+    "landmark": "Chùa Phụng Sơn",
+    "image_file": "chuaphungson.jpg",
+    "category": "nhan_dien",
+    "question": "Chùa nằm ở đâu?",
+    "answer": "Số 1408 Đường 3 tháng 2, phường Minh Phụng, Thành phố Hồ Chí Minh."
+  },
+  {
+    "id": "chuaphungson_kien_thuc_nen_1",
+    "landmark": "Chùa Phụng Sơn",
+    "image_file": "chuaphungson.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Chùa được xếp hạng di tích khi nào?",
+    "answer": "Ngày 16 tháng 11 năm 1988, là Di tích lịch sử văn hóa cấp Quốc gia."
+  },
+  {
+    "id": "chuaphungson_kien_thuc_nen_2",
+    "landmark": "Chùa Phụng Sơn",
+    "image_file": "chuaphungson.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Ai lập ra chùa?",
+    "answer": "Thiền sư Liễu Thông (1754-1840), vào đầu thế kỷ 19 dưới triều vua Gia Long."
+  },
+  {
+    "id": "chuaphungson_kien_thuc_nen_3",
+    "landmark": "Chùa Phụng Sơn",
+    "image_file": "chuaphungson.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Chùa được xây trên nền công trình nào?",
+    "answer": "Trên nền một ngôi chùa Chân Lạp cổ, trên một đồi nhỏ bao quanh là ao Bàu Chuông trồng sen."
+  },
+  {
+    "id": "chuaphungson_kien_thuc_nen_4",
+    "landmark": "Chùa Phụng Sơn",
+    "image_file": "chuaphungson.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Vì sao chùa có tên Phụng Sơn?",
+    "answer": "Tương truyền có con chim phụng đến đậu trên cây ngô đồng trước am và cất tiếng gáy; thiền sư cho là điềm lành nên đặt tên chùa là Phụng Sơn Tự."
+  },
+  {
+    "id": "chuaphungson_kien_thuc_nen_5",
+    "landmark": "Chùa Phụng Sơn",
+    "image_file": "chuaphungson.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Vì sao chùa còn gọi là chùa Gò?",
+    "answer": "Người dân quanh vùng gọi am tranh của thiền sư Liễu Thông bằng cái tên dân dã là chùa Gò; chùa nằm trên một đồi nhỏ."
+  },
+  {
+    "id": "chuaphungson_kien_thuc_nen_6",
+    "landmark": "Chùa Phụng Sơn",
+    "image_file": "chuaphungson.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Cổng tam quan của chùa do ai thiết kế?",
+    "answer": "Kiến trúc sư Nguyễn Bá Lăng vẽ kiểu; cổng được xây lại năm 1963 thời hòa thượng Thích Phước Quang."
+  },
+  {
+    "id": "chuaphungson_mo_ta_1",
+    "landmark": "Chùa Phụng Sơn",
+    "image_file": "chuaphungson.jpg",
+    "category": "mo_ta",
+    "question": "Chùa được xây theo kiểu gì?",
+    "answer": "Kiểu chữ \"quốc\", dài trên 40 m, rộng gần 20 m, có hàng hiên chạy quanh bốn phía; khung gỗ và mái ngói âm dương."
+  },
+  {
+    "id": "chuaphungson_mo_ta_2",
+    "landmark": "Chùa Phụng Sơn",
+    "image_file": "chuaphungson.jpg",
+    "category": "mo_ta",
+    "question": "Chùa có bao nhiêu pho tượng?",
+    "answer": "Khoảng 40 pho tượng thờ, nhiều tượng do nhóm thợ Sa Đéc tạo tác vào những năm đầu thế kỷ 20."
+  },
+  {
+    "id": "chuaphungson_mo_ta_3",
+    "landmark": "Chùa Phụng Sơn",
+    "image_file": "chuaphungson.jpg",
+    "category": "mo_ta",
+    "question": "Chùa thờ theo kiểu nào?",
+    "answer": "Kiểu \"tiền Phật, hậu Tổ\"."
+  },
+  {
+    "id": "chuaphungson_kien_thuc_nen_7",
+    "landmark": "Chùa Phụng Sơn",
+    "image_file": "chuaphungson.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Ở chùa từng tìm thấy hiện vật khảo cổ nào?",
+    "answer": "Mặt người bằng đất nung và đồ gốm thuộc văn hóa Óc Eo (tìm năm 1988 và 1991), cùng một tượng Phật bằng đồng phong cách Thái Lan."
+  },
+  {
+    "id": "chuaphungson_kien_thuc_nen_8",
+    "landmark": "Chùa Phụng Sơn",
+    "image_file": "chuaphungson.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Cây mai ở chùa có nguồn gốc từ đâu?",
+    "answer": "Năm 1909, nhà sư Huệ Minh đem giống mai từ chùa Cây Mai về trồng; nay chỉ còn một cây mai già bên hông chùa."
+  },
+  {
+    "id": "chuaphungson_mo_ta_4",
+    "landmark": "Chùa Phụng Sơn",
+    "image_file": "chuaphungson.jpg",
+    "category": "mo_ta",
+    "question": "Sân lộ thiên của chùa có gì?",
+    "answer": "Hòn non bộ, tượng Quan Âm và cây cảnh."
+  },
+  {
+    "id": "chuaphungson_mo_ta_5",
+    "landmark": "Chùa Phụng Sơn",
+    "image_file": "chuaphungson.jpg",
+    "category": "mo_ta",
+    "question": "Chùa còn thờ những vị nào ngoài Phật?",
+    "answer": "Hành lang chánh điện thờ Linh Sơn Thánh Mẫu; trong khuôn viên có miếu nhỏ thờ Ông Tà (Neak Tà) theo tín ngưỡng Khmer."
+  },
+  {
+    "id": "khachsancontinental_nhan_dien_1",
+    "landmark": "Khách sạn Continental",
+    "image_file": "khachsancontinental.jpg",
+    "category": "nhan_dien",
+    "question": "Đây là công trình nào?",
+    "answer": "Đây là Khách sạn Continental (Continental Saigon), một khách sạn lịch sử nổi tiếng."
+  },
+  {
+    "id": "khachsancontinental_nhan_dien_2",
+    "landmark": "Khách sạn Continental",
+    "image_file": "khachsancontinental.jpg",
+    "category": "nhan_dien",
+    "question": "Khách sạn nằm ở địa chỉ nào?",
+    "answer": "Số 132 - 134 đường Đồng Khởi."
+  },
+  {
+    "id": "khachsancontinental_kien_thuc_nen_1",
+    "landmark": "Khách sạn Continental",
+    "image_file": "khachsancontinental.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Khách sạn được xây khi nào?",
+    "answer": "Bắt đầu xây năm 1878 thời Pháp thuộc, xây mất 2 năm và khánh thành năm 1880."
+  },
+  {
+    "id": "khachsancontinental_kien_thuc_nen_2",
+    "landmark": "Khách sạn Continental",
+    "image_file": "khachsancontinental.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Ai xây khách sạn?",
+    "answer": "Ông Pierre Cazeaux, một nhà sản xuất vật liệu xây cất và dụng cụ trong nhà."
+  },
+  {
+    "id": "khachsancontinental_kien_thuc_nen_3",
+    "landmark": "Khách sạn Continental",
+    "image_file": "khachsancontinental.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Vì sao khách sạn được xây?",
+    "answer": "Ông Cazeaux muốn mở một khách sạn sang trọng để đón du khách từ Pháp đến Sài Gòn sau chuyến hải hành dài."
+  },
+  {
+    "id": "khachsancontinental_kien_thuc_nen_4",
+    "landmark": "Khách sạn Continental",
+    "image_file": "khachsancontinental.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Khách sạn từng đón những nhân vật nổi tiếng nào?",
+    "answer": "Nhà thơ Ấn Độ Rabindranath Tagore, văn hào Pháp André Malraux, văn hào Anh Graham Greene và điệp viên Phạm Xuân Ẩn."
+  },
+  {
+    "id": "khachsancontinental_kien_thuc_nen_5",
+    "landmark": "Khách sạn Continental",
+    "image_file": "khachsancontinental.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Thời chiến tranh khách sạn là nơi tụ họp của ai?",
+    "answer": "Các ký giả, nhà báo, chánh khách và thương gia ngoại quốc hoạt động tại Sài Gòn."
+  },
+  {
+    "id": "khachsancontinental_kien_thuc_nen_6",
+    "landmark": "Khách sạn Continental",
+    "image_file": "khachsancontinental.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Năm 1911 khách sạn được bán cho ai?",
+    "answer": "Công tước De Montpensier, người xây Lầu Ông Hoàng ở Phan Thiết."
+  },
+  {
+    "id": "khachsancontinental_kien_thuc_nen_7",
+    "landmark": "Khách sạn Continental",
+    "image_file": "khachsancontinental.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Năm 1930 khách sạn thuộc về ai?",
+    "answer": "Đốc phủ sứ Lê Văn Mầu mua để làm của hồi môn cho con gái; người Pháp Mathieu Francini (chồng của con gái ông) quản lý khách sạn đến năm 1965."
+  },
+  {
+    "id": "khachsancontinental_kien_thuc_nen_8",
+    "landmark": "Khách sạn Continental",
+    "image_file": "khachsancontinental.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Thập niên 1960-1970 khách sạn có tên tiếng Việt là gì?",
+    "answer": "\"Đại Lục Lữ Quán\", vì các cơ sở thương mại phải dùng bảng hiệu tiếng Việt."
+  },
+  {
+    "id": "khachsancontinental_kien_thuc_nen_9",
+    "landmark": "Khách sạn Continental",
+    "image_file": "khachsancontinental.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Ai quản lý khách sạn hiện nay?",
+    "answer": "Saigontourist, được giao quản lý từ năm 1986."
+  },
+  {
+    "id": "khachsancontinental_kien_thuc_nen_10",
+    "landmark": "Khách sạn Continental",
+    "image_file": "khachsancontinental.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Khách sạn có phải là di tích không?",
+    "answer": "Có, năm 2012 khách sạn được công nhận là di tích cấp tỉnh, thành phố."
+  },
+  {
+    "id": "khachsancontinental_mo_ta_1",
+    "landmark": "Khách sạn Continental",
+    "image_file": "khachsancontinental.jpg",
+    "category": "mo_ta",
+    "question": "Từ khách sạn đi bộ đến Nhà thờ Đức Bà mất bao lâu?",
+    "answer": "Khoảng 5 phút đi bộ."
+  },
+  {
+    "id": "khachsanrex_nhan_dien_1",
+    "landmark": "Khách sạn Rex",
+    "image_file": "khachsanrex.jpg",
+    "category": "nhan_dien",
+    "question": "Đây là khách sạn nào?",
+    "answer": "Đây là Khách sạn Rex, một khách sạn hạng sang nổi tiếng ở Thành phố Hồ Chí Minh."
+  },
+  {
+    "id": "khachsanrex_nhan_dien_2",
+    "landmark": "Khách sạn Rex",
+    "image_file": "khachsanrex.jpg",
+    "category": "nhan_dien",
+    "question": "Khách sạn Rex nằm ở đâu?",
+    "answer": "Số 141 đường Nguyễn Huệ, quận 1, gần Trụ sở Ủy ban nhân dân Thành phố và Nhà hát Thành phố."
+  },
+  {
+    "id": "khachsanrex_kien_thuc_nen_1",
+    "landmark": "Khách sạn Rex",
+    "image_file": "khachsanrex.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Khách sạn Rex thuộc sở hữu của ai?",
+    "answer": "Tổng Công ty Du lịch Sài Gòn (Saigontourist)."
+  },
+  {
+    "id": "khachsanrex_mo_ta_1",
+    "landmark": "Khách sạn Rex",
+    "image_file": "khachsanrex.jpg",
+    "category": "mo_ta",
+    "question": "Khách sạn có bao nhiêu phòng?",
+    "answer": "284 phòng, trong tòa nhà 5 tầng."
+  },
+  {
+    "id": "khachsanrex_kien_thuc_nen_2",
+    "landmark": "Khách sạn Rex",
+    "image_file": "khachsanrex.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Tòa nhà được xây năm nào?",
+    "answer": "Năm 1927, cho doanh nhân người Pháp Bainier thời Pháp thuộc."
+  },
+  {
+    "id": "khachsanrex_kien_thuc_nen_3",
+    "landmark": "Khách sạn Rex",
+    "image_file": "khachsanrex.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Ban đầu tòa nhà dùng để làm gì?",
+    "answer": "Là khu nhà để xe và nơi bán ô tô hai tầng, trưng bày các mẫu xe Citroën và xe ô tô châu Âu khác."
+  },
+  {
+    "id": "khachsanrex_kien_thuc_nen_4",
+    "landmark": "Khách sạn Rex",
+    "image_file": "khachsanrex.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Ai biến tòa nhà thành khách sạn?",
+    "answer": "Ông bà Nguyễn Phúc Ưng Thi (dòng dõi hoàng tộc Huế), nâng cấp thành khách sạn \"Rex Complex\" 100 phòng trong giai đoạn 1959–1975."
+  },
+  {
+    "id": "khachsanrex_mo_ta_2",
+    "landmark": "Khách sạn Rex",
+    "image_file": "khachsanrex.jpg",
+    "category": "mo_ta",
+    "question": "Rex Complex trước năm 1975 có những gì?",
+    "answer": "3 rạp chiếu bóng, một nhà hàng, một sàn nhảy và một thư viện."
+  },
+  {
+    "id": "khachsanrex_kien_thuc_nen_5",
+    "landmark": "Khách sạn Rex",
+    "image_file": "khachsanrex.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Sau năm 1975 khách sạn đổi tên thành gì?",
+    "answer": "Khách sạn Bến Thành; đến năm 1986 được trả lại tên Rex."
+  },
+  {
+    "id": "khachsanrex_kien_thuc_nen_6",
+    "landmark": "Khách sạn Rex",
+    "image_file": "khachsanrex.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Khách sạn Rex gắn với sự kiện nào năm 1976?",
+    "answer": "Là địa điểm họp báo công bố Việt Nam thống nhất."
+  },
+  {
+    "id": "khachsanrex_kien_thuc_nen_7",
+    "landmark": "Khách sạn Rex",
+    "image_file": "khachsanrex.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Khách sạn được trùng tu khi nào?",
+    "answer": "Năm 2003, khách sạn được mở rộng và trùng tu kiến trúc, nội thất và kỹ thuật."
+  },
+  {
+    "id": "hoiquannhiphu_nhan_dien_1",
+    "landmark": "Hội quán Nhị Phủ",
+    "image_file": "hoiquannhiphu.jpg",
+    "category": "nhan_dien",
+    "question": "Đây là công trình nào?",
+    "answer": "Đây là Hội quán Nhị Phủ, còn gọi là Miếu Nhị Phủ hay Chùa Ông Bổn."
+  },
+  {
+    "id": "hoiquannhiphu_nhan_dien_2",
+    "landmark": "Hội quán Nhị Phủ",
+    "image_file": "hoiquannhiphu.jpg",
+    "category": "nhan_dien",
+    "question": "Hội quán nằm ở đâu?",
+    "answer": "Số 264 đường Hải Thượng Lãn Ông, Phường Chợ Lớn, Thành phố Hồ Chí Minh."
+  },
+  {
+    "id": "hoiquannhiphu_kien_thuc_nen_1",
+    "landmark": "Hội quán Nhị Phủ",
+    "image_file": "hoiquannhiphu.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Ai lập ra hội quán?",
+    "answer": "Người Hoa gốc Phúc Kiến, đồng hương hai phủ Tuyền Châu và Chương Châu."
+  },
+  {
+    "id": "hoiquannhiphu_kien_thuc_nen_2",
+    "landmark": "Hội quán Nhị Phủ",
+    "image_file": "hoiquannhiphu.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Vì sao gọi là Nhị Phủ?",
+    "answer": "Vì do người đồng hương của hai phủ Tuyền Châu và Chương Châu (tỉnh Phúc Kiến) cùng lập nên."
+  },
+  {
+    "id": "hoiquannhiphu_kien_thuc_nen_3",
+    "landmark": "Hội quán Nhị Phủ",
+    "image_file": "hoiquannhiphu.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Hội quán được lập năm nào?",
+    "answer": "Khoảng năm 1730."
+  },
+  {
+    "id": "hoiquannhiphu_kien_thuc_nen_4",
+    "landmark": "Hội quán Nhị Phủ",
+    "image_file": "hoiquannhiphu.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Hội quán được trùng tu những năm nào?",
+    "answer": "Ba lần trùng tu lớn vào các năm 1875, 1901 và 1990."
+  },
+  {
+    "id": "hoiquannhiphu_kien_thuc_nen_5",
+    "landmark": "Hội quán Nhị Phủ",
+    "image_file": "hoiquannhiphu.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Hội quán thờ ai?",
+    "answer": "Thờ chính Bổn Đầu Công (ông Bổn), vị thần bảo vệ đất đai và con người; đây là nơi duy nhất ở Chợ Lớn thờ chính ông Bổn."
+  },
+  {
+    "id": "hoiquannhiphu_mo_ta_1",
+    "landmark": "Hội quán Nhị Phủ",
+    "image_file": "hoiquannhiphu.jpg",
+    "category": "mo_ta",
+    "question": "Tượng ông Bổn trông như thế nào?",
+    "answer": "Tượng gỗ cao khoảng 1,5 m, là một ông già quắc thước với chòm râu bạc trắng, một tay gác lên tay ngai, một tay vuốt râu."
+  },
+  {
+    "id": "hoiquannhiphu_kien_thuc_nen_6",
+    "landmark": "Hội quán Nhị Phủ",
+    "image_file": "hoiquannhiphu.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Ngày lễ chính của hội quán là ngày nào?",
+    "answer": "Lễ tế ông Bổn vào ngày 15 tháng 8 âm lịch."
+  },
+  {
+    "id": "hoiquannhiphu_mo_ta_2",
+    "landmark": "Hội quán Nhị Phủ",
+    "image_file": "hoiquannhiphu.jpg",
+    "category": "mo_ta",
+    "question": "Hội quán rộng bao nhiêu?",
+    "answer": "Khoảng 2.500 mét vuông, phần sân chiếm gần một nửa."
+  },
+  {
+    "id": "hoiquannhiphu_mo_ta_3",
+    "landmark": "Hội quán Nhị Phủ",
+    "image_file": "hoiquannhiphu.jpg",
+    "category": "mo_ta",
+    "question": "Kiến trúc hội quán theo hình gì?",
+    "answer": "Hình chữ \"khẩu\", gồm 4 dãy nhà dài vuông góc nhau, khoảng trống ở giữa là sân thiên tỉnh."
+  },
+  {
+    "id": "hoiquannhiphu_mo_ta_4",
+    "landmark": "Hội quán Nhị Phủ",
+    "image_file": "hoiquannhiphu.jpg",
+    "category": "mo_ta",
+    "question": "Mái hội quán được trang trí thế nào?",
+    "answer": "Mái lợp ngói ống, diềm ngói men xanh, mái hình thuyền có tượng cá hóa rồng; bờ nóc có phù điêu rồng, phượng, mai, lan, cúc, trúc ghép bằng mảnh gốm nhiều màu."
+  },
+  {
+    "id": "hoiquannhiphu_mo_ta_5",
+    "landmark": "Hội quán Nhị Phủ",
+    "image_file": "hoiquannhiphu.jpg",
+    "category": "mo_ta",
+    "question": "Hội quán còn giữ hiện vật quý nào?",
+    "answer": "Chuông cổ đúc năm 1825, chuông gang làm năm 1875, tượng kỳ lân bằng đá, các bao lam và bình phong thế kỷ 19."
+  },
+  {
+    "id": "hoiquannhiphu_mo_ta_6",
+    "landmark": "Hội quán Nhị Phủ",
+    "image_file": "hoiquannhiphu.jpg",
+    "category": "mo_ta",
+    "question": "Hội quán có bao nhiêu câu đối và hoành phi?",
+    "answer": "14 câu đối và 30 hoành phi, phần lớn làm từ năm 1864 đến năm 1901."
+  },
+  {
+    "id": "hoiquannhiphu_kien_thuc_nen_7",
+    "landmark": "Hội quán Nhị Phủ",
+    "image_file": "hoiquannhiphu.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Hội quán được công nhận di tích khi nào?",
+    "answer": "Ngày 30 tháng 8 năm 1998, là di tích Văn hóa - Lịch sử cấp quốc gia."
+  },
+  {
+    "id": "gasaigon_nhan_dien_1",
+    "landmark": "Ga Sài Gòn",
+    "image_file": "gasaigon.jpg",
+    "category": "nhan_dien",
+    "question": "Đây là đâu?",
+    "answer": "Đây là Ga Sài Gòn, một nhà ga xe lửa lớn của Việt Nam."
+  },
+  {
+    "id": "gasaigon_nhan_dien_2",
+    "landmark": "Ga Sài Gòn",
+    "image_file": "gasaigon.jpg",
+    "category": "nhan_dien",
+    "question": "Ga Sài Gòn còn có tên cũ là gì?",
+    "answer": "Ga Hòa Hưng."
+  },
+  {
+    "id": "gasaigon_nhan_dien_3",
+    "landmark": "Ga Sài Gòn",
+    "image_file": "gasaigon.jpg",
+    "category": "nhan_dien",
+    "question": "Ga nằm ở phường nào?",
+    "answer": "Phường Nhiêu Lộc, Thành phố Hồ Chí Minh."
+  },
+  {
+    "id": "gasaigon_kien_thuc_nen_1",
+    "landmark": "Ga Sài Gòn",
+    "image_file": "gasaigon.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Ga Sài Gòn có vai trò gì trên tuyến đường sắt Bắc - Nam?",
+    "answer": "Là nhà ga cuối cùng, điểm cuối của đường sắt Việt Nam và là ga đầu mối của khu vực Nam Bộ đi các tỉnh Trung Bộ và Bắc Bộ."
+  },
+  {
+    "id": "gasaigon_mo_ta_1",
+    "landmark": "Ga Sài Gòn",
+    "image_file": "gasaigon.jpg",
+    "category": "mo_ta",
+    "question": "Ga có bán vé qua mạng không?",
+    "answer": "Có, từ đầu năm 2007 ga đã áp dụng hình thức bán vé qua mạng."
+  },
+  {
+    "id": "gasaigon_mo_ta_2",
+    "landmark": "Ga Sài Gòn",
+    "image_file": "gasaigon.jpg",
+    "category": "mo_ta",
+    "question": "Ga Sài Gòn thường nhộn nhịp nhất vào dịp nào?",
+    "answer": "Trước dịp Tết Nguyên Đán, khi hành khách thường mất nhiều thời gian xếp hàng mua vé."
+  },
+  {
+    "id": "gasaigon_kien_thuc_nen_2",
+    "landmark": "Ga Sài Gòn",
+    "image_file": "gasaigon.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Ga Sài Gòn đầu tiên được xây ở đâu?",
+    "answer": "Do Pháp xây tại khu vực đường Hàm Nghi gần chợ Bến Thành (nay là Trạm trung chuyển Hàm Nghi), khánh thành năm 1885."
+  },
+  {
+    "id": "gasaigon_kien_thuc_nen_3",
+    "landmark": "Ga Sài Gòn",
+    "image_file": "gasaigon.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Từ ga Sài Gòn gốc có những tuyến đường sắt nào?",
+    "answer": "Tuyến Sài Gòn - Mỹ Tho và Sài Gòn - Nha Trang."
+  },
+  {
+    "id": "gasaigon_kien_thuc_nen_4",
+    "landmark": "Ga Sài Gòn",
+    "image_file": "gasaigon.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Năm 1911 ga được dời đến đâu?",
+    "answer": "Đến vị trí nay là công viên 23 tháng 9 và bến xe buýt Sài Gòn, hoàn thành tháng 9 năm 1915."
+  },
+  {
+    "id": "gasaigon_kien_thuc_nen_5",
+    "landmark": "Ga Sài Gòn",
+    "image_file": "gasaigon.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Ga Sài Gòn hiện nay được hình thành thế nào?",
+    "answer": "Năm 1978, ga hàng hóa Hòa Hưng cũ được nâng cấp thành ga hành khách Sài Gòn; đoạn đường sắt đi ga cũ được lấp thành đường Nguyễn Thượng Hiền."
+  },
+  {
+    "id": "gasaigon_kien_thuc_nen_6",
+    "landmark": "Ga Sài Gòn",
+    "image_file": "gasaigon.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Ga chính thức hoạt động từ khi nào?",
+    "answer": "Từ tháng 11 năm 1983."
+  },
+  {
+    "id": "khachsancaravelle_nhan_dien_1",
+    "landmark": "Khách sạn Caravelle",
+    "image_file": "khachsancaravelle.jpg",
+    "category": "nhan_dien",
+    "question": "Đây là khách sạn nào?",
+    "answer": "Đây là Khách sạn Caravelle Sài Gòn, một khách sạn 5 sao."
+  },
+  {
+    "id": "khachsancaravelle_nhan_dien_2",
+    "landmark": "Khách sạn Caravelle",
+    "image_file": "khachsancaravelle.jpg",
+    "category": "nhan_dien",
+    "question": "Khách sạn nằm ở đâu?",
+    "answer": "Số 19 Công trường Lam Sơn, phường Sài Gòn, Thành phố Hồ Chí Minh; quay ra Công trường Lam Sơn và Nhà hát Thành phố."
+  },
+  {
+    "id": "khachsancaravelle_kien_thuc_nen_1",
+    "landmark": "Khách sạn Caravelle",
+    "image_file": "khachsancaravelle.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Khách sạn khai trương khi nào?",
+    "answer": "Đêm vọng Lễ Giáng Sinh năm 1959; công trình bắt đầu xây năm 1957."
+  },
+  {
+    "id": "khachsancaravelle_kien_thuc_nen_2",
+    "landmark": "Khách sạn Caravelle",
+    "image_file": "khachsancaravelle.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Trước khi có khách sạn, địa điểm này là gì?",
+    "answer": "Quán Grand Cafe de la Terrasse, một trong những quán cà phê đầu tiên và nổi tiếng của Sài Gòn từ cuối thế kỷ XIX."
+  },
+  {
+    "id": "khachsancaravelle_kien_thuc_nen_3",
+    "landmark": "Khách sạn Caravelle",
+    "image_file": "khachsancaravelle.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Ai thiết kế khách sạn?",
+    "answer": "Kiến trúc sư Nguyễn Văn Hoa."
+  },
+  {
+    "id": "khachsancaravelle_kien_thuc_nen_4",
+    "landmark": "Khách sạn Caravelle",
+    "image_file": "khachsancaravelle.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Vì sao khách sạn tên là Caravelle?",
+    "answer": "Air France, một bên góp vốn, vừa mua đoàn máy bay phản lực Caravelle của hãng Sud Aviation nên đề nghị dùng tên này."
+  },
+  {
+    "id": "khachsancaravelle_mo_ta_1",
+    "landmark": "Khách sạn Caravelle",
+    "image_file": "khachsancaravelle.jpg",
+    "category": "mo_ta",
+    "question": "Khi mới xây khách sạn có gì nổi bật?",
+    "answer": "Là tòa nhà hiện đại và cao nhất Sài Gòn lúc bấy giờ, giá một đêm 17 Mỹ kim; cửa dùng kính chống đạn."
+  },
+  {
+    "id": "khachsancaravelle_kien_thuc_nen_5",
+    "landmark": "Khách sạn Caravelle",
+    "image_file": "khachsancaravelle.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Thời chiến tranh những cơ quan báo chí nào đặt trụ sở ở khách sạn?",
+    "answer": "Các hãng truyền hình Hoa Kỳ CBS, ABC và nhật báo New York Times."
+  },
+  {
+    "id": "khachsancaravelle_kien_thuc_nen_6",
+    "landmark": "Khách sạn Caravelle",
+    "image_file": "khachsancaravelle.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Nhóm Caravelle là gì?",
+    "answer": "Nhóm trí thức và chính khách thời Đệ Nhất Cộng hòa họp tại khách sạn soạn thỉnh nguyện thư đòi Tổng thống Ngô Đình Diệm cải tổ chính trị, công bố năm 1960."
+  },
+  {
+    "id": "khachsancaravelle_kien_thuc_nen_7",
+    "landmark": "Khách sạn Caravelle",
+    "image_file": "khachsancaravelle.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Khách sạn bị đặt bom khi nào?",
+    "answer": "Ngày 25 tháng 8 năm 1964, bom đặt ở tầng thứ năm gây thiệt hại nặng."
+  },
+  {
+    "id": "khachsancaravelle_kien_thuc_nen_8",
+    "landmark": "Khách sạn Caravelle",
+    "image_file": "khachsancaravelle.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Khách sạn từng đón những nhân vật nổi tiếng nào?",
+    "answer": "Tổng thống Bill Clinton, diễn viên Brendan Fraser và Michael Caine, nhà thiết kế thời trang Pierre Cardin."
+  },
+  {
+    "id": "khachsancaravelle_mo_ta_2",
+    "landmark": "Khách sạn Caravelle",
+    "image_file": "khachsancaravelle.jpg",
+    "category": "mo_ta",
+    "question": "Tòa nhà gốc của khách sạn có bao nhiêu tầng?",
+    "answer": "Cao ốc chín tầng (10 tầng kể cả sân thượng) và một tòa nhà kế bên năm tầng."
+  },
+  {
+    "id": "khachsancaravelle_kien_thuc_nen_9",
+    "landmark": "Khách sạn Caravelle",
+    "image_file": "khachsancaravelle.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Sau năm 1975 khách sạn mang tên gì?",
+    "answer": "Khách sạn Độc Lập (Independence); năm 1992 tên Caravelle được phục hồi."
+  },
+  {
+    "id": "khachsancaravelle_mo_ta_3",
+    "landmark": "Khách sạn Caravelle",
+    "image_file": "khachsancaravelle.jpg",
+    "category": "mo_ta",
+    "question": "Cao ốc mới của khách sạn có bao nhiêu tầng?",
+    "answer": "24 tầng, hoàn tất năm 1997; tòa nhà năm 1959 vẫn được giữ nguyên."
+  },
+  {
+    "id": "khachsancaravelle_mo_ta_4",
+    "landmark": "Khách sạn Caravelle",
+    "image_file": "khachsancaravelle.jpg",
+    "category": "mo_ta",
+    "question": "Sân thượng khách sạn thời chiến có gì đặc biệt?",
+    "answer": "Là nơi nhóm họp của các ký giả quốc tế vì từ sân thượng tầng 10 có thể nhìn bao quát cả Sài Gòn."
+  },
+  {
+    "id": "kenhnhieuloc_nhan_dien_1",
+    "landmark": "Kênh Nhiêu Lộc – Thị Nghè",
+    "image_file": "kenhnhieuloc.jpg",
+    "category": "nhan_dien",
+    "question": "Đây là đâu?",
+    "answer": "Đây là Kênh Nhiêu Lộc – Thị Nghè, tuyến kênh chảy qua trung tâm Thành phố Hồ Chí Minh."
+  },
+  {
+    "id": "kenhnhieuloc_mo_ta_1",
+    "landmark": "Kênh Nhiêu Lộc – Thị Nghè",
+    "image_file": "kenhnhieuloc.jpg",
+    "category": "mo_ta",
+    "question": "Kênh dài bao nhiêu?",
+    "answer": "Gần 9 km; toàn tuyến kênh chính dài 9.470 m."
+  },
+  {
+    "id": "kenhnhieuloc_mo_ta_2",
+    "landmark": "Kênh Nhiêu Lộc – Thị Nghè",
+    "image_file": "kenhnhieuloc.jpg",
+    "category": "mo_ta",
+    "question": "Kênh đổ ra đâu?",
+    "answer": "Đổ ra sông Sài Gòn."
+  },
+  {
+    "id": "kenhnhieuloc_mo_ta_3",
+    "landmark": "Kênh Nhiêu Lộc – Thị Nghè",
+    "image_file": "kenhnhieuloc.jpg",
+    "category": "mo_ta",
+    "question": "Kênh rộng và sâu bao nhiêu?",
+    "answer": "Rộng trung bình khoảng 27 m ở thượng nguồn và khoảng 90 m ở hạ lưu; lòng kênh sâu trung bình khoảng 5 m."
+  },
+  {
+    "id": "kenhnhieuloc_mo_ta_4",
+    "landmark": "Kênh Nhiêu Lộc – Thị Nghè",
+    "image_file": "kenhnhieuloc.jpg",
+    "category": "mo_ta",
+    "question": "Đoạn nào gọi là Thị Nghè, đoạn nào gọi là Nhiêu Lộc?",
+    "answer": "Đoạn từ cầu Thị Nghè đổ ra sông Sài Gòn gọi là Thị Nghè; đoạn từ cầu Thị Nghè ngược lên thượng nguồn gọi là Nhiêu Lộc."
+  },
+  {
+    "id": "kenhnhieuloc_kien_thuc_nen_1",
+    "landmark": "Kênh Nhiêu Lộc – Thị Nghè",
+    "image_file": "kenhnhieuloc.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Tên Thị Nghè có nguồn gốc từ đâu?",
+    "answer": "Từ bà Nguyễn Thị Khánh, con gái Nguyễn Cửu Vân, người khai chiếm đất ở và bắc cầu qua rạch để đi lại."
+  },
+  {
+    "id": "kenhnhieuloc_kien_thuc_nen_2",
+    "landmark": "Kênh Nhiêu Lộc – Thị Nghè",
+    "image_file": "kenhnhieuloc.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Trước đây kênh còn có những tên nào?",
+    "answer": "Sông Bình Trị, sông Bà Nghè, Nghi Giang, Bình Trị Giang; thời Pháp gọi là Arroyo de l'Avalanche."
+  },
+  {
+    "id": "kenhnhieuloc_kien_thuc_nen_3",
+    "landmark": "Kênh Nhiêu Lộc – Thị Nghè",
+    "image_file": "kenhnhieuloc.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Vì sao thời Pháp gọi là Arroyo de l'Avalanche?",
+    "answer": "Avalanche là tên con tàu Pháp đi theo rạch Thị Nghè thám thính thành Gia Định sáng ngày 16 tháng 2 năm 1859."
+  },
+  {
+    "id": "kenhnhieuloc_kien_thuc_nen_4",
+    "landmark": "Kênh Nhiêu Lộc – Thị Nghè",
+    "image_file": "kenhnhieuloc.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Kênh từng bị ô nhiễm vì sao?",
+    "answer": "Trong nửa sau thế kỷ XX, lấn chiếm ven kênh, bồi lắng, nước thải và rác thải sinh hoạt làm kênh ô nhiễm và thu hẹp dòng chảy."
+  },
+  {
+    "id": "kenhnhieuloc_kien_thuc_nen_5",
+    "landmark": "Kênh Nhiêu Lộc – Thị Nghè",
+    "image_file": "kenhnhieuloc.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Dự án cải tạo kênh hoàn thành khi nào?",
+    "answer": "Ngày 18 tháng 8 năm 2012, sau 10 năm thi công."
+  },
+  {
+    "id": "kenhnhieuloc_kien_thuc_nen_6",
+    "landmark": "Kênh Nhiêu Lộc – Thị Nghè",
+    "image_file": "kenhnhieuloc.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Bao nhiêu hộ dân phải di dời để cải tạo kênh?",
+    "answer": "Hơn 7.000 hộ dân, khoảng 50.000 người."
+  },
+  {
+    "id": "kenhnhieuloc_kien_thuc_nen_7",
+    "landmark": "Kênh Nhiêu Lộc – Thị Nghè",
+    "image_file": "kenhnhieuloc.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Tổng vốn đầu tư cải tạo kênh là bao nhiêu?",
+    "answer": "316,79 triệu USD, trong đó 293,94 triệu USD vốn ODA của Ngân hàng Thế giới."
+  },
+  {
+    "id": "kenhnhieuloc_mo_ta_5",
+    "landmark": "Kênh Nhiêu Lộc – Thị Nghè",
+    "image_file": "kenhnhieuloc.jpg",
+    "category": "mo_ta",
+    "question": "Hai con đường ven kênh tên là gì?",
+    "answer": "Đường Hoàng Sa và đường Trường Sa."
+  },
+  {
+    "id": "kenhnhieuloc_mo_ta_6",
+    "landmark": "Kênh Nhiêu Lộc – Thị Nghè",
+    "image_file": "kenhnhieuloc.jpg",
+    "category": "mo_ta",
+    "question": "Có thể đi thuyền du lịch trên kênh không?",
+    "answer": "Có, tuyến du lịch bằng thuyền khai trương ngày 1 tháng 9 năm 2015, dài khoảng 4,5 km; điểm bán vé trên đường Hoàng Sa gần cầu Thị Nghè và gần cầu Lê Văn Sỹ."
+  },
+  {
+    "id": "kenhnhieuloc_mo_ta_7",
+    "landmark": "Kênh Nhiêu Lộc – Thị Nghè",
+    "image_file": "kenhnhieuloc.jpg",
+    "category": "mo_ta",
+    "question": "Trạm bơm của kênh có công suất bao nhiêu?",
+    "answer": "Trạm bơm trên đường Nguyễn Hữu Cảnh dùng 12 máy bơm chìm, tổng công suất 64.000 m³/giờ."
+  },
+  {
+    "id": "rungsaccangio_nhan_dien_1",
+    "landmark": "Rừng Sác Cần Giờ",
+    "image_file": "rungsaccangio.jpg",
+    "category": "nhan_dien",
+    "question": "Đây là đâu?",
+    "answer": "Đây là Khu dự trữ sinh quyển rừng ngập mặn Cần Giờ, còn gọi là Rừng Sác."
+  },
+  {
+    "id": "rungsaccangio_nhan_dien_2",
+    "landmark": "Rừng Sác Cần Giờ",
+    "image_file": "rungsaccangio.jpg",
+    "category": "nhan_dien",
+    "question": "Rừng Sác nằm ở đâu?",
+    "answer": "Ở cửa ngõ Đông Nam Thành phố Hồ Chí Minh, hạ lưu hệ thống sông Đồng Nai – sông Sài Gòn, cách trung tâm thành phố khoảng 60 km."
+  },
+  {
+    "id": "rungsaccangio_kien_thuc_nen_1",
+    "landmark": "Rừng Sác Cần Giờ",
+    "image_file": "rungsaccangio.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Khi nào UNESCO công nhận khu dự trữ sinh quyển này?",
+    "answer": "Ngày 21/1/2000; đây là khu dự trữ sinh quyển đầu tiên của Việt Nam."
+  },
+  {
+    "id": "rungsaccangio_mo_ta_1",
+    "landmark": "Rừng Sác Cần Giờ",
+    "image_file": "rungsaccangio.jpg",
+    "category": "mo_ta",
+    "question": "Khu dự trữ sinh quyển rộng bao nhiêu?",
+    "answer": "75.740 ha, gồm vùng lõi 4.721 ha, vùng đệm 41.139 ha và vùng chuyển tiếp 29.880 ha."
+  },
+  {
+    "id": "rungsaccangio_kien_thuc_nen_2",
+    "landmark": "Rừng Sác Cần Giờ",
+    "image_file": "rungsaccangio.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Rừng được trồng lại từ khi nào?",
+    "answer": "Năm 1979, Ủy ban nhân dân thành phố phát động chiến dịch trồng lại rừng sau khi rừng bị tàn phá nặng nề trong chiến tranh."
+  },
+  {
+    "id": "rungsaccangio_kien_thuc_nen_3",
+    "landmark": "Rừng Sác Cần Giờ",
+    "image_file": "rungsaccangio.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Diện tích rừng đã được phủ xanh bao nhiêu?",
+    "answer": "Hơn 31 nghìn héc-ta, trong đó gần 20 nghìn héc-ta rừng trồng."
+  },
+  {
+    "id": "rungsaccangio_mo_ta_2",
+    "landmark": "Rừng Sác Cần Giờ",
+    "image_file": "rungsaccangio.jpg",
+    "category": "mo_ta",
+    "question": "Động vật nổi bật ở Rừng Sác là gì?",
+    "answer": "Đàn khỉ đuôi dài (Macaca fascicularis) cùng nhiều loài chim, cò."
+  },
+  {
+    "id": "rungsaccangio_mo_ta_3",
+    "landmark": "Rừng Sác Cần Giờ",
+    "image_file": "rungsaccangio.jpg",
+    "category": "mo_ta",
+    "question": "Rừng có những loài cây chủ yếu nào?",
+    "answer": "Chủ yếu là bần trắng, mấm trắng, các quần hợp đước đôi - bần trắng cùng xu ổi, trang, đưng; và các loài nước lợ như bần chua, ô rô, dừa lá."
+  },
+  {
+    "id": "rungsaccangio_mo_ta_4",
+    "landmark": "Rừng Sác Cần Giờ",
+    "image_file": "rungsaccangio.jpg",
+    "category": "mo_ta",
+    "question": "Rừng Sác có bao nhiêu loài thực vật?",
+    "answer": "Theo khảo sát năm 2007, có 220 loài thực vật bậc cao thuộc 155 chi, 60 họ."
+  },
+  {
+    "id": "rungsaccangio_mo_ta_5",
+    "landmark": "Rừng Sác Cần Giờ",
+    "image_file": "rungsaccangio.jpg",
+    "category": "mo_ta",
+    "question": "Ở đây có bao nhiêu loài chim?",
+    "answer": "Khoảng 130 loài thuộc 47 họ, 17 bộ."
+  },
+  {
+    "id": "rungsaccangio_mo_ta_6",
+    "landmark": "Rừng Sác Cần Giờ",
+    "image_file": "rungsaccangio.jpg",
+    "category": "mo_ta",
+    "question": "Vì sao rừng Cần Giờ được gọi là lá phổi của thành phố?",
+    "answer": "Vì rừng làm sạch không khí và nước thải từ các thành phố công nghiệp thượng nguồn sông Đồng Nai - Sài Gòn trước khi đổ ra biển Đông; rừng được ví là \"lá phổi\" và \"quả thận\"."
+  },
+  {
+    "id": "rungsaccangio_kien_thuc_nen_4",
+    "landmark": "Rừng Sác Cần Giờ",
+    "image_file": "rungsaccangio.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Rừng Sác gắn với lịch sử chiến tranh thế nào?",
+    "answer": "Từ năm 1966 đến 30-4-1975, bộ đội đặc công Rừng Sác đánh gần 400 trận; chiến khu rừng Sác nay là di tích lịch sử cấp quốc gia."
+  },
+  {
+    "id": "rungsaccangio_kien_thuc_nen_5",
+    "landmark": "Rừng Sác Cần Giờ",
+    "image_file": "rungsaccangio.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Đoàn 10 đặc công Rừng Sác được phong danh hiệu gì?",
+    "answer": "Anh hùng Lực lượng vũ trang nhân dân, ngày 23/9/1973."
+  },
+  {
+    "id": "rungsaccangio_mo_ta_7",
+    "landmark": "Rừng Sác Cần Giờ",
+    "image_file": "rungsaccangio.jpg",
+    "category": "mo_ta",
+    "question": "Khu du lịch sinh thái nào nằm trong Rừng Sác?",
+    "answer": "Khu du lịch sinh thái Vàm Sát, thành lập năm 2000, nằm trong vùng lõi khu dự trữ sinh quyển."
+  },
+  {
+    "id": "rungsaccangio_mo_ta_8",
+    "landmark": "Rừng Sác Cần Giờ",
+    "image_file": "rungsaccangio.jpg",
+    "category": "mo_ta",
+    "question": "Đến Vàm Sát có thể làm gì?",
+    "answer": "Tham quan Đầm Dơi, đi thuyền trên sông, thăm sân chim, tiếp xúc đàn khỉ hoang dã, xem cá sấu săn mồi."
+  },
+  {
+    "id": "dinhdoclap_kien_thuc_nen_3",
+    "landmark": "Dinh Độc Lập",
+    "image_file": "dinhdoclap.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Dinh Độc Lập được khởi công khi nào?",
+    "answer": "Ngày 1 tháng 7 năm 1962, do Tổng thống Ngô Đình Diệm cho xây sau khi dinh cũ thời Pháp bị hư hại vì vụ đánh bom của hai phi công."
+  },
+  {
+    "id": "dinhdoclap_kien_thuc_nen_4",
+    "landmark": "Dinh Độc Lập",
+    "image_file": "dinhdoclap.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Dinh Độc Lập khánh thành khi nào?",
+    "answer": "Ngày 31 tháng 10 năm 1966, do Nguyễn Văn Thiệu, Chủ tịch Ủy ban Lãnh đạo Quốc gia, chủ tọa."
+  },
+  {
+    "id": "dinhdoclap_mo_ta_3",
+    "landmark": "Dinh Độc Lập",
+    "image_file": "dinhdoclap.jpg",
+    "category": "mo_ta",
+    "question": "Dinh Độc Lập rộng bao nhiêu và có mấy tầng?",
+    "answer": "Xây trên diện tích 4.500 m², diện tích sử dụng 20.000 m², gồm 3 tầng chính, 2 gác lửng, tầng nền, 2 tầng hầm và sân thượng cho trực thăng đáp; dinh cao 26m trong khuôn viên 12 ha."
+  },
+  {
+    "id": "dinhdoclap_mo_ta_4",
+    "landmark": "Dinh Độc Lập",
+    "image_file": "dinhdoclap.jpg",
+    "category": "mo_ta",
+    "question": "Mặt tiền Dinh Độc Lập được trang trí thế nào?",
+    "answer": "Trang trí cách điệu các đốt mành trúc, phỏng theo bức mành ở nhà Việt và họa tiết chùa cổ Việt Nam."
+  },
+  {
+    "id": "dinhdoclap_kien_thuc_nen_5",
+    "landmark": "Dinh Độc Lập",
+    "image_file": "dinhdoclap.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Tên đúng là Dinh Độc Lập hay Dinh Thống Nhất?",
+    "answer": "Tên chính thức là Dinh Độc Lập; Hội trường Thống Nhất là tên cơ quan quản lý dinh, còn \"Dinh Thống Nhất\" là cách gọi nhầm giữa hai tên này."
+  },
+  {
+    "id": "dinhdoclap_kien_thuc_nen_6",
+    "landmark": "Dinh Độc Lập",
+    "image_file": "dinhdoclap.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Dinh Độc Lập là di tích quốc gia đặc biệt từ khi nào?",
+    "answer": "Từ ngày 12 tháng 8 năm 2009, là một trong 10 di tích quốc gia đặc biệt đầu tiên; trước đó được công nhận di tích quốc gia ngày 25/6/1976."
+  },
+  {
+    "id": "dinhdoclap_kien_thuc_nen_7",
+    "landmark": "Dinh Độc Lập",
+    "image_file": "dinhdoclap.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Dinh Độc Lập bị ném bom năm 1975 như thế nào?",
+    "answer": "Ngày 8 tháng 4 năm 1975, phi công Nguyễn Thành Trung lái máy bay F-5E ném bom dinh, gây hư hại không đáng kể."
+  },
+  {
+    "id": "nhatho_kien_thuc_nen_4",
+    "landmark": "Nhà thờ Đức Bà Sài Gòn",
+    "image_file": "nhatho.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Tên đầy đủ của Nhà thờ Đức Bà là gì?",
+    "answer": "Nhà thờ Chánh tòa Đức Bà Sài Gòn, hay Vương cung thánh đường chánh tòa Đức Mẹ Vô nhiễm Nguyên tội — nhà thờ chính tòa của Tổng giáo phận Sài Gòn."
+  },
+  {
+    "id": "nhatho_kien_thuc_nen_5",
+    "landmark": "Nhà thờ Đức Bà Sài Gòn",
+    "image_file": "nhatho.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Vì sao gọi là Nhà thờ Đức Bà?",
+    "answer": "Tên này dùng từ năm 1959, khi Tượng Đức Bà Hòa Bình bằng đá cẩm thạch trắng Carrara (Ý) được đặt trước khuôn viên; trước đó gọi là Nhà thờ Sài Gòn."
+  },
+  {
+    "id": "nhatho_mo_ta_3",
+    "landmark": "Nhà thờ Đức Bà Sài Gòn",
+    "image_file": "nhatho.jpg",
+    "category": "mo_ta",
+    "question": "Tháp chuông nhà thờ cao bao nhiêu?",
+    "answer": "Hai tháp chuông xây thêm năm 1895, mỗi tháp cao 57,6 m với 6 chuông đồng lớn; tính đến đỉnh Thánh giá cao 60,50 m."
+  },
+  {
+    "id": "nhatho_mo_ta_4",
+    "landmark": "Nhà thờ Đức Bà Sài Gòn",
+    "image_file": "nhatho.jpg",
+    "category": "mo_ta",
+    "question": "Sức chứa của nhà thờ là bao nhiêu?",
+    "answer": "Dài 93 m, chỗ rộng nhất 35 m, vòm mái cao 21 m, sức chứa tới 1.200 người."
+  },
+  {
+    "id": "nhatho_mo_ta_5",
+    "landmark": "Nhà thờ Đức Bà Sài Gòn",
+    "image_file": "nhatho.jpg",
+    "category": "mo_ta",
+    "question": "Nhà thờ có bao nhiêu cửa kính màu?",
+    "answer": "56 ô cửa kính màu do hãng Lorin ở Chartres (Pháp) sản xuất; nay chỉ còn bốn cửa nguyên vẹn như xưa."
+  },
+  {
+    "id": "nhatho_kien_thuc_nen_6",
+    "landmark": "Nhà thờ Đức Bà Sài Gòn",
+    "image_file": "nhatho.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Xây nhà thờ tốn bao nhiêu tiền?",
+    "answer": "2.500.000 franc Pháp, do Soái phủ Nam Kỳ đài thọ; vì thế ban đầu nhà thờ còn được gọi là \"Nhà thờ Nhà nước\"."
+  },
+  {
+    "id": "nhatho_kien_thuc_nen_7",
+    "landmark": "Nhà thờ Đức Bà Sài Gòn",
+    "image_file": "nhatho.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Nhà thờ được nâng lên Vương cung thánh đường khi nào?",
+    "answer": "Ngày 5 tháng 12 năm 1959, Tòa Thánh tôn phong nhà thờ lên hàng tiểu Vương cung thánh đường."
+  },
+  {
+    "id": "buudien_nhan_dien_3",
+    "landmark": "Bưu điện trung tâm Sài Gòn",
+    "image_file": "buudien.jpg",
+    "category": "nhan_dien",
+    "question": "Bưu điện trung tâm ở địa chỉ nào?",
+    "answer": "Số 2, Công trường Công xã Paris, phường Sài Gòn."
+  },
+  {
+    "id": "buudien_mo_ta_3",
+    "landmark": "Bưu điện trung tâm Sài Gòn",
+    "image_file": "buudien.jpg",
+    "category": "mo_ta",
+    "question": "Mặt tiền bưu điện được trang trí gì?",
+    "answer": "Các ô chữ nhật ghi danh những nhà phát minh ngành điện báo và ngành điện, hình nam nữ đội vòng nguyệt quế, và một chiếc đồng hồ lớn trên vòng cung."
+  },
+  {
+    "id": "buudien_mo_ta_4",
+    "landmark": "Bưu điện trung tâm Sài Gòn",
+    "image_file": "buudien.jpg",
+    "category": "mo_ta",
+    "question": "Hai tấm bản đồ trong bưu điện là bản đồ gì?",
+    "answer": "Saigon et ses environs (Sài Gòn và những vùng phụ cận), 1892 và Lignes télégraphiques du Sud Vietnam et du Cambodge (Đường dây điện tín của miền Nam Việt Nam và Cambodia), 1936."
+  },
+  {
+    "id": "buudien_mo_ta_5",
+    "landmark": "Bưu điện trung tâm Sài Gòn",
+    "image_file": "buudien.jpg",
+    "category": "mo_ta",
+    "question": "Mái vòm bên trong bưu điện được chống đỡ thế nào?",
+    "answer": "Vòm cung lớn được chống bởi 4 trụ sắt ở 4 góc, mỗi cột đỡ 4 kèo sắt tỏa ra 4 phía; vòm cung dài chịu lực bởi 2 hàng trụ sắt."
+  },
+  {
+    "id": "buudien_kien_thuc_nen_4",
+    "landmark": "Bưu điện trung tâm Sài Gòn",
+    "image_file": "buudien.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Con tem đầu tiên ở Sài Gòn phát hành khi nào?",
+    "answer": "Năm 1864; người Sài Gòn khi ấy gọi con tem là \"con cò\"."
+  },
+  {
+    "id": "buudien_kien_thuc_nen_5",
+    "landmark": "Bưu điện trung tâm Sài Gòn",
+    "image_file": "buudien.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Bưu điện được sửa chữa lớn gần đây khi nào?",
+    "answer": "Năm 2014, đợt sơn sửa quy mô lớn nhất kể từ sau năm 1975, gồm sơn toàn bộ tòa nhà và sửa những chỗ bị dột."
+  },
+  {
+    "id": "chobenthanh_kien_thuc_nen_3",
+    "landmark": "Chợ Bến Thành",
+    "image_file": "chobenthanh.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Vì sao chợ có tên là Bến Thành?",
+    "answer": "Ban đầu chợ nằm bên sông Bến Nghé, cạnh một bến sông gần thành Gia Định, nơi khách vãng lai và quân nhân vào thành, nên gọi là Bến Thành."
+  },
+  {
+    "id": "chobenthanh_mo_ta_3",
+    "landmark": "Chợ Bến Thành",
+    "image_file": "chobenthanh.jpg",
+    "category": "mo_ta",
+    "question": "Chợ Bến Thành rộng bao nhiêu?",
+    "answer": "13.056 m², nằm giữa các đường Phan Bội Châu, Phan Chu Trinh, Lê Thánh Tôn và Công trường Quách Thị Trang."
+  },
+  {
+    "id": "chobenthanh_kien_thuc_nen_4",
+    "landmark": "Chợ Bến Thành",
+    "image_file": "chobenthanh.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Lễ khánh thành chợ năm 1914 diễn ra thế nào?",
+    "answer": "Gọi là \"Tân Vương Hội\", kéo dài ba ngày 28, 29 và 30 tháng 3 năm 1914 với pháo bông, xe hoa và hơn 100.000 người tham dự."
+  },
+  {
+    "id": "chobenthanh_mo_ta_4",
+    "landmark": "Chợ Bến Thành",
+    "image_file": "chobenthanh.jpg",
+    "category": "mo_ta",
+    "question": "Phù điêu ở bốn cửa chợ có hình gì?",
+    "answer": "12 bức phù điêu gốm Biên Hòa (đặt làm năm 1952): cá đuối với nải chuối (cửa tây), vịt xiêm với nải chuối (cửa bắc), bò với vịt (cửa đông), đầu bò với cá chép (cửa nam)."
+  },
+  {
+    "id": "chobenthanh_kien_thuc_nen_5",
+    "landmark": "Chợ Bến Thành",
+    "image_file": "chobenthanh.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Ai xây ngôi chợ Bến Thành hiện nay?",
+    "answer": "Hãng thầu Brossard et Maupin, khởi công năm 1912 và hoàn tất cuối tháng 3 năm 1914."
+  },
+  {
+    "id": "chobenthanh_kien_thuc_nen_6",
+    "landmark": "Chợ Bến Thành",
+    "image_file": "chobenthanh.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Trước năm 1975 người dân gọi chợ là gì?",
+    "answer": "Chợ Sài Gòn hay chợ Mới, để phân biệt với chợ Cũ ở địa điểm cũ."
+  },
+  {
+    "id": "chobenthanh_kien_thuc_nen_7",
+    "landmark": "Chợ Bến Thành",
+    "image_file": "chobenthanh.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Khu đất xây chợ trước đây là gì?",
+    "answer": "Một cái ao sình lầy cũ tên ao Bồ Rệt (Marais Boresse), được người Pháp cho lấp đi."
+  },
+  {
+    "id": "nhahat_kien_thuc_nen_3",
+    "landmark": "Nhà hát Thành phố Hồ Chí Minh",
+    "image_file": "nhahat.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Ai thiết kế Nhà hát Thành phố?",
+    "answer": "Các kiến trúc sư Félix Olivier, Ernest Guichard và Eugène Ferret, theo lối kiến trúc \"flamboyant\" thời Đệ tam Cộng hòa Pháp."
+  },
+  {
+    "id": "nhahat_kien_thuc_nen_4",
+    "landmark": "Nhà hát Thành phố Hồ Chí Minh",
+    "image_file": "nhahat.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Nhà hát khánh thành ngày nào?",
+    "answer": "Ngày 1 tháng 1 năm 1900; nhà hát khởi công năm 1898 ngay cạnh nhà hát cũ."
+  },
+  {
+    "id": "nhahat_kien_thuc_nen_5",
+    "landmark": "Nhà hát Thành phố Hồ Chí Minh",
+    "image_file": "nhahat.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Trước năm 1975 nhà hát từng được dùng làm gì khác?",
+    "answer": "Năm 1954 làm nơi tạm trú cho thường dân Pháp di cư từ miền Bắc; từ năm 1955 làm trụ sở Quốc hội (Hạ nghị viện) Việt Nam Cộng hòa."
+  },
+  {
+    "id": "nhahat_mo_ta_3",
+    "landmark": "Nhà hát Thành phố Hồ Chí Minh",
+    "image_file": "nhahat.jpg",
+    "category": "mo_ta",
+    "question": "Mặt tiền nhà hát có những trang trí gì?",
+    "answer": "Nhiều phù điêu và tượng đắp nổi như tượng nữ thần nghệ thuật, các dây hoa, hai cây đèn; một số bị dỡ năm 1943 và được phục chế năm 1998."
+  },
+  {
+    "id": "nhahat_kien_thuc_nen_6",
+    "landmark": "Nhà hát Thành phố Hồ Chí Minh",
+    "image_file": "nhahat.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Cửa mặt tiền nhà hát chịu ảnh hưởng của công trình nào?",
+    "answer": "Petit Palais ở Pháp, xây cùng năm."
+  },
+  {
+    "id": "bennharong_kien_thuc_nen_3",
+    "landmark": "Bến Nhà Rồng",
+    "image_file": "bennharong.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Tên gọi Nhà Rồng bắt nguồn từ đâu?",
+    "answer": "Thuyết phổ biến nhất: trên nóc trụ sở hãng vận tải Messageries impériales có gắn đôi rồng lớn bằng đất nung tráng men xanh."
+  },
+  {
+    "id": "bennharong_kien_thuc_nen_4",
+    "landmark": "Bến Nhà Rồng",
+    "image_file": "bennharong.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Trước đây tòa nhà là trụ sở của ai?",
+    "answer": "Trụ sở hãng vận tải Messageries maritimes tại Sài Gòn từ năm 1864 đến năm 1955."
+  },
+  {
+    "id": "bennharong_mo_ta_3",
+    "landmark": "Bến Nhà Rồng",
+    "image_file": "bennharong.jpg",
+    "category": "mo_ta",
+    "question": "Ký tự M.I. trên tòa nhà nghĩa là gì?",
+    "answer": "Viết tắt của Messageries Impériales, đặt ở hai đầu hồi, nhìn thấy từ sông Sài Gòn hoặc từ đường Khánh Hội."
+  },
+  {
+    "id": "bennharong_kien_thuc_nen_5",
+    "landmark": "Bến Nhà Rồng",
+    "image_file": "bennharong.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Bến Nhà Rồng còn có tên gọi nào khác?",
+    "answer": "Sở Ông Năm (vì viên quan năm Domergue chủ trì xây dựng) và Sở Canh tuần tàu biển."
+  },
+  {
+    "id": "bennharong_kien_thuc_nen_6",
+    "landmark": "Bến Nhà Rồng",
+    "image_file": "bennharong.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Đôi rồng trên nóc Nhà Rồng có phải là đôi rồng gốc không?",
+    "answer": "Không. Sau năm 1955, khi mái được tu bổ, 2 con rồng cũ được thay bằng 2 con rồng khác quay đầu ra; từ đó kiến trúc hầu như còn nguyên vẹn."
+  },
+  {
+    "id": "bennharong_nhan_dien_3",
+    "landmark": "Bến Nhà Rồng",
+    "image_file": "bennharong.jpg",
+    "category": "nhan_dien",
+    "question": "Bến Nhà Rồng thuộc phường nào?",
+    "answer": "Phường Xóm Chiếu (xưa là Quận 4), bên sông Sài Gòn."
+  },
+  {
+    "id": "bitexco_mo_ta_3",
+    "landmark": "Bitexco Financial Tower",
+    "image_file": "bitexco.jpg",
+    "category": "mo_ta",
+    "question": "Tổng vốn đầu tư Bitexco là bao nhiêu?",
+    "answer": "Khoảng 220 triệu USD, do tập đoàn Bitexco Group (trụ sở Hà Nội) đầu tư; tòa nhà xây trên diện tích gần 6.100 m²."
+  },
+  {
+    "id": "bitexco_kien_thuc_nen_3",
+    "landmark": "Bitexco Financial Tower",
+    "image_file": "bitexco.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Bitexco có phải tòa nhà cao nhất Việt Nam không?",
+    "answer": "Từng cao nhất Việt Nam khi hoàn thành ngày 31/10/2010, nhưng chỉ khoảng 4 tháng; hiện là công trình cao thứ 4 Việt Nam, sau Landmark 81, Keangnam Hanoi Landmark Tower và Lotte Center Hanoi."
+  },
+  {
+    "id": "bitexco_kien_thuc_nen_4",
+    "landmark": "Bitexco Financial Tower",
+    "image_file": "bitexco.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Bitexco từng là điểm bắn pháo hoa dịp nào?",
+    "answer": "Dịp chào năm mới 2015 và kỷ niệm 40 năm ngày Giải phóng miền Nam, với pháo hoa nghệ thuật kết hợp ánh sáng và laze."
+  },
+  {
+    "id": "landmark81_kien_thuc_nen_3",
+    "landmark": "Landmark 81",
+    "image_file": "landmark81.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Ai thiết kế Landmark 81?",
+    "answer": "Atkins, công ty thiết kế và tư vấn kiến trúc của Anh, từng thiết kế tòa nhà Burj al-Arab."
+  },
+  {
+    "id": "landmark81_mo_ta_3",
+    "landmark": "Landmark 81",
+    "image_file": "landmark81.jpg",
+    "category": "mo_ta",
+    "question": "Thiết kế Landmark 81 lấy cảm hứng từ đâu?",
+    "answer": "Từ những bó tre truyền thống, tượng trưng cho sức mạnh và sự đoàn kết; tòa nhà gồm 36 khối cao khác nhau xếp trong ma trận 6×6."
+  },
+  {
+    "id": "landmark81_kien_thuc_nen_4",
+    "landmark": "Landmark 81",
+    "image_file": "landmark81.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Landmark 81 khởi công và khánh thành khi nào?",
+    "answer": "Khởi công ngày 13 tháng 12 năm 2014, khánh thành ngày 26/07/2018 sau 1.461 ngày thi công."
+  },
+  {
+    "id": "landmark81_mo_ta_4",
+    "landmark": "Landmark 81",
+    "image_file": "landmark81.jpg",
+    "category": "mo_ta",
+    "question": "Đài quan sát của Landmark 81 ở tầng mấy?",
+    "answer": "Tầng 79 đến 81; đài quan sát Skyview khánh thành ngày 28/04/2019."
+  },
+  {
+    "id": "landmark81_mo_ta_5",
+    "landmark": "Landmark 81",
+    "image_file": "landmark81.jpg",
+    "category": "mo_ta",
+    "question": "Trong Landmark 81 có những gì?",
+    "answer": "Trung tâm thương mại Vincom Center (59.000 m²) với rạp chiếu phim, sân trượt băng trong nhà; căn hộ ở tầng 6 đến 40; khách sạn ở các tầng trên và đài quan sát ở tầng 79 đến 81."
+  },
+  {
+    "id": "landmark81_kien_thuc_nen_5",
+    "landmark": "Landmark 81",
+    "image_file": "landmark81.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Landmark 81 cao thứ mấy thế giới?",
+    "answer": "Cao thứ 17 thế giới; cao nhất Việt Nam và cao thứ hai Đông Nam Á (sau Merdeka 118 từ năm 2022)."
+  },
+  {
+    "id": "nguyenhue_kien_thuc_nen_3",
+    "landmark": "Phố đi bộ Nguyễn Huệ",
+    "image_file": "nguyenhue.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Trước đây đường Nguyễn Huệ là gì?",
+    "answer": "Một con kênh tên Kinh Lớn nối sông Sài Gòn với thành Bát Quái, còn gọi là kinh Chợ Vải; năm 1887 được lấp toàn bộ thành đại lộ Charner."
+  },
+  {
+    "id": "nguyenhue_kien_thuc_nen_4",
+    "landmark": "Phố đi bộ Nguyễn Huệ",
+    "image_file": "nguyenhue.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Đường mang tên Nguyễn Huệ từ khi nào?",
+    "answer": "Năm 1955, chính quyền Việt Nam Cộng hòa đổi tên đại lộ Charner thành đại lộ Nguyễn Huệ."
+  },
+  {
+    "id": "nguyenhue_kien_thuc_nen_5",
+    "landmark": "Phố đi bộ Nguyễn Huệ",
+    "image_file": "nguyenhue.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Đường hoa Nguyễn Huệ có từ khi nào?",
+    "answer": "Từ năm 1960 đường có chợ hoa xuân dịp Tết; từ năm 2004 trở thành đường hoa sắp đặt công phu cho khách du xuân thưởng ngoạn."
+  },
+  {
+    "id": "nguyenhue_mo_ta_3",
+    "landmark": "Phố đi bộ Nguyễn Huệ",
+    "image_file": "nguyenhue.jpg",
+    "category": "mo_ta",
+    "question": "Xe cộ có chạy trên phố đi bộ Nguyễn Huệ không?",
+    "answer": "Có, xe vẫn chạy trên hai bên đường của đại lộ, trừ buổi tối thứ Bảy và Chủ nhật."
+  },
+  {
+    "id": "nguyenhue_mo_ta_4",
+    "landmark": "Phố đi bộ Nguyễn Huệ",
+    "image_file": "nguyenhue.jpg",
+    "category": "mo_ta",
+    "question": "Bùng binh Bồn Kèn ở đâu?",
+    "answer": "Ở giao lộ Nguyễn Huệ – Lê Lợi; đây là bùng binh đầu tiên ở Sài Gòn, nơi lính chơi nhạc Tây mỗi chiều thứ bảy; năm 2019 được xây lại thành đài phun nước hình tròn."
+  },
+  {
+    "id": "thaocamvien_kien_thuc_nen_3",
+    "landmark": "Thảo Cầm Viên Sài Gòn",
+    "image_file": "thaocamvien.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Ai là giám đốc đầu tiên của Thảo Cầm Viên?",
+    "answer": "Nhà thực vật học Jean Baptiste Louis Pierre (1833 - 1905), người sáng lập, phụ trách vườn 12 năm (1865 - 1877)."
+  },
+  {
+    "id": "thaocamvien_nhan_dien_3",
+    "landmark": "Thảo Cầm Viên Sài Gòn",
+    "image_file": "thaocamvien.jpg",
+    "category": "nhan_dien",
+    "question": "Cổng Thảo Cầm Viên ở đâu?",
+    "answer": "Có hai cổng: số 2 đường Nguyễn Bỉnh Khiêm và số 1 đường Nguyễn Thị Minh Khai, phường Sài Gòn."
+  },
+  {
+    "id": "thaocamvien_mo_ta_3",
+    "landmark": "Thảo Cầm Viên Sài Gòn",
+    "image_file": "thaocamvien.jpg",
+    "category": "mo_ta",
+    "question": "Thảo Cầm Viên rộng bao nhiêu?",
+    "answer": "Hơn 20 ha, nằm gần hạ lưu kênh Nhiêu Lộc – Thị Nghè."
+  },
+  {
+    "id": "thaocamvien_kien_thuc_nen_5",
+    "landmark": "Thảo Cầm Viên Sài Gòn",
+    "image_file": "thaocamvien.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Đền thờ Vua Hùng trong Thảo Cầm Viên ban đầu là đền gì?",
+    "answer": "Ban đầu là Đền Kỷ niệm, xây năm 1926 cạnh cổng chính để tưởng niệm người Việt tử trận trong Thế chiến thứ nhất; năm 1954 đổi tên Đền Quốc Tổ Hùng Vương, nay là Đền thờ Vua Hùng."
+  },
+  {
+    "id": "thaocamvien_kien_thuc_nen_6",
+    "landmark": "Thảo Cầm Viên Sài Gòn",
+    "image_file": "thaocamvien.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Vườn Bách Thảo đổi tên thành Thảo Cầm Viên vào năm nào?",
+    "answer": "Năm 1956, khi Vườn Bách Thảo được tu sửa, tái thiết và đổi tên là Thảo Cầm Viên Sài Gòn; người dân còn gọi là Sở Thú."
+  },
+  {
+    "id": "diadaocuchi_nhan_dien_3",
+    "landmark": "Địa đạo Củ Chi",
+    "image_file": "diadaocuchi.jpg",
+    "category": "nhan_dien",
+    "question": "Địa đạo Củ Chi cách trung tâm thành phố bao xa?",
+    "answer": "69 km về hướng Tây-Bắc, ở xã An Nhơn Tây."
+  },
+  {
+    "id": "diadaocuchi_mo_ta_3",
+    "landmark": "Địa đạo Củ Chi",
+    "image_file": "diadaocuchi.jpg",
+    "category": "mo_ta",
+    "question": "Địa đạo Củ Chi có mấy tầng, sâu bao nhiêu?",
+    "answer": "3 tầng: tầng một cách mặt đất 3 m, chống được đạn pháo và xe tăng; tầng 2 sâu 5 – 8 m, chống được bom cỡ nhỏ; tầng cuối còn sâu hơn."
+  },
+  {
+    "id": "diadaocuchi_mo_ta_4",
+    "landmark": "Địa đạo Củ Chi",
+    "image_file": "diadaocuchi.jpg",
+    "category": "mo_ta",
+    "question": "Bên trong địa đạo Củ Chi có những gì?",
+    "answer": "Hầm nghỉ, nơi dự trữ vũ khí và lương thực, giếng nước, bếp Hoàng Cầm, hầm chỉ huy, hầm giải phẫu, cả hầm lớn để xem phim, văn nghệ."
+  },
+  {
+    "id": "diadaocuchi_kien_thuc_nen_3",
+    "landmark": "Địa đạo Củ Chi",
+    "image_file": "diadaocuchi.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Địa đạo Củ Chi là di tích quốc gia đặc biệt từ khi nào?",
+    "answer": "Ngày 12 tháng 2 năm 2016; trước đó năm 2015 khu di tích được tặng danh hiệu Anh hùng Lao động."
+  },
+  {
+    "id": "diadaocuchi_kien_thuc_nen_4",
+    "landmark": "Địa đạo Củ Chi",
+    "image_file": "diadaocuchi.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Người dưới địa đạo làm sao để chó nghiệp vụ không phát hiện?",
+    "answer": "Họ đặt xà phòng của Mỹ ở cửa hầm và cửa thông gió nên chó nghiệp vụ không ngửi ra."
+  },
+  {
+    "id": "diadaocuchi_mo_ta_5",
+    "landmark": "Địa đạo Củ Chi",
+    "image_file": "diadaocuchi.jpg",
+    "category": "mo_ta",
+    "question": "Hiện nay địa đạo Củ Chi còn bao nhiêu km?",
+    "answer": "Khoảng 120 km được bảo vệ và đã trở thành điểm du lịch hấp dẫn."
+  },
+  {
+    "id": "chuangochoang_nhan_dien_3",
+    "landmark": "Chùa Ngọc Hoàng",
+    "image_file": "chuangochoang.jpg",
+    "category": "nhan_dien",
+    "question": "Chùa Ngọc Hoàng ở địa chỉ nào?",
+    "answer": "Số 73 đường Mai Thị Lựu, phường Tân Định."
+  },
+  {
+    "id": "chuangochoang_kien_thuc_nen_3",
+    "landmark": "Chùa Ngọc Hoàng",
+    "image_file": "chuangochoang.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Ai xây chùa Ngọc Hoàng?",
+    "answer": "Ông Lưu Minh (pháp danh Lưu Đạo Nguyên), người Quảng Đông, xây vào khoảng đầu thế kỷ 20."
+  },
+  {
+    "id": "chuangochoang_kien_thuc_nen_4",
+    "landmark": "Chùa Ngọc Hoàng",
+    "image_file": "chuangochoang.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Lễ hội lớn nhất của chùa Ngọc Hoàng là gì?",
+    "answer": "Vía Ngọc Hoàng ngày 9 tháng Giêng âm lịch, tương truyền là ngày sinh của Ngọc Hoàng Thượng đế."
+  },
+  {
+    "id": "chuangochoang_kien_thuc_nen_5",
+    "landmark": "Chùa Ngọc Hoàng",
+    "image_file": "chuangochoang.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Tổng thống Mỹ nào từng đến chùa Ngọc Hoàng?",
+    "answer": "Tổng thống Barack Obama, chiều ngày 24/05/2016."
+  },
+  {
+    "id": "chuangochoang_kien_thuc_nen_6",
+    "landmark": "Chùa Ngọc Hoàng",
+    "image_file": "chuangochoang.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Chùa Ngọc Hoàng được công nhận di tích khi nào?",
+    "answer": "Ngày 15 tháng 10 năm 1994, là di tích kiến trúc nghệ thuật cấp quốc gia."
+  },
+  {
+    "id": "chuangochoang_mo_ta_3",
+    "landmark": "Chùa Ngọc Hoàng",
+    "image_file": "chuangochoang.jpg",
+    "category": "mo_ta",
+    "question": "Cổng tam quan chùa Ngọc Hoàng có gì đặc biệt?",
+    "answer": "Đường nét uốn lượn hình sóng nước của hai con rồng theo tư thế \"tranh châu\"; khuôn viên chùa rộng khoảng 2.300 m2."
+  },
+  {
+    "id": "chuabathienhau_nhan_dien_3",
+    "landmark": "Chùa Bà Thiên Hậu",
+    "image_file": "chuabathienhau.jpg",
+    "category": "nhan_dien",
+    "question": "Chùa Bà Thiên Hậu ở địa chỉ nào?",
+    "answer": "Số 710 đường Nguyễn Trãi, phường Chợ Lớn (Quận 5 cũ); tên chính thức là Hội quán Tuệ Thành."
+  },
+  {
+    "id": "chuabathienhau_kien_thuc_nen_3",
+    "landmark": "Chùa Bà Thiên Hậu",
+    "image_file": "chuabathienhau.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Ngày hội chính của chùa Bà Thiên Hậu là ngày nào?",
+    "answer": "Ngày vía Bà 23 tháng 3 âm lịch, có Lễ tắm Bà đêm trước và Lễ rước Bà quanh các đường phố."
+  },
+  {
+    "id": "chuabathienhau_mo_ta_3",
+    "landmark": "Chùa Bà Thiên Hậu",
+    "image_file": "chuabathienhau.jpg",
+    "category": "mo_ta",
+    "question": "Tượng gốm trên mái chùa Bà Thiên Hậu do đâu làm?",
+    "answer": "Do 2 lò gốm Bửu Nguyên và Đồng Hòa sản xuất năm 1908."
+  },
+  {
+    "id": "chuabathienhau_mo_ta_4",
+    "landmark": "Chùa Bà Thiên Hậu",
+    "image_file": "chuabathienhau.jpg",
+    "category": "mo_ta",
+    "question": "Tượng Bà Thiên Hậu trong chùa làm bằng gì?",
+    "answer": "Tạc từ 1 khối gỗ nguyên cao 1m, vốn được thờ ở Biên Hòa, đến năm 1836 mới chuyển về chùa."
+  },
+  {
+    "id": "chuabathienhau_mo_ta_5",
+    "landmark": "Chùa Bà Thiên Hậu",
+    "image_file": "chuabathienhau.jpg",
+    "category": "mo_ta",
+    "question": "Kiến trúc chùa Bà Thiên Hậu có hình gì?",
+    "answer": "Hình ấn: 4 ngôi nhà liên kết thành mặt bằng hình chữ \"khẩu\" hoặc chữ \"quốc\", ở giữa có giếng trời (thiên tỉnh)."
+  },
+  {
+    "id": "chuabathienhau_mo_ta_6",
+    "landmark": "Chùa Bà Thiên Hậu",
+    "image_file": "chuabathienhau.jpg",
+    "category": "mo_ta",
+    "question": "Chùa Bà Thiên Hậu có bao nhiêu cổ vật?",
+    "answer": "Khoảng 400 đồ cổ, trong đó có 2 đại đồng chung đúc năm 1796 và 1830."
+  },
+  {
+    "id": "baotangchungtich_nhan_dien_3",
+    "landmark": "Bảo tàng Chứng tích Chiến tranh",
+    "image_file": "baotangchungtich.jpg",
+    "category": "nhan_dien",
+    "question": "Bảo tàng Chứng tích Chiến tranh ở địa chỉ nào?",
+    "answer": "Số 28 đường Võ Văn Tần, phường Xuân Hòa."
+  },
+  {
+    "id": "baotangchungtich_mo_ta_3",
+    "landmark": "Bảo tàng Chứng tích Chiến tranh",
+    "image_file": "baotangchungtich.jpg",
+    "category": "mo_ta",
+    "question": "Bảo tàng Chứng tích lưu giữ bao nhiêu hiện vật?",
+    "answer": "Hơn 20.000 tài liệu, hiện vật và phim ảnh; hơn 1.500 trong số đó được trưng bày ở 9 chuyên đề thường xuyên."
+  },
+  {
+    "id": "baotangchungtich_mo_ta_4",
+    "landmark": "Bảo tàng Chứng tích Chiến tranh",
+    "image_file": "baotangchungtich.jpg",
+    "category": "mo_ta",
+    "question": "Mỗi năm Bảo tàng Chứng tích đón bao nhiêu lượt khách?",
+    "answer": "Trên 1 triệu lượt mỗi năm; trong 50 năm (1975 - 2025) đã đón hơn 23 triệu lượt, trong đó hơn 11 triệu lượt khách quốc tế."
+  },
+  {
+    "id": "baotangchungtich_kien_thuc_nen_3",
+    "landmark": "Bảo tàng Chứng tích Chiến tranh",
+    "image_file": "baotangchungtich.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Thời nhà Nguyễn khu đất Bảo tàng Chứng tích là gì?",
+    "answer": "Vị trí chùa Khải Tường, nơi sinh của hoàng tử Nguyễn Phúc Đảm (vua Minh Mạng sau này); năm 1880 chính quyền Pháp phá bỏ chùa."
+  },
+  {
+    "id": "baotangchungtich_kien_thuc_nen_4",
+    "landmark": "Bảo tàng Chứng tích Chiến tranh",
+    "image_file": "baotangchungtich.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Bảo tàng Chứng tích là thành viên của tổ chức nào?",
+    "answer": "Hệ thống Bảo tàng vì hòa bình thế giới và Hội đồng các bảo tàng thế giới (ICOM); bảo tàng trực thuộc Sở Văn hóa và Thể thao Thành phố Hồ Chí Minh."
+  },
+  {
+    "id": "baotanglichsu_nhan_dien_3",
+    "landmark": "Bảo tàng Lịch sử Thành phố Hồ Chí Minh",
+    "image_file": "baotanglichsu.jpg",
+    "category": "nhan_dien",
+    "question": "Bảo tàng Lịch sử ở địa chỉ nào?",
+    "answer": "Số 2 đường Nguyễn Bỉnh Khiêm, phường Sài Gòn, trong khuôn viên Thảo Cầm Viên Sài Gòn."
+  },
+  {
+    "id": "baotanglichsu_kien_thuc_nen_3",
+    "landmark": "Bảo tàng Lịch sử Thành phố Hồ Chí Minh",
+    "image_file": "baotanglichsu.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Ai thiết kế tòa nhà Bảo tàng Lịch sử?",
+    "answer": "Kiến trúc sư người Pháp Auguste Delaval (1875-1962), theo lối kiến trúc \"Đông Dương cách tân\"."
+  },
+  {
+    "id": "baotanglichsu_kien_thuc_nen_4",
+    "landmark": "Bảo tàng Lịch sử Thành phố Hồ Chí Minh",
+    "image_file": "baotanglichsu.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Bảo tàng Lịch sử mở cửa đón công chúng lần đầu khi nào?",
+    "answer": "Ngày 1 tháng 1 năm 1929; khi đó bảo tàng có 2.893 cổ vật, chủ yếu là bộ sưu tập của Holbé."
+  },
+  {
+    "id": "baotanglichsu_mo_ta_3",
+    "landmark": "Bảo tàng Lịch sử Thành phố Hồ Chí Minh",
+    "image_file": "baotanglichsu.jpg",
+    "category": "mo_ta",
+    "question": "Phần giữa Bảo tàng Lịch sử có kiến trúc gì đặc biệt?",
+    "answer": "Một khối bát giác với 2 nóc mái lợp ngói ống, trang trí hình phụng, rồng cách điệu; trên cùng là 4 quả cầu nhỏ dần chồng lên nhau."
+  },
+  {
+    "id": "baotanglichsu_mo_ta_4",
+    "landmark": "Bảo tàng Lịch sử Thành phố Hồ Chí Minh",
+    "image_file": "baotanglichsu.jpg",
+    "category": "mo_ta",
+    "question": "Bảo tàng Lịch sử có trưng bày xác ướp không?",
+    "answer": "Có, bảo tàng có chuyên đề về xác ướp Xóm Cải ở Sài Gòn vào thế kỷ 19."
+  },
+  {
+    "id": "baotanglichsu_kien_thuc_nen_5",
+    "landmark": "Bảo tàng Lịch sử Thành phố Hồ Chí Minh",
+    "image_file": "baotanglichsu.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Bảo tàng mang tên Bảo tàng Lịch sử Thành phố Hồ Chí Minh từ khi nào?",
+    "answer": "Từ ngày 26 tháng 8 năm 1979; sau một thời gian mang tên khác, năm 2013 bảo tàng trở lại tên này."
+  },
+  {
+    "id": "kenhnhieuloc_mo_ta_8",
+    "landmark": "Kênh Nhiêu Lộc – Thị Nghè",
+    "image_file": "kenhnhieuloc.jpg",
+    "category": "mo_ta",
+    "question": "Lưu vực thoát nước của kênh Nhiêu Lộc gồm những gì?",
+    "answer": "Khoảng 33 km², gồm kênh chính, cống bao thu gom nước thải hai bờ và các công trình tiêu thoát nước đô thị."
+  },
+  {
+    "id": "kenhnhieuloc_mo_ta_9",
+    "landmark": "Kênh Nhiêu Lộc – Thị Nghè",
+    "image_file": "kenhnhieuloc.jpg",
+    "category": "mo_ta",
+    "question": "Kênh Nhiêu Lộc có những chi lưu nào?",
+    "answer": "Rạch Xuyên Tâm (nối kênh với sông Vàm Thuật), rạch Văn Thánh và rạch Phan Văn Hân."
+  },
+  {
+    "id": "kenhnhieuloc_kien_thuc_nen_8",
+    "landmark": "Kênh Nhiêu Lộc – Thị Nghè",
+    "image_file": "kenhnhieuloc.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Ngày xưa kênh dùng để làm gì?",
+    "answer": "Trước khi giao thông đường bộ phát triển, kênh là tuyến chở hàng giữa các chợ Thị Nghè, Ông Tạ và Hòa Hưng; dưới thời Nguyễn còn là đường thoát nước, phòng tuyến quân sự và ranh giới của Sài Gòn."
+  },
+  {
+    "id": "kenhnhieuloc_kien_thuc_nen_9",
+    "landmark": "Kênh Nhiêu Lộc – Thị Nghè",
+    "image_file": "kenhnhieuloc.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Lũy Bán Bích liên quan gì đến rạch Thị Nghè?",
+    "answer": "Năm 1772, Nguyễn Cửu Đàm cho đắp lũy Bán Bích dài hơn 8 km, nối hai đầu rạch Bến Nghé và rạch Thị Nghè."
+  },
+  {
+    "id": "kenhnhieuloc_kien_thuc_nen_10",
+    "landmark": "Kênh Nhiêu Lộc – Thị Nghè",
+    "image_file": "kenhnhieuloc.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Thời chính quyền Sài Gòn kênh còn có tên gì?",
+    "answer": "Kênh Trương Minh Giảng, vì chảy qua cây cầu cùng tên."
+  },
+  {
+    "id": "kenhnhieuloc_kien_thuc_nen_11",
+    "landmark": "Kênh Nhiêu Lộc – Thị Nghè",
+    "image_file": "kenhnhieuloc.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Sự cố cá chết trên kênh xảy ra thế nào?",
+    "answer": "Giữa tháng 5 năm 2016, hơn 70 tấn cá chết do ô nhiễm hữu cơ và khí độc sau mưa lớn đầu mùa; năm 2018 hai trạm quan trắc tự động được lắp trên kênh."
+  },
+  {
+    "id": "kenhnhieuloc_mo_ta_10",
+    "landmark": "Kênh Nhiêu Lộc – Thị Nghè",
+    "image_file": "kenhnhieuloc.jpg",
+    "category": "mo_ta",
+    "question": "Dự án cải tạo kênh đã làm những gì?",
+    "answer": "Nạo vét khoảng 1,05 triệu m³ bùn đất, gia cố 18 km bờ kênh bằng tấm bê tông và lắp 9 km cống thu nước thải đường kính 2,5–3 m."
+  },
+  {
+    "id": "kenhnhieuloc_mo_ta_11",
+    "landmark": "Kênh Nhiêu Lộc – Thị Nghè",
+    "image_file": "kenhnhieuloc.jpg",
+    "category": "mo_ta",
+    "question": "Cải tạo kênh giúp giảm ngập cho bao nhiêu hộ dân?",
+    "answer": "96.000 hộ gia đình, khoảng 400.000 người; 240.000 hộ với khoảng 1,2 triệu người có hệ thống thu gom nước thải tập trung."
+  },
+  {
+    "id": "kenhnhieuloc_kien_thuc_nen_12",
+    "landmark": "Kênh Nhiêu Lộc – Thị Nghè",
+    "image_file": "kenhnhieuloc.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Giai đoạn 2 của dự án kênh Nhiêu Lộc làm gì?",
+    "answer": "Xây nhà máy xử lý nước thải thu gom từ lưu vực Nhiêu Lộc – Thị Nghè và một phần Quận 2 cũ, công suất thiết kế 480.000 m³/ngày đêm."
+  },
+  {
+    "id": "kenhnhieuloc_mo_ta_12",
+    "landmark": "Kênh Nhiêu Lộc – Thị Nghè",
+    "image_file": "kenhnhieuloc.jpg",
+    "category": "mo_ta",
+    "question": "Có cầu đi bộ qua kênh không?",
+    "answer": "Có, tháng 6 năm 2024 một cầu đi bộ bắc qua kênh ở đoạn giữa cầu Điện Biên Phủ và cầu Thị Nghè hoàn thành."
+  },
+  {
+    "id": "kenhnhieuloc_mo_ta_13",
+    "landmark": "Kênh Nhiêu Lộc – Thị Nghè",
+    "image_file": "kenhnhieuloc.jpg",
+    "category": "mo_ta",
+    "question": "Thuyền du lịch trên kênh có vướng cầu thấp không?",
+    "answer": "Có, các cầu Thị Nghè 1, Điện Biên Phủ 1 và 2, Trần Khánh Dư và Lê Văn Sỹ có tĩnh không thấp; các vị trí này có cảnh báo và báo hiệu giao thông."
+  },
+  {
+    "id": "congvienlethirieng_kien_thuc_nen_6",
+    "landmark": "Công viên Văn hóa Lê Thị Riêng",
+    "image_file": "congvienlethirieng.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Bà Lê Thị Riêng hy sinh thế nào?",
+    "answer": "Bà bị xử bắn sau khi bị giam tại Chí Hòa trong Tết Mậu Thân 1968 và từng được an táng tại khu nghĩa địa này."
+  },
+  {
+    "id": "congvienlethirieng_kien_thuc_nen_7",
+    "landmark": "Công viên Văn hóa Lê Thị Riêng",
+    "image_file": "congvienlethirieng.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Để xây công viên phải giải tỏa những gì?",
+    "answer": "Giải tỏa Nghĩa địa Đô Thành và quy tập hài cốt, đồng thời giải tỏa 83 hộ dân để mở đường từ Cách Mạng Tháng Tám đến cư xá Bắc Hải, nay là đường Trường Sơn."
+  },
+  {
+    "id": "congvienlethirieng_mo_ta_9",
+    "landmark": "Công viên Văn hóa Lê Thị Riêng",
+    "image_file": "congvienlethirieng.jpg",
+    "category": "mo_ta",
+    "question": "Trong công viên có những công trình tưởng niệm nào?",
+    "answer": "Nhà truyền thống, nhà bia ghi danh liệt sĩ quận 10 cũ, bia tưởng niệm liệt sĩ Tết Mậu Thân 1968 và bia tưởng niệm Trần Phú."
+  },
+  {
+    "id": "congvienlethirieng_mo_ta_10",
+    "landmark": "Công viên Văn hóa Lê Thị Riêng",
+    "image_file": "congvienlethirieng.jpg",
+    "category": "mo_ta",
+    "question": "Bia Trần Phú trong công viên trông thế nào?",
+    "answer": "Bia tạc bằng đá hoa cương, có chân dung Trần Phú và câu nói của ông trước lúc hy sinh."
+  },
+  {
+    "id": "congvienlethirieng_kien_thuc_nen_8",
+    "landmark": "Công viên Văn hóa Lê Thị Riêng",
+    "image_file": "congvienlethirieng.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Việc tìm hài cốt liệt sĩ trong công viên diễn ra ra sao?",
+    "answer": "Cuối tháng 6 năm 2026, đào thăm dò phát hiện một rãnh dài khoảng 25 m, rộng khoảng 3 m với 5 bộ hài cốt; tháng 7 năm 2026 xác định được danh tính liệt sĩ Huỳnh Văn Quên."
+  },
+  {
+    "id": "congvienlethirieng_kien_thuc_nen_9",
+    "landmark": "Công viên Văn hóa Lê Thị Riêng",
+    "image_file": "congvienlethirieng.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Tượng Địa Tạng trong nghĩa trang cũ giờ ở đâu?",
+    "answer": "Tượng do nhà điêu khắc Mai Lân làm bằng đá Italia đen, đặt trong nghĩa trang từ đầu thập niên 1970; ngày 23 tháng 8 năm 1986 tượng được di dời về Quan Âm tu viện ở Biên Hòa, Đồng Nai."
+  },
+  {
+    "id": "congvienlethirieng_mo_ta_11",
+    "landmark": "Công viên Văn hóa Lê Thị Riêng",
+    "image_file": "congvienlethirieng.jpg",
+    "category": "mo_ta",
+    "question": "Công viên có những dịch vụ kinh doanh nào?",
+    "answer": "Năm 2026 khoảng 20% diện tích được khai thác cho khu vui chơi trẻ em, nhà sách và quầy ăn uống."
+  },
+  {
+    "id": "congvienlethirieng_kien_thuc_nen_10",
+    "landmark": "Công viên Văn hóa Lê Thị Riêng",
+    "image_file": "congvienlethirieng.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Công viên có từng bị đề xuất đổi thành công viên chuyên đề không?",
+    "answer": "Có, nhưng năm 2013 Ủy ban nhân dân Thành phố không chấp thuận và yêu cầu xử lý sai phạm; quận 10 cũ sau đó tháo dỡ một số công trình, quầy tạm để trồng thêm cây xanh."
+  },
+  {
+    "id": "rungsaccangio_mo_ta_9",
+    "landmark": "Rừng Sác Cần Giờ",
+    "image_file": "rungsaccangio.jpg",
+    "category": "mo_ta",
+    "question": "Rừng Cần Giờ có những loài bò sát quý hiếm nào?",
+    "answer": "11 loài bò sát có tên trong sách đỏ Việt Nam như tắc kè, kỳ đà nước, trăn đất, trăn gấm, rắn hổ chúa, vích và cá sấu hoa cà."
+  },
+  {
+    "id": "rungsaccangio_mo_ta_10",
+    "landmark": "Rừng Sác Cần Giờ",
+    "image_file": "rungsaccangio.jpg",
+    "category": "mo_ta",
+    "question": "Ở Rừng Sác có bao nhiêu loài cá?",
+    "answer": "Trên 130 loài cá, cùng trên 700 loài động vật thủy sinh không xương sống."
+  },
+  {
+    "id": "rungsaccangio_kien_thuc_nen_6",
+    "landmark": "Rừng Sác Cần Giờ",
+    "image_file": "rungsaccangio.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Ai trồng lại rừng Cần Giờ?",
+    "answer": "Năm 1979 thành phố lập Lâm trường Duyên Hải để khôi phục hệ sinh thái ngập mặn; lực lượng thanh niên xung phong thành phố và nhân dân Cần Giờ góp công rất lớn."
+  },
+  {
+    "id": "rungsaccangio_kien_thuc_nen_7",
+    "landmark": "Rừng Sác Cần Giờ",
+    "image_file": "rungsaccangio.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Bao nhiêu chiến sĩ đặc công Rừng Sác đã hy sinh?",
+    "answer": "Trong hơn 1.000 lính có 860 người hy sinh; 542 chiến sĩ đến nay vẫn chưa tìm thấy thi hài."
+  },
+  {
+    "id": "rungsaccangio_kien_thuc_nen_8",
+    "landmark": "Rừng Sác Cần Giờ",
+    "image_file": "rungsaccangio.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Khu du lịch Vàm Sát được thế giới công nhận gì?",
+    "answer": "Tháng 2/2003, Vàm Sát được công nhận là một trong hai khu du lịch sinh thái phát triển bền vững của thế giới ở Việt Nam."
+  },
+  {
+    "id": "rungsaccangio_mo_ta_11",
+    "landmark": "Rừng Sác Cần Giờ",
+    "image_file": "rungsaccangio.jpg",
+    "category": "mo_ta",
+    "question": "Vì sao hệ sinh thái rừng Cần Giờ đặc biệt?",
+    "answer": "Đây là hệ sinh thái trung gian giữa thủy vực và trên cạn, giữa nước ngọt và nước mặn; rừng nhận nhiều phù sa từ sông Đồng Nai cùng ảnh hưởng của biển và thủy triều."
+  },
+  {
+    "id": "rungsaccangio_mo_ta_12",
+    "landmark": "Rừng Sác Cần Giờ",
+    "image_file": "rungsaccangio.jpg",
+    "category": "mo_ta",
+    "question": "Rừng Cần Giờ có giáp biển không?",
+    "answer": "Có, phía Nam giáp biển Đông với nước trong xanh, bờ cát mịn; khu sinh thái ven biển đang được xây dựng thành khu du lịch hiện đại."
+  },
+  {
+    "id": "dentranhungdao_mo_ta_9",
+    "landmark": "Đền thờ Trần Hưng Đạo",
+    "image_file": "dentranhungdao.jpg",
+    "category": "mo_ta",
+    "question": "Linh vật trước cổng đền là gì?",
+    "answer": "Hiện chỉ có tượng ông Hổ (cọp), linh vật bản địa của người Việt; đôi sư tử đá Trung Quốc trước đây đã bị xem là linh vật ngoại lai và đưa ra khỏi đền."
+  },
+  {
+    "id": "dentranhungdao_mo_ta_10",
+    "landmark": "Đền thờ Trần Hưng Đạo",
+    "image_file": "dentranhungdao.jpg",
+    "category": "mo_ta",
+    "question": "Mặt trong cổng đền có chữ gì?",
+    "answer": "Bốn chữ triện \"Trần Triều Hiển Thánh\"."
+  },
+  {
+    "id": "dentranhungdao_mo_ta_11",
+    "landmark": "Đền thờ Trần Hưng Đạo",
+    "image_file": "dentranhungdao.jpg",
+    "category": "mo_ta",
+    "question": "Trong sân đền có tượng gì?",
+    "answer": "Ở đầu sân có một pho tượng Trần Hưng Đạo bằng xi măng cốt sắt."
+  },
+  {
+    "id": "dentranhungdao_mo_ta_12",
+    "landmark": "Đền thờ Trần Hưng Đạo",
+    "image_file": "dentranhungdao.jpg",
+    "category": "mo_ta",
+    "question": "Tiền điện của đền bày những gì?",
+    "answer": "Tàn lọng, đồ bát bửu, đôi hạc, ngựa hồng, ngựa bạch, xương sườn cá ông dài gần 3 m, cùng nhiều tác phẩm chạm gỗ sơn son thiếp vàng."
+  },
+  {
+    "id": "dentranhungdao_mo_ta_13",
+    "landmark": "Đền thờ Trần Hưng Đạo",
+    "image_file": "dentranhungdao.jpg",
+    "category": "mo_ta",
+    "question": "Bức hoành phi trên tượng Trần Hưng Đạo ghi gì?",
+    "answer": "\"Nam Quốc Cơ Công\" (Công trạng xây dựng nền móng nước Nam), hai bên có chữ \"Đại nghĩa\" và \"Chí trung\"."
+  },
+  {
+    "id": "dentranhungdao_mo_ta_14",
+    "landmark": "Đền thờ Trần Hưng Đạo",
+    "image_file": "dentranhungdao.jpg",
+    "category": "mo_ta",
+    "question": "Nhà trưng bày lịch sử đời Trần ở đền có gì?",
+    "answer": "Nằm bên phải sân đền, trưng bày một số hiện vật như văn bản, bản đồ, đoạn trích bài hịch tướng sĩ của Trần Hưng Đạo."
+  },
+  {
+    "id": "chuagiacvien_nhan_dien_4",
+    "landmark": "Chùa Giác Viên",
+    "image_file": "chuagiacvien.jpg",
+    "category": "nhan_dien",
+    "question": "Chùa Giác Viên cách chùa Giác Lâm bao xa?",
+    "answer": "Khoảng 2 km; thời trùng tu chùa Giác Lâm, gỗ được đỗ ở bến nay là chỗ chùa Giác Viên rồi chở về Giác Lâm bằng xe trâu."
+  },
+  {
+    "id": "chuagiacvien_mo_ta_7",
+    "landmark": "Chùa Giác Viên",
+    "image_file": "chuagiacvien.jpg",
+    "category": "mo_ta",
+    "question": "Bàn thờ Tổ ở chùa Giác Viên có tượng ai?",
+    "answer": "Ba tượng chân dung của ba vị trụ trì: Tiên Giác-Hải Tịnh, Như Nhu-Chân Không và Như Phòng-Hoằng Nghĩa."
+  },
+  {
+    "id": "chuagiacvien_kien_thuc_nen_7",
+    "landmark": "Chùa Giác Viên",
+    "image_file": "chuagiacvien.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Cây mai cổ ở chùa Giác Viên có nguồn gốc từ đâu?",
+    "answer": "Theo sách Gia Định xưa, gốc mai này lấy giống từ cây mai của ông Mạc Cửu đem từ Trung Quốc sang Việt Nam."
+  },
+  {
+    "id": "chuagiacvien_kien_thuc_nen_8",
+    "landmark": "Chùa Giác Viên",
+    "image_file": "chuagiacvien.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Chùa Giác Viên từng có cơ sở học tập gì?",
+    "answer": "Cơ sở học tập khoa ứng phú, do Hòa thượng Tiên Giác-Hải Tịnh cho đặt tại chùa năm 1852."
+  },
+  {
+    "id": "chuaphungson_mo_ta_6",
+    "landmark": "Chùa Phụng Sơn",
+    "image_file": "chuaphungson.jpg",
+    "category": "mo_ta",
+    "question": "Bên trong chùa Phụng Sơn chia làm mấy khu?",
+    "answer": "Hai khu: phía trước là chính điện, cách một sân lộ thiên, phía sau là nhà giảng; hai bên sân có đông lang và tây lang."
+  },
+  {
+    "id": "chuaphungson_mo_ta_7",
+    "landmark": "Chùa Phụng Sơn",
+    "image_file": "chuaphungson.jpg",
+    "category": "mo_ta",
+    "question": "Chùa Phụng Sơn có những pho tượng quý nào?",
+    "answer": "Bộ Di Đà Tam Tôn, bộ Ngũ Hiền thượng, pho tượng Phật bằng đá và tượng Tiêu Diện."
+  },
+  {
+    "id": "chuaphungson_kien_thuc_nen_9",
+    "landmark": "Chùa Phụng Sơn",
+    "image_file": "chuaphungson.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Chùa Phụng Sơn đã trùng tu những lần nào?",
+    "answer": "Am lá được xây cất lại năm 1904; sau đó có hai lần trùng tu lớn: thời hòa thượng Huệ Minh trụ trì (1904 - 1915) và năm 1960."
+  },
+  {
+    "id": "chuaphungson_mo_ta_8",
+    "landmark": "Chùa Phụng Sơn",
+    "image_file": "chuaphungson.jpg",
+    "category": "mo_ta",
+    "question": "Cảnh quanh chùa Phụng Sơn ngày nay thế nào?",
+    "answer": "Khuôn viên bị lấn chiếm, hào nước bị rác lấp cạn và bàu sen bị thu hẹp bởi nhà cửa quanh bờ, nên chùa mất đi nhiều vẻ đẹp thiên nhiên."
+  },
+  {
+    "id": "hoiquannhiphu_kien_thuc_nen_8",
+    "landmark": "Hội quán Nhị Phủ",
+    "image_file": "hoiquannhiphu.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Hội quán Nhị Phủ liên quan gì đến hội quán Ôn Lăng và Hà Chương?",
+    "answer": "Về sau nhóm Tuyền Châu lập thêm Hội quán Ôn Lăng (1740), nhóm Chương Châu lập Hội quán Hà Chương (1809), cách miếu Nhị Phủ không xa."
+  },
+  {
+    "id": "hoiquannhiphu_mo_ta_7",
+    "landmark": "Hội quán Nhị Phủ",
+    "image_file": "hoiquannhiphu.jpg",
+    "category": "mo_ta",
+    "question": "Khám thờ ông Bổn có gì đặc biệt?",
+    "answer": "Làm bằng gỗ năm 1894, sơn son thiếp vàng, chạm lưỡng long tranh châu, ngô đồng, phượng, lân, xen hoa văn đồng tiền, chữ thọ, tôm, cua, cá."
+  },
+  {
+    "id": "hoiquannhiphu_mo_ta_8",
+    "landmark": "Hội quán Nhị Phủ",
+    "image_file": "hoiquannhiphu.jpg",
+    "category": "mo_ta",
+    "question": "Ngoài ông Bổn, hội quán còn thờ những ai?",
+    "answer": "Ngọc Hoàng Thượng đế, Quảng Trạch Tôn Vương, Quảng Đại Tôn Vương, Thái Tuế, Quan Công, Bồ-tát Quan Thế Âm, Chúa Sanh nương nương, Hoa Phấn phu nhân và nhiều vị thần khác."
+  },
+  {
+    "id": "hoiquannhiphu_mo_ta_9",
+    "landmark": "Hội quán Nhị Phủ",
+    "image_file": "hoiquannhiphu.jpg",
+    "category": "mo_ta",
+    "question": "Cột trong hội quán cao bao nhiêu?",
+    "answer": "Có cột gỗ cao đến 7m, chân cột kê trên đế đá chạm trổ; công trình kết hợp điêu khắc gỗ, đá và gạch ngói."
+  },
+  {
+    "id": "khachsancaravelle_kien_thuc_nen_10",
+    "landmark": "Khách sạn Caravelle",
+    "image_file": "khachsancaravelle.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Nước nào từng đặt đại sứ quán trong khách sạn Caravelle?",
+    "answer": "Úc và New Zealand từng thuê một căn trong tòa cao ốc làm đại sứ quán; tầng bảy là đại sứ quán của Úc."
+  },
+  {
+    "id": "khachsancaravelle_kien_thuc_nen_11",
+    "landmark": "Khách sạn Caravelle",
+    "image_file": "khachsancaravelle.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Ai góp vốn xây khách sạn Caravelle?",
+    "answer": "Hãng Catinat Foncier mua lại khu đất và cho góp vốn, trong đó có hãng hàng không Air France và Giáo hội Công giáo Việt Nam."
+  },
+  {
+    "id": "khachsancaravelle_kien_thuc_nen_12",
+    "landmark": "Khách sạn Caravelle",
+    "image_file": "khachsancaravelle.jpg",
+    "category": "kien_thuc_nen",
+    "question": "Vì sao tòa nhà năm 1959 của Caravelle không bị phá?",
+    "answer": "Sau năm 1992 ban quản lý mới muốn phá xây lại, nhưng Giáo hội Công giáo Việt Nam — một cổ đông lớn — phản đối; cuối cùng cao ốc 24 tầng mới được xây (hoàn tất 1997) còn tòa nhà năm 1959 được giữ nguyên."
+  },
+  {
+    "id": "khachsancaravelle_mo_ta_5",
+    "landmark": "Khách sạn Caravelle",
+    "image_file": "khachsancaravelle.jpg",
+    "category": "mo_ta",
+    "question": "Tầng tám của khách sạn Caravelle xưa có gì?",
+    "answer": "Quán Jerome, với thang máy, máy lạnh, nước nóng, điện thoại; tầng tám và chín là nhà hàng."
+  }
+]

@@ -1,0 +1,141 @@
+{
+ "config": {
+  "unfreeze_blocks": 4,
+  "scale": 20.0,
+  "margin": 0.2,
+  "bg_weight": 3.0,
+  "lr_backbone": 1e-05,
+  "lr_head": 0.001,
+  "epochs": 15,
+  "samples_per_epoch": 1200,
+  "batch": 32,
+  "crop_scale": [
+   0.4,
+   1.0
+  ],
+  "seed": 0
+ },
+ "train_log": [
+  {
+   "epoch": 1,
+   "loss": 6.9819,
+   "train_acc": 0.0183
+  },
+  {
+   "epoch": 2,
+   "loss": 2.6653,
+   "train_acc": 0.4658
+  },
+  {
+   "epoch": 3,
+   "loss": 1.4542,
+   "train_acc": 0.69
+  },
+  {
+   "epoch": 4,
+   "loss": 0.7806,
+   "train_acc": 0.83
+  },
+  {
+   "epoch": 5,
+   "loss": 0.5443,
+   "train_acc": 0.8817
+  },
+  {
+   "epoch": 6,
+   "loss": 0.4366,
+   "train_acc": 0.915
+  },
+  {
+   "epoch": 7,
+   "loss": 0.3852,
+   "train_acc": 0.9075
+  },
+  {
+   "epoch": 8,
+   "loss": 0.2704,
+   "train_acc": 0.9433
+  },
+  {
+   "epoch": 9,
+   "loss": 0.2732,
+   "train_acc": 0.9392
+  },
+  {
+   "epoch": 10,
+   "loss": 0.228,
+   "train_acc": 0.9433
+  },
+  {
+   "epoch": 11,
+   "loss": 0.2467,
+   "train_acc": 0.9417
+  },
+  {
+   "epoch": 12,
+   "loss": 0.2251,
+   "train_acc": 0.9492
+  },
+  {
+   "epoch": 13,
+   "loss": 0.2175,
+   "train_acc": 0.9475
+  },
+  {
+   "epoch": 14,
+   "loss": 0.1993,
+   "train_acc": 0.9442
+  },
+  {
+   "epoch": 15,
+   "loss": 0.1888,
+   "train_acc": 0.9567
+  }
+ ],
+ "train_minutes": 35.2,
+ "validation": {
+  "dinov2-small (gốc)": {
+   "thresholds": {
+    "fusion_weight": 0.5,
+    "accept_score": 0.561582,
+    "accept_margin": 0.055425,
+    "require_agreement": false,
+    "background_margin": -0.020265
+   },
+   "known_acc": 0.7252,
+   "known_acc_ci": [
+    0.643,
+    0.794
+   ],
+   "false_reject": 0.2519,
+   "closed_set_top1": 0.855,
+   "fpr": 0.0632,
+   "balanced": 0.831,
+   "auroc_score": 0.7832,
+   "auroc_margin": 0.8509
+  },
+  "dinov2-small fine-tune": {
+   "thresholds": {
+    "fusion_weight": 1.0,
+    "accept_score": 0.694643,
+    "accept_margin": 0.085198,
+    "require_agreement": false,
+    "background_margin": null
+   },
+   "known_acc": 0.8015,
+   "known_acc_ci": [
+    0.725,
+    0.861
+   ],
+   "false_reject": 0.1679,
+   "closed_set_top1": 0.8931,
+   "fpr": 0.1053,
+   "balanced": 0.8481,
+   "auroc_score": 0.8434,
+   "auroc_margin": 0.8744
+  }
+ },
+ "rule": "đổi khi cân bằng Validation hơn >= 0.02 và AUROC margin không kém",
+ "adopt": false,
+ "model_dir": "artifacts/dinov2_ft"
+}

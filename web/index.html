@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<!--
+  HCM TourVQA — giao diện web (thư mục web/: index.html + style.css + app.js).
+  Cách dùng: chạy máy chủ AI `python web_app.py` (hoặc `python start_ai.py`), rồi
+    - mở http://127.0.0.1:5000 (máy chủ trả các file trong web/), hoặc
+    - bấm đúp mở thẳng web/index.html; ô "Máy chủ AI" mặc định http://127.0.0.1:5000.
+  Nhận diện ảnh và trả lời chạy ở máy chủ Python (CLIP, DINOv2, MiniLM) — trang này chỉ gửi ảnh + câu hỏi.
+-->
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Chụp hoặc chọn ảnh một địa điểm ở TP.HCM rồi hỏi: đây là đâu, giờ mở cửa, giá vé, lịch sử, kiến trúc.">
+<meta name="theme-color" content="#F4EFE4">
+<title>Hỏi đáp địa danh Sài Gòn</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,600;0,700;1,600&family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="grid-band" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true">◈</div>
+      <div>
+        <h1>Hỏi đáp địa danh <em>Sài Gòn</em></h1>
+        <p class="tagline">Chụp hoặc chọn ảnh một địa điểm ở TP.HCM, rồi hỏi điều bạn muốn biết.</p>
+      </div>
+    </div>
+    <div class="status-pill" id="statusPill" hidden>
+      <span class="status-dot error"></span>
+      <span id="statusText">Không kết nối được máy chủ</span>
+    </div>
+  </header>
+
+  <div class="server-bar" id="serverBar" hidden>
+    <label for="serverInput">Máy chủ AI:</label>
+    <input id="serverInput" type="url" spellcheck="false" autocomplete="off" aria-label="Địa chỉ máy chủ AI">
+    <button type="button" id="serverBtn">Kết nối</button>
+    <span class="server-note">Trang đang mở thẳng từ file — máy chủ cần đang chạy <code>python web_app.py</code>.</span>
+  </div>
+
+  <main class="stage">
+    <section class="ask-panel">
+      <div class="dropzone" id="dropzone" tabindex="0" role="button" aria-label="Chọn ảnh địa điểm">
+        <img id="previewImg" alt="Ảnh bạn đã chọn">
+        <span class="tape tape-left" aria-hidden="true"></span>
+        <span class="tape tape-right" aria-hidden="true"></span>
+        <div class="drop-hint">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/>
+          </svg>
+          <div class="drop-title">Chạm để chọn ảnh</div>
+          <div class="drop-sub">hoặc kéo thả ảnh vào đây</div>
+        </div>
+        <button class="retake" id="retakeBtn" type="button">Đổi ảnh</button>
+      </div>
+      <div class="photo-actions">
+        <button type="button" class="btn-secondary" id="cameraBtn">📷 Chụp ảnh</button>
+        <button type="button" class="btn-secondary" id="galleryBtn">🖼️ Chọn ảnh có sẵn</button>
+      </div>
+      <input type="file" id="fileInput" accept="image/*" hidden>
+      <input type="file" id="cameraInput" accept="image/*" capture="environment" hidden>
+
+      <label class="field-label" for="question">Bạn muốn biết gì?</label>
+      <textarea id="question" rows="2" placeholder="Ví dụ: Đây là đâu? Mấy giờ mở cửa?"></textarea>
+
+      <div class="chips" id="chips">
+        <button class="chip" type="button">Đây là đâu?</button>
+        <button class="chip" type="button">Giới thiệu về nơi này</button>
+        <button class="chip" type="button">Giờ mở cửa và giá vé?</button>
+        <button class="chip" type="button">Được xây dựng khi nào?</button>
+        <button class="chip" type="button">Có gì đặc biệt?</button>
+      </div>
+
+      <button id="askBtn" type="button" disabled>Hỏi</button>
+      <p class="hint" id="askHint">Chọn ảnh và nhập câu hỏi để bắt đầu.</p>
+    </section>
+
+    <section class="result-panel" aria-live="polite">
+      <div class="empty-state" id="emptyState">
+        <ol class="steps">
+          <li>Chụp hoặc chọn ảnh một địa điểm.</li>
+          <li>Gõ câu hỏi hoặc bấm một câu gợi ý.</li>
+          <li>Bấm <b>Hỏi</b> — bạn có thể hỏi tiếp nhiều câu về cùng một ảnh.</li>
+        </ol>
+      </div>
+
+      <div class="result-card" id="resultCard">
+        <div class="place-head">
+          <div class="place-pin"><span class="pin-icon" aria-hidden="true">📍</span><h2 id="placeName">—</h2></div>
+          <div class="place-meta" id="placeMeta"></div>
+        </div>
+        <div class="follow" id="followBox" hidden>
+          <div class="follow-label">Hỏi thêm về nơi này</div>
+          <div class="chips" id="followChips">
+            <button class="chip" type="button">Giới thiệu về nơi này</button>
+            <button class="chip" type="button">Giờ mở cửa và giá vé?</button>
+            <button class="chip" type="button">Lịch sử của nơi này?</button>
+            <button class="chip" type="button">Kiến trúc có gì đặc biệt?</button>
+            <button class="chip" type="button">Nằm ở quận nào?</button>
+          </div>
+        </div>
+        <div class="qa-log" id="qaLog"></div>
+      </div>
+
+      <div class="loading-state" id="loadingState">Đang xem ảnh<span class="dots"></span></div>
+      <div class="error-box" id="errorBox" role="alert"></div>
+    </section>
+  </main>
+
+  <div class="grid-band" aria-hidden="true"></div>
+  <footer>
+    <p>Thông tin chỉ để tham khảo — hãy kiểm tra giờ mở cửa và giá vé trước khi đi. Ảnh bạn gửi không được lưu lại.</p>
+    <p class="credit">Đồ án tốt nghiệp</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

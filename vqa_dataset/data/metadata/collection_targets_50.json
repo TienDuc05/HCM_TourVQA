@@ -1,0 +1,602 @@
+[
+  {
+    "landmark_id": "dinhdoclap",
+    "landmark": "Dinh Độc Lập",
+    "target_reference_images": 100,
+    "current_reference_images": 0,
+    "needed": 100,
+    "recommended_split": {
+      "train_reference": 70,
+      "validation": 15,
+      "test": 15
+    }
+  },
+  {
+    "landmark_id": "nhatho",
+    "landmark": "Nhà thờ Đức Bà Sài Gòn",
+    "target_reference_images": 100,
+    "current_reference_images": 0,
+    "needed": 100,
+    "recommended_split": {
+      "train_reference": 70,
+      "validation": 15,
+      "test": 15
+    }
+  },
+  {
+    "landmark_id": "buudien",
+    "landmark": "Bưu điện trung tâm Sài Gòn",
+    "target_reference_images": 100,
+    "current_reference_images": 0,
+    "needed": 100,
+    "recommended_split": {
+      "train_reference": 70,
+      "validation": 15,
+      "test": 15
+    }
+  },
+  {
+    "landmark_id": "chobenthanh",
+    "landmark": "Chợ Bến Thành",
+    "target_reference_images": 100,
+    "current_reference_images": 0,
+    "needed": 100,
+    "recommended_split": {
+      "train_reference": 70,
+      "validation": 15,
+      "test": 15
+    }
+  },
+  {
+    "landmark_id": "nguyenhue",
+    "landmark": "Phố đi bộ Nguyễn Huệ",
+    "target_reference_images": 100,
+    "current_reference_images": 0,
+    "needed": 100,
+    "recommended_split": {
+      "train_reference": 70,
+      "validation": 15,
+      "test": 15
+    }
+  },
+  {
+    "landmark_id": "nhahat",
+    "landmark": "Nhà hát Thành phố Hồ Chí Minh",
+    "target_reference_images": 100,
+    "current_reference_images": 0,
+    "needed": 100,
+    "recommended_split": {
+      "train_reference": 70,
+      "validation": 15,
+      "test": 15
+    }
+  },
+  {
+    "landmark_id": "bennharong",
+    "landmark": "Bến Nhà Rồng",
+    "target_reference_images": 100,
+    "current_reference_images": 0,
+    "needed": 100,
+    "recommended_split": {
+      "train_reference": 70,
+      "validation": 15,
+      "test": 15
+    }
+  },
+  {
+    "landmark_id": "baotangchungtich",
+    "landmark": "Bảo tàng Chứng tích Chiến tranh",
+    "target_reference_images": 100,
+    "current_reference_images": 0,
+    "needed": 100,
+    "recommended_split": {
+      "train_reference": 70,
+      "validation": 15,
+      "test": 15
+    }
+  },
+  {
+    "landmark_id": "landmark81",
+    "landmark": "Landmark 81",
+    "target_reference_images": 100,
+    "current_reference_images": 0,
+    "needed": 100,
+    "recommended_split": {
+      "train_reference": 70,
+      "validation": 15,
+      "test": 15
+    }
+  },
+  {
+    "landmark_id": "bitexco",
+    "landmark": "Bitexco Financial Tower",
+    "target_reference_images": 100,
+    "current_reference_images": 0,
+    "needed": 100,
+    "recommended_split": {
+      "train_reference": 70,
+      "validation": 15,
+      "test": 15
+    }
+  },
+  {
+    "landmark_id": "chuangochoang",
+    "landmark": "Chùa Ngọc Hoàng",
+    "target_reference_images": 100,
+    "current_reference_images": 0,
+    "needed": 100,
+    "recommended_split": {
+      "train_reference": 70,
+      "validation": 15,
+      "test": 15
+    }
+  },
+  {
+    "landmark_id": "chuabathienhau",
+    "landmark": "Chùa Bà Thiên Hậu",
+    "target_reference_images": 100,
+    "current_reference_images": 0,
+    "needed": 100,
+    "recommended_split": {
+      "train_reference": 70,
+      "validation": 15,
+      "test": 15
+    }
+  },
+  {
+    "landmark_id": "thaocamvien",
+    "landmark": "Thảo Cầm Viên Sài Gòn",
+    "target_reference_images": 100,
+    "current_reference_images": 0,
+    "needed": 100,
+    "recommended_split": {
+      "train_reference": 70,
+      "validation": 15,
+      "test": 15
+    }
+  },
+  {
+    "landmark_id": "diadaocuchi",
+    "landmark": "Địa đạo Củ Chi",
+    "target_reference_images": 100,
+    "current_reference_images": 0,
+    "needed": 100,
+    "recommended_split": {
+      "train_reference": 70,
+      "validation": 15,
+      "test": 15
+    }
+  },
+  {
+    "landmark_id": "baotanglichsu",
+    "landmark": "Bảo tàng Lịch sử Thành phố Hồ Chí Minh",
+    "target_reference_images": 100,
+    "current_reference_images": 0,
+    "needed": 100,
+    "recommended_split": {
+      "train_reference": 70,
+      "validation": 15,
+      "test": 15
+    }
+  },
+  {
+    "landmark_id": "baotangtphcm",
+    "landmark": "Bảo tàng Thành phố Hồ Chí Minh",
+    "target_reference_images": 100,
+    "current_reference_images": 0,
+    "needed": 100,
+    "recommended_split": {
+      "train_reference": 70,
+      "validation": 15,
+      "test": 15
+    }
+  },
+  {
+    "landmark_id": "baotangmythuat",
+    "landmark": "Bảo tàng Mỹ thuật Thành phố Hồ Chí Minh",
+    "target_reference_images": 100,
+    "current_reference_images": 0,
+    "needed": 100,
+    "recommended_split": {
+      "train_reference": 70,
+      "validation": 15,
+      "test": 15
+    }
+  },
+  {
+    "landmark_id": "baotangtonducthang",
+    "landmark": "Bảo tàng Tôn Đức Thắng",
+    "target_reference_images": 100,
+    "current_reference_images": 0,
+    "needed": 100,
+    "recommended_split": {
+      "train_reference": 70,
+      "validation": 15,
+      "test": 15
+    }
+  },
+  {
+    "landmark_id": "benbachdang",
+    "landmark": "Bến Bạch Đằng",
+    "target_reference_images": 100,
+    "current_reference_images": 0,
+    "needed": 100,
+    "recommended_split": {
+      "train_reference": 70,
+      "validation": 15,
+      "test": 15
+    }
+  },
+  {
+    "landmark_id": "cotcothungu",
+    "landmark": "Cột cờ Thủ Ngữ",
+    "target_reference_images": 100,
+    "current_reference_images": 0,
+    "needed": 100,
+    "recommended_split": {
+      "train_reference": 70,
+      "validation": 15,
+      "test": 15
+    }
+  },
+  {
+    "landmark_id": "nhathotandinh",
+    "landmark": "Nhà thờ Tân Định",
+    "target_reference_images": 100,
+    "current_reference_images": 0,
+    "needed": 100,
+    "recommended_split": {
+      "train_reference": 70,
+      "validation": 15,
+      "test": 15
+    }
+  },
+  {
+    "landmark_id": "chuavinhnghiem",
+    "landmark": "Chùa Vĩnh Nghiêm",
+    "target_reference_images": 100,
+    "current_reference_images": 0,
+    "needed": 100,
+    "recommended_split": {
+      "train_reference": 70,
+      "validation": 15,
+      "test": 15
+    }
+  },
+  {
+    "landmark_id": "vietnamquoctu",
+    "landmark": "Việt Nam Quốc Tự",
+    "target_reference_images": 100,
+    "current_reference_images": 0,
+    "needed": 100,
+    "recommended_split": {
+      "train_reference": 70,
+      "validation": 15,
+      "test": 15
+    }
+  },
+  {
+    "landmark_id": "chuagiaclam",
+    "landmark": "Chùa Giác Lâm",
+    "target_reference_images": 100,
+    "current_reference_images": 0,
+    "needed": 100,
+    "recommended_split": {
+      "train_reference": 70,
+      "validation": 15,
+      "test": 15
+    }
+  },
+  {
+    "landmark_id": "chobinhtay",
+    "landmark": "Chợ Bình Tây",
+    "target_reference_images": 100,
+    "current_reference_images": 0,
+    "needed": 100,
+    "recommended_split": {
+      "train_reference": 70,
+      "validation": 15,
+      "test": 15
+    }
+  },
+  {
+    "landmark_id": "hoiquannghiaan",
+    "landmark": "Hội quán Nghĩa An",
+    "target_reference_images": 100,
+    "current_reference_images": 0,
+    "needed": 100,
+    "recommended_split": {
+      "train_reference": 70,
+      "validation": 15,
+      "test": 15
+    }
+  },
+  {
+    "landmark_id": "hoiquanonlang",
+    "landmark": "Hội quán Ôn Lăng",
+    "target_reference_images": 100,
+    "current_reference_images": 0,
+    "needed": 100,
+    "recommended_split": {
+      "train_reference": 70,
+      "validation": 15,
+      "test": 15
+    }
+  },
+  {
+    "landmark_id": "phodongy",
+    "landmark": "Phố Đông y Hải Thượng Lãn Ông",
+    "target_reference_images": 100,
+    "current_reference_images": 0,
+    "needed": 100,
+    "recommended_split": {
+      "train_reference": 70,
+      "validation": 15,
+      "test": 15
+    }
+  },
+  {
+    "landmark_id": "pholongden",
+    "landmark": "Phố lồng đèn Lương Nhữ Học",
+    "target_reference_images": 100,
+    "current_reference_images": 0,
+    "needed": 100,
+    "recommended_split": {
+      "train_reference": 70,
+      "validation": 15,
+      "test": 15
+    }
+  },
+  {
+    "landmark_id": "nhathoChatam",
+    "landmark": "Nhà thờ Cha Tam",
+    "target_reference_images": 100,
+    "current_reference_images": 0,
+    "needed": 100,
+    "recommended_split": {
+      "train_reference": 70,
+      "validation": 15,
+      "test": 15
+    }
+  },
+  {
+    "landmark_id": "caumong",
+    "landmark": "Cầu Mống",
+    "target_reference_images": 100,
+    "current_reference_images": 0,
+    "needed": 100,
+    "recommended_split": {
+      "train_reference": 70,
+      "validation": 15,
+      "test": 15
+    }
+  },
+  {
+    "landmark_id": "caubason",
+    "landmark": "Cầu Ba Son",
+    "target_reference_images": 100,
+    "current_reference_images": 0,
+    "needed": 100,
+    "recommended_split": {
+      "train_reference": 70,
+      "validation": 15,
+      "test": 15
+    }
+  },
+  {
+    "landmark_id": "congvienthuthiem",
+    "landmark": "Công viên bờ sông Sài Gòn Thủ Thiêm",
+    "target_reference_images": 100,
+    "current_reference_images": 0,
+    "needed": 100,
+    "recommended_split": {
+      "train_reference": 70,
+      "validation": 15,
+      "test": 15
+    }
+  },
+  {
+    "landmark_id": "baotangaodai",
+    "landmark": "Bảo tàng Áo dài",
+    "target_reference_images": 100,
+    "current_reference_images": 0,
+    "needed": 100,
+    "recommended_split": {
+      "train_reference": 70,
+      "validation": 15,
+      "test": 15
+    }
+  },
+  {
+    "landmark_id": "suoitien",
+    "landmark": "Khu du lịch Suối Tiên",
+    "target_reference_images": 100,
+    "current_reference_images": 0,
+    "needed": 100,
+    "recommended_split": {
+      "train_reference": 70,
+      "validation": 15,
+      "test": 15
+    }
+  },
+  {
+    "landmark_id": "chuabuulong",
+    "landmark": "Chùa Bửu Long",
+    "target_reference_images": 100,
+    "current_reference_images": 0,
+    "needed": 100,
+    "recommended_split": {
+      "train_reference": 70,
+      "validation": 15,
+      "test": 15
+    }
+  },
+  {
+    "landmark_id": "causanhsao",
+    "landmark": "Cầu Ánh Sao",
+    "target_reference_images": 100,
+    "current_reference_images": 0,
+    "needed": 100,
+    "recommended_split": {
+      "train_reference": 70,
+      "validation": 15,
+      "test": 15
+    }
+  },
+  {
+    "landmark_id": "hobannguyet",
+    "landmark": "Hồ Bán Nguyệt",
+    "target_reference_images": 100,
+    "current_reference_images": 0,
+    "needed": 100,
+    "recommended_split": {
+      "train_reference": 70,
+      "validation": 15,
+      "test": 15
+    }
+  },
+  {
+    "landmark_id": "damsen",
+    "landmark": "Công viên Văn hóa Đầm Sen",
+    "target_reference_images": 100,
+    "current_reference_images": 0,
+    "needed": 100,
+    "recommended_split": {
+      "train_reference": 70,
+      "validation": 15,
+      "test": 15
+    }
+  },
+  {
+    "landmark_id": "congviengiadinh",
+    "landmark": "Công viên Gia Định",
+    "target_reference_images": 100,
+    "current_reference_images": 0,
+    "needed": 100,
+    "recommended_split": {
+      "train_reference": 70,
+      "validation": 15,
+      "test": 15
+    }
+  },
+  {
+    "landmark_id": "trusoubndtphcm",
+    "landmark": "Trụ sở Ủy ban Nhân dân Thành phố Hồ Chí Minh",
+    "target_reference_images": 100,
+    "current_reference_images": 0,
+    "needed": 100,
+    "recommended_split": {
+      "train_reference": 70,
+      "validation": 15,
+      "test": 15
+    }
+  },
+  {
+    "landmark_id": "hoconrua",
+    "landmark": "Hồ Con Rùa",
+    "target_reference_images": 100,
+    "current_reference_images": 0,
+    "needed": 100,
+    "recommended_split": {
+      "train_reference": 70,
+      "validation": 15,
+      "test": 15
+    }
+  },
+  {
+    "landmark_id": "langongbachieu",
+    "landmark": "Lăng Ông Bà Chiểu",
+    "target_reference_images": 100,
+    "current_reference_images": 0,
+    "needed": 100,
+    "recommended_split": {
+      "train_reference": 70,
+      "validation": 15,
+      "test": 15
+    }
+  },
+  {
+    "landmark_id": "chuaxaloi",
+    "landmark": "Chùa Xá Lợi",
+    "target_reference_images": 100,
+    "current_reference_images": 0,
+    "needed": 100,
+    "recommended_split": {
+      "train_reference": 70,
+      "validation": 15,
+      "test": 15
+    }
+  },
+  {
+    "landmark_id": "nhathohuyensi",
+    "landmark": "Nhà thờ Huyện Sỹ",
+    "target_reference_images": 100,
+    "current_reference_images": 0,
+    "needed": 100,
+    "recommended_split": {
+      "train_reference": 70,
+      "validation": 15,
+      "test": 15
+    }
+  },
+  {
+    "landmark_id": "denmariamman",
+    "landmark": "Đền Mariamman",
+    "target_reference_images": 100,
+    "current_reference_images": 0,
+    "needed": 100,
+    "recommended_split": {
+      "train_reference": 70,
+      "validation": 15,
+      "test": 15
+    }
+  },
+  {
+    "landmark_id": "chotandinh",
+    "landmark": "Chợ Tân Định",
+    "target_reference_images": 100,
+    "current_reference_images": 0,
+    "needed": 100,
+    "recommended_split": {
+      "train_reference": 70,
+      "validation": 15,
+      "test": 15
+    }
+  },
+  {
+    "landmark_id": "baotangphununambo",
+    "landmark": "Bảo tàng Phụ nữ Nam Bộ",
+    "target_reference_images": 100,
+    "current_reference_images": 0,
+    "needed": 100,
+    "recommended_split": {
+      "train_reference": 70,
+      "validation": 15,
+      "test": 15
+    }
+  },
+  {
+    "landmark_id": "nhathothuduc",
+    "landmark": "Nhà thờ Thủ Đức",
+    "target_reference_images": 100,
+    "current_reference_images": 0,
+    "needed": 100,
+    "recommended_split": {
+      "train_reference": 70,
+      "validation": 15,
+      "test": 15
+    }
+  },
+  {
+    "landmark_id": "namthiennhattru",
+    "landmark": "Chùa Nam Thiên Nhất Trụ",
+    "target_reference_images": 100,
+    "current_reference_images": 0,
+    "needed": 100,
+    "recommended_split": {
+      "train_reference": 70,
+      "validation": 15,
+      "test": 15
+    }
+  }
+]

@@ -1,0 +1,28 @@
+__pycache__/
+*.py[cod]
+.venv*/
+.hf_home/
+.pytest_cache/
+.env
+.env.*
+*.log
+
+# --- Repo GitHub gọn (V5.39). KHÔNG đưa lên: ---
+# Ảnh dataset (~1 GB, có trong bản nộp zip). 58 ảnh báo chí "research-only" tuyệt đối không phân phối.
+vqa_dataset/data/images/
+vqa_dataset/data/unknown_validation/
+vqa_dataset/data/unknown_test/
+vqa_dataset/data/background/
+vqa_dataset/data/_*
+# Dữ liệu người dùng, cache, bản lưu cũ, mô hình lớn
+artifacts/unknown_candidates.jsonl
+artifacts/wiki_cache.json
+artifacts/*.tmp
+artifacts/features_*.npz
+artifacts/archive/
+artifacts/backbones/
+artifacts/pipeline_logs/
+artifacts/_qa_*
+vqa_model/checkpoints/
+archive/
+*.zip

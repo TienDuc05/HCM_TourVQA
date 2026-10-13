@@ -1,0 +1,62 @@
+{
+ "version": "V5.39",
+ "run_at": "2026-10-12T21:41:32",
+ "grading": "auto (từ khoá)",
+ "set": {
+  "author": "AI agent viết mù (Claude, phiên con riêng; không xem kho/metadata/code)",
+  "created": "2026-10-11",
+  "frozen": true,
+  "description": "Tập kiểm thử QA ĐỘC LẬP (báo cáo cuối). Viết mù bởi một AI agent riêng (Claude, phiên con) không được xem kho hỏi–đáp, metadata hay code của hệ thống; dữ kiện lấy từ nguồn web công khai (ghi source_url). Chấm tự động theo keywords (mỗi nhóm có ít nhất 1 biến thể, so khớp không dấu); abstain = hệ thống đúng khi nói chưa có thông tin. Đã khoá (frozen) — chạy scripts/evaluate_independent_qa.py MỘT lần, không sửa hệ thống theo kết quả."
+ },
+ "answerable": {
+  "n": 186,
+  "correct": 0.5914,
+  "abstained": 0.2151,
+  "wrong": 0.1935
+ },
+ "abstain": {
+  "n": 10,
+  "abstained": 0.4,
+  "wrong": 0.6
+ },
+ "confident_wrong": {
+  "count": 42,
+  "n": 196,
+  "rate": 0.2143
+ },
+ "by_category": {
+  "kien_truc": {
+   "correct": 20,
+   "abstained": 7,
+   "wrong": 6
+  },
+  "lich_su": {
+   "correct": 48,
+   "wrong": 10,
+   "abstained": 13
+  },
+  "thuc_te": {
+   "wrong": 9,
+   "correct": 17,
+   "abstained": 16
+  },
+  "tong_quan": {
+   "abstained": 8,
+   "correct": 25,
+   "wrong": 17
+  }
+ },
+ "answerable_by_group": {
+  "new_v534": {
+   "correct": 22,
+   "abstained": 9,
+   "wrong": 5
+  },
+  "old_50": {
+   "correct": 88,
+   "abstained": 31,
+   "wrong": 31
+  }
+ },
+ "manual_grades_used": 0
+}

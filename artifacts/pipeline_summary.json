@@ -1,0 +1,131 @@
+{
+ "version": "V5.39",
+ "metrics_version": "V5.39",
+ "metrics_recomputed": false,
+ "partial_remeasure": null,
+ "coverage": {
+  "recognition": {
+   "configured_classes": 62,
+   "classes_with_test_images": 55,
+   "classes_without_test_images": [
+    "baotangaodai",
+    "causanhsao",
+    "congvienlethirieng",
+    "congvienthuthiem",
+    "dentranhungdao",
+    "namthiennhattru",
+    "nhathothuduc"
+   ]
+  },
+  "qa_heldout": {
+   "classes": 50,
+   "questions": 100,
+   "used_for_development": true
+  },
+  "end_to_end": {
+   "classes": 45,
+   "known_test_images": 107,
+   "excluded_test_images": 34,
+   "excluded_landmark_ids": [
+    "chuagiacvien",
+    "chuaphungson",
+    "congvientaodan",
+    "gasaigon",
+    "hoiquannhiphu",
+    "kenhnhieuloc",
+    "khachsancaravelle",
+    "khachsancontinental",
+    "khachsanrex",
+    "rungsaccangio"
+   ]
+  },
+  "qa_independent": {
+   "classes": 62,
+   "questions": 196,
+   "frozen": true,
+   "placeholder": false,
+   "author": "AI agent viết mù (Claude, phiên con riêng; không xem kho/metadata/code)",
+   "created": "2026-10-11"
+  }
+ },
+ "evaluation_notes": {
+  "recognition_test_used_for_version_selection": true,
+  "qa_heldout_used_for_development": true,
+  "independent_qa_measured_version": "V5.39",
+  "independent_qa_is_image_question_evaluation": false
+ },
+ "created_at": "2026-10-12T21:42:29",
+ "minutes": 0.0,
+ "data": {
+  "known_images": 1171,
+  "set_counts": {
+   "known": 1171,
+   "unknown_validation": 170,
+   "unknown_test": 93,
+   "background": 311
+  }
+ },
+ "recognition_test": {
+  "known_test_images": 141,
+  "unknown_test_images": 93,
+  "top1_known_accuracy": 0.7446808510638298,
+  "top1_known_accuracy_ci95": [
+   0.6668825936842737,
+   0.8094998820685486
+  ],
+  "closed_set_top1": 0.8581560283687943,
+  "top5_recall": 0.9716312056737588,
+  "known_rejected_rate": 0.22695035460992907,
+  "known_misidentified_rate": 0.028368794326241134,
+  "unknown_false_positive_rate": 0.21505376344086022,
+  "unknown_false_positive_rate_ci95": [
+   0.14374913397362912,
+   0.30896540192829725
+  ],
+  "auroc_score": 0.8028673835125448,
+  "auroc_margin": 0.8376420346221307,
+  "auto_or_suggest_top3": 0.9219858156028369,
+  "auto_or_suggest_top5": 0.950354609929078
+ },
+ "thresholds": {
+  "fusion_weight": 1.0,
+  "accept_score": 0.518515,
+  "accept_margin": 0.060428,
+  "require_agreement": false,
+  "background_margin": -0.015005
+ },
+ "question_mention": {
+  "known_with_correct_name": 0.9716312056737588,
+  "unknown_with_random_name": 0.2903225806451613
+ },
+ "qa_deployed_hit1": {
+  "212": 0.9623,
+  "dev": 0.8731,
+  "heldout": 0.88
+ },
+ "qa_out_of_kb_false_rate": 0.0035,
+ "regression_tests": "15/15",
+ "end_to_end": {
+  "pairs": 214,
+  "correct": 0.7103,
+  "answered_wrong": 0.1308,
+  "not_answered": 0.1589,
+  "unknown_images_answered": 0.1792,
+  "out_of_kb_answered_from_kb": 0.0039
+ },
+ "blip_baseline_test_correct": 0.271,
+ "independent_qa": {
+  "measured_version": "V5.39",
+  "answerable": {
+   "n": 186,
+   "correct": 0.5914,
+   "abstained": 0.2151,
+   "wrong": 0.1935
+  },
+  "abstain": {
+   "n": 10,
+   "abstained": 0.4,
+   "wrong": 0.6
+  }
+ }
+}

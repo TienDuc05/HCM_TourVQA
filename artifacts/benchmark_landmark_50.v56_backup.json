@@ -1,0 +1,293 @@
+{
+  "known_test_images": 47,
+  "top1_known_accuracy": 0.5106382978723404,
+  "top5_recall": 0.851063829787234,
+  "unknown_test_images": 26,
+  "unknown_detection_recall": 0.15384615384615385,
+  "unknown_false_positive_rate": 0.8461538461538461,
+  "errors": [],
+  "per_class": {
+    "dinhdoclap": {
+      "landmark": "Dinh Độc Lập",
+      "correct": 0,
+      "total": 1,
+      "accuracy": 0.0
+    },
+    "nhatho": {
+      "landmark": "Nhà thờ Đức Bà Sài Gòn",
+      "correct": 1,
+      "total": 1,
+      "accuracy": 1.0
+    },
+    "buudien": {
+      "landmark": "Bưu điện trung tâm Sài Gòn",
+      "correct": 1,
+      "total": 1,
+      "accuracy": 1.0
+    },
+    "chobenthanh": {
+      "landmark": "Chợ Bến Thành",
+      "correct": 0,
+      "total": 1,
+      "accuracy": 0.0
+    },
+    "nguyenhue": {
+      "landmark": "Phố đi bộ Nguyễn Huệ",
+      "correct": 0,
+      "total": 1,
+      "accuracy": 0.0
+    },
+    "nhahat": {
+      "landmark": "Nhà hát Thành phố Hồ Chí Minh",
+      "correct": 0,
+      "total": 1,
+      "accuracy": 0.0
+    },
+    "bennharong": {
+      "landmark": "Bến Nhà Rồng",
+      "correct": 0,
+      "total": 1,
+      "accuracy": 0.0
+    },
+    "baotangchungtich": {
+      "landmark": "Bảo tàng Chứng tích Chiến tranh",
+      "correct": 0,
+      "total": 1,
+      "accuracy": 0.0
+    },
+    "landmark81": {
+      "landmark": "Landmark 81",
+      "correct": 1,
+      "total": 1,
+      "accuracy": 1.0
+    },
+    "bitexco": {
+      "landmark": "Bitexco Financial Tower",
+      "correct": 1,
+      "total": 1,
+      "accuracy": 1.0
+    },
+    "chuangochoang": {
+      "landmark": "Chùa Ngọc Hoàng",
+      "correct": 0,
+      "total": 1,
+      "accuracy": 0.0
+    },
+    "chuabathienhau": {
+      "landmark": "Chùa Bà Thiên Hậu",
+      "correct": 0,
+      "total": 1,
+      "accuracy": 0.0
+    },
+    "thaocamvien": {
+      "landmark": "Thảo Cầm Viên Sài Gòn",
+      "correct": 1,
+      "total": 1,
+      "accuracy": 1.0
+    },
+    "diadaocuchi": {
+      "landmark": "Địa đạo Củ Chi",
+      "correct": 1,
+      "total": 1,
+      "accuracy": 1.0
+    },
+    "baotanglichsu": {
+      "landmark": "Bảo tàng Lịch sử Thành phố Hồ Chí Minh",
+      "correct": 0,
+      "total": 1,
+      "accuracy": 0.0
+    },
+    "baotangtphcm": {
+      "landmark": "Bảo tàng Thành phố Hồ Chí Minh",
+      "correct": 0,
+      "total": 1,
+      "accuracy": 0.0
+    },
+    "baotangmythuat": {
+      "landmark": "Bảo tàng Mỹ thuật Thành phố Hồ Chí Minh",
+      "correct": 1,
+      "total": 1,
+      "accuracy": 1.0
+    },
+    "baotangtonducthang": {
+      "landmark": "Bảo tàng Tôn Đức Thắng",
+      "correct": 0,
+      "total": 1,
+      "accuracy": 0.0
+    },
+    "benbachdang": {
+      "landmark": "Bến Bạch Đằng",
+      "correct": 1,
+      "total": 1,
+      "accuracy": 1.0
+    },
+    "cotcothungu": {
+      "landmark": "Cột cờ Thủ Ngữ",
+      "correct": 0,
+      "total": 1,
+      "accuracy": 0.0
+    },
+    "nhathotandinh": {
+      "landmark": "Nhà thờ Tân Định",
+      "correct": 1,
+      "total": 1,
+      "accuracy": 1.0
+    },
+    "chuavinhnghiem": {
+      "landmark": "Chùa Vĩnh Nghiêm",
+      "correct": 1,
+      "total": 1,
+      "accuracy": 1.0
+    },
+    "vietnamquoctu": {
+      "landmark": "Việt Nam Quốc Tự",
+      "correct": 0,
+      "total": 1,
+      "accuracy": 0.0
+    },
+    "chuagiaclam": {
+      "landmark": "Chùa Giác Lâm",
+      "correct": 1,
+      "total": 1,
+      "accuracy": 1.0
+    },
+    "chobinhtay": {
+      "landmark": "Chợ Bình Tây",
+      "correct": 0,
+      "total": 1,
+      "accuracy": 0.0
+    },
+    "hoiquannghiaan": {
+      "landmark": "Hội quán Nghĩa An",
+      "correct": 0,
+      "total": 1,
+      "accuracy": 0.0
+    },
+    "hoiquanonlang": {
+      "landmark": "Hội quán Ôn Lăng",
+      "correct": 1,
+      "total": 1,
+      "accuracy": 1.0
+    },
+    "nhathochatam": {
+      "landmark": "Nhà thờ Cha Tam",
+      "correct": 0,
+      "total": 1,
+      "accuracy": 0.0
+    },
+    "caumong": {
+      "landmark": "Cầu Mống",
+      "correct": 0,
+      "total": 1,
+      "accuracy": 0.0
+    },
+    "caubason": {
+      "landmark": "Cầu Ba Son",
+      "correct": 1,
+      "total": 1,
+      "accuracy": 1.0
+    },
+    "baotangaodai": {
+      "landmark": "Bảo tàng Áo dài",
+      "correct": 0,
+      "total": 1,
+      "accuracy": 0.0
+    },
+    "suoitien": {
+      "landmark": "Khu du lịch Suối Tiên",
+      "correct": 0,
+      "total": 1,
+      "accuracy": 0.0
+    },
+    "chuabuulong": {
+      "landmark": "Chùa Bửu Long",
+      "correct": 1,
+      "total": 1,
+      "accuracy": 1.0
+    },
+    "causanhsao": {
+      "landmark": "Cầu Ánh Sao",
+      "correct": 0,
+      "total": 1,
+      "accuracy": 0.0
+    },
+    "hobannguyet": {
+      "landmark": "Hồ Bán Nguyệt",
+      "correct": 1,
+      "total": 1,
+      "accuracy": 1.0
+    },
+    "damsen": {
+      "landmark": "Công viên Văn hóa Đầm Sen",
+      "correct": 1,
+      "total": 1,
+      "accuracy": 1.0
+    },
+    "congviengiadinh": {
+      "landmark": "Công viên Gia Định",
+      "correct": 1,
+      "total": 1,
+      "accuracy": 1.0
+    },
+    "trusoubndtphcm": {
+      "landmark": "Trụ sở Ủy ban Nhân dân Thành phố Hồ Chí Minh",
+      "correct": 1,
+      "total": 1,
+      "accuracy": 1.0
+    },
+    "hoconrua": {
+      "landmark": "Hồ Con Rùa",
+      "correct": 1,
+      "total": 1,
+      "accuracy": 1.0
+    },
+    "langongbachieu": {
+      "landmark": "Lăng Ông Bà Chiểu",
+      "correct": 1,
+      "total": 1,
+      "accuracy": 1.0
+    },
+    "chuaxaloi": {
+      "landmark": "Chùa Xá Lợi",
+      "correct": 1,
+      "total": 1,
+      "accuracy": 1.0
+    },
+    "nhathohuyensi": {
+      "landmark": "Nhà thờ Huyện Sỹ",
+      "correct": 1,
+      "total": 1,
+      "accuracy": 1.0
+    },
+    "denmariamman": {
+      "landmark": "Đền Mariamman",
+      "correct": 1,
+      "total": 1,
+      "accuracy": 1.0
+    },
+    "chotandinh": {
+      "landmark": "Chợ Tân Định",
+      "correct": 1,
+      "total": 1,
+      "accuracy": 1.0
+    },
+    "baotangphununambo": {
+      "landmark": "Bảo tàng Phụ nữ Nam Bộ",
+      "correct": 0,
+      "total": 1,
+      "accuracy": 0.0
+    },
+    "nhathothuduc": {
+      "landmark": "Nhà thờ Thủ Đức",
+      "correct": 0,
+      "total": 1,
+      "accuracy": 0.0
+    },
+    "namthiennhattru": {
+      "landmark": "Chùa Nam Thiên Nhất Trụ",
+      "correct": 0,
+      "total": 1,
+      "accuracy": 0.0
+    }
+  }
+}

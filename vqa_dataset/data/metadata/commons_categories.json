@@ -1,0 +1,542 @@
+{
+ "description": "Danh mục Commons chính thức của từng địa danh (Wikidata P373 / sitelink, hoặc tìm tay khi Wikidata thiếu). files_upper_bound = số file trong danh mục + danh mục con cấp 1, gồm cả PNG/SVG, ảnh hiện vật, động vật... nên số ảnh ngoại cảnh dùng được THẤP HƠN. Tra ngày 25/9. include_subcats = danh mục con được thu thập (danh sách trắng, soạn tay 25/9); mọi danh mục con khác bị bỏ qua.",
+ "landmarks": [
+  {
+   "id": "dinhdoclap",
+   "landmark": "Dinh Độc Lập",
+   "commons_category": "Independence Palace",
+   "files_upper_bound": 515,
+   "note": "",
+   "include_subcats": [
+    "Interiors of Independence Palace",
+    "Bell UH-1 Iroquois in the Independence Palace",
+    "Northrop F-5 Tiger II at the Independence Palace",
+    "Tanks at the Independence Palace"
+   ]
+  },
+  {
+   "id": "nhatho",
+   "landmark": "Nhà thờ Đức Bà Sài Gòn",
+   "commons_category": "Notre-Dame Cathedral Basilica of Saigon",
+   "files_upper_bound": 301,
+   "note": "",
+   "include_subcats": [
+    "Saigon Notre-Dame Cathedral Basilica-interior",
+    "Statue of Virgin Mary, Saigon Notre-Dame Cathedral"
+   ]
+  },
+  {
+   "id": "buudien",
+   "landmark": "Bưu điện trung tâm Sài Gòn",
+   "commons_category": "Saigon Central Post Office",
+   "files_upper_bound": 163,
+   "note": "",
+   "include_subcats": [
+    "Interior of the Saigon Central Post Office"
+   ]
+  },
+  {
+   "id": "chobenthanh",
+   "landmark": "Chợ Bến Thành",
+   "commons_category": "Ben Thanh Market",
+   "files_upper_bound": 123,
+   "note": "",
+   "include_subcats": [
+    "Ben Thanh Market at night"
+   ]
+  },
+  {
+   "id": "nguyenhue",
+   "landmark": "Phố đi bộ Nguyễn Huệ",
+   "commons_category": "Nguyen Hue Boulevard, Ho Chi Minh City",
+   "files_upper_bound": 343,
+   "note": "bỏ danh mục con 'Nguyen Hue Flower Street' (trang trí Tết theo mùa) và 'Monument of Ho Chi Minh' (chủ thể trùng Trụ sở UBND) sau khi xem ảnh 25/9",
+   "include_subcats": []
+  },
+  {
+   "id": "nhahat",
+   "landmark": "Nhà hát Thành phố Hồ Chí Minh",
+   "commons_category": "Municipal Theatre of Ho Chi Minh City",
+   "files_upper_bound": 163,
+   "note": "",
+   "include_subcats": []
+  },
+  {
+   "id": "bennharong",
+   "landmark": "Bến Nhà Rồng",
+   "commons_category": "Dragon House (Ho Chi Minh City)",
+   "files_upper_bound": 47,
+   "note": "",
+   "include_subcats": []
+  },
+  {
+   "id": "baotangchungtich",
+   "landmark": "Bảo tàng Chứng tích Chiến tranh",
+   "commons_category": "War Remnants Museum",
+   "files_upper_bound": 173,
+   "note": "",
+   "include_subcats": [
+    "Aircraft at the War Remnants Museum",
+    "M41 Walker Bulldog in the War Remnants Museum"
+   ]
+  },
+  {
+   "id": "landmark81",
+   "landmark": "Landmark 81",
+   "commons_category": "Landmark 81",
+   "files_upper_bound": 87,
+   "note": "",
+   "include_subcats": []
+  },
+  {
+   "id": "bitexco",
+   "landmark": "Bitexco Financial Tower",
+   "commons_category": "Bitexco Financial Tower",
+   "files_upper_bound": 151,
+   "note": "",
+   "include_subcats": []
+  },
+  {
+   "id": "chuangochoang",
+   "landmark": "Chùa Ngọc Hoàng",
+   "commons_category": "Jade Emperor Pagoda",
+   "files_upper_bound": 42,
+   "note": "",
+   "include_subcats": [
+    "Interior of the Jade Emperor Pagoda"
+   ]
+  },
+  {
+   "id": "chuabathienhau",
+   "landmark": "Chùa Bà Thiên Hậu",
+   "commons_category": "Tue Thanh Guildhall",
+   "files_upper_bound": 90,
+   "note": "sửa tay 25/9",
+   "include_subcats": []
+  },
+  {
+   "id": "thaocamvien",
+   "landmark": "Thảo Cầm Viên Sài Gòn",
+   "commons_category": "Saigon Zoo and Botanical Gardens",
+   "files_upper_bound": 443,
+   "note": "",
+   "include_subcats": [
+    "General views of Saigon Zoo and Botanical Gardens",
+    "Quality images of Saigon Zoo and Botanical Gardens",
+    "Orchid House in Saigon Zoo and Botanical Gardens",
+    "Play areas in Saigon Zoo and Botanical Gardens"
+   ]
+  },
+  {
+   "id": "diadaocuchi",
+   "landmark": "Địa đạo Củ Chi",
+   "commons_category": "Cu Chi tunnels",
+   "files_upper_bound": 110,
+   "note": "sửa tay 25/9",
+   "include_subcats": []
+  },
+  {
+   "id": "baotanglichsu",
+   "landmark": "Bảo tàng Lịch sử Thành phố Hồ Chí Minh",
+   "commons_category": "Ho Chi Minh City Museum of History",
+   "files_upper_bound": 250,
+   "note": "",
+   "include_subcats": [
+    "Exterior of the Ho Chi Minh City Museum of History",
+    "Interior of the Ho Chi Minh City Museum of History"
+   ]
+  },
+  {
+   "id": "baotangtphcm",
+   "landmark": "Bảo tàng Thành phố Hồ Chí Minh",
+   "commons_category": "Museum of Ho Chi Minh City",
+   "files_upper_bound": 222,
+   "note": "",
+   "include_subcats": [
+    "Interior of the Museum of Ho Chi Minh City"
+   ]
+  },
+  {
+   "id": "baotangmythuat",
+   "landmark": "Bảo tàng Mỹ thuật Thành phố Hồ Chí Minh",
+   "commons_category": "Ho Chi Minh City Museum of Fine Arts",
+   "files_upper_bound": 412,
+   "note": "",
+   "include_subcats": []
+  },
+  {
+   "id": "baotangtonducthang",
+   "landmark": "Bảo tàng Tôn Đức Thắng",
+   "commons_category": null,
+   "files_upper_bound": 0,
+   "note": "không có danh mục Commons",
+   "include_subcats": []
+  },
+  {
+   "id": "benbachdang",
+   "landmark": "Bến Bạch Đằng",
+   "commons_category": "Bach Dang Quay",
+   "files_upper_bound": 81,
+   "note": "",
+   "include_subcats": []
+  },
+  {
+   "id": "cotcothungu",
+   "landmark": "Cột cờ Thủ Ngữ",
+   "commons_category": "Thu Ngu flagpole",
+   "files_upper_bound": 17,
+   "note": "",
+   "include_subcats": []
+  },
+  {
+   "id": "nhathotandinh",
+   "landmark": "Nhà thờ Tân Định",
+   "commons_category": "Tan Dinh Church",
+   "files_upper_bound": 20,
+   "note": "",
+   "include_subcats": []
+  },
+  {
+   "id": "chuavinhnghiem",
+   "landmark": "Chùa Vĩnh Nghiêm",
+   "commons_category": "Vinh Nghiem Temple",
+   "files_upper_bound": 46,
+   "note": "sửa tay 25/9",
+   "include_subcats": [
+    "Interior of Vinh Nghiem Temple"
+   ]
+  },
+  {
+   "id": "vietnamquoctu",
+   "landmark": "Việt Nam Quốc Tự",
+   "commons_category": "National Pagoda of Vietnam",
+   "files_upper_bound": 99,
+   "note": "",
+   "include_subcats": [
+    "Interior of the National Pagoda of Vietnam"
+   ]
+  },
+  {
+   "id": "chuagiaclam",
+   "landmark": "Chùa Giác Lâm",
+   "commons_category": "Giac Lam Pagoda",
+   "files_upper_bound": 318,
+   "note": "",
+   "include_subcats": []
+  },
+  {
+   "id": "chobinhtay",
+   "landmark": "Chợ Bình Tây",
+   "commons_category": "Binh Tay Market",
+   "files_upper_bound": 84,
+   "note": "",
+   "include_subcats": [
+    "Monument in Binh Tay Market"
+   ]
+  },
+  {
+   "id": "hoiquannghiaan",
+   "landmark": "Hội quán Nghĩa An",
+   "commons_category": "Nghia An Guildhall",
+   "files_upper_bound": 27,
+   "note": "",
+   "include_subcats": []
+  },
+  {
+   "id": "hoiquanonlang",
+   "landmark": "Hội quán Ôn Lăng",
+   "commons_category": "Quan Am Temple, Cholon",
+   "files_upper_bound": 71,
+   "note": "",
+   "include_subcats": []
+  },
+  {
+   "id": "phodongy",
+   "landmark": "Phố Đông y Hải Thượng Lãn Ông",
+   "commons_category": "Hai Thuong Lan Ong Boulevard, Ho Chi Minh City",
+   "files_upper_bound": 21,
+   "note": "sửa tay 25/9",
+   "include_subcats": []
+  },
+  {
+   "id": "pholongden",
+   "landmark": "Phố lồng đèn Lương Nhữ Học",
+   "commons_category": null,
+   "files_upper_bound": 0,
+   "note": "không có danh mục Commons",
+   "include_subcats": []
+  },
+  {
+   "id": "nhathochatam",
+   "landmark": "Nhà thờ Cha Tam",
+   "commons_category": "Saint Francis Xavier Church (Ho Chi Minh City)",
+   "files_upper_bound": 14,
+   "note": "",
+   "include_subcats": []
+  },
+  {
+   "id": "caumong",
+   "landmark": "Cầu Mống",
+   "commons_category": "Mống Bridge",
+   "files_upper_bound": 24,
+   "note": "",
+   "include_subcats": []
+  },
+  {
+   "id": "caubason",
+   "landmark": "Cầu Ba Son",
+   "commons_category": "Ba Son Bridge",
+   "files_upper_bound": 27,
+   "note": "",
+   "include_subcats": []
+  },
+  {
+   "id": "congvienthuthiem",
+   "landmark": "Công viên bờ sông Sài Gòn Thủ Thiêm",
+   "commons_category": null,
+   "files_upper_bound": 0,
+   "note": "không có danh mục Commons",
+   "include_subcats": []
+  },
+  {
+   "id": "baotangaodai",
+   "landmark": "Bảo tàng Áo dài",
+   "commons_category": null,
+   "files_upper_bound": 0,
+   "note": "không có danh mục Commons",
+   "include_subcats": []
+  },
+  {
+   "id": "suoitien",
+   "landmark": "Khu du lịch Suối Tiên",
+   "commons_category": "Suoi Tien Theme Park",
+   "files_upper_bound": 252,
+   "note": "",
+   "include_subcats": []
+  },
+  {
+   "id": "chuabuulong",
+   "landmark": "Chùa Bửu Long",
+   "commons_category": "Chua Buu Long",
+   "files_upper_bound": 13,
+   "note": "",
+   "include_subcats": []
+  },
+  {
+   "id": "causanhsao",
+   "landmark": "Cầu Ánh Sao",
+   "commons_category": "Anh Sao Bridge",
+   "files_upper_bound": 4,
+   "note": "",
+   "include_subcats": []
+  },
+  {
+   "id": "hobannguyet",
+   "landmark": "Hồ Bán Nguyệt",
+   "commons_category": "Crescent Lake, Ho Chi Minh City",
+   "files_upper_bound": 26,
+   "note": "sửa tay 25/9",
+   "include_subcats": []
+  },
+  {
+   "id": "damsen",
+   "landmark": "Công viên Văn hóa Đầm Sen",
+   "commons_category": "Dam Sen Cultural Park",
+   "files_upper_bound": 348,
+   "note": "",
+   "include_subcats": [
+    "Enterprise, Dam Sen Park",
+    "Ice Lantern, Dam Sen Park",
+    "Roller Coaster, Dam Sen Park"
+   ]
+  },
+  {
+   "id": "congviengiadinh",
+   "landmark": "Công viên Gia Định",
+   "commons_category": "Gia Dinh Park",
+   "files_upper_bound": 28,
+   "note": "",
+   "include_subcats": []
+  },
+  {
+   "id": "trusoubndtphcm",
+   "landmark": "Trụ sở Ủy ban Nhân dân Thành phố Hồ Chí Minh",
+   "commons_category": "People's Committee Building of Ho Chi Minh City",
+   "files_upper_bound": 199,
+   "note": "",
+   "include_subcats": [
+    "People's Committee Building of Ho Chi Minh City at night"
+   ]
+  },
+  {
+   "id": "hoconrua",
+   "landmark": "Hồ Con Rùa",
+   "commons_category": "Hồ Con Rùa",
+   "files_upper_bound": 39,
+   "note": "",
+   "include_subcats": []
+  },
+  {
+   "id": "langongbachieu",
+   "landmark": "Lăng Ông Bà Chiểu",
+   "commons_category": "Tomb of Lê Văn Duyệt",
+   "files_upper_bound": 33,
+   "note": "",
+   "include_subcats": []
+  },
+  {
+   "id": "chuaxaloi",
+   "landmark": "Chùa Xá Lợi",
+   "commons_category": "Xa Loi Pagoda",
+   "files_upper_bound": 53,
+   "note": "",
+   "include_subcats": [
+    "Interior of Xa Loi Pagoda"
+   ]
+  },
+  {
+   "id": "nhathohuyensi",
+   "landmark": "Nhà thờ Huyện Sỹ",
+   "commons_category": "Saint Philip Church (Ho Chi Minh City)",
+   "files_upper_bound": 26,
+   "note": "",
+   "include_subcats": []
+  },
+  {
+   "id": "denmariamman",
+   "landmark": "Đền Mariamman",
+   "commons_category": "Mariamman Temple, Ho Chi Minh City",
+   "files_upper_bound": 37,
+   "note": "",
+   "include_subcats": []
+  },
+  {
+   "id": "chotandinh",
+   "landmark": "Chợ Tân Định",
+   "commons_category": "Tan Dinh Market",
+   "files_upper_bound": 7,
+   "note": "",
+   "include_subcats": []
+  },
+  {
+   "id": "baotangphununambo",
+   "landmark": "Bảo tàng Phụ nữ Nam Bộ",
+   "commons_category": null,
+   "files_upper_bound": 0,
+   "note": "không có danh mục Commons",
+   "include_subcats": []
+  },
+  {
+   "id": "nhathothuduc",
+   "landmark": "Nhà thờ Thủ Đức",
+   "commons_category": null,
+   "files_upper_bound": 0,
+   "note": "không có danh mục Commons",
+   "include_subcats": []
+  },
+  {
+   "id": "namthiennhattru",
+   "landmark": "Chùa Nam Thiên Nhất Trụ",
+   "commons_category": null,
+   "files_upper_bound": 0,
+   "note": "không có danh mục Commons",
+   "include_subcats": []
+  },
+  {
+   "id": "dentranhungdao",
+   "landmark": "Đền thờ Trần Hưng Đạo",
+   "commons_category": "Saint Tran Hung Dao Temple",
+   "files_upper_bound": null,
+   "note": "V5.34: địa danh mới, chỉ danh mục chính",
+   "include_subcats": []
+  },
+  {
+   "id": "congvientaodan",
+   "landmark": "Công viên Tao Đàn",
+   "commons_category": "Tao Dan Park",
+   "files_upper_bound": null,
+   "note": "V5.34: địa danh mới, chỉ danh mục chính",
+   "include_subcats": []
+  },
+  {
+   "id": "chuagiacvien",
+   "landmark": "Chùa Giác Viên",
+   "commons_category": "Chùa Giác Viên",
+   "files_upper_bound": null,
+   "note": "V5.34: địa danh mới, chỉ danh mục chính",
+   "include_subcats": []
+  },
+  {
+   "id": "congvienlethirieng",
+   "landmark": "Công viên Văn hóa Lê Thị Riêng",
+   "commons_category": "Le Thi Rieng Park",
+   "files_upper_bound": null,
+   "note": "V5.34: địa danh mới, chỉ danh mục chính",
+   "include_subcats": []
+  },
+  {
+   "id": "chuaphungson",
+   "landmark": "Chùa Phụng Sơn",
+   "commons_category": "Chùa Phụng Sơn",
+   "files_upper_bound": null,
+   "note": "V5.34: địa danh mới, chỉ danh mục chính",
+   "include_subcats": []
+  },
+  {
+   "id": "khachsancontinental",
+   "landmark": "Khách sạn Continental",
+   "commons_category": "Hotel Continental Saigon",
+   "files_upper_bound": null,
+   "note": "V5.34: địa danh mới, chỉ danh mục chính",
+   "include_subcats": []
+  },
+  {
+   "id": "khachsanrex",
+   "landmark": "Khách sạn Rex",
+   "commons_category": "Rex Hotel",
+   "files_upper_bound": null,
+   "note": "V5.34: địa danh mới, chỉ danh mục chính",
+   "include_subcats": []
+  },
+  {
+   "id": "hoiquannhiphu",
+   "landmark": "Hội quán Nhị Phủ",
+   "commons_category": "Nhi Phu Temple",
+   "files_upper_bound": null,
+   "note": "V5.34: địa danh mới, chỉ danh mục chính",
+   "include_subcats": []
+  },
+  {
+   "id": "gasaigon",
+   "landmark": "Ga Sài Gòn",
+   "commons_category": "Saigon Station",
+   "files_upper_bound": null,
+   "note": "V5.34: địa danh mới, chỉ danh mục chính",
+   "include_subcats": []
+  },
+  {
+   "id": "khachsancaravelle",
+   "landmark": "Khách sạn Caravelle",
+   "commons_category": "Caravelle Hotel",
+   "files_upper_bound": null,
+   "note": "V5.34: địa danh mới, chỉ danh mục chính",
+   "include_subcats": []
+  },
+  {
+   "id": "kenhnhieuloc",
+   "landmark": "Kênh Nhiêu Lộc – Thị Nghè",
+   "commons_category": "Nhieu Loc-Thi Nghe Canal",
+   "files_upper_bound": null,
+   "note": "V5.34: địa danh mới, chỉ danh mục chính",
+   "include_subcats": []
+  },
+  {
+   "id": "rungsaccangio",
+   "landmark": "Rừng Sác Cần Giờ",
+   "commons_category": "Cần Giờ Biosphere Reserve",
+   "files_upper_bound": null,
+   "note": "V5.34: địa danh mới, chỉ danh mục chính",
+   "include_subcats": []
+  }
+ ]
+}

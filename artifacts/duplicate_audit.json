@@ -1,0 +1,13 @@
+{
+  "total_images": 1171,
+  "cross_class": [],
+  "cross_split_same_class": [],
+  "unreadable": [],
+  "cross_set": [],
+  "set_counts": {
+    "known": 1171,
+    "unknown_validation": 170,
+    "unknown_test": 93,
+    "background": 311
+  }
+}

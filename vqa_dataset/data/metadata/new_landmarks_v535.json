@@ -1,0 +1,1610 @@
+{
+ "description": "V5.35 (8/10/2026): +6 địa danh (62 -> 68) và hỏi–đáp bổ sung cho địa danh đã có (extra_qa) để đủ +300 cặp so với V5.29 (yêu cầu người dùng). Nguồn duy nhất: bài vi.wikipedia đã lưu ở wiki_sources_v535/<id>.json (có revid); mỗi câu trả lời kèm 'evidence' trích NGUYÊN VĂN, kiểm tra bằng scripts/add_landmarks_v534.py check --version v535. Bỏ các chi tiết mâu thuẫn/đáng ngờ trong bài: tên kiến trúc sư trường Lê Hồng Phong (Hebrard de Villeneuve / Ernest Hébrard) và tên Toàn quyền ký nghị định 1927 (Varenne / G. Gal), số người tổ đào Phú Thọ Hòa (16 / 6), mốc 'cuối tháng 5 năm 1953, sau Điện Biên Phủ', câu 'dự kiến' xây lại cầu Chữ Y. 5 nơi trước là lớp nền (background_place_ids). Quy tắc đặt trước trên Validation: thêm 6 nơi làm 62 lớp cũ giảm 117 -> 113/168 (> 0,02); bỏ tổ hợp nhỏ nhất đạt lại (hòa 115/168 giữa LHP+LQĐ và LHP+Grand -> bỏ lớp ít ảnh hơn): truonglehongphong + khachsangrand trở lại lớp nền; ảnh đã duyệt ở _quarantine/v535_dropped/, hỏi–đáp giữ ở dropped_after_validation. Bù 26 cặp của 2 nơi bị bỏ bằng 29 cặp bổ sung cho Củ Chi, Ngọc Hoàng, Thiên Hậu (bài 'Hội quán Tuệ Thành'), Bảo tàng Chứng tích, Bảo tàng Lịch sử. Sau kiểm tra nguyên văn: đổi 2 câu hỏi (\"chứa được bao nhiêu người\" bị định tuyến sang câu hỏi nhìn ảnh; \"Vì sao gọi là Nhà Rồng\" khớp câu cũ về đôi rồng) và bỏ câu \"Thảo Cầm Viên mở cửa cho công chúng khi nào?\" (luật mốc thời gian / giờ mở cửa luôn chặn). Test đo một lần (9/10): ảnh lạ bị nhận nhầm 13 -> 15/93 = 0,161 > giới hạn 0,15 của người dùng -> người dùng chọn bỏ 4 địa danh còn lại (dropped_after_test_fpr, ảnh ở _quarantine/v535_dropped/), giữ extra_qa. Quyết định này dựa trên Test (như V5.30). V5.37: đổi 3 câu hỏi mốc phụ kiểu \"có từ khi nào\" (chen vào câu hỏi năm thành lập: \"Bến Nhà Rồng có từ năm nào?\" -> câu đôi rồng).",
+ "landmarks": [],
+ "extra_qa": [
+  {
+   "id": "dinhdoclap",
+   "qa": [
+    {
+     "category": "kien_thuc_nen",
+     "question": "Dinh Độc Lập được khởi công khi nào?",
+     "answer": "Ngày 1 tháng 7 năm 1962, do Tổng thống Ngô Đình Diệm cho xây sau khi dinh cũ thời Pháp bị hư hại vì vụ đánh bom của hai phi công.",
+     "evidence": [
+      "Dinh Độc Lập được Tổng thống Ngô Đình Diệm cho khởi công xây dựng ngày 1 tháng 7 năm 1962, sau khi dinh cũ từ thời Pháp thuộc bị hư hại do vụ đánh bom của hai phi công."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Dinh Độc Lập khánh thành khi nào?",
+     "answer": "Ngày 31 tháng 10 năm 1966, do Nguyễn Văn Thiệu, Chủ tịch Ủy ban Lãnh đạo Quốc gia, chủ tọa.",
+     "evidence": [
+      "Do vậy, ngày khánh thành dinh, 31 tháng 10 năm 1966, người chủ tọa buổi lễ là Nguyễn Văn Thiệu, Chủ tịch Ủy ban Lãnh đạo Quốc gia."
+     ]
+    },
+    {
+     "category": "mo_ta",
+     "question": "Dinh Độc Lập rộng bao nhiêu và có mấy tầng?",
+     "answer": "Xây trên diện tích 4.500 m², diện tích sử dụng 20.000 m², gồm 3 tầng chính, 2 gác lửng, tầng nền, 2 tầng hầm và sân thượng cho trực thăng đáp; dinh cao 26m trong khuôn viên 12 ha.",
+     "evidence": [
+      "Dinh được kiến trúc sư Ngô Viết Thụ thiết kế xây dựng trên diện tích 4.500 m², diện tích sử dụng 20.000 m², gồm 3 tầng chính, 2 gác lửng, tầng nền, 2 tầng hầm và 1 sân thượng cho máy bay trực thăng đáp xuống.",
+      "Dinh cao 26m, tọa lạc trong khuôn viên rộng 12 ha rợp bóng cây."
+     ]
+    },
+    {
+     "category": "mo_ta",
+     "question": "Mặt tiền Dinh Độc Lập được trang trí thế nào?",
+     "answer": "Trang trí cách điệu các đốt mành trúc, phỏng theo bức mành ở nhà Việt và họa tiết chùa cổ Việt Nam.",
+     "evidence": [
+      "Mặt tiền của Dinh được trang trí cách điệu các đốt mành trúc phỏng theo phong cách các bức mành tại các ngôi nhà Việt và họa tiết các ngôi chùa cổ tại Việt Nam."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Tên đúng là Dinh Độc Lập hay Dinh Thống Nhất?",
+     "answer": "Tên chính thức là Dinh Độc Lập; Hội trường Thống Nhất là tên cơ quan quản lý dinh, còn \"Dinh Thống Nhất\" là cách gọi nhầm giữa hai tên này.",
+     "evidence": [
+      "Tên chính thức của công trình này cho đến hiện nay vẫn là Dinh Độc Lập",
+      "Hội trường Thống Nhất là tên của cơ quan (tổ chức) quản lý Dinh Độc Lập ngày nay",
+      "Dinh Thống Nhất là một cách gọi sai"
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Dinh Độc Lập là di tích quốc gia đặc biệt từ khi nào?",
+     "answer": "Từ ngày 12 tháng 8 năm 2009, là một trong 10 di tích quốc gia đặc biệt đầu tiên; trước đó được công nhận di tích quốc gia ngày 25/6/1976.",
+     "evidence": [
+      "xếp hạng Di tích lịch sử Dinh Độc Lập là một trong 10 di tích quốc gia đặc biệt đầu tiên của Việt Nam vào ngày 12 tháng 8 năm 2009.",
+      "Nơi này được công nhận là Di tích lịch sử văn hóa quốc gia tại Quyết định số 77A/VHQĐ ngày 25/6/1976"
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Dinh Độc Lập bị ném bom năm 1975 như thế nào?",
+     "answer": "Ngày 8 tháng 4 năm 1975, phi công Nguyễn Thành Trung lái máy bay F-5E ném bom dinh, gây hư hại không đáng kể.",
+     "evidence": [
+      "Ngày 8 tháng 4 năm 1975, chiếc máy bay F-5E do phi công Nguyễn Thành Trung lái, xuất phát từ Biên Hòa, đã ném bom Dinh nhằm mục đích ám sát Tổng thống Nguyễn Văn Thiệu, gây hư hại không đáng kể."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nhatho",
+   "qa": [
+    {
+     "category": "kien_thuc_nen",
+     "question": "Tên đầy đủ của Nhà thờ Đức Bà là gì?",
+     "answer": "Nhà thờ Chánh tòa Đức Bà Sài Gòn, hay Vương cung thánh đường chánh tòa Đức Mẹ Vô nhiễm Nguyên tội — nhà thờ chính tòa của Tổng giáo phận Sài Gòn.",
+     "evidence": [
+      "Nhà thờ Chánh tòa Đức Bà Sài Gòn (hay Vương cung thánh đường chánh tòa Đức Mẹ Vô nhiễm Nguyên tội",
+      "là nhà thờ chính tòa của Tổng giáo phận Sài Gòn."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Vì sao gọi là Nhà thờ Đức Bà?",
+     "answer": "Tên này dùng từ năm 1959, khi Tượng Đức Bà Hòa Bình bằng đá cẩm thạch trắng Carrara (Ý) được đặt trước khuôn viên; trước đó gọi là Nhà thờ Sài Gòn.",
+     "evidence": [
+      "Tên gọi ban đầu của nhà thờ là Nhà thờ Sài Gòn (tiếng Pháp: l'eglise de Saïgon), tên gọi Nhà thờ Đức Bà bắt đầu được sử dụng từ năm 1959 bằng việc đặt Tượng Đức Bà Hòa Bình trước khuôn viên.",
+      "đã đặt tạc một Tượng Đức Bà Hòa Bình bằng loại đá cẩm thạch trắng Carrara của Ý."
+     ]
+    },
+    {
+     "category": "mo_ta",
+     "question": "Tháp chuông nhà thờ cao bao nhiêu?",
+     "answer": "Hai tháp chuông xây thêm năm 1895, mỗi tháp cao 57,6 m với 6 chuông đồng lớn; tính đến đỉnh Thánh giá cao 60,50 m.",
+     "evidence": [
+      "Năm 1895, nhà thờ xây thêm 2 tháp chuông, mỗi tháp cao 57,6 m và có 6 chuông đồng lớn.",
+      "Tổng thể chiều cao từ mặt đất lên đỉnh Thánh giá là 60,50 m."
+     ]
+    },
+    {
+     "category": "mo_ta",
+     "question": "Sức chứa của nhà thờ là bao nhiêu?",
+     "answer": "Dài 93 m, chỗ rộng nhất 35 m, vòm mái cao 21 m, sức chứa tới 1.200 người.",
+     "evidence": [
+      "Toàn bộ chiều dài thánh đường là 93 m. Chiều ngang nơi rộng nhất là 35 m. Chiều cao của vòm mái thánh đường là 21 m. Sức chứa của thánh đường có thể đạt tới 1.200 người."
+     ]
+    },
+    {
+     "category": "mo_ta",
+     "question": "Nhà thờ có bao nhiêu cửa kính màu?",
+     "answer": "56 ô cửa kính màu do hãng Lorin ở Chartres (Pháp) sản xuất; nay chỉ còn bốn cửa nguyên vẹn như xưa.",
+     "evidence": [
+      "Toàn bộ thánh đường có 56 ô cửa kính màu do hãng Lorin của tỉnh Chartres (Pháp) sản xuất.",
+      "trong số 56 cửa kính này hiện chỉ còn bốn cửa là nguyên vẹn như xưa"
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Xây nhà thờ tốn bao nhiêu tiền?",
+     "answer": "2.500.000 franc Pháp, do Soái phủ Nam Kỳ đài thọ; vì thế ban đầu nhà thờ còn được gọi là \"Nhà thờ Nhà nước\".",
+     "evidence": [
+      "Tất cả mọi chi phí xây dựng, trang trí nội thất đều do Soái phủ Nam Kỳ đài thọ, với số tiền 2.500.000 franc Pháp theo tỷ giá thời bấy giờ.",
+      "Ban đầu, nhà thờ có tên gọi là \"Nhà thờ Nhà nước\" vì nó do nhà nước Pháp bỏ tiền xây dựng và quản lý."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Nhà thờ được nâng lên Vương cung thánh đường khi nào?",
+     "answer": "Ngày 5 tháng 12 năm 1959, Tòa Thánh tôn phong nhà thờ lên hàng tiểu Vương cung thánh đường.",
+     "evidence": [
+      "Ngày 5 tháng 12 năm 1959, Tòa Thánh đã cho phép làm lễ \"xức dầu\", tôn phong Nhà thờ Chánh tòa Sài Gòn lên hàng tiểu Vương cung thánh đường (basilique)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "buudien",
+   "qa": [
+    {
+     "category": "nhan_dien",
+     "question": "Bưu điện trung tâm ở địa chỉ nào?",
+     "answer": "Số 2, Công trường Công xã Paris, phường Sài Gòn.",
+     "evidence": [
+      "tọa lạc tại số 2, Công trường Công xã Paris, phường Sài Gòn."
+     ]
+    },
+    {
+     "category": "mo_ta",
+     "question": "Mặt tiền bưu điện được trang trí gì?",
+     "answer": "Các ô chữ nhật ghi danh những nhà phát minh ngành điện báo và ngành điện, hình nam nữ đội vòng nguyệt quế, và một chiếc đồng hồ lớn trên vòng cung.",
+     "evidence": [
+      "Bên ngoài, phía trước tòa nhà trang trí theo từng ô hình chữ nhật, trên đó ghi danh những nhà phát minh ra ngành điện báo và ngành điện. Trên các ô có đắp hình các nam nữ đội vòng nguyệt quế, trên vòng cung ngôi nhà có chiếc đồng hồ lớn."
+     ]
+    },
+    {
+     "category": "mo_ta",
+     "question": "Hai tấm bản đồ trong bưu điện là bản đồ gì?",
+     "answer": "Saigon et ses environs (Sài Gòn và những vùng phụ cận), 1892 và Lignes télégraphiques du Sud Vietnam et du Cambodge (Đường dây điện tín của miền Nam Việt Nam và Cambodia), 1936.",
+     "evidence": [
+      "2 bên tường cao là 2 bản đồ lịch sử mang tên: Saigon et ses environs (tạm dịch: Sài Gòn và những vùng phụ cận), 1892 và Lignes télégraphiques du Sud Vietnam et du Cambodge (tạm dịch: Đường dây điện tín của miền Nam Việt Nam và Cambodia), 1936."
+     ]
+    },
+    {
+     "category": "mo_ta",
+     "question": "Mái vòm bên trong bưu điện được chống đỡ thế nào?",
+     "answer": "Vòm cung lớn được chống bởi 4 trụ sắt ở 4 góc, mỗi cột đỡ 4 kèo sắt tỏa ra 4 phía; vòm cung dài chịu lực bởi 2 hàng trụ sắt.",
+     "evidence": [
+      "Vòm cung lớn được chống đỡ bởi 4 trụ sắt nằm 4 góc, mỗi cột chống đỡ 4 kèo sắt tỏa ra 4 phía. Vòm cung dài được chịu lực bởi 2 hàng trụ sắt 2 bên."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Con tem đầu tiên ở Sài Gòn phát hành khi nào?",
+     "answer": "Năm 1864; người Sài Gòn khi ấy gọi con tem là \"con cò\".",
+     "evidence": [
+      "Năm 1864, “con cò” đầu tiên (cách gọi con tem của người Sài Gòn bấy giờ) được phát hành."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Bưu điện được sửa chữa lớn gần đây khi nào?",
+     "answer": "Năm 2014, đợt sơn sửa quy mô lớn nhất kể từ sau năm 1975, gồm sơn toàn bộ tòa nhà và sửa những chỗ bị dột.",
+     "evidence": [
+      "Năm 2014, tòa nhà được sơn sửa với quy mô lớn nhất kể từ sau năm 1975, bao gồm sơn toàn bộ tòa nhà và sửa lại những chỗ bị dột."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chobenthanh",
+   "qa": [
+    {
+     "category": "kien_thuc_nen",
+     "question": "Vì sao chợ có tên là Bến Thành?",
+     "answer": "Ban đầu chợ nằm bên sông Bến Nghé, cạnh một bến sông gần thành Gia Định, nơi khách vãng lai và quân nhân vào thành, nên gọi là Bến Thành.",
+     "evidence": [
+      "Ban đầu, vị trí của chợ nằm bên bờ sông Bến Nghé, cạnh một bến sông gần thành Gia Định (bấy giờ là thành Quy, còn gọi là thành Bát Quái). Bến này dùng để cho hành khách vãng lai và quân nhân vào thành, vì vậy mới có tên gọi là Bến Thành"
+     ]
+    },
+    {
+     "category": "mo_ta",
+     "question": "Chợ Bến Thành rộng bao nhiêu?",
+     "answer": "13.056 m², nằm giữa các đường Phan Bội Châu, Phan Chu Trinh, Lê Thánh Tôn và Công trường Quách Thị Trang.",
+     "evidence": [
+      "Chợ nằm giữa các đường Phan Bội Châu - Phan Chu Trinh - Lê Thánh Tôn - Công trường Quách Thị Trang tại phường Bến Thành với diện tích 13.056 m²."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Lễ khánh thành chợ năm 1914 diễn ra thế nào?",
+     "answer": "Gọi là \"Tân Vương Hội\", kéo dài ba ngày 28, 29 và 30 tháng 3 năm 1914 với pháo bông, xe hoa và hơn 100.000 người tham dự.",
+     "evidence": [
+      "Lễ ăn mừng chợ khánh thành được báo chí thời đó gọi là \"Tân Vương Hội\", do được diễn ra trong ba ngày 28, 29 và 30 tháng 3 năm 1914, với pháo bông, xe hoa và hơn 100.000 người tham dự, kể cả từ các tỉnh đổ về."
+     ]
+    },
+    {
+     "category": "mo_ta",
+     "question": "Phù điêu ở bốn cửa chợ có hình gì?",
+     "answer": "12 bức phù điêu gốm Biên Hòa (đặt làm năm 1952): cá đuối với nải chuối (cửa tây), vịt xiêm với nải chuối (cửa bắc), bò với vịt (cửa đông), đầu bò với cá chép (cửa nam).",
+     "evidence": [
+      "Năm 1952, nhà thầu tu sửa chợ Bến Thành từ Sài Gòn lên Biên Hòa đặt xưởng mỹ nghệ Biên Hòa làm 12 bức phù điêu",
+      "Tại bốn cửa chợ gắn phù điêu mang biểu tượng: cá đuối với nải chuối (cửa tây), con vịt xiêm với nải chuối (cửa bắc), bò với vịt (cửa đông), đầu bò với cá chép (cửa nam)"
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Ai xây ngôi chợ Bến Thành hiện nay?",
+     "answer": "Hãng thầu Brossard et Maupin, khởi công năm 1912 và hoàn tất cuối tháng 3 năm 1914.",
+     "evidence": [
+      "Ngôi chợ mới do hãng thầu Brossard et Maupin khởi công xây dựng từ năm 1912 đến cuối tháng 3 năm 1914 thì hoàn tất."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Trước năm 1975 người dân gọi chợ là gì?",
+     "answer": "Chợ Sài Gòn hay chợ Mới, để phân biệt với chợ Cũ ở địa điểm cũ.",
+     "evidence": [
+      "còn người dân thì thường gọi là chợ Sài Gòn hay chợ Mới, để phân biệt chợ Cũ tại điểm cũ"
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Khu đất xây chợ trước đây là gì?",
+     "answer": "Một cái ao sình lầy cũ tên ao Bồ Rệt (Marais Boresse), được người Pháp cho lấp đi.",
+     "evidence": [
+      "Khu vực xây chợ, vốn là một cái ao sình lầy cũ, gọi là ao Bồ Rệt (Marais Boresse), được người Pháp cho lấp đi."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nhahat",
+   "qa": [
+    {
+     "category": "kien_thuc_nen",
+     "question": "Ai thiết kế Nhà hát Thành phố?",
+     "answer": "Các kiến trúc sư Félix Olivier, Ernest Guichard và Eugène Ferret, theo lối kiến trúc \"flamboyant\" thời Đệ tam Cộng hòa Pháp.",
+     "evidence": [
+      "Tác giả của tòa kiến trúc này là các kiến trúc sư Félix Olivier, Ernest Guichard và Eugène Ferret xây dựng năm 1900 theo lối kiến trúc \"flamboyant\" của thời Đệ tam Cộng hòa Pháp."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Nhà hát khánh thành ngày nào?",
+     "answer": "Ngày 1 tháng 1 năm 1900; nhà hát khởi công năm 1898 ngay cạnh nhà hát cũ.",
+     "evidence": [
+      "Năm 1898, Nhà hát lớn được khởi công ngay cạnh nhà hát cũ và đến ngày 1 tháng 1 năm 1900 thì khánh thành."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Trước năm 1975 nhà hát từng được dùng làm gì khác?",
+     "answer": "Năm 1954 làm nơi tạm trú cho thường dân Pháp di cư từ miền Bắc; từ năm 1955 làm trụ sở Quốc hội (Hạ nghị viện) Việt Nam Cộng hòa.",
+     "evidence": [
+      "Năm 1954, nơi đây được sử dụng làm nơi ở tạm trú cho các thường dân Pháp từ miền Bắc di cư vào Nam theo Hiệp định Genève năm 1954. Năm 1955, nhà hát được tu bổ cải tạo nhưng lại được sử dụng với chức năng tòa Trụ sở Quốc hội (sau gọi là nhà Hạ nghị viện) của chính quyền Việt Nam Cộng hòa."
+     ]
+    },
+    {
+     "category": "mo_ta",
+     "question": "Mặt tiền nhà hát có những trang trí gì?",
+     "answer": "Nhiều phù điêu và tượng đắp nổi như tượng nữ thần nghệ thuật, các dây hoa, hai cây đèn; một số bị dỡ năm 1943 và được phục chế năm 1998.",
+     "evidence": [
+      "năm 1943 phần trang trí, điêu khắc ở mặt tiền nhà hát bị xóa bỏ (tượng nữ thần nghệ thuật, các dây hoa, hai cây đèn...) nhằm trẻ trung hóa phong cách kiến trúc.",
+      "Năm 1998, nhân dịp 300 năm khai sinh Thành phố Sài Gòn, Chính quyền thành phố đã cho tu bổ lớn với phương châm bảo tồn phong cách kiến trúc ban đầu, với một số trang trí, điêu khắc nổi ở mặt tiền nhà hát như tượng nữ thần nghệ thuật, các dây hoa... được phục chế."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Cửa mặt tiền nhà hát chịu ảnh hưởng của công trình nào?",
+     "answer": "Petit Palais ở Pháp, xây cùng năm.",
+     "evidence": [
+      "Cửa mặt tiền chịu ảnh hưởng nghệ thuật khá rõ nét của Petit Palais cất cùng năm tại Pháp."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bennharong",
+   "qa": [
+    {
+     "category": "kien_thuc_nen",
+     "question": "Tên gọi Nhà Rồng bắt nguồn từ đâu?",
+     "answer": "Thuyết phổ biến nhất: trên nóc trụ sở hãng vận tải Messageries impériales có gắn đôi rồng lớn bằng đất nung tráng men xanh.",
+     "evidence": [
+      "Có thuyết nói rằng vì trên nóc ngôi nhà trụ sở hãng vận tải Messageries impériales (từ năm 1871 đổi thành Messageries maritimes) tại Sài Gòn có gắn đôi rồng lớn bằng đất nung tráng men xanh. Thuyết này phổ biến nhất."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Trước đây tòa nhà là trụ sở của ai?",
+     "answer": "Trụ sở hãng vận tải Messageries maritimes tại Sài Gòn từ năm 1864 đến năm 1955.",
+     "evidence": [
+      "Nơi đây từng là trụ sở của hãng vận tải Messageries maritimes tại Sài Gòn từ năm 1864 đến năm 1955."
+     ]
+    },
+    {
+     "category": "mo_ta",
+     "question": "Ký tự M.I. trên tòa nhà nghĩa là gì?",
+     "answer": "Viết tắt của Messageries Impériales, đặt ở hai đầu hồi, nhìn thấy từ sông Sài Gòn hoặc từ đường Khánh Hội.",
+     "evidence": [
+      "Phía 2 đầu hồi tòa nhà có biểu tượng ký tự M.I. (viết tắt của Messageries Impériales) có thể nhìn thấy từ hướng sông Sài Gòn hoặc từ hướng đường Khánh Hội ra."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Bến Nhà Rồng còn có tên gọi nào khác?",
+     "answer": "Sở Ông Năm (vì viên quan năm Domergue chủ trì xây dựng) và Sở Canh tuần tàu biển.",
+     "evidence": [
+      "Sở Ông Năm, vì tòa nhà do viên quan năm Pháp Domergue đứng ra chủ trì xây dựng.",
+      "Sở Canh tuần tàu biển, vì từ sau năm 1865 khi cột cờ Thủ Ngữ được xây dựng, có treo cờ hiệu giúp tàu thuyền ra vào cảng thuận tiện."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Đôi rồng trên nóc Nhà Rồng có phải là đôi rồng gốc không?",
+     "answer": "Không. Sau năm 1955, khi mái được tu bổ, 2 con rồng cũ được thay bằng 2 con rồng khác quay đầu ra; từ đó kiến trúc hầu như còn nguyên vẹn.",
+     "evidence": [
+      "Sau năm 1955, chính quyền Việt Nam Cộng hòa đã cho tu bổ lại mái ngôi nhà và thay thế 2 con rồng cũ bằng 2 con rồng khác với tư thế quay đầu ra. Từ đó, kiến trúc Nhà Rồng hầu như còn nguyên vẹn cho đến ngày nay."
+     ]
+    },
+    {
+     "category": "nhan_dien",
+     "question": "Bến Nhà Rồng thuộc phường nào?",
+     "answer": "Phường Xóm Chiếu (xưa là Quận 4), bên sông Sài Gòn.",
+     "evidence": [
+      "là cụm di tích kiến trúc - bảo tàng nằm bên sông Sài Gòn, thuộc phường Xóm Chiếu (xưa là Quận 4), Thành phố Hồ Chí Minh."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bitexco",
+   "qa": [
+    {
+     "category": "mo_ta",
+     "question": "Tổng vốn đầu tư Bitexco là bao nhiêu?",
+     "answer": "Khoảng 220 triệu USD, do tập đoàn Bitexco Group (trụ sở Hà Nội) đầu tư; tòa nhà xây trên diện tích gần 6.100 m².",
+     "evidence": [
+      "Tòa nhà được xây dựng trên diện tích gần 6.100 m². Tổng vốn đầu tư ước tính khoảng 220 triệu USD, được tập đoàn Bitexco Group có trụ sở tại Hà Nội đầu tư xây dựng."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Bitexco có phải tòa nhà cao nhất Việt Nam không?",
+     "answer": "Từng cao nhất Việt Nam khi hoàn thành ngày 31/10/2010, nhưng chỉ khoảng 4 tháng; hiện là công trình cao thứ 4 Việt Nam, sau Landmark 81, Keangnam Hanoi Landmark Tower và Lotte Center Hanoi.",
+     "evidence": [
+      "Công trình đã hoàn thành và đưa vào sử dụng vào ngày 31/10/2010 trở thành toà nhà cao nhất Việt Nam cho đến khi Keangnam Hanoi Landmark Tower vượt qua nó vào năm 2011. Hiện tại toà nhà là công trình cao thứ 4 Việt Nam, sau Landmark 81, Keangnam Hanoi Landmark Tower và Lotte Center Hanoi.",
+      "khoảng 4 tháng"
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Bitexco từng là điểm bắn pháo hoa dịp nào?",
+     "answer": "Dịp chào năm mới 2015 và kỷ niệm 40 năm ngày Giải phóng miền Nam, với pháo hoa nghệ thuật kết hợp ánh sáng và laze.",
+     "evidence": [
+      "Tháp Tài chính Bitexco từng được lãnh đạo Ủy ban nhân dân Thành phố Hồ Chí Minh lựa chọn là 1 trong những điểm bắn pháo hoa nghệ thuật kết hợp trình diễn ánh sáng và laze chào năm mới 2015 và chào mừng kỷ niệm 40 năm ngày Giải phóng miền Nam, thống nhất Đất nước."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "landmark81",
+   "qa": [
+    {
+     "category": "kien_thuc_nen",
+     "question": "Ai thiết kế Landmark 81?",
+     "answer": "Atkins, công ty thiết kế và tư vấn kiến trúc của Anh, từng thiết kế tòa nhà Burj al-Arab.",
+     "evidence": [
+      "Landmark 81 được thiết kế bởi Atkins, một công ty dịch vụ Anh chuyên về thiết kế, kỹ thuật, tư vấn kiến trúc.",
+      "đáng chú ý nhất có thể kể tới tòa nhà Burj al-Arab."
+     ]
+    },
+    {
+     "category": "mo_ta",
+     "question": "Thiết kế Landmark 81 lấy cảm hứng từ đâu?",
+     "answer": "Từ những bó tre truyền thống, tượng trưng cho sức mạnh và sự đoàn kết; tòa nhà gồm 36 khối cao khác nhau xếp trong ma trận 6×6.",
+     "evidence": [
+      "thiết kế của Landmark 81 được lấy cảm hứng từ những bó tre truyền thống, tượng trưng cho sức mạnh và sự đoàn kết trong văn hóa Việt Nam.",
+      "bao gồm 36 khối có chiều cao khác nhau, được nhóm lại trong một ma trận 6×6."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Landmark 81 khởi công và khánh thành khi nào?",
+     "answer": "Khởi công ngày 13 tháng 12 năm 2014, khánh thành ngày 26/07/2018 sau 1.461 ngày thi công.",
+     "evidence": [
+      "Lễ khởi công tòa tháp được tổ chức vào ngày 13 tháng 12 năm 2014.",
+      "Sau 1.461 ngày thi công, vào ngày 26/07/2018, Landmark 81 chính thức được khánh thành"
+     ]
+    },
+    {
+     "category": "mo_ta",
+     "question": "Đài quan sát của Landmark 81 ở tầng mấy?",
+     "answer": "Tầng 79 đến 81; đài quan sát Skyview khánh thành ngày 28/04/2019.",
+     "evidence": [
+      "Tầng 79 đến 81: Đài quan sát.",
+      "Đến ngày 28/04/2019, tòa tháp Landmark 81 đã tiếp tục khánh thành đài quan sát Skyview cao nhất Việt Nam và Đông Nam Á thời điểm đó."
+     ]
+    },
+    {
+     "category": "mo_ta",
+     "question": "Trong Landmark 81 có những gì?",
+     "answer": "Trung tâm thương mại Vincom Center (59.000 m²) với rạp chiếu phim, sân trượt băng trong nhà; căn hộ ở tầng 6 đến 40; khách sạn ở các tầng trên và đài quan sát ở tầng 79 đến 81.",
+     "evidence": [
+      "Tầng B1, 1, 2, 3: Trung tâm thương mại, rạp chiếu phim, sân trượt băng trong nhà, gym...",
+      "Tầng 6 đến 40: Khu căn hộ hiện đại",
+      "Tầng 79 đến 81: Đài quan sát.",
+      "Dưới chân tòa nhà là Trung tâm thương mại Vincom Center có diện tích 59.000 m²."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Landmark 81 cao thứ mấy thế giới?",
+     "answer": "Cao thứ 17 thế giới; cao nhất Việt Nam và cao thứ hai Đông Nam Á (sau Merdeka 118 từ năm 2022).",
+     "evidence": [
+      "Landmark 81 là tòa nhà cao nhất Việt Nam, tòa nhà cao thứ hai Đông Nam Á (bị phá kỉ lục là tòa nhà cao nhất bởi Merdeka 118 vào năm 2022), và là tòa nhà cao thứ 17 trên thế giới."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nguyenhue",
+   "qa": [
+    {
+     "category": "kien_thuc_nen",
+     "question": "Trước đây đường Nguyễn Huệ là gì?",
+     "answer": "Một con kênh tên Kinh Lớn nối sông Sài Gòn với thành Bát Quái, còn gọi là kinh Chợ Vải; năm 1887 được lấp toàn bộ thành đại lộ Charner.",
+     "evidence": [
+      "Đường này xưa là một con kênh có tên là Kinh Lớn (tiếng Pháp: Grand Canal) nối sông Sài Gòn với thành Bát Quái",
+      "Người dân còn gọi kênh là kinh Chợ Vải do nơi đây tập trung buôn bán vải vóc.",
+      "đến năm 1887 thì lấp toàn bộ và xây dựng thành đại lộ Charner"
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Đường mang tên Nguyễn Huệ từ khi nào?",
+     "answer": "Năm 1955, chính quyền Việt Nam Cộng hòa đổi tên đại lộ Charner thành đại lộ Nguyễn Huệ.",
+     "evidence": [
+      "Năm 1955, chính quyền Việt Nam Cộng hòa đổi tên đại lộ Charner thành đại lộ Nguyễn Huệ, tên gọi này được giữ nguyên cho đến ngày nay."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Đường hoa Nguyễn Huệ có từ khi nào?",
+     "answer": "Từ năm 1960 đường có chợ hoa xuân dịp Tết; từ năm 2004 trở thành đường hoa sắp đặt công phu cho khách du xuân thưởng ngoạn.",
+     "evidence": [
+      "Từ năm 1960, con đường này có chợ hoa xuân vào mỗi dịp Tết Nguyên Đán",
+      "Năm 2004, thành phố khôi phục chợ hoa nhưng không còn chức năng mua bán mà thay vào đó con đường hoa được bày biện, sắp đặt công phu cho khách du xuân thưởng ngoạn."
+     ]
+    },
+    {
+     "category": "mo_ta",
+     "question": "Xe cộ có chạy trên phố đi bộ Nguyễn Huệ không?",
+     "answer": "Có, xe vẫn chạy trên hai bên đường của đại lộ, trừ buổi tối thứ Bảy và Chủ nhật.",
+     "evidence": [
+      "Mặc dù nhiều người gọi là đường đi bộ, nhưng thực tế xe cộ vẫn được chạy trên hai bên đường của đại lộ Nguyễn Huệ (ngoại trừ buổi tối thứ Bảy và Chủ nhật)."
+     ]
+    },
+    {
+     "category": "mo_ta",
+     "question": "Bùng binh Bồn Kèn ở đâu?",
+     "answer": "Ở giao lộ Nguyễn Huệ – Lê Lợi; đây là bùng binh đầu tiên ở Sài Gòn, nơi lính chơi nhạc Tây mỗi chiều thứ bảy; năm 2019 được xây lại thành đài phun nước hình tròn.",
+     "evidence": [
+      "Ngã tư giữa đại lộ Nguyễn Huệ và đại lộ Lê Lợi thời Pháp thuộc có xây một cái bùng binh",
+      "Theo các nhà nghiên cứu thì đây là hình thức bùng binh xuất hiện đầu tiên ở Sài Gòn.",
+      "Mỗi chiều thứ bảy, tại bệ này có mấy chú lính san đá trỗi nhạc Tây cho người dân thưởng thức, còn gọi tên dân dã là Bùng binh Bồn Kèn.",
+      "Nhưng rồi đến năm 2019, khu vực này lại tiếp tục được thiết kế và xây dựng lại thành đài phun nước, với một hồ nước hình tròn mang hình ảnh của bùng binh Bồn Kèn của Sài Gòn xưa."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "thaocamvien",
+   "qa": [
+    {
+     "category": "kien_thuc_nen",
+     "question": "Ai là giám đốc đầu tiên của Thảo Cầm Viên?",
+     "answer": "Nhà thực vật học Jean Baptiste Louis Pierre (1833 - 1905), người sáng lập, phụ trách vườn 12 năm (1865 - 1877).",
+     "evidence": [
+      "Jean Baptiste Louis Pierre (1833 - 1905) là người sáng lập và là Giám đốc đầu tiên của Thảo Cầm Viên Sài Gòn.",
+      "Trong 12 năm phụ trách Thảo Cầm Viên Sài Gòn (1865 - 1877)"
+     ]
+    },
+    {
+     "category": "nhan_dien",
+     "question": "Cổng Thảo Cầm Viên ở đâu?",
+     "answer": "Có hai cổng: số 2 đường Nguyễn Bỉnh Khiêm và số 1 đường Nguyễn Thị Minh Khai, phường Sài Gòn.",
+     "evidence": [
+      "với hai cổng nằm ở số 2 đường Nguyễn Bỉnh Khiêm và số 1 đường Nguyễn Thị Minh Khai, phường Sài Gòn, Thành phố Hồ Chí Minh."
+     ]
+    },
+    {
+     "category": "mo_ta",
+     "question": "Thảo Cầm Viên rộng bao nhiêu?",
+     "answer": "Hơn 20 ha, nằm gần hạ lưu kênh Nhiêu Lộc – Thị Nghè.",
+     "evidence": [
+      "là công viên bảo tồn động vật - thực vật rộng hơn 20 ha ở Thành phố Hồ Chí Minh",
+      "Khuôn viên này hiện tọa lạc gần hạ lưu kênh Nhiêu Lộc – Thị Nghè"
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Đền thờ Vua Hùng trong Thảo Cầm Viên ban đầu là đền gì?",
+     "answer": "Ban đầu là Đền Kỷ niệm, xây năm 1926 cạnh cổng chính để tưởng niệm người Việt tử trận trong Thế chiến thứ nhất; năm 1954 đổi tên Đền Quốc Tổ Hùng Vương, nay là Đền thờ Vua Hùng.",
+     "evidence": [
+      "Năm 1926, nhà cầm quyền Pháp cho xây dựng cạnh cổng chính một ngôi đền với tên gọi Đền Kỷ niệm để tưởng niệm những người Việt tử trận vì đi lính cho Pháp trong Thế chiến thứ nhất. Năm 1954, đền được đổi tên là Đền Quốc Tổ Hùng Vương",
+      "Đền Quốc tổ Hùng Vương được đổi tên là Đền thờ Vua Hùng"
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Vườn Bách Thảo đổi tên thành Thảo Cầm Viên vào năm nào?",
+     "answer": "Năm 1956, khi Vườn Bách Thảo được tu sửa, tái thiết và đổi tên là Thảo Cầm Viên Sài Gòn; người dân còn gọi là Sở Thú.",
+     "evidence": [
+      "Năm 1956, Vườn Bách Thảo được tu sửa, tái thiết và đổi tên là Thảo Cầm Viên Sài Gòn.",
+      "hay còn được gọi ở địa phương là Sở Thú"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "diadaocuchi",
+   "qa": [
+    {
+     "category": "nhan_dien",
+     "question": "Địa đạo Củ Chi cách trung tâm thành phố bao xa?",
+     "answer": "69 km về hướng Tây-Bắc, ở xã An Nhơn Tây.",
+     "evidence": [
+      "Địa đạo Củ Chi là một hệ thống phòng thủ trong lòng đất ở xã An Nhơn Tây, cách trung tâm Thành phố Hồ Chí Minh 69 km về hướng Tây-Bắc."
+     ]
+    },
+    {
+     "category": "mo_ta",
+     "question": "Địa đạo Củ Chi có mấy tầng, sâu bao nhiêu?",
+     "answer": "3 tầng: tầng một cách mặt đất 3 m, chống được đạn pháo và xe tăng; tầng 2 sâu 5 – 8 m, chống được bom cỡ nhỏ; tầng cuối còn sâu hơn.",
+     "evidence": [
+      "Hệ thống địa đạo gồm 3 tầng",
+      "Tầng một cách mặt đất 3 m, chống được đạn pháo và sức nặng của xe tăng, xe bọc thép.",
+      "Tầng 2 cách mặt đất 5 – 8 m, có thể chống được bom cỡ nhỏ."
+     ]
+    },
+    {
+     "category": "mo_ta",
+     "question": "Bên trong địa đạo Củ Chi có những gì?",
+     "answer": "Hầm nghỉ, nơi dự trữ vũ khí và lương thực, giếng nước, bếp Hoàng Cầm, hầm chỉ huy, hầm giải phẫu, cả hầm lớn để xem phim, văn nghệ.",
+     "evidence": [
+      "Liên hoàn với địa đạo có các hầm rộng để nghỉ ngơi, có nơi dự trữ vũ khí, lương thực, có giếng nước, có bếp Hoàng Cầm, có hầm chỉ huy, hầm giải phẫu... Còn có cả hầm lớn, mái lợp thoáng mát, nguỵ trang khéo léo để xem phim, văn nghệ."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Địa đạo Củ Chi là di tích quốc gia đặc biệt từ khi nào?",
+     "answer": "Ngày 12 tháng 2 năm 2016; trước đó năm 2015 khu di tích được tặng danh hiệu Anh hùng Lao động.",
+     "evidence": [
+      "Ngày 12 tháng 2 năm 2016, khu di tích đón nhận Bằng xếp hạng Di tích quốc gia đặc biệt.",
+      "Năm 2015, khu di tích lịch sử địa đạo Củ Chi đón nhận danh hiệu Anh hùng Lao động"
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Người dưới địa đạo làm sao để chó nghiệp vụ không phát hiện?",
+     "answer": "Họ đặt xà phòng của Mỹ ở cửa hầm và cửa thông gió nên chó nghiệp vụ không ngửi ra.",
+     "evidence": [
+      "những người ở dưới địa đạo đã dùng xà phòng của Mỹ đặt ở cửa hầm và cửa thông gió nên chó nghiệp vụ không thể phát hiện ra."
+     ]
+    },
+    {
+     "category": "mo_ta",
+     "question": "Hiện nay địa đạo Củ Chi còn bao nhiêu km?",
+     "answer": "Khoảng 120 km được bảo vệ và đã trở thành điểm du lịch hấp dẫn.",
+     "evidence": [
+      "Ngày nay, địa đạo Củ Chi còn khoảng 120 km được bảo vệ và đã trở thành một điểm du lịch hấp dẫn cho du khách đến thăm Thành phố Hồ Chí Minh."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chuangochoang",
+   "qa": [
+    {
+     "category": "nhan_dien",
+     "question": "Chùa Ngọc Hoàng ở địa chỉ nào?",
+     "answer": "Số 73 đường Mai Thị Lựu, phường Tân Định.",
+     "evidence": [
+      "hiện tọa lạc tại số 73 đường Mai Thị Lựu, phường Tân Định, Thành phố Hồ Chí Minh"
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Ai xây chùa Ngọc Hoàng?",
+     "answer": "Ông Lưu Minh (pháp danh Lưu Đạo Nguyên), người Quảng Đông, xây vào khoảng đầu thế kỷ 20.",
+     "evidence": [
+      "do một người tên Lưu Minh (pháp danh là Lưu Đạo Nguyên, người Quảng Đông, Trung Quốc) xây dựng vào khoảng đầu thế kỷ 20."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Lễ hội lớn nhất của chùa Ngọc Hoàng là gì?",
+     "answer": "Vía Ngọc Hoàng ngày 9 tháng Giêng âm lịch, tương truyền là ngày sinh của Ngọc Hoàng Thượng đế.",
+     "evidence": [
+      "Lễ hội lớn nhất là Vía Ngọc Hoàng diễn ra ngày 9 tháng Giêng (âm lịch) hàng năm, tương truyền là ngày sinh của Ngọc Hoàng Thượng đế."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Tổng thống Mỹ nào từng đến chùa Ngọc Hoàng?",
+     "answer": "Tổng thống Barack Obama, chiều ngày 24/05/2016.",
+     "evidence": [
+      "Chiều ngày 24/05/2016, Tổng thống Hợp chúng quốc Hoa Kỳ Barack Obama đã đến thăm chùa Ngọc Hoàng"
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Chùa Ngọc Hoàng được công nhận di tích khi nào?",
+     "answer": "Ngày 15 tháng 10 năm 1994, là di tích kiến trúc nghệ thuật cấp quốc gia.",
+     "evidence": [
+      "Ngày 15 tháng 10 năm 1994, chùa Ngọc Hoàng được công nhận là một di tích kiến trúc nghệ thuật cấp quốc gia."
+     ]
+    },
+    {
+     "category": "mo_ta",
+     "question": "Cổng tam quan chùa Ngọc Hoàng có gì đặc biệt?",
+     "answer": "Đường nét uốn lượn hình sóng nước của hai con rồng theo tư thế \"tranh châu\"; khuôn viên chùa rộng khoảng 2.300 m2.",
+     "evidence": [
+      "Khuôn viên chùa rộng khoảng 2.300 m2. Phía trước có ngôi miếu nhỏ đặt tượng Hộ pháp. Cổng tam quan nổi bật với những đường nét uốn lượn hình sóng nước của hai con rồng theo tư thế \"tranh châu\"."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chuabathienhau",
+   "qa": [
+    {
+     "category": "nhan_dien",
+     "question": "Chùa Bà Thiên Hậu ở địa chỉ nào?",
+     "answer": "Số 710 đường Nguyễn Trãi, phường Chợ Lớn (Quận 5 cũ); tên chính thức là Hội quán Tuệ Thành.",
+     "evidence": [
+      "Hội quán Tuệ Thành (chữ Hán: 穗城會館), thường được gọi là Miếu Thiên Hậu hay Chùa Bà Chợ Lớn, là một cơ sở tín ngưỡng thờ Thiên Hậu Thánh mẫu tọa lạc tại số 710 đường Nguyễn Trãi, phường Chợ Lớn (Quận 5 cũ), Thành phố Hồ Chí Minh."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Ngày hội chính của chùa Bà Thiên Hậu là ngày nào?",
+     "answer": "Ngày vía Bà 23 tháng 3 âm lịch, có Lễ tắm Bà đêm trước và Lễ rước Bà quanh các đường phố.",
+     "evidence": [
+      "Riêng ngày vía Bà (23 tháng 3 [âm lịch]) được xem là ngày hội chính của chùa.",
+      "Ngay từ đêm hôm trước tại chùa đã cử hành Lễ tắm Bà. Sáng ngày 23, mọi người lại tổ chức Lễ rước Bà"
+     ]
+    },
+    {
+     "category": "mo_ta",
+     "question": "Tượng gốm trên mái chùa Bà Thiên Hậu do đâu làm?",
+     "answer": "Do 2 lò gốm Bửu Nguyên và Đồng Hòa sản xuất năm 1908.",
+     "evidence": [
+      "do 2 lò gốm Bửu Nguyên và Đồng Hòa sản xuất vào năm 1908."
+     ]
+    },
+    {
+     "category": "mo_ta",
+     "question": "Tượng Bà Thiên Hậu trong chùa làm bằng gì?",
+     "answer": "Tạc từ 1 khối gỗ nguyên cao 1m, vốn được thờ ở Biên Hòa, đến năm 1836 mới chuyển về chùa.",
+     "evidence": [
+      "pho tượng Bà Thiên Hậu tạc từ 1 khối gỗ nguyên cao 1m, có từ khá lâu, trước khi xây chùa, vốn được thờ ở Biên Hòa và đến năm 1836 mới di chuyển về đây."
+     ]
+    },
+    {
+     "category": "mo_ta",
+     "question": "Kiến trúc chùa Bà Thiên Hậu có hình gì?",
+     "answer": "Hình ấn: 4 ngôi nhà liên kết thành mặt bằng hình chữ \"khẩu\" hoặc chữ \"quốc\", ở giữa có giếng trời (thiên tỉnh).",
+     "evidence": [
+      "Chùa xây theo hình ấn, là kiểu kiến trúc đặc trưng của người Hoa, đây là tổ hợp 4 ngôi nhà liên kết nhau tạo thành mặt bằng giống hình chữ \"khẩu\" hoặc chữ \"quốc\".",
+      "Giữa các dãy nhà này có một khoảng trống gọi là thiên tỉnh (giếng trời)"
+     ]
+    },
+    {
+     "category": "mo_ta",
+     "question": "Chùa Bà Thiên Hậu có bao nhiêu cổ vật?",
+     "answer": "Khoảng 400 đồ cổ, trong đó có 2 đại đồng chung đúc năm 1796 và 1830.",
+     "evidence": [
+      "Ngoài ra, chùa còn khoảng 400 đồ cổ",
+      "Chính điện chùa còn 2 đại đồng chung niên hiệu Càn Long năm thứ 60 (1796) và Đạo Quang năm thứ 10 (1830)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "baotangchungtich",
+   "qa": [
+    {
+     "category": "nhan_dien",
+     "question": "Bảo tàng Chứng tích Chiến tranh ở địa chỉ nào?",
+     "answer": "Số 28 đường Võ Văn Tần, phường Xuân Hòa.",
+     "evidence": [
+      "là một bảo tàng vì hòa bình ở số 28 đường Võ Văn Tần, phường Xuân Hòa, Thành phố Hồ Chí Minh."
+     ]
+    },
+    {
+     "category": "mo_ta",
+     "question": "Bảo tàng Chứng tích lưu giữ bao nhiêu hiện vật?",
+     "answer": "Hơn 20.000 tài liệu, hiện vật và phim ảnh; hơn 1.500 trong số đó được trưng bày ở 9 chuyên đề thường xuyên.",
+     "evidence": [
+      "Bảo tàng lưu giữ hơn 20.000 tài liệu, hiện vật và phim ảnh, trong đó hơn 1.500 tài liệu, hiện vật, phim ảnh đã được đưa vào giới thiệu ở 9 chuyên đề trưng bày thường xuyên."
+     ]
+    },
+    {
+     "category": "mo_ta",
+     "question": "Mỗi năm Bảo tàng Chứng tích đón bao nhiêu lượt khách?",
+     "answer": "Trên 1 triệu lượt mỗi năm; trong 50 năm (1975 - 2025) đã đón hơn 23 triệu lượt, trong đó hơn 11 triệu lượt khách quốc tế.",
+     "evidence": [
+      "Qua 50 năm hình thành và phát triển (1975 - 2025), Bảo tàng đã đón tiếp hơn 23 triệu lượt khách tham quan, trong đó có hơn 11 triệu lượt khách quốc tế",
+      "Hiện nay Bảo tàng Chứng tích Chiến tranh thu hút trên 1 triệu lượt khách tham quan mỗi năm."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Thời nhà Nguyễn khu đất Bảo tàng Chứng tích là gì?",
+     "answer": "Vị trí chùa Khải Tường, nơi sinh của hoàng tử Nguyễn Phúc Đảm (vua Minh Mạng sau này); năm 1880 chính quyền Pháp phá bỏ chùa.",
+     "evidence": [
+      "Địa điểm nơi này thời nhà Nguyễn là vị trí của chùa Khải Tường, một ngôi chùa do vua Gia Long (niên hiệu Gia Long) truyền dựng lên để đánh dấu nơi sinh của hoàng tử Nguyễn Phúc Đảm (tức vua Thánh Tổ, niên hiệu Minh Mạng sau này). Sang thời Pháp thuộc, năm 1880, chính quyền thực dân cho phá bỏ chùa."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Bảo tàng Chứng tích là thành viên của tổ chức nào?",
+     "answer": "Hệ thống Bảo tàng vì hòa bình thế giới và Hội đồng các bảo tàng thế giới (ICOM); bảo tàng trực thuộc Sở Văn hóa và Thể thao Thành phố Hồ Chí Minh.",
+     "evidence": [
+      "Bảo tàng Chứng tích Chiến tranh trực thuộc Sở Văn hóa và Thể thao Thành phố Hồ Chí Minh, là thành viên của hệ thống Bảo tàng vì hòa bình thế giới và Hội đồng các bảo tàng thế giới (ICOM)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "baotanglichsu",
+   "qa": [
+    {
+     "category": "nhan_dien",
+     "question": "Bảo tàng Lịch sử ở địa chỉ nào?",
+     "answer": "Số 2 đường Nguyễn Bỉnh Khiêm, phường Sài Gòn, trong khuôn viên Thảo Cầm Viên Sài Gòn.",
+     "evidence": [
+      "Bảo tàng Lịch sử Thành phố Hồ Chí Minh tọa lạc tại số 2 đường Nguyễn Bỉnh Khiêm, phường Sài Gòn, trong khuôn viên Thảo Cầm Viên Sài Gòn."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Ai thiết kế tòa nhà Bảo tàng Lịch sử?",
+     "answer": "Kiến trúc sư người Pháp Auguste Delaval (1875-1962), theo lối kiến trúc \"Đông Dương cách tân\".",
+     "evidence": [
+      "Bảo tàng được xây theo lối kiến trúc \"Đông Dương cách tân\" (styleindochinois), do kiến trúc sư người Pháp Auguste Delaval (1875-1962) thiết kế"
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Bảo tàng Lịch sử mở cửa đón công chúng lần đầu khi nào?",
+     "answer": "Ngày 1 tháng 1 năm 1929; khi đó bảo tàng có 2.893 cổ vật, chủ yếu là bộ sưu tập của Holbé.",
+     "evidence": [
+      "Bảo tàng mở cửa tiếp đón công chúng lần đầu tiên vào ngày 1 tháng 1 năm 1929. Buổi đầu, Bảo tàng chỉ có 2.893 cổ vật (chủ yếu là bộ sưu tập của Holbé)"
+     ]
+    },
+    {
+     "category": "mo_ta",
+     "question": "Phần giữa Bảo tàng Lịch sử có kiến trúc gì đặc biệt?",
+     "answer": "Một khối bát giác với 2 nóc mái lợp ngói ống, trang trí hình phụng, rồng cách điệu; trên cùng là 4 quả cầu nhỏ dần chồng lên nhau.",
+     "evidence": [
+      "Phần giữa Bảo tàng có một khối bát giác (gợi nhớ quan niệm về bát quái của Kinh Dịch) có 2 nóc mái lợp ngói ống, có gắn vật trang trí hình phụng, hình rồng cách điệu. Trên cùng, là 4 quả cầu nhỏ dần và đặt chồng lên nhau."
+     ]
+    },
+    {
+     "category": "mo_ta",
+     "question": "Bảo tàng Lịch sử có trưng bày xác ướp không?",
+     "answer": "Có, bảo tàng có chuyên đề về xác ướp Xóm Cải ở Sài Gòn vào thế kỷ 19.",
+     "evidence": [
+      "Xác ướp Xóm Cải ở Sài Gòn vào thế kỷ 19."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Bảo tàng mang tên Bảo tàng Lịch sử Thành phố Hồ Chí Minh từ khi nào?",
+     "answer": "Từ ngày 26 tháng 8 năm 1979; sau một thời gian mang tên khác, năm 2013 bảo tàng trở lại tên này.",
+     "evidence": [
+      "vào ngày 26 tháng 8 năm 1979), ngành chức năng đã cho đổi tên là Bảo tàng Lịch sử Thành phố Hồ Chí Minh.",
+      "năm 2013 đổi lại tên Bảo tàng Lịch sử Thành phố Hồ Chí Minh như quyết định thành lập ban đầu."
+     ]
+    }
+   ]
+  }
+ ],
+ "dropped_after_validation": [
+  {
+   "id": "truonglehongphong",
+   "landmark": "Trường THPT chuyên Lê Hồng Phong",
+   "district": "Quận 5",
+   "category_group": "Kiến trúc thời Pháp",
+   "type": "Trường học lịch sử",
+   "description": "Trường THPT chuyên Lê Hồng Phong (trước năm 1975 là trường Pétrus Trương Vĩnh Ký) ở khu Chợ Quán, thành lập năm 1927, là một trong những trường trung học đầu tiên người Pháp lập ở Sài Gòn. Trường mang lối kiến trúc Đông Dương: ba dãy lầu với hành lang vòm quanh sân lớn, phần mái trên cùng hình con thuyền gợi mái đình làng Việt Nam.",
+   "english_alias": "Le Hong Phong High School Saigon",
+   "visual_cues": [
+    "French colonial school building",
+    "arched corridors around a large courtyard",
+    "Indochinese style tiled roof"
+   ],
+   "commons_category": "Le Hong Phong High School, Saigon",
+   "background_place_ids": [
+    "truonglehongphong"
+   ],
+   "aliases": [
+    "Trường Lê Hồng Phong",
+    "Trường THPT chuyên Lê Hồng Phong",
+    "Trường Pétrus Ký",
+    "Le Hong Phong High School"
+   ],
+   "qa": [
+    {
+     "category": "nhan_dien",
+     "question": "Đây là trường nào?",
+     "answer": "Đây là Trường Trung học phổ thông chuyên Lê Hồng Phong, tên ban đầu là Trường Trung học Pétrus Trương Vĩnh Ký.",
+     "evidence": [
+      "Trường Trung học phổ thông chuyên Lê Hồng Phong (tiếng Anh: Le Hong Phong High School for the Gifted) là một trường trung học phổ thông chuyên tại phường Chợ Quán",
+      "với tên ban đầu là Trường Trung học Pétrus Trương Vĩnh Ký"
+     ]
+    },
+    {
+     "category": "nhan_dien",
+     "question": "Trường nằm ở đâu?",
+     "answer": "Phường Chợ Quán, Thành phố Hồ Chí Minh (khu Chợ Quán, trước đây thuộc quận 5).",
+     "evidence": [
+      "là một trường trung học phổ thông chuyên tại phường Chợ Quán, Thành phố Hồ Chí Minh",
+      "ngôi trường mới tại Chợ Quán (nay thuộc quận 5, thành phố Hồ Chí Minh)"
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Trường được thành lập năm nào?",
+     "answer": "Năm 1927; trường chính thức khai giảng ngày 1 tháng 10 năm 1928.",
+     "evidence": [
+      "Trường được thành lập năm 1927",
+      "Trường chính thức khai giảng vào ngày 1 tháng 10 năm 1928."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Vì sao trường có tên Pétrus Ký?",
+     "answer": "Tháng 12 năm 1929, nhân dịp khánh thành tượng đồng nhà bác học Petrus Trương Vĩnh Ký, Thống đốc Nam Kỳ đặt tên trường là Lycée Pétrus Trương Vĩnh Ký; tên Pétrus Ký được dùng gần 50 năm.",
+     "evidence": [
+      "Tháng 12 năm 1929, nhân dịp khánh thành tượng đồng của nhà bác học Petrus Trương Vĩnh Ký ở công viên trước dinh Norodom (nay là Dinh Độc Lập), Thống đốc Nam Kỳ Blanchard de la Brosse chính thức đặt tên trường là Lycée Pétrus Trương Vĩnh Ký.",
+      "Do đó, trường còn có tên gọi là Pétrus Ký, và tên này được sử dụng trong gần 50 năm."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Trường mang tên Lê Hồng Phong từ khi nào?",
+     "answer": "Sau năm 1975: ngày 19 tháng 10 năm 1975 trường khai giảng với tên Trung học cấp 2-3 Lê Hồng Phong; năm 1990 đổi thành Trung học Phổ thông Chuyên Lê Hồng Phong.",
+     "evidence": [
+      "Ngày 19 tháng 10 năm 1975 là ngày khai giảng năm học 1975-1976",
+      "Trường cũng đổi tên thành trường Trung học cấp 2-3 Lê Hồng Phong.",
+      "Đến năm 1990, trường đổi tên thành Trung học Phổ thông Chuyên Lê Hồng Phong"
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Trường được đặt theo tên ai?",
+     "answer": "Lê Hồng Phong, Tổng Bí thư Ban Chấp hành Trung ương Đảng Cộng sản Việt Nam.",
+     "evidence": [
+      "Sau năm 1975, trường đổi tên thành THPT chuyên Lê Hồng Phong, theo tên của vị Tổng Bí thư Ban Chấp hành Trung ương Đảng Cộng sản Việt Nam."
+     ]
+    },
+    {
+     "category": "mo_ta",
+     "question": "Kiến trúc của trường có gì đặc biệt?",
+     "answer": "Lối kiến trúc Đông Dương ở Nam Bộ, kết hợp phong cách phương Tây với văn hóa Á Đông; không gian rộng, thoáng mát và nhiều cây xanh.",
+     "evidence": [
+      "mang phong cách kiến trúc phương Tây kết hợp với văn hoá Á Đông tạo thành lối kiến trúc Đông Dương ở Nam Bộ, với không gian rộng rãi, thoáng mát và có nhiều cây xanh."
+     ]
+    },
+    {
+     "category": "mo_ta",
+     "question": "Mặt bằng trường gồm những gì?",
+     "answer": "Ba dãy phòng học và một dãy hành lang trước mở ra sân lớn ở giữa; hai khối lớp học hai bên lối vào sảnh chính bố cục như hai tòa Tả vu, Hữu vu.",
+     "evidence": [
+      "Mặt bằng chính của trường gồm ba dãy phòng học và một dãy hành lang trước mở ra sân lớn ở giữa.",
+      "Hai bên phía trước lối vào sảnh chính có hai khối lớp học, bố cục giống như hai tòa Tả vu và Hữu vu của kiến trúc cổ Việt Nam."
+     ]
+    },
+    {
+     "category": "mo_ta",
+     "question": "Mái trường trông như thế nào?",
+     "answer": "Phần mái trên cùng mang hình con thuyền, gợi nhớ mái đình làng Việt Nam.",
+     "evidence": [
+      "Phần mái phía trên cùng mang hình ảnh con thuyền, gợi nhớ về mái đình làng Việt Nam."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Học sinh Trần Văn Ơn là ai?",
+     "answer": "Học sinh trường Pétrus Ký, tử trận khi cảnh sát nổ súng vào đoàn biểu tình ngày 9 tháng 1 năm 1950; đám tang ngày 12 tháng 1 năm 1950 có hơn 1 triệu người xuống đường.",
+     "evidence": [
+      "Ngày 9 tháng 1 năm 1950, hơn 2.000 học sinh trường Pétrus Ký, Áo tím Gia Long, Kỹ thuật... kéo đến trụ sở Nha học chính biểu tình, đưa yêu sách đòi thả các học sinh bị bắt.",
+      "Cảnh sát nổ súng bắn vào đoàn biểu tình. Học sinh Trần Văn Ơn, trường Petrus Ký, bị tử trận.",
+      "Ngày 12 tháng 1 năm 1950, toàn thành phố đình công bãi thị, tham dự đám tang Trần Văn Ơn.",
+      "Hơn 1 triệu người xuống đường đưa đám tang."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Bài hát nào ra đời ở trường?",
+     "answer": "Bài La Marche des Étudiants, do Lưu Hữu Phước và Mai Văn Bộ viết tại câu lạc bộ học sinh trường Pétrus Ký (thành lập năm 1940).",
+     "evidence": [
+      "Năm 1940, Câu lạc bộ học sinh trường Pétrus Ký (Solaclub) được thành lập.",
+      "Cũng tại đây, Lưu Hữu Phước và Mai Văn Bộ viết bài hát La Marche des Étudiants."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Sau ngày 30 tháng 4 năm 1975 trường được dùng làm gì?",
+     "answer": "Làm trụ sở tạm thời của Ban Quân quản Thành phố Sài Gòn do Thượng tướng Trần Văn Trà đứng đầu; trường mở cửa lại vào tháng 7 năm 1975.",
+     "evidence": [
+      "Ban Quân quản Thành phố Sài Gòn được đặt trụ sở tạm thời tại Trường Trung học Pétrus Ký, do Thượng tướng Trần Văn Trà đứng đầu.",
+      "Nhà trường tạm ngừng hoạt động cho đến tháng 7 năm 1975 thì mở cửa trở lại."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Lớp chuyên đầu tiên của trường là lớp nào?",
+     "answer": "Lớp 10 chuyên Toán, mở năm học 1980-1981 với 25 học sinh có năng khiếu Toán.",
+     "evidence": [
+      "Năm học 1980-1981, trường chính thức mang tên trường Phổ thông Trung học Lê Hồng Phong, và mở lớp 10 chuyên Toán đầu tiên tại trường, thu nhận 25 học sinh có năng khiếu Toán của thành phố"
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Kỳ thi Olympic 30 tháng 4 liên quan gì đến trường?",
+     "answer": "Trường là nơi sáng lập kỳ thi học sinh giỏi Olympic 30 tháng 4 cho học sinh khối 10 và 11 các tỉnh phía Nam.",
+     "evidence": [
+      "là nơi sáng lập ra kỳ thi học sinh giỏi hàng năm dành cho học sinh các tỉnh phía Nam từ Huế đến Cà Mau gọi là kỳ thi học sinh giỏi Olympic 30 tháng 4 dành cho học sinh khối 10 và 11"
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Trường đạt bao nhiêu giải quốc tế?",
+     "answer": "16 giải quốc tế các môn học tính từ năm 1982, đầu tiên là huy chương vàng Olympic Toán Quốc tế IMO 1982 của Lê Tự Quốc Thắng.",
+     "evidence": [
+      "Từ năm 1982, trường đạt được 16 giải quốc tế của các môn học, gồm:",
+      "Lê Tự Quốc Thắng, HCV Olympic Toán Quốc Tế - IMO 1982."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "khachsangrand",
+   "landmark": "Khách sạn Grand Sài Gòn",
+   "district": "Quận 1",
+   "category_group": "Kiến trúc thời Pháp",
+   "type": "Khách sạn lịch sử",
+   "description": "Khách sạn Grand Sài Gòn ở số 8 Đồng Khởi, Quận 1, khởi công năm 1929 và khánh thành năm 1930, vẫn giữ dáng dấp kiến trúc Pháp gần một thế kỷ. Khách sạn từng mang tên Saigon Palace, Sài Gòn Đại Lữ Quán và khách sạn Đồng Khởi; nay là khách sạn năm sao 233 phòng.",
+   "english_alias": "Grand Hotel Saigon",
+   "visual_cues": [
+    "white French colonial hotel",
+    "corner tower with a dome",
+    "Dong Khoi street corner"
+   ],
+   "commons_category": "Grand Hotel, Saigon",
+   "background_place_ids": [
+    "khachsangrand"
+   ],
+   "aliases": [
+    "Khách sạn Grand",
+    "Khách sạn Grand Sài Gòn",
+    "Grand Hotel Saigon",
+    "Saigon Palace"
+   ],
+   "qa": [
+    {
+     "category": "nhan_dien",
+     "question": "Đây là khách sạn nào?",
+     "answer": "Đây là Khách sạn Grand Sài Gòn (Grand Hotel Saigon), khách sạn sang trọng ở số 8 Đồng Khởi, Quận 1.",
+     "evidence": [
+      "Grand Hotel Saigon là một khách sạn sang trọng có địa chỉ tại số 8 Đồng Khởi, Quận 1, Thành phố Hồ Chí Minh, Việt Nam."
+     ]
+    },
+    {
+     "category": "nhan_dien",
+     "question": "Khách sạn nằm ở địa chỉ nào?",
+     "answer": "Số 8 Đồng Khởi, Quận 1, Thành phố Hồ Chí Minh.",
+     "evidence": [
+      "có địa chỉ tại số 8 Đồng Khởi, Quận 1, Thành phố Hồ Chí Minh"
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Khách sạn được xây khi nào?",
+     "answer": "Khởi công năm 1929 với 68 phòng tại số 8 rue Catinat (nay là Đồng Khởi), khánh thành năm 1930.",
+     "evidence": [
+      "Năm 1929, khách sạn Grand-Hôtel Sài Gòn được khởi công xây dựng với 68 phòng tại số 8 rue Catinat (nay là đường Đồng Khởi)",
+      "Grand Hôtel Saigon được khánh thành và đi vào hoạt động vào năm 1930, với de Lachevrotière làm giám đốc đầu tiên."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Ai sáng lập khách sạn?",
+     "answer": "Henry Chavigny de Lachevrotière, chính khách và nhà báo người Pháp lai Việt; ông lập Thương hội Grand Hôtel Sài Gòn ngày 24 tháng 10 năm 1924 và là giám đốc đầu tiên của khách sạn.",
+     "evidence": [
+      "Ngày 24 tháng 10 năm 1924, Henry Chavigny de Lachevrotière, một chính khách và là một nhà báo người Pháp lai Việt tại Đông Dương, thành lập Thương hội Grand Hôtel Sài Gòn",
+      "với de Lachevrotière làm giám đốc đầu tiên"
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Khách sạn từng có tên Saigon Palace phải không?",
+     "answer": "Đúng. Năm 1932 Patrice Luciani mua lại khách sạn và đổi tên Grand-Hôtel thành Saigon Palace.",
+     "evidence": [
+      "vào năm 1932, khách sạn được bán lại cho Patrice Luciani",
+      "Luciani cho đóng cửa khách sạn Saigon Palace và đổi tên khách sạn Grand-Hôtel thành Saigon Palace."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Khách sạn liên quan gì đến tiểu thuyết Người Mỹ trầm lặng?",
+     "answer": "Có thuyết cho rằng đầu thập niên 1950 Graham Greene lấy các căn hộ cho thuê của khách sạn làm hình mẫu cho \"căn hộ trên đường Catinat\" của nhân vật Thomas Fowler.",
+     "evidence": [
+      "Có thuyết cho vào đầu thập niên 1950, Graham Greene đã sử dụng những căn hộ cho thuê này làm hình mẫu cho \"căn hộ trên đường Catinat\" của Thomas Fowler"
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Tên tiếng Việt cũ của khách sạn là gì?",
+     "answer": "Năm 1958 khách sạn có thêm tên Sài Gòn Đại Lữ Quán; sau năm 1975 đổi tên thành khách sạn Đồng Khởi.",
+     "evidence": [
+      "Đến năm 1958, khách sạn có thêm tên tiếng Việt là Sài Gòn Đại Lữ Quán và tồn tại đến năm 1975.",
+      "Sau năm 1975, khách sạn bị chính quyền Việt Nam quốc hữu hóa và đổi tên thành khách sạn Đồng Khởi."
+     ]
+    },
+    {
+     "category": "mo_ta",
+     "question": "Khách sạn có bao nhiêu phòng?",
+     "answer": "Từ cuối năm 2011 là khách sạn năm sao gồm 233 phòng, kết hợp phong cách mới và cổ.",
+     "evidence": [
+      "Đến cuối năm 2011, Grand Hotel Saigon trở thành khách sạn năm sao bao gồm 233 phòng khách kết hợp giữa phong cách mới và cổ."
+     ]
+    },
+    {
+     "category": "mo_ta",
+     "question": "Kiến trúc khách sạn có gì đặc biệt?",
+     "answer": "Dù trải qua nhiều biến động, khách sạn vẫn giữ dáng dấp kiến trúc Pháp từ gần một thế kỷ trước.",
+     "evidence": [
+      "trải qua nhiều biến động thời cuộc, khách sạn vẫn giữ được dáng dấp kiến trúc Pháp cách đây gần một thế kỷ."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Thập niên 1930 khách sạn nổi tiếng vì điều gì?",
+     "answer": "Là một trong những khách sạn thành công nhất Sài Gòn; nhà hàng cà phê sân thượng nổi tiếng với các buổi hòa nhạc đêm, sảnh lớn đáp ứng các buổi tiệc và hội họp.",
+     "evidence": [
+      "khách sạn đã phát triển trở thành một trong những khách sạn thành công nhất tại Sài Gòn trong thập niên 1930",
+      "Nhà hàng quán cà phê sân thượng của nó đã trở nên nổi tiếng với các buổi hòa nhạc đêm của nó và \"salle de réunion\" (sảnh lớn) rộng rãi luôn đáp ứng được yêu cầu của các buổi tiệc, hội họp lớn của các tổ chức địa phương."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Khách sạn được tân trang khi nào?",
+     "answer": "Đổi mới, tân trang giai đoạn 1995 - 1998, rồi mở cửa trở lại với thiết bị hiện đại giai đoạn 1998 - 2003.",
+     "evidence": [
+      "1995 - 1998: Grand Hotel đổi mới tân trang lại.",
+      "1998 - 2003: khách sạn Grand Sài Gòn được mở cửa trở lại với các thiết bị tinh vi và hiện đại"
+     ]
+    }
+   ]
+  }
+ ],
+ "dropped_after_test_fpr": [
+  {
+   "id": "truonglequydon",
+   "landmark": "Trường THPT Lê Quý Đôn",
+   "district": "Quận 3",
+   "category_group": "Kiến trúc thời Pháp",
+   "type": "Trường học lịch sử",
+   "description": "Trường THPT Lê Quý Đôn thành lập năm 1874 với tên Collège Chasseloup-Laubat, là trường trung học đầu tiên của Sài Gòn và được xem là lâu đời nhất Việt Nam. Kiến trúc ban đầu gồm bốn dãy nhà hai tầng ghép thành hình chữ \"khẩu\" kiểu Tây Âu, còn gần như nguyên vẹn; trường là di tích cấp Thành phố từ năm 2020.",
+   "english_alias": "Le Quy Don High School Saigon",
+   "visual_cues": [
+    "yellow French colonial school building",
+    "two-storey buildings around a courtyard",
+    "green window shutters"
+   ],
+   "commons_category": "Le Quy Don High School, Saigon",
+   "background_place_ids": [
+    "truonglequydon"
+   ],
+   "aliases": [
+    "Trường Lê Quý Đôn",
+    "Trường THPT Lê Quý Đôn",
+    "Collège Chasseloup-Laubat",
+    "Le Quy Don High School"
+   ],
+   "qa": [
+    {
+     "category": "nhan_dien",
+     "question": "Đây là trường nào?",
+     "answer": "Đây là Trường Trung học Phổ thông Lê Quý Đôn, trường trung học đầu tiên của Sài Gòn (thành lập năm 1874, tên ban đầu Collège Chasseloup-Laubat).",
+     "evidence": [
+      "Trường Trung học Phổ thông Lê Quý Đôn là một trường trung học phổ thông công lập của Thành phố Hồ Chí Minh.",
+      "Đây là trường trung học đầu tiên của Sài Gòn, được thành lập năm 1874, với tên gọi ban đầu Collège Chasseloup-Laubat."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Trường được thành lập khi nào?",
+     "answer": "Ngày 14 tháng 11 năm 1874 Thống đốc Nam Kỳ ký nghị định thành lập; trường xây ngay năm 1874 và hoàn tất năm 1877.",
+     "evidence": [
+      "ngày 14 tháng 11 năm 1874, Thống đốc Nam Kỳ, Chuẩn Đô đốc (Contre-amiral) Pháp Jules François Emile Krantz (1821-1914) đã ký nghị định thành lập một ngôi trường trung học tại Sài Gòn",
+      "Trường được khởi công xây dựng ngay vào năm 1874 và hoàn tất vào năm 1877."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Vì sao trường từng tên là Chasseloup-Laubat?",
+     "answer": "Theo tên Hầu tước Prosper de Chasseloup-Laubat (1805–1873), Bộ trưởng Hải quân Pháp; lúc đầu trường tên là Collège Indigène.",
+     "evidence": [
+      "Lúc đầu trường có tên Collège Indigène (Trung học bản xứ), không lâu sau được đổi tên thành Collège Chasseloup-Laubat, theo tên của Hầu tước Prosper de Chasseloup-Laubat (1805–1873), Bộ trưởng Hải quân Pháp."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Ban đầu trường dạy cho ai?",
+     "answer": "Chỉ nhận học sinh người Pháp; đầu thế kỷ 20 nhận thêm học sinh người Việt có quốc tịch Pháp, chia thành khu Quartier Européen và khu bản xứ Quartier indigène.",
+     "evidence": [
+      "Ban đầu, trường chỉ nhận các học sinh người Pháp, đến đầu thế kỷ 20 thì mở rộng để nhận thêm học sinh người Việt, tuy nhiên phải có quốc tịch Pháp.",
+      "Khu dành riêng học trò người Pháp, gọi là Quartier Européen",
+      "Khu dành cho học trò Việt có học thêm giờ tiếng Việt, gọi là Quartier indigène (khu bản xứ)"
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Sau năm 1954 trường mang tên gì?",
+     "answer": "Trường Jean Jacques Rousseau; năm 1967 trở thành Trung tâm giáo dục Lê Quý Đôn.",
+     "evidence": [
+      "Sau năm 1954, với dụng ý tránh gợi nhớ thời thuộc địa, trường được đổi tên là trường Jean Jacques Rousseau",
+      "Đến 1967, trường được trả lại cho Bộ Quốc gia Giáo dục Việt Nam Cộng hòa và trở thành Trung tâm giáo dục Lê Quý Đôn."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Trường được công nhận di tích khi nào?",
+     "answer": "Ngày 19 tháng 11 năm 2020, là di tích lịch sử - văn hóa, danh lam thắng cảnh cấp Thành phố.",
+     "evidence": [
+      "Trường được công nhận là di tích lịch sử - văn hóa, danh lam thắng cảnh cấp Thành phố vào ngày 19 tháng 11 năm 2020."
+     ]
+    },
+    {
+     "category": "mo_ta",
+     "question": "Kiến trúc trường như thế nào?",
+     "answer": "Bốn dãy nhà cao hai tầng ghép thành hình chữ \"khẩu\", lối kiến trúc đậm chất Tây Âu, còn gần như nguyên vẹn sau hơn một thế kỷ.",
+     "evidence": [
+      "kiến trúc ban đầu của ngôi trường vẫn còn gần như nguyên vẹn, gồm bốn dãy nhà cao hai tầng ghép lại có hình chữ \"khẩu\".",
+      "Với lối kiến trúc mang đậm chất Tây Âu"
+     ]
+    },
+    {
+     "category": "mo_ta",
+     "question": "Trường có xây thêm công trình mới không?",
+     "answer": "Có, trường xây thêm nhà luyện tập thể thao và 10 phòng học kiểu mới.",
+     "evidence": [
+      "hiện tại trường đã xây thêm một số công trình phụ gồm nhà luyện tập thể thao và 10 phòng học kiểu mới."
+     ]
+    },
+    {
+     "category": "mo_ta",
+     "question": "Tượng Lê Quý Đôn trong trường dựng khi nào?",
+     "answer": "Ngày 20 tháng 11 năm 1998, đặt phía sau cổng trường.",
+     "evidence": [
+      "Ngày 20 tháng 11 năm 1998, nhà trường dựng tượng đài nhà bác học Lê Quý Đôn phía sau cổng trường."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Bốn chữ A.B.L.F năm 1926 ở trường có nghĩa gì?",
+     "answer": "Học sinh người Việt viết 4 chữ A.B.L.F, viết tắt \"A bas les Français\" (Đả đảo thực dân Pháp), trong lần bãi khóa để tang chí sĩ Phan Chu Trinh.",
+     "evidence": [
+      "những học sinh người Việt đã viết lên bảng 4 chữ A.B.L.F, viết tắt câu \"A bas les Français\" (nghĩa là \"Đả đảo thực dân Pháp\") trong một lần bãi khóa để tang nhà chí sĩ Phan Chu Trinh."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Trường Lê Quý Đôn liên quan gì đến trường Lê Hồng Phong?",
+     "answer": "Từ năm học 1928-1929, phân hiệu với trên 200 học sinh bản xứ của Collège Chasseloup Laubat được chuyển sang trường mới ở Chợ Quán — về sau là trường Petrus Ký, nay là THPT chuyên Lê Hồng Phong.",
+     "evidence": [
+      "thành lập tại Chợ Quán kể từ đầu năm học 1928-1929 một trường Cao đẳng Tiểu học Pháp bản xứ, chuyển giao phân hiệu tạm thời với trên 200 học sinh của Collège Chasseloup Laubat nói trên vào trường này",
+      "về sau có tên là Lycée Petrus Trương Vĩnh Ký hay trường Petrus Ký (nay là Trường THPT chuyên Lê Hồng Phong)"
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Sau năm 1975 trường được tổ chức thế nào?",
+     "answer": "Vẫn giữ tên Lê Quý Đôn nhưng tách thành hai khu: trường THCS Lê Quý Đôn và trường THPT Lê Quý Đôn.",
+     "evidence": [
+      "Từ 1975, chính quyền Việt Nam vẫn giữ tên gọi Lê Quý Đôn cho ngôi trường này, tuy nhiên phân tách thành hai khu dành cho học sinh cấp II (trường THCS Lê Quý Đôn) và khu dành cho học sinh cấp III (trường THPT Lê Quý Đôn)."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Lễ khai giảng năm 2009 của trường có gì đặc biệt?",
+     "answer": "Chủ tịch nước Nguyễn Minh Triết đến dự ngày 31 tháng 8 năm 2009; cùng năm 2009 trường trở thành trường công lập tự chủ tài chính.",
+     "evidence": [
+      "Năm 2009, nhà trường đã hoàn tất lứa đầu tiên của mô hình mới với tỉ lệ tốt nghiệp 100% và chính thức trở thành trường Công lập tự chủ tài chính.",
+      "Ngày 31 tháng 8 năm 2009, Chủ tịch nước đương thời Nguyễn Minh Triết đến dự lễ khai giảng cùng nhà trường."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cauchuy",
+   "landmark": "Cầu Chữ Y",
+   "district": "Quận 5, Quận 8",
+   "category_group": "Công trình đô thị",
+   "type": "Cầu",
+   "description": "Cầu Chữ Y nối Quận 5 với Quận 8, có ba nhánh tạo thành hình chữ Y bắc qua kênh Tàu Hủ và kênh Đôi. Cầu khởi công năm 1938, hoàn thành năm 1941 và từng là chiến trường ác liệt trong các năm 1945, 1955 và 1968.",
+   "english_alias": "Chu Y Bridge Saigon",
+   "visual_cues": [
+    "Y-shaped bridge over a canal",
+    "concrete bridge with three branches",
+    "traffic on a bridge over a canal"
+   ],
+   "commons_category": "Chu Y Bridge",
+   "background_place_ids": [
+    "cauchuy"
+   ],
+   "aliases": [
+    "Cầu Chữ Y",
+    "Chu Y Bridge"
+   ],
+   "qa": [
+    {
+     "category": "nhan_dien",
+     "question": "Đây là cầu gì?",
+     "answer": "Đây là Cầu Chữ Y, cây cầu nối Quận 5 với Quận 8, Thành phố Hồ Chí Minh.",
+     "evidence": [
+      "Cầu Chữ Y thường được dùng để chỉ cây cầu nằm về phía đông của Quận 8, Thành phố Hồ Chí Minh, nối liền Quận 5 với Quận 8."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Vì sao gọi là cầu Chữ Y?",
+     "answer": "Cầu có ba nhánh tạo thành chữ Y nên người dân đặt luôn tên này, lâu ngày trở thành tên chính thức.",
+     "evidence": [
+      "Cầu có ba nhánh tạo thành chữ Y, nên được người dân đặt luôn tên này, lâu ngày trở thành tên chính thức."
+     ]
+    },
+    {
+     "category": "mo_ta",
+     "question": "Cầu bắc qua những con kênh nào?",
+     "answer": "Từ đường Nguyễn Biểu bắc qua kênh Tàu Hủ và kênh Đôi sang khu vực chợ Rạch Ông và cù lao Chánh Hưng của Quận 8.",
+     "evidence": [
+      "Cầu có hình chữ Y, từ đường Nguyễn Biểu bắc qua hai con kênh là kênh Tàu Hủ và kênh Đôi sang khu vực chợ Rạch Ông và khu vực cù lao Chánh Hưng của Quận 8."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Cầu được xây khi nào?",
+     "answer": "Khởi công ngày 13 tháng 12 năm 1938 và hoàn thành ngày 20 tháng 8 năm 1941.",
+     "evidence": [
+      "khởi công chính thức vào ngày 13 tháng 12 năm 1938, đến 20 tháng 8 năm 1941 thì hoàn thành"
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Ai xây cầu Chữ Y?",
+     "answer": "Công ty Công xưởng và Công trình công chính (Pháp).",
+     "evidence": [
+      "do Công ty Công xưởng và Công trình công chính (Pháp) đảm nhiệm."
+     ]
+    },
+    {
+     "category": "mo_ta",
+     "question": "Các nhánh cầu dài bao nhiêu?",
+     "answer": "Nhánh tới đường Nguyễn Biểu dài 175m, nhánh tới đường Nguyễn Thị Tần dài 178,3m, nhánh tới Hưng Phú dài 137m; tổng các nhánh 490,3m.",
+     "evidence": [
+      "nhánh tới đường Nguyễn Biểu dài 175m, nhánh tới đường Nguyễn Thị Tần dài 178,3m, nhánh tới Hưng Phú dài 137m. Tổng cộng chiều dài các nhánh là 490,3m"
+     ]
+    },
+    {
+     "category": "mo_ta",
+     "question": "Xây cầu tốn bao nhiêu vật liệu?",
+     "answer": "800 tấn thép và hơn 4.000m3 bê tông.",
+     "evidence": [
+      "Toàn bộ công trình khi xây dựng tiêu tốn 800 tấn thép và hơn 4.000m3 bê tông."
+     ]
+    },
+    {
+     "category": "mo_ta",
+     "question": "Cầu cao bao nhiêu so với mặt nước?",
+     "answer": "Độ cao tĩnh không cách mặt nước là 6,3m; khu vực lồng cầu ở giữa có ba nhánh rộng 9m.",
+     "evidence": [
+      "Khu vực lồng cầu (ở giữa) có ba nhánh rộng 9m, mỗi lề 0,7m. Độ cao tĩnh không cách mặt nước là 6,3m."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Cầu được sửa chữa những lần nào?",
+     "answer": "Sửa chữa lớn năm 1948, 1957 và 1992; từ ngày 30 tháng 9 năm 2006 nhánh phía quận 5 được tháo dỡ để xây lại, bảo đảm độ cao cho Đại lộ Đông - Tây đi dưới cầu.",
+     "evidence": [
+      "Cầu được nhiều lần sửa chữa lớn vào các năm 1948, 1957 và được sửa chữa lớn vào năm 1992.",
+      "Ngày 30 tháng 9 năm 2006, trong chương trình cải tạo về giao thông của thành phố, nhánh cầu chữ Y phía quận 5 được hạn chế lưu thông để tháo dỡ và xây lại cầu mới để đảm bảo độ cao của Đại lộ Đông - Tây đi dưới cầu."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Năm 1945 ở cầu Chữ Y xảy ra chuyện gì?",
+     "answer": "Ngày 24 tháng 9 năm 1945 quân Pháp tấn công lên cầu nhưng bị Việt Minh đánh trả; đến hết tháng 9 sang đầu tháng 10 năm 1945 quân Pháp vẫn không chiếm nổi cầu.",
+     "evidence": [
+      "Ngày 24 tháng 9 năm 1945, Quân Pháp từ quận 5 tấn công lên cầu và đã bị quân Việt Minh ở 2 cầu phía quận 8 và vùng xung quanh đánh trả quyết liệt",
+      "Cho đến hết tháng 9 sang đầu tháng 10 năm 1945, quân Pháp vẫn không chiếm nổi cầu Chữ Y"
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Cầu Chữ Y liên quan gì đến quân Bình Xuyên?",
+     "answer": "Năm 1948 lực lượng Bình Xuyên của Bảy Viễn đóng quân dưới chân cầu (bờ quận 8); ngày 2 tháng 5 năm 1955 quân Ngô Đình Diệm vượt cầu chiếm tổng hành dinh Bình Xuyên.",
+     "evidence": [
+      "Năm 1948, lực lượng Bình Xuyên ly khai do Bảy Viễn chỉ huy, trở về Sài Gòn, được quân Pháp đồng ý cho phép đóng quân tại khu vực dưới chân cầu Chữ Y, (bờ thuộc quận 8, đối diện Chợ Quán ngày nay).",
+      "ngày 2 tháng 5 năm 1955, quân Ngô Đình Diệm đã vượt cầu Chữ Y và chiếm được tổng hành dinh của quân Bình Xuyên."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Trong Tết Mậu Thân cầu Chữ Y có vai trò gì?",
+     "answer": "Quân giải phóng miền Nam nhiều lần tập kích đánh chiếm cầu để mở đường tiến công vào nội đô Sài Gòn.",
+     "evidence": [
+      "Trong Sự kiện Tết Mậu Thân, lực lượng Quân giải phóng miền Nam đã nhiều lần tập kích đánh chiếm cầu Chữ Y, mở một đường tiến công vào nội đô Sài Gòn."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Có bài thơ nào về cầu Chữ Y không?",
+     "answer": "Nhà thơ Đặng Hấn có câu: \"Người đi trên chữ / Chữ nâng người lên\".",
+     "evidence": [
+      "Nhà thơ Đặng Hấn khi đi qua cầu đã để lại mấy câu thơ như sau:",
+      "Người đi trên chữ",
+      "Chữ nâng người lên"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "diadaophuthohoa",
+   "landmark": "Địa đạo Phú Thọ Hòa",
+   "district": "Tân Phú",
+   "category_group": "Di tích lịch sử",
+   "type": "Di tích lịch sử cấp quốc gia",
+   "description": "Địa đạo Phú Thọ Hòa ở phường Phú Thọ Hòa, cách trung tâm Thành phố Hồ Chí Minh chưa đầy 10 km về hướng Tây, là địa đạo xuất hiện đầu tiên ở Nam Bộ, trước cả địa đạo Củ Chi. Hệ thống được phát triển từ năm 1947, dài trên 10 km theo địa hình; nay còn đoạn hầm 100 mét đã phục chế, là di tích quốc gia từ năm 1996.",
+   "english_alias": "Phu Tho Hoa tunnels",
+   "visual_cues": [
+    "tunnel entrance in the ground",
+    "memorial relief wall",
+    "historic site garden"
+   ],
+   "commons_category": "Phu Tho Hoa tunnels",
+   "background_place_ids": [],
+   "aliases": [
+    "Địa đạo Phú Thọ Hòa",
+    "Phu Tho Hoa tunnels"
+   ],
+   "qa": [
+    {
+     "category": "nhan_dien",
+     "question": "Đây là đâu?",
+     "answer": "Đây là Địa đạo Phú Thọ Hòa, công trình quân sự dưới lòng đất ở phường Phú Thọ Hòa, Thành phố Hồ Chí Minh.",
+     "evidence": [
+      "Địa đạo Phú Thọ Hòa là một công trình quân sự dưới lòng đất của Việt Nam nằm tại phường Phú Thọ Hòa cách trung tâm Thành phố Hồ Chí Minh chưa đầy 10 km về hướng Tây."
+     ]
+    },
+    {
+     "category": "nhan_dien",
+     "question": "Địa đạo cách trung tâm thành phố bao xa?",
+     "answer": "Chưa đầy 10 km về hướng Tây.",
+     "evidence": [
+      "cách trung tâm Thành phố Hồ Chí Minh chưa đầy 10 km về hướng Tây"
+     ]
+    },
+    {
+     "category": "nhan_dien",
+     "question": "Địa đạo thuộc quận nào?",
+     "answer": "Quận Tân Phú (cũ); đây là di tích quốc gia duy nhất trên địa bàn quận tính đến năm 2024.",
+     "evidence": [
+      "đây cũng chính là di tích quốc gia duy nhất trên địa bàn quận Tân Phú tính đến năm 2024."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Địa đạo Phú Thọ Hòa khác gì địa đạo Củ Chi?",
+     "answer": "Đây là địa đạo xuất hiện đầu tiên ở Nam Bộ, trước cả địa đạo Củ Chi; kinh nghiệm đào địa đạo này giúp đào địa đạo Củ Chi sau này tốt hơn.",
+     "evidence": [
+      "Đây chính là địa đạo xuất hiện đầu tiên trên toàn khu vực Nam Bộ, trước cả địa đạo Củ Chi.",
+      "việc hoàn thành khu đường hầm này đã đặt những nền móng đầu tiên giúp cho dân kháng chiến rút kinh nghiệm để đào địa đạo Củ Chi sau này tốt hơn."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Địa đạo được đào khi nào?",
+     "answer": "Từ những năm 1930 đã có các căn hầm bí mật ở thôn Lộc Hòa; năm 1947 chúng được phát triển thành hệ thống ngầm liên xã.",
+     "evidence": [
+      "Vào những năm 1930, nhằm che giấu các cán bộ địa phương, lực lượng cách mạng và ban chỉ huy xã Phú Thọ Hòa đã tiến hành đào những căn hầm bí mật tại thôn Lộc Hòa.",
+      "Đến năm 1947, khi cục diện chiến sự thay đổi buộc các đơn vị kháng chiến phải rút lui để bảo toàn lực lượng, Đảng bộ địa phương quyết định phát triển các hầm này thành hệ thống ngầm liên xã"
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Ai xây dựng địa đạo?",
+     "answer": "Chi bộ xã Phú Thọ Hòa và Chi đội 12; trục địa đạo ban đầu do một tổ chia làm 4 toán thay phiên đào thủ công vào ban đêm.",
+     "evidence": [
+      "Hệ thống được chi bộ xã Phú Thọ Hòa và Chi đội 12 xây dựng",
+      "Trục địa đạo ban đầu do một tổ gồm 16 người chia làm 4 toán thay phiên đào thủ công vào ban đêm."
+     ]
+    },
+    {
+     "category": "mo_ta",
+     "question": "Địa đạo dài bao nhiêu?",
+     "answer": "Thời chiến dài khoảng 1 km theo đường chim bay nhưng chạy theo địa hình trên 10 km; hiện chỉ còn đoạn hầm 100 mét đã phục chế.",
+     "evidence": [
+      "Trong thời chiến, hệ thống được mở rộng thành mạng lưới liên xã với chiều dài tính theo đường chim bay khoảng 1 km, nhưng chạy theo địa hình kéo dài trên 10 km.",
+      "những gì còn sót lại chỉ là đoạn hầm 100 mét đã phục chế ngày trước."
+     ]
+    },
+    {
+     "category": "mo_ta",
+     "question": "Lòng địa đạo cao và rộng bao nhiêu?",
+     "answer": "Ở độ sâu khoảng 3–4 mét, lòng địa đạo cao 1 mét, rộng từ 0.6 đến 0.8 mét.",
+     "evidence": [
+      "Từ miệng đào xuống độ sâu tầm 3–4 mét sẽ hình thành nên lòng địa đạo cao 1 mét, rộng từ 0.6 đến 0.8 mét"
+     ]
+    },
+    {
+     "category": "mo_ta",
+     "question": "Vì sao gọi là hầm xe lửa?",
+     "answer": "Vì cứ khoảng 20 mét lại có một vách ngăn, giữa vách khoét lỗ đường kính 0.5m vừa một người chui qua; bị truy đuổi thì chui sang hầm kế tiếp rồi bít cửa lại.",
+     "evidence": [
+      "Đây được gọi là hầm xe lửa vì cứ cách khoảng 20 mét thì sẽ có 1 vách ngăn, ngay giữa được khoét lỗ với đường kính 0.5m vừa đủ 1 người chui qua nối tiếp từ ấp nọ sang ấp kia.",
+      "khi bị truy đuổi thì quân lính có thể chui qua hầm kế tiếp rồi bít cửa lại"
+     ]
+    },
+    {
+     "category": "mo_ta",
+     "question": "Địa đạo có bẫy mìn như ở Củ Chi không?",
+     "answer": "Không; nơi đây không có mìn bẫy, nút chặn hay bếp Hoàng Cầm như các công trình ra đời sau mà chủ yếu chỉ là đường ngầm.",
+     "evidence": [
+      "nơi đây không có mìn bẩy, nút chặn, bếp Hoàng Cầm... như các công trình tương tự ra đời sau này mà chủ yếu chỉ là đường ngầm"
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Trận đốt kho nhiên liệu năm 1952 diễn ra thế nào?",
+     "answer": "Đêm 31 tháng 8 năm 1952, đại đội Quyết tử 3721 đốt kho nhiên liệu của Pháp tại Phú Thọ Hòa, làm cháy hơn 3 triệu lít xăng; Đại tướng Võ Nguyên Giáp tuyên dương chiến công trên Báo Cứu quốc.",
+     "evidence": [
+      "Đêm ngày 31 tháng 8 năm 1952, đại đội Quyết tử 3721 (sau này đổi tên thành Đại đội Đặc công 205) đã tổ chức đốt kho nhiên liệu của Pháp tại Phú Thọ Hòa",
+      "số lượng xăng tầm trên 3 triệu lít",
+      "Chiến công này đã được Đại tướng Võ Nguyên Giáp tuyên dương trên trang nhất Báo Cứu quốc"
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Địa đạo được công nhận di tích khi nào?",
+     "answer": "Ngày 28 tháng 6 năm 1996, là Di tích lịch sử cấp quốc gia (Quyết định số 1460-QĐ/VH).",
+     "evidence": [
+      "Ngày 28 tháng 6 năm 1996, địa đạo Phú Thọ Hòa đã được Bộ Văn hóa và Thông tin công nhận là Di tích lịch sử cấp quốc gia theo Quyết định số 1460-QĐ/VH"
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Địa đạo được trùng tu khi nào?",
+     "answer": "Năm 1985 phục chế đoạn hầm dài 100m theo chỉ đạo của Nguyễn Văn Linh; năm 2022 trùng tu phần lớn cơ sở vật chất và khuôn viên.",
+     "evidence": [
+      "Trước đó vào năm 1985, theo chỉ đạo của Tổng Bí thư Nguyễn Văn Linh, một đoạn đường hầm dài 100m đã được phục chế để đón khách tham quan.",
+      "Đến năm 2022, địa đạo đã được trùng tu phần lớn về cơ sở vật chất và khuôn viên cảnh quan."
+     ]
+    },
+    {
+     "category": "mo_ta",
+     "question": "Có nhiều khách đến tham quan địa đạo không?",
+     "answer": "Năm 2022 có 35.234 người đến; nửa đầu năm 2023 có 20.764 người, trong đó 98 khách nước ngoài.",
+     "evidence": [
+      "năm 2022 có tổng cộng 35.234 người đến với khu di tích",
+      "Nửa đầu năm 2023, địa điểm cách mạng tiếp tục chào đón 147 đoàn với con số 20.764 người, trong đó có 98 khách nước ngoài đến tham quan tìm hiểu."
+     ]
+    },
+    {
+     "category": "mo_ta",
+     "question": "Hiện nay có vào trong địa đạo được không?",
+     "answer": "Năm 2025 ban quản lý phải hạn chế du khách tham quan vì một số đoạn trong địa đạo vẫn bị thấm nước.",
+     "evidence": [
+      "đến năm 2025 thì ban quản lý di tích phải hạn chế du khách tham quan vì một số đoạn trong địa đạo vẫn bị thấm nước."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "benhvienchoray",
+   "landmark": "Bệnh viện Chợ Rẫy",
+   "district": "Quận 5",
+   "category_group": "Công trình đô thị",
+   "type": "Bệnh viện",
+   "description": "Bệnh viện Chợ Rẫy là bệnh viện đa khoa trung ương tuyến cuối hạng đặc biệt trực thuộc Bộ Y tế, ở phường Chợ Lớn; bệnh viện thành lập cuối thế kỷ 19 và mang tên Chợ Rẫy từ năm 1957. Khu bệnh viện hiện nay được xây mới trong các năm 1971–1974 trên diện tích 53.000 m² nhờ viện trợ của Nhật Bản.",
+   "english_alias": "Cho Ray Hospital Saigon",
+   "visual_cues": [
+    "large hospital building",
+    "hospital entrance with crowds",
+    "multi-storey modern building"
+   ],
+   "commons_category": "Chợ Rẫy Hospital",
+   "background_place_ids": [
+    "benhvienchoray"
+   ],
+   "aliases": [
+    "Bệnh viện Chợ Rẫy",
+    "Cho Ray Hospital"
+   ],
+   "qa": [
+    {
+     "category": "nhan_dien",
+     "question": "Đây là đâu?",
+     "answer": "Đây là Bệnh viện Chợ Rẫy, bệnh viện đa khoa trung ương cấp quốc gia ở phường Chợ Lớn, Thành phố Hồ Chí Minh.",
+     "evidence": [
+      "Bệnh viện Chợ Rẫy là một bệnh viện đa khoa trung ương cấp quốc gia, phục vụ khu vực Nam Bộ và toàn quốc, nằm tại phường Chợ Lớn, thành phố Hồ Chí Minh."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Bệnh viện trực thuộc cơ quan nào?",
+     "answer": "Bộ Y tế; đây là bệnh viện tuyến cuối hạng đặc biệt.",
+     "evidence": [
+      "Đây là bệnh viện tuyến cuối hạng đặc biệt trực thuộc Bộ Y tế"
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Bệnh viện được thành lập khi nào?",
+     "answer": "Cuối thế kỷ 19, ban đầu tên là Hôpital municipal de Cholon (Bệnh viện thành phố Chợ Lớn).",
+     "evidence": [
+      "Bệnh viện được thành lập vào cuối thế kỷ 19, ban đầu có tên là Hôpital municipal de Cholon (Bệnh viện thành phố Chợ Lớn)."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Bệnh viện từng có những tên nào?",
+     "answer": "Năm 1919 là Hôpital indigène de Cochinchine, năm 1938 là Hôpital Lalung-Bonnaire, từ năm 1957 là Bệnh viện Chợ Rẫy.",
+     "evidence": [
+      "Năm 1919 được đổi thành Hôpital indigène de Cochinchine (Bệnh viện bản xứ Nam Kỳ) và đến năm 1938 lại đổi là Hôpital Lalung-Bonnaire.",
+      "Năm 1957 dưới thời Việt Nam Cộng hòa, sau khi sáp nhập hai phòng khám Hàm Nghi và Nam Việt thì bệnh viện đổi tên thành Bệnh viện Chợ Rẫy"
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Thời Pháp bệnh viện có bao nhiêu giường?",
+     "answer": "647 giường, là bệnh viện đa khoa có số giường lớn nhất lúc bấy giờ.",
+     "evidence": [
+      "Bệnh viện có đến 647 giường, là bệnh viện đa khoa có số giường bệnh lớn nhất lúc bấy giờ."
+     ]
+    },
+    {
+     "category": "mo_ta",
+     "question": "Khu bệnh viện hiện nay được xây khi nào?",
+     "answer": "Từ năm 1971 đến năm 1974, trên diện tích 53.000 m², do chính phủ Nhật Bản viện trợ.",
+     "evidence": [
+      "Từ năm 1971 đến năm 1974, bệnh viện được xây mới trên diện tích 53.000 m² cùng với trang thiết bị hiện đại, do chính phủ Nhật Bản viện trợ."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Nhật Bản hỗ trợ bệnh viện thế nào?",
+     "answer": "Viện trợ xây mới bệnh viện năm 1971–1974; năm 1993 viện trợ tái thiết hạ tầng, sau đó tiếp tục hỗ trợ đào tạo, thiết bị và quy trình kỹ thuật y khoa.",
+     "evidence": [
+      "Từ năm 1971 đến năm 1974, bệnh viện được xây mới trên diện tích 53.000 m² cùng với trang thiết bị hiện đại, do chính phủ Nhật Bản viện trợ.",
+      "Năm 1993, Bệnh viện Chợ Rẫy lại được Nhật Bản viện trợ để tái thiết hạ tầng và trong những năm sau đó tiếp tục được quốc gia này hỗ trợ về đào tạo, thiết bị, quy trình kỹ thuật y khoa."
+     ]
+    },
+    {
+     "category": "mo_ta",
+     "question": "Bệnh viện có bao nhiêu khoa?",
+     "answer": "38 khoa lâm sàng, 10 khoa cận lâm sàng và 11 phòng chức năng, cùng 5 trung tâm lớn.",
+     "evidence": [
+      "Hiện bệnh viện chia ra 38 khoa lâm sàng, 10 khoa cận lâm sàng và 11 phòng chức năng. Ngoài ra, bệnh viện còn tổ chức 5 trung tâm lớn là:"
+     ]
+    },
+    {
+     "category": "mo_ta",
+     "question": "Bệnh viện có những trung tâm lớn nào?",
+     "answer": "Trung tâm Ung bướu Chợ Rẫy, Trung tâm Đào tạo – Chỉ đạo tuyến, Trung tâm Thông tin thuốc, Trung tâm Truyền máu Chợ Rẫy và Trung tâm Tim mạch Chợ Rẫy.",
+     "evidence": [
+      "Trung tâm Ung bướu Chợ Rẫy, Trung tâm Đào tạo – Chỉ đạo tuyến, Trung tâm Thông tin thuốc và theo dõi phản ứng thuốc có hại của thuốc khu vực Thành phố Hồ Chí Minh, Trung tâm Truyền máu Chợ Rẫy, Trung tâm Tim mạch Chợ Rẫy."
+     ]
+    }
+   ]
+  }
+ ]
+}

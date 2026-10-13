@@ -1,0 +1,141 @@
+{
+ "max_fpr": 0.1,
+ "rule": "fine-tune nếu nhận đúng Validation hơn >= 0.02 tại FPR <= 0.1",
+ "variants": {
+  "dinov2-small gốc (đang dùng)": {
+   "cân bằng": {
+    "known_acc": 0.7252,
+    "false_reject": 0.2519,
+    "fpr": 0.0632,
+    "thresholds": {
+     "fusion_weight": 0.5,
+     "accept_score": 0.561582,
+     "accept_margin": 0.055425,
+     "require_agreement": false,
+     "background_margin": -0.020265
+    }
+   },
+   "FPR<=0.05": {
+    "known_acc": 0.6489,
+    "false_reject": 0.3206,
+    "fpr": 0.0421,
+    "thresholds": {
+     "fusion_weight": 0.5,
+     "accept_score": 0.824984,
+     "accept_margin": 0.055425,
+     "require_agreement": false,
+     "background_margin": null
+    }
+   },
+   "FPR<=0.1": {
+    "known_acc": 0.7328,
+    "false_reject": 0.2366,
+    "fpr": 0.0842,
+    "thresholds": {
+     "fusion_weight": 0.5,
+     "accept_score": 0.561582,
+     "accept_margin": 0.055425,
+     "require_agreement": false,
+     "background_margin": -0.042152
+    }
+   },
+   "FPR<=0.15": {
+    "known_acc": 0.7481,
+    "false_reject": 0.2214,
+    "fpr": 0.1474,
+    "thresholds": {
+     "fusion_weight": 0.0,
+     "accept_score": 0.492431,
+     "accept_margin": 0.045457,
+     "require_agreement": false,
+     "background_margin": -0.040528
+    }
+   },
+   "FPR<=0.2": {
+    "known_acc": 0.771,
+    "false_reject": 0.1832,
+    "fpr": 0.2,
+    "thresholds": {
+     "fusion_weight": 0.0,
+     "accept_score": 0.532318,
+     "accept_margin": 0.030578,
+     "require_agreement": false,
+     "background_margin": -0.040528
+    }
+   },
+   "closed_set_top1": 0.8626,
+   "auroc_score_margin": [
+    0.7851,
+    0.8498
+   ]
+  },
+  "dinov2-small fine-tune": {
+   "cân bằng": {
+    "known_acc": 0.8015,
+    "false_reject": 0.1679,
+    "fpr": 0.1053,
+    "thresholds": {
+     "fusion_weight": 1.0,
+     "accept_score": 0.694643,
+     "accept_margin": 0.085198,
+     "require_agreement": false,
+     "background_margin": null
+    }
+   },
+   "FPR<=0.05": {
+    "known_acc": 0.6641,
+    "false_reject": 0.3282,
+    "fpr": 0.0421,
+    "thresholds": {
+     "fusion_weight": 0.0,
+     "accept_score": 0.570549,
+     "accept_margin": 0.13221,
+     "require_agreement": false,
+     "background_margin": null
+    }
+   },
+   "FPR<=0.1": {
+    "known_acc": 0.7786,
+    "false_reject": 0.1985,
+    "fpr": 0.0947,
+    "thresholds": {
+     "fusion_weight": 0.5,
+     "accept_score": 0.740969,
+     "accept_margin": 0.090209,
+     "require_agreement": false,
+     "background_margin": null
+    }
+   },
+   "FPR<=0.15": {
+    "known_acc": 0.8168,
+    "false_reject": 0.1374,
+    "fpr": 0.1474,
+    "thresholds": {
+     "fusion_weight": 1.5,
+     "accept_score": 0.815116,
+     "accept_margin": 0.076536,
+     "require_agreement": false,
+     "background_margin": -0.049116
+    }
+   },
+   "FPR<=0.2": {
+    "known_acc": 0.8321,
+    "false_reject": 0.1221,
+    "fpr": 0.1895,
+    "thresholds": {
+     "fusion_weight": 1.5,
+     "accept_score": 0.776748,
+     "accept_margin": 0.061859,
+     "require_agreement": false,
+     "background_margin": -0.049116
+    }
+   },
+   "closed_set_top1": 0.9008,
+   "auroc_score_margin": [
+    0.8346,
+    0.8734
+   ]
+  }
+ },
+ "chosen": "dinov2-small fine-tune"
+}

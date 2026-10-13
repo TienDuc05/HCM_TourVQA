@@ -1,0 +1,203 @@
+{
+ "test_questions": "vqa_dataset\\data\\metadata\\qa_eval_heldout_v516.json",
+ "known": {
+  "n": 214,
+  "contains_gold": 0.6589,
+  "nearest_correct": 0.3785,
+  "exact": 0.1963,
+  "token_f1": 0.3625,
+  "rouge_l": 0.3603,
+  "abstained": 0.2103,
+  "by_category_contains_gold": {
+   "kien_thuc_nen": 0.75,
+   "mo_ta": 0.7179,
+   "nhan_dien": 0.5139
+  },
+  "by_category_nearest_correct": {
+   "kien_thuc_nen": 0.375,
+   "mo_ta": 0.4872,
+   "nhan_dien": 0.2639
+  },
+  "provenance_correct": 0.6449,
+  "status": {
+   "answered": 169,
+   "rejected": 42,
+   "visual_route": 2,
+   "needs_external": 1
+  },
+  "answered": 0.7897,
+  "answered_wrong": 0.1308,
+  "recognized_correct_landmark": 0.7617
+ },
+ "unknown": {
+  "n": 279,
+  "answered": 0.0681,
+  "identity_question_names_a_landmark": 0.0753,
+  "status": {
+   "rejected": 258,
+   "answered": 19,
+   "needs_external": 2
+  }
+ },
+ "out_of_kb": {
+  "n": 630,
+  "answered_from_kb": 0.0063,
+  "status": {
+   "needs_external": 402,
+   "rejected": 224,
+   "answered": 4
+  }
+ },
+ "comparison": {
+  "pairs": 214,
+  "blip": {
+   "n": 214,
+   "contains_gold": 0.271,
+   "nearest_correct": 0.4673,
+   "exact": 0.271,
+   "token_f1": 0.4652,
+   "rouge_l": 0.4641,
+   "abstained": 0.0,
+   "by_category_contains_gold": {
+    "kien_thuc_nen": 0.2969,
+    "mo_ta": 0.2949,
+    "nhan_dien": 0.2222
+   },
+   "by_category_nearest_correct": {
+    "kien_thuc_nen": 0.5469,
+    "mo_ta": 0.4487,
+    "nhan_dien": 0.4167
+   },
+   "answered_wrong": 0.729
+  },
+  "stage2": {
+   "n": 214,
+   "contains_gold": 0.6589,
+   "nearest_correct": 0.3785,
+   "exact": 0.1963,
+   "token_f1": 0.3625,
+   "rouge_l": 0.3603,
+   "abstained": 0.2103,
+   "by_category_contains_gold": {
+    "kien_thuc_nen": 0.75,
+    "mo_ta": 0.7179,
+    "nhan_dien": 0.5139
+   },
+   "by_category_nearest_correct": {
+    "kien_thuc_nen": 0.375,
+    "mo_ta": 0.4872,
+    "nhan_dien": 0.2639
+   },
+   "provenance_correct": 0.6449,
+   "status": {
+    "answered": 169,
+    "rejected": 42,
+    "visual_route": 2,
+    "needs_external": 1
+   },
+   "answered": 0.7897,
+   "answered_wrong": 0.1308,
+   "recognized_correct_landmark": 0.7617
+  },
+  "mcnemar_contains_gold": {
+   "only_a": 94,
+   "only_b": 11,
+   "p_value": 0.0
+  },
+  "mcnemar_stage2_strict_vs_blip_lenient": {
+   "only_a": 64,
+   "only_b": 23,
+   "p_value": 1.3e-05
+  },
+  "blip_unknown": {
+   "n": 279,
+   "answered": 1.0,
+   "identity_question_names_a_landmark": 0.5161,
+   "kb_like_answer": 0.8889,
+   "examples": [
+    {
+     "image": "vqa_dataset/data/unknown_test/benhvientudu_6e16a6422c.jpg",
+     "question": "Đây là địa danh nào?",
+     "prediction": "afbay la ben nha rong."
+    },
+    {
+     "image": "vqa_dataset/data/unknown_test/benhvientudu_6e16a6422c.jpg",
+     "question": "Công trình này được xây dựng năm nào?",
+     "prediction": "nam 1863."
+    },
+    {
+     "image": "vqa_dataset/data/unknown_test/benhvientudu_6e16a6422c.jpg",
+     "question": "Nơi này có gì nổi bật?",
+     "prediction": "hai con rong theo the luong long chau nguyet."
+    },
+    {
+     "image": "vqa_dataset/data/unknown_test/benhvientudu_71f40659a6.jpg",
+     "question": "Đây là địa danh nào?",
+     "prediction": "afbay la cho binh tay."
+    },
+    {
+     "image": "vqa_dataset/data/unknown_test/benhvientudu_71f40659a6.jpg",
+     "question": "Công trình này được xây dựng năm nào?",
+     "prediction": "nam 1863."
+    },
+    {
+     "image": "vqa_dataset/data/unknown_test/benhvientudu_71f40659a6.jpg",
+     "question": "Nơi này có gì nổi bật?",
+     "prediction": "ngoi thap viet nam quoc tu 7 tang mai cong."
+    }
+   ]
+  },
+  "blip_out_of_kb": {
+   "n": 630,
+   "answered": 1.0,
+   "kb_like_answer": 0.7556,
+   "examples": [
+    {
+     "landmark_id": "dinhdoclap",
+     "question": "Vé người lớn hiện nay giá mấy chục nghìn?",
+     "prediction": "cong thanh kham khuyet cua thanh bat quai"
+    },
+    {
+     "landmark_id": "nhahat",
+     "question": "Có cho dắt chó mèo vào không?",
+     "prediction": "ngay 26 thang 7 nam 1927."
+    },
+    {
+     "landmark_id": "chuabathienhau",
+     "question": "Sáng mấy giờ bắt đầu cho khách vào?",
+     "prediction": "ngay 26 thang 7 nam 1964."
+    },
+    {
+     "landmark_id": "baotangmythuat",
+     "question": "Tuyến metro số 1 có ga nào gần đây không?",
+     "prediction": "thap large hostel cua phu nu nam bo, thanh lap ngay 29 thang 4 nam 1985."
+    },
+    {
+     "landmark_id": "vietnamquoctu",
+     "question": "Có bãi đậu ô tô gần cổng không?",
+     "prediction": "thap large hostel cua trangac nam tat khoang 1 - 3 met."
+    },
+    {
+     "landmark_id": "phodongy",
+     "question": "Có hướng dẫn viên nói tiếng Anh không?",
+     "prediction": "khu sinh hoat cong large, thuong goi la chua quan am."
+    },
+    {
+     "landmark_id": "chuabuulong",
+     "question": "Mặc quần short vào có bị nhắc nhở không?",
+     "prediction": "mai ngoi ong, bo noc uon cong, hostel du lich van hoa, ten nha thoi quang 8"
+    },
+    {
+     "landmark_id": "langongbachieu",
+     "question": "Vé người lớn hiện nay giá mấy chục nghìn?",
+     "prediction": "hoa thuong thich tam giac."
+    },
+    {
+     "landmark_id": "baotangphununambo",
+     "question": "Có cho dắt chó mèo vào không?",
+     "prediction": "ngay 26 thang 7 nam 1926."
+    }
+   ]
+  }
+ }
+}

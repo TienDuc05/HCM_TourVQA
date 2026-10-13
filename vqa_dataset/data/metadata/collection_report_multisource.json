@@ -1,0 +1,400 @@
+{
+  "dinhdoclap": {
+    "landmark": "Dinh Độc Lập",
+    "before": 10,
+    "added": 0,
+    "after": 10,
+    "status": "enough"
+  },
+  "nhatho": {
+    "landmark": "Nhà thờ Đức Bà Sài Gòn",
+    "before": 10,
+    "added": 0,
+    "after": 10,
+    "status": "enough"
+  },
+  "buudien": {
+    "landmark": "Bưu điện trung tâm Sài Gòn",
+    "before": 10,
+    "added": 0,
+    "after": 10,
+    "status": "enough"
+  },
+  "chobenthanh": {
+    "landmark": "Chợ Bến Thành",
+    "before": 10,
+    "added": 0,
+    "after": 10,
+    "status": "enough"
+  },
+  "nguyenhue": {
+    "landmark": "Phố đi bộ Nguyễn Huệ",
+    "before": 10,
+    "added": 0,
+    "after": 10,
+    "status": "enough"
+  },
+  "nhahat": {
+    "landmark": "Nhà hát Thành phố Hồ Chí Minh",
+    "before": 10,
+    "added": 0,
+    "after": 10,
+    "status": "enough"
+  },
+  "bennharong": {
+    "landmark": "Bến Nhà Rồng",
+    "before": 10,
+    "added": 0,
+    "after": 10,
+    "status": "enough"
+  },
+  "baotangchungtich": {
+    "landmark": "Bảo tàng Chứng tích Chiến tranh",
+    "before": 10,
+    "added": 0,
+    "after": 10,
+    "status": "enough"
+  },
+  "landmark81": {
+    "landmark": "Landmark 81",
+    "before": 10,
+    "added": 0,
+    "after": 10,
+    "status": "enough"
+  },
+  "bitexco": {
+    "landmark": "Bitexco Financial Tower",
+    "before": 10,
+    "added": 0,
+    "after": 10,
+    "status": "enough"
+  },
+  "chuangochoang": {
+    "landmark": "Chùa Ngọc Hoàng",
+    "before": 10,
+    "added": 0,
+    "after": 10,
+    "status": "enough"
+  },
+  "chuabathienhau": {
+    "landmark": "Chùa Bà Thiên Hậu",
+    "before": 10,
+    "added": 0,
+    "after": 10,
+    "status": "enough"
+  },
+  "thaocamvien": {
+    "landmark": "Thảo Cầm Viên Sài Gòn",
+    "before": 10,
+    "added": 0,
+    "after": 10,
+    "status": "enough"
+  },
+  "diadaocuchi": {
+    "landmark": "Địa đạo Củ Chi",
+    "before": 10,
+    "added": 0,
+    "after": 10,
+    "status": "enough"
+  },
+  "baotanglichsu": {
+    "landmark": "Bảo tàng Lịch sử Thành phố Hồ Chí Minh",
+    "before": 10,
+    "added": 0,
+    "after": 10,
+    "status": "enough"
+  },
+  "baotangtphcm": {
+    "landmark": "Bảo tàng Thành phố Hồ Chí Minh",
+    "before": 10,
+    "added": 0,
+    "after": 10,
+    "status": "enough"
+  },
+  "baotangmythuat": {
+    "landmark": "Bảo tàng Mỹ thuật Thành phố Hồ Chí Minh",
+    "before": 10,
+    "added": 0,
+    "after": 10,
+    "status": "enough"
+  },
+  "baotangtonducthang": {
+    "landmark": "Bảo tàng Tôn Đức Thắng",
+    "before": 10,
+    "added": 0,
+    "after": 10,
+    "status": "enough"
+  },
+  "benbachdang": {
+    "landmark": "Bến Bạch Đằng",
+    "before": 10,
+    "added": 0,
+    "after": 10,
+    "status": "enough"
+  },
+  "cotcothungu": {
+    "landmark": "Cột cờ Thủ Ngữ",
+    "before": 10,
+    "added": 0,
+    "after": 10,
+    "status": "enough"
+  },
+  "nhathotandinh": {
+    "landmark": "Nhà thờ Tân Định",
+    "before": 10,
+    "added": 0,
+    "after": 10,
+    "status": "enough"
+  },
+  "chuavinhnghiem": {
+    "landmark": "Chùa Vĩnh Nghiêm",
+    "before": 10,
+    "added": 0,
+    "after": 10,
+    "status": "enough"
+  },
+  "vietnamquoctu": {
+    "landmark": "Việt Nam Quốc Tự",
+    "before": 10,
+    "added": 0,
+    "after": 10,
+    "status": "enough"
+  },
+  "chuagiaclam": {
+    "landmark": "Chùa Giác Lâm",
+    "before": 10,
+    "added": 0,
+    "after": 10,
+    "status": "enough"
+  },
+  "chobinhtay": {
+    "landmark": "Chợ Bình Tây",
+    "before": 10,
+    "added": 0,
+    "after": 10,
+    "status": "enough"
+  },
+  "hoiquannghiaan": {
+    "landmark": "Hội quán Nghĩa An",
+    "before": 10,
+    "added": 0,
+    "after": 10,
+    "status": "enough"
+  },
+  "hoiquanonlang": {
+    "landmark": "Hội quán Ôn Lăng",
+    "before": 10,
+    "added": 0,
+    "after": 10,
+    "status": "enough"
+  },
+  "phodongy": {
+    "landmark": "Phố Đông y Hải Thượng Lãn Ông",
+    "before": 1,
+    "target": 10,
+    "candidates": 1,
+    "candidates_by_source": {
+      "wikimedia": 1,
+      "openverse": 0
+    },
+    "added": 0,
+    "added_by_source": {},
+    "after": 1,
+    "rejected": {
+      "download": 0,
+      "quality": 0,
+      "duplicate": 1,
+      "text_clip": 0
+    }
+  },
+  "pholongden": {
+    "landmark": "Phố lồng đèn Lương Nhữ Học",
+    "before": 4,
+    "target": 10,
+    "candidates": 5,
+    "candidates_by_source": {
+      "wikimedia": 5,
+      "openverse": 0
+    },
+    "added": 0,
+    "added_by_source": {},
+    "after": 4,
+    "rejected": {
+      "download": 0,
+      "quality": 1,
+      "duplicate": 4,
+      "text_clip": 0
+    }
+  },
+  "nhathochatam": {
+    "landmark": "Nhà thờ Cha Tam",
+    "before": 10,
+    "added": 0,
+    "after": 10,
+    "status": "enough"
+  },
+  "caumong": {
+    "landmark": "Cầu Mống",
+    "before": 10,
+    "added": 0,
+    "after": 10,
+    "status": "enough"
+  },
+  "caubason": {
+    "landmark": "Cầu Ba Son",
+    "before": 10,
+    "added": 0,
+    "after": 10,
+    "status": "enough"
+  },
+  "congvienthuthiem": {
+    "landmark": "Công viên bờ sông Sài Gòn Thủ Thiêm",
+    "before": 2,
+    "target": 10,
+    "candidates": 2,
+    "candidates_by_source": {
+      "wikimedia": 2,
+      "openverse": 0
+    },
+    "added": 0,
+    "added_by_source": {},
+    "after": 2,
+    "rejected": {
+      "download": 0,
+      "quality": 0,
+      "duplicate": 2,
+      "text_clip": 0
+    }
+  },
+  "baotangaodai": {
+    "landmark": "Bảo tàng Áo dài",
+    "before": 10,
+    "added": 0,
+    "after": 10,
+    "status": "enough"
+  },
+  "suoitien": {
+    "landmark": "Khu du lịch Suối Tiên",
+    "before": 10,
+    "added": 0,
+    "after": 10,
+    "status": "enough"
+  },
+  "chuabuulong": {
+    "landmark": "Chùa Bửu Long",
+    "before": 10,
+    "added": 0,
+    "after": 10,
+    "status": "enough"
+  },
+  "causanhsao": {
+    "landmark": "Cầu Ánh Sao",
+    "before": 10,
+    "added": 0,
+    "after": 10,
+    "status": "enough"
+  },
+  "hobannguyet": {
+    "landmark": "Hồ Bán Nguyệt",
+    "before": 10,
+    "added": 0,
+    "after": 10,
+    "status": "enough"
+  },
+  "damsen": {
+    "landmark": "Công viên Văn hóa Đầm Sen",
+    "before": 10,
+    "added": 0,
+    "after": 10,
+    "status": "enough"
+  },
+  "congviengiadinh": {
+    "landmark": "Công viên Gia Định",
+    "before": 10,
+    "added": 0,
+    "after": 10,
+    "status": "enough"
+  },
+  "trusoubndtphcm": {
+    "landmark": "Trụ sở Ủy ban Nhân dân Thành phố Hồ Chí Minh",
+    "before": 10,
+    "added": 0,
+    "after": 10,
+    "status": "enough"
+  },
+  "hoconrua": {
+    "landmark": "Hồ Con Rùa",
+    "before": 10,
+    "added": 0,
+    "after": 10,
+    "status": "enough"
+  },
+  "langongbachieu": {
+    "landmark": "Lăng Ông Bà Chiểu",
+    "before": 10,
+    "added": 0,
+    "after": 10,
+    "status": "enough"
+  },
+  "chuaxaloi": {
+    "landmark": "Chùa Xá Lợi",
+    "before": 10,
+    "added": 0,
+    "after": 10,
+    "status": "enough"
+  },
+  "nhathohuyensi": {
+    "landmark": "Nhà thờ Huyện Sỹ",
+    "before": 10,
+    "added": 0,
+    "after": 10,
+    "status": "enough"
+  },
+  "denmariamman": {
+    "landmark": "Đền Mariamman",
+    "before": 10,
+    "added": 0,
+    "after": 10,
+    "status": "enough"
+  },
+  "chotandinh": {
+    "landmark": "Chợ Tân Định",
+    "before": 10,
+    "added": 0,
+    "after": 10,
+    "status": "enough"
+  },
+  "baotangphununambo": {
+    "landmark": "Bảo tàng Phụ nữ Nam Bộ",
+    "before": 10,
+    "added": 0,
+    "after": 10,
+    "status": "enough"
+  },
+  "nhathothuduc": {
+    "landmark": "Nhà thờ Thủ Đức",
+    "before": 10,
+    "added": 0,
+    "after": 10,
+    "status": "enough"
+  },
+  "namthiennhattru": {
+    "landmark": "Chùa Nam Thiên Nhất Trụ",
+    "before": 5,
+    "target": 10,
+    "candidates": 5,
+    "candidates_by_source": {
+      "wikimedia": 5,
+      "openverse": 0
+    },
+    "added": 0,
+    "added_by_source": {},
+    "after": 5,
+    "rejected": {
+      "download": 0,
+      "quality": 0,
+      "duplicate": 5,
+      "text_clip": 0
+    }
+  }
+}
