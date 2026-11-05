@@ -1,4 +1,3 @@
-
 import io
 import json
 import os
@@ -7,18 +6,16 @@ import sys
 from pathlib import Path
 
 for _stream in (sys.stdout, sys.stderr):
-    if isinstance(_stream, io.TextIOWrapper):  # None khi chạy bằng pythonw; chỉ TextIOWrapper có reconfigure
+    if isinstance(_stream, io.TextIOWrapper):
         try:
             _stream.reconfigure(encoding="utf-8", errors="replace")
         except (OSError, ValueError):
             pass
 
 ROOT = Path(__file__).resolve().parent
-# Tiến trình con (build index, web) cũng in tiếng Việt -> bật UTF-8 cho chúng.
 os.environ.setdefault("PYTHONUTF8", "1")
 os.environ.setdefault("PYTHONIOENCODING", "utf-8")
 
-# Keep Hugging Face models/cache on the same drive as this project.
 HF_HOME = ROOT / ".hf_home"
 os.environ.setdefault("HF_HOME", str(HF_HOME))
 os.environ.setdefault("HF_HUB_CACHE", str(HF_HOME / "hub"))
@@ -26,7 +23,7 @@ os.environ.setdefault("HF_XET_CACHE", str(HF_HOME / "xet"))
 os.environ.setdefault("HF_DATASETS_CACHE", str(HF_HOME / "datasets"))
 os.environ.setdefault("HF_HUB_DOWNLOAD_TIMEOUT", "60")
 if (HF_HOME / "hub" / "models--openai--clip-vit-base-patch32").is_dir():
-    os.environ.setdefault("HF_HUB_OFFLINE", "1")  # mô hình đã có sẵn -> chạy offline
+    os.environ.setdefault("HF_HUB_OFFLINE", "1")
 IMAGES = ROOT / "vqa_dataset" / "data" / "images"
 INDEX = ROOT / "artifacts" / "image_index.npz"
 INDEX_META = ROOT / "artifacts" / "image_index_meta.json"
@@ -39,12 +36,6 @@ def image_files() -> list[Path]:
 
 
 def index_is_stale(files: list[Path]) -> bool:
-    """Chỉ dựng lại khi chưa có index hoặc có ảnh Reference/Validation MỚI chưa vào index.
-
-    V5.39: trước đây so giờ sửa của MỌI ảnh (kể cả ảnh Test, không bao giờ vào index) với file index —
-    giải nén bản nộp hay chép thư mục là đủ kích hoạt dựng lại. Dựng lại khi thiếu ảnh (bản nộp không kèm
-    58 ảnh research-only) làm index mất chúng và lệch với ngưỡng đã hiệu chỉnh, nên ảnh có trong index mà
-    vắng trên đĩa không phải lý do dựng lại."""
     if not files:
         return False
     if not (INDEX.exists() and INDEX_META.exists()):
@@ -55,7 +46,7 @@ def index_is_stale(files: list[Path]) -> bool:
     except (OSError, ValueError, KeyError):
         return True
     wanted: list[Path]
-    if classes is None:  # chưa chia tập: index lấy mọi ảnh (chế độ cũ)
+    if classes is None:
         wanted = files
     else:
         wanted = [ROOT / f for c in classes.values() for sp in ("reference", "validation") for f in c.get(sp, [])]
@@ -73,8 +64,9 @@ def main() -> int:
             print("Build index chưa thành công; web vẫn có thể chạy bằng CLIP zero-shot.")
 
     print("\nKhởi động web...")
-    return subprocess.call([sys.executable, str(ROOT / "web_app.py")])
+    return subprocess.call([sys.executable, "-m", "hcm_tourvqa.web_app"], cwd=ROOT)
 
 
 if __name__ == "__main__":
     raise SystemExit(main())
+

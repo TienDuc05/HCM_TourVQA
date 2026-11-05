@@ -1,7 +1,9 @@
+import io
 import sys as _sys
-for _stream in (_sys.stdout, _sys.stderr):  # Windows cp1252 không in được tiếng Việt
+for _stream in (_sys.stdout, _sys.stderr):
     try:
-        _stream.reconfigure(encoding="utf-8", errors="replace")
+        if isinstance(_stream, io.TextIOWrapper):
+            _stream.reconfigure(encoding="utf-8", errors="replace")
     except Exception:
         pass
 
@@ -37,3 +39,4 @@ print("Classes < 20  :",sum(n<20 for n in counts),"/",len(rows))
 if counts:
     print("Min/Max:",min(counts),"/",max(counts))
 print("="*80)
+

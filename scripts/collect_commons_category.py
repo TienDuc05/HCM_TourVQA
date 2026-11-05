@@ -1,35 +1,4 @@
-"""
-collect_commons_category.py — Thu ảnh theo DANH MỤC Commons chính thức (V5.9).
-
-Vì sao thay bộ thu thập cũ: auto_collect_* tìm ảnh bằng tìm kiếm TOÀN VĂN trên
-Commons (generator=search) nên kéo về mọi ảnh có mô tả chứa từ khoá — kiểm tra
-25/9 thấy 56 ảnh sai nhãn (cáp quang ở Berlin trong "Bảo tàng Áo dài", ảnh chụp
-ở Anh trong "Cầu Ánh Sao"...). Bộ cũ còn dùng CLIP để lọc ảnh, tức dữ liệu được
-chọn bởi chính mô hình đang được đánh giá. Bộ này:
-  - chỉ lấy file trong danh mục Commons của địa danh (Wikidata P373) và các danh
-    mục con được liệt kê TƯỜNG MINH (include_subcats trong commons_categories.json)
-  - KHÔNG dùng CLIP hay mô hình nào để chọn ảnh
-  - tải vào vqa_dataset/data/_staging/ — người xem lưới ảnh rồi mới đưa vào dataset
-  - bỏ file có mặt ở danh mục của từ 2 địa danh trở lên (nhãn mơ hồ) và file đã
-    có trong dataset (so theo tên file Commons)
-
-Các bước:
-  python scripts/collect_commons_category.py collect [--target 50]
-  python scripts/collect_commons_category.py sheets --new-only   (lưới ảnh: _staging/_sheets/)
-  python scripts/collect_commons_category.py review <landmark_id> [mã bị loại ...]
-  (lặp collect -> sheets -> review: collect tự tải bù phần bị loại)
-  python scripts/collect_commons_category.py promote
-
-Loại ảnh khi xem: không nhận ra địa danh (cận cảnh đồ vật/hiện vật, chân dung,
-logo, tài liệu), chủ thể là địa danh KHÁC trong tập 50, và ảnh gần như trùng
-cảnh nhau (giữ vài tấm) — ảnh cùng cảnh rơi vào cả Reference lẫn Test sẽ làm
-độ chính xác cao giả. Kết quả xem lưu ở _staging/reviewed.json và
-_staging/staging_reject.json.
-Mỗi địa danh nhận tối đa (target − số ảnh sạch đang có) ảnh; "sạch" = không nằm
-trong metadata/label_review.json. Sau promote: cách ly ảnh trong label_review.json
-rồi chạy lại scripts/prepare_experiment.py.
-"""
-
+from typing import Any
 import argparse
 import hashlib
 import html
@@ -37,6 +6,7 @@ import json
 import math
 import random
 import re
+import io
 import sys
 import time
 from datetime import datetime, timezone
@@ -49,7 +19,8 @@ from PIL import Image, ImageDraw
 
 for _stream in (sys.stdout, sys.stderr):
     try:
-        _stream.reconfigure(encoding="utf-8", errors="replace")
+        if isinstance(_stream, io.TextIOWrapper):
+            _stream.reconfigure(encoding="utf-8", errors="replace")
     except Exception:
         pass
 
@@ -60,9 +31,9 @@ META = DATA / "metadata"
 STAGING = DATA / "_staging"
 SHEETS = STAGING / "_sheets"
 MANIFEST = STAGING / "manifest.jsonl"
-REJECT_PATH = STAGING / "staging_reject.json"   # {lid: [mã bị loại]}
-REVIEWED_PATH = STAGING / "reviewed.json"       # {lid: [mã đã xem]}
-SHOWN_PATH = SHEETS / "shown.json"              # {lid: [mã trên lưới vẽ gần nhất]}
+REJECT_PATH = STAGING / "staging_reject.json"
+REVIEWED_PATH = STAGING / "reviewed.json"
+SHOWN_PATH = SHEETS / "shown.json"
 CATS_PATH = META / "commons_categories.json"
 LABEL_REVIEW = META / "label_review.json"
 SOURCE_LOG = META / "image_sources.jsonl"
@@ -71,15 +42,12 @@ API = "https://commons.wikimedia.org/w/api.php"
 SESSION = requests.Session()
 SESSION.headers.update({"User-Agent": "TDTU-VQA-CommonsCategoryCollector/1.0 (student project)"})
 VALID_EXT = {".jpg", ".jpeg", ".png", ".webp", ".bmp"}
-# Cỡ thumbnail CHUẨN của Wikimedia (đã có sẵn trong cache). Cỡ lạ như 1024 buộc
-# máy chủ render mới từng ảnh -> bị 429 gắt (25/9: vài ảnh mỗi 3 phút).
 THUMB_WIDTH = 960
 MIN_SIDE = 400
 SEED = 20260925
 
 
-# ----------------------------------------------------------------------
-def get(params, url=API, raw=False):
+def get(params, url=API, raw=False) -> Any:
     for attempt in range(6):
         r = SESSION.get(url, params=None if raw else {**params, "format": "json"}, timeout=60)
         if r.status_code == 429:
@@ -107,7 +75,6 @@ def category_files(cat):
 
 def image_infos(titles):
     out = {}
-    # V5.34: chia lô theo độ dài URL — 50 tên file tiếng Việt dài vượt giới hạn (414 URI Too Long)
     batches, cur, size = [], [], 0
     for t in titles:
         n = len(quote(t)) + 3
@@ -157,7 +124,6 @@ def load_categories():
 
 
 def creator_tokens(s):
-    """Tên tác giả -> tập từ (bỏ HTML, URL, phần "from <nơi>" kiểu Flickr, dấu tiếng Việt)."""
     import unicodedata
     s = re.sub(r"<[^>]+>|https?://\S+", " ", s or "")
     s = re.split(r"\bfrom\b", s, flags=re.I)[0]
@@ -166,8 +132,6 @@ def creator_tokens(s):
 
 
 def test_creators():
-    """V5.29: {landmark_id: [tập từ tên tác giả của từng ảnh TEST]} — ảnh mới cùng tác giả với ảnh Test
-    của cùng địa danh thường là cùng buổi chụp -> vào Reference làm Test dễ giả (V5.18: Gary Todd)."""
     split_path = DATA / "metadata" / "split_manifest.json"
     if not split_path.exists():
         return {}
@@ -196,7 +160,6 @@ def clean_count(lid, bad):
                and str(p.relative_to(ROOT)).replace("\\", "/") not in bad)
 
 
-# ----------------------------------------------------------------------
 def cmd_collect(args):
     cats = load_categories()
     if args.only:
@@ -207,7 +170,6 @@ def cmd_collect(args):
                     for r in load_jsonl(SOURCE_LOG) if r.get("title")}
     staged = {r["title"]: r for r in load_jsonl(MANIFEST)}
 
-    # 1) Ứng viên cho MỌI địa danh trước, để phát hiện file thuộc nhiều địa danh
     print("Liệt kê file trong danh mục...")
     cand = {}
     for r in load_categories():
@@ -230,20 +192,15 @@ def cmd_collect(args):
             lid = r["id"]
             have = clean_count(lid, bad)
             need = max(0, args.target - have)
-            # Chỉ ảnh CÒN trong _staging/ — ảnh đã promote đã được tính trong "have"
-            # (26/9: tính cả ảnh đã promote làm tải thiếu một nửa khi nâng mục tiêu)
             codes = [s["code"] for s in staged.values()
                      if s["landmark_id"] == lid and (ROOT / s["staged_file"]).exists()]
             kept = [c for c in codes if c in reviewed.get(lid, []) and c not in rejected.get(lid, [])]
             pending = [c for c in codes if c not in reviewed.get(lid, [])]
-            # Tải bù sau khi xem: chỉ tải dư cho phần còn thiếu sau khi trừ ảnh đã giữ
             want = math.ceil(max(0, need - len(kept)) * args.overfetch) - len(pending)
             print(f"\n[{lid}] sạch hiện có {have}, cần {need}, đã giữ {len(kept)}, chờ xem {len(pending)}", flush=True)
             if want <= 0:
                 continue
 
-            # Xen kẽ các nguồn (danh mục chính, từng danh mục con) sau khi xáo
-            # trộn cố định, để một danh mục con lớn không chiếm hết chỗ.
             rng = random.Random(SEED + int(hashlib.md5(lid.encode()).hexdigest()[:8], 16))
             queues = []
             for src, titles in cand[lid].items():
@@ -263,7 +220,7 @@ def cmd_collect(args):
                 chunk = order[i:i + 50]
                 try:
                     infos = image_infos([t for _, t in chunk])
-                except Exception as exc:  # một lô lỗi không làm hỏng cả lần tải
+                except Exception as exc:
                     print(f"    bỏ lô {i}: {exc}"[:200], flush=True)
                     continue
                 for src, title in chunk:
@@ -275,7 +232,7 @@ def cmd_collect(args):
                     if min(info.get("width", 0), info.get("height", 0)) < MIN_SIDE:
                         continue
                     if same_creator(creator_tokens(meta_value(info, "Artist")), tcre.get(lid, [])):
-                        skip_creator += 1  # V5.29: cùng tác giả với ảnh Test của địa danh này
+                        skip_creator += 1
                         continue
                     try:
                         content = get(None, url=info.get("thumburl") or info["url"], raw=True).content
@@ -308,11 +265,7 @@ def cmd_collect(args):
 
 
 def cmd_review(args):
-    """Ghi kết quả xem lưới ảnh: mọi ảnh ĐANG HIỆN trên lưới (chưa xem) của địa
-    danh được đánh dấu đã xem; các mã liệt kê bị loại."""
     rejected, reviewed = load_json(REJECT_PATH), load_json(REVIEWED_PATH)
-    # Chỉ đánh dấu ảnh ĐÃ HIỆN trên lưới lần vẽ gần nhất — collect có thể đang
-    # tải thêm ảnh cho địa danh này mà người xem chưa thấy
     shown = load_json(SHOWN_PATH)
     if args.landmark_id not in shown:
         raise SystemExit(f"{args.landmark_id} không có trên lưới gần nhất — chạy sheets trước")
@@ -346,7 +299,6 @@ def cmd_sheets(args):
             rows_n = math.ceil(len(part) / COLS)
             sheet = Image.new("RGB", (COLS * W, 30 + rows_n * (H + 20)), "white")
             d = ImageDraw.Draw(sheet)
-            # Font mặc định của PIL không có dấu tiếng Việt -> chỉ in mã địa danh
             d.text((6, 8), f"{lid}  ({s + 1}-{s + len(part)}/{len(items)})", fill="black")
             for i, r in enumerate(part):
                 im = Image.open(ROOT / r["staged_file"]).convert("RGB")
@@ -366,7 +318,7 @@ def cmd_promote(args):
     reviewed = load_json(REVIEWED_PATH)
     bad = mislabeled_files()
     rows = [r for r in load_jsonl(MANIFEST) if (ROOT / r["staged_file"]).exists()]
-    if args.only:  # V5.34: chỉ các địa danh này (staging còn ảnh đã giữ của địa danh khác)
+    if args.only:
         keep = set(args.only.split(","))
         rows = [r for r in rows if r["landmark_id"] in keep]
     by_lid = {}
@@ -377,7 +329,6 @@ def cmd_promote(args):
         for lid, items in by_lid.items():
             rejected = set(reject.get(lid, []))
             need = max(0, args.target - clean_count(lid, bad))
-            # Chỉ nhận ảnh ĐÃ XEM và không bị loại
             accepted = [r for r in items
                         if r["code"] in reviewed.get(lid, []) and r["code"] not in rejected][:need]
             folder = IMAGES / lid
@@ -429,3 +380,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+

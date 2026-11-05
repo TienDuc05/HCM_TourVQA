@@ -1,25 +1,3 @@
-"""
-collect_background.py — Ảnh "lớp nền" cho nhận diện tập mở (V5.11).
-
-Vấn đề (V5.10): 34% ảnh ngoài 50 địa danh vẫn bị nhận là một địa danh — ảnh
-công trình TP.HCM khác luôn tìm được ảnh Reference "gần giống" (cùng kiểu chùa,
-nhà thờ, cao ốc, cầu...). Cách xử lý: đưa ảnh của các công trình TP.HCM KHÁC vào
-image index như một lớp "không thuộc 50 địa danh"; ảnh gần lớp nền hơn thì từ
-chối (recognition_core, tham số background_margin — hiệu chỉnh trên Validation).
-
-Chống rò rỉ đánh giá: danh sách công trình dưới đây KHÔNG trùng 50 địa danh và
-KHÔNG trùng 20 địa danh của unknown_validation/ + unknown_test/
-(collect_unknown_test.UNKNOWN_LANDMARKS) — script kiểm tra điều này khi chạy.
-Ảnh lấy từ danh mục Commons chính thức (Wikidata P373), không dùng mô hình nào
-để chọn; người xem lưới ảnh và loại ảnh có chụp một trong 50 địa danh (vd khách
-sạn Rex nhìn ra UBND Thành phố) — ảnh như vậy sẽ làm địa danh đó bị từ chối oan.
-
-    python scripts/collect_background.py collect [--per 6]
-    python scripts/collect_background.py sheets          (lưới: background/_sheets/)
-    python scripts/collect_background.py review <mã bị loại ...>
-Chỉ ảnh ĐÃ XEM và không bị loại mới vào index (build_image_index.py).
-"""
-
 import argparse
 import hashlib
 import json
@@ -33,21 +11,18 @@ from pathlib import Path
 from PIL import Image, ImageDraw
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from collect_commons_category import (  # noqa: E402
+from collect_commons_category import (
     ROOT, DATA, SOURCE_LOG, get, category_files, image_infos, meta_value, load_jsonl, load_json,
 )
-from collect_unknown_test import UNKNOWN_LANDMARKS, UNKNOWN_VALIDATION_ONLY  # noqa: E402
+from collect_unknown_test import UNKNOWN_LANDMARKS, UNKNOWN_VALIDATION_ONLY
 
 BG_DIR = DATA / "background"
 MANIFEST = BG_DIR / "manifest.jsonl"
-REVIEW_PATH = BG_DIR / "review.json"        # {"reviewed": [mã], "rejected": [mã]}
+REVIEW_PATH = BG_DIR / "review.json"
 SHEETS = BG_DIR / "_sheets"
 SHOWN_PATH = SHEETS / "shown.json"
 SEED = 20260926
 
-# (id, wiki, tên bài) — công trình TP.HCM KHÁC tập 50 và tập ảnh lạ, cùng loại
-# với các địa danh dễ bị nhầm: chùa/đình/miếu, nhà thờ, chợ, khách sạn và công
-# sở thời Pháp, cao ốc, cầu, công viên, công trình công cộng.
 PLACES = [
     ("chuagiacvien", "vi", "Chùa Giác Viên"),
     ("chuaphungson", "vi", "Chùa Phụng Sơn"),
@@ -91,15 +66,6 @@ PLACES = [
     ("duongdongkhoi", "vi", "Đường Đồng Khởi"),
 ]
 
-# Danh mục Commons lấy TRỰC TIẾP từ các danh mục cha "Churches / Buddhist temples /
-# Markets / Bridges / Skyscrapers / Parks / Hotels / Museums / Mosques / Hindu
-# temples in Ho Chi Minh City" (26/9). Đã bỏ: mọi danh mục thuộc 50 địa danh
-# (Notre-Dame, Tân Định, Saint Philip = Huyện Sĩ, Saint Francis Xavier = Cha Tam,
-# Bến Thành, Bình Tây, chợ Tân Định, Ánh Sao, Ba Son, Mống, Bitexco, Landmark 81,
-# Bạch Đằng, Đầm Sen, Gia Định, Thảo Cầm Viên, các bảo tàng trong tập, Mariamman),
-# mọi danh mục của tập ảnh lạ (Jeanne d'Arc, An Đông, Bà Chiểu, Phú Mỹ, cầu Sài Gòn,
-# cầu Thủ Thiêm, Saigon Centre, Vietcombank Tower, Lê Văn Tám, 23/9), và công viên
-# sát địa danh đã biết (30/4, Bách Tùng Diệp — ảnh lẫn Dinh Độc Lập).
 EXTRA_CATEGORIES = [
     ("nhathosaintdominic", "Church of St Dominic, Phu Nhuan"),
     ("nhathosaintjoseph", "Saint Joseph Church (Ho Chi Minh City)"),
@@ -149,18 +115,13 @@ EXTRA_CATEGORIES = [
     ("thanhduongislamiyah", "Thánh Đường Jamiul Islamiyah"),
 ]
 
-# V5.34: các nơi này thành địa danh đã biết (add_landmarks_v534.py) -> không còn là lớp nền;
-# ảnh đã duyệt của chúng được chép sang _staging/ của địa danh mới.
 PROMOTED_TO_KNOWN = {
     "denthotranhungdao": "dentranhungdao", "congvientaodan": "congvientaodan",
     "congvientaodan2": "congvientaodan", "chuagiacvien": "chuagiacvien",
     "congvienlethirieng": "congvienlethirieng", "chuaphungson": "chuaphungson",
     "khachsancontinental": "khachsancontinental", "khachsanrex": "khachsanrex",
     "mieunhiphu": "hoiquannhiphu", "gasaigon": "gasaigon", "khachsancaravelle": "khachsancaravelle",
-    # V5.35: 6 nơi thử nâng thành địa danh rồi bỏ (Validation / Test) -> vẫn là lớp nền
 }
-# V5.34: cầu bắc qua kênh Nhiêu Lộc – Thị Nghè (địa danh mới) — ảnh cầu chụp cả lòng kênh,
-# để ở lớp nền sẽ dạy hệ thống từ chối chính địa danh đó. Không dùng ở lớp nào.
 OVERLAPS_KNOWN = {"cauthinghe", "caukieu", "caubong"}
 EXCLUDED = set(PROMOTED_TO_KNOWN) | OVERLAPS_KNOWN
 
@@ -180,7 +141,6 @@ def check_no_overlap():
 
 
 def commons_category(lang, title):
-    """Tên bài -> Wikidata -> P373 (danh mục Commons). None nếu thiếu."""
     d = get({"action": "query", "prop": "pageprops", "titles": title, "redirects": 1},
             url=f"https://{lang}.wikipedia.org/w/api.php")
     pages = d.get("query", {}).get("pages", {})
@@ -207,7 +167,7 @@ def cmd_collect(args):
     jobs = [(pid, (lambda l=lang, t=title: commons_category(l, t)), title) for pid, lang, title in PLACES]
     jobs += [(pid, (lambda c=cat: (None, c)), cat) for pid, cat in EXTRA_CATEGORIES]
     jobs = [j for j in jobs if j[0] not in EXCLUDED]
-    if args.only:  # V5.23: chỉ tải bù cho các công trình được chọn (vd loại hay gây nhầm)
+    if args.only:
         only = {x.strip() for x in args.only.split(",") if x.strip()}
         unknown_ids = only - {pid for pid, _, _ in jobs}
         if unknown_ids:
@@ -235,7 +195,6 @@ def cmd_collect(args):
             rng.shuffle(files)
             want = args.per - len(have.get(pid, ()))
             got = 0
-            # Lô 10 tên: tên file tiếng Việt dài, lô 50 bị 414 (URI Too Long)
             for i in range(0, len(files), 10):
                 if got >= want:
                     break
@@ -277,7 +236,7 @@ def cmd_collect(args):
     print("Xong. Tiếp: python scripts/collect_background.py sheets")
 
 
-def cmd_sheets(args):
+def cmd_sheets(_args):
     review = load_json(REVIEW_PATH)
     seen = set(review.get("reviewed", []))
     rows = [r for r in load_jsonl(MANIFEST) if (ROOT / r["file"]).exists() and r["code"] not in seen]
@@ -314,14 +273,10 @@ def cmd_review(args):
 
 
 def unknown_categories():
-    """Danh mục Commons của các địa danh trong tập ảnh lạ (unknown_sources.jsonl)."""
     return {r["category"] for r in load_jsonl(DATA / "metadata" / "unknown_sources.jsonl")}
 
 
 def accepted_background():
-    """[(Path, place_id)] ảnh lớp nền đã xem, không bị loại, và KHÔNG thuộc danh
-    mục của tập ảnh lạ (26/9: "Sacred Heart Church" là Nhà thờ Chợ Quán của
-    unknown_test — lớp nền chứa nó sẽ làm rò rỉ tập Test). V5.34: bỏ nơi trong EXCLUDED."""
     review = load_json(REVIEW_PATH)
     ok = set(review.get("reviewed", [])) - set(review.get("rejected", []))
     banned = unknown_categories()
@@ -345,3 +300,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+

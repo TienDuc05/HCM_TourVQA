@@ -22,17 +22,20 @@ vqa_dataset/
         └── vqa_dataset.sample.json    # Ví dụ minh hoạ Q&A đã sinh (10 cặp)
 ```
 
+> **Tài liệu giai đoạn đầu.** Hai script dưới đây là pipeline ban đầu (15 địa
+> danh). Số liệu, cách chạy và cách chia dữ liệu hiện hành xem
+> [README.md gốc](../README.md) (ưu tiên khi mâu thuẫn) và
+> [docs/NHAT_KY_PHAT_TRIEN.md](../docs/NHAT_KY_PHAT_TRIEN.md).
+
 ## Trạng thái dữ liệu hiện tại
 
-`data/metadata/landmarks.json` (15 địa danh) và `data/metadata/vqa_dataset.json`
-(90 cặp Q&A, 6 câu/địa danh) **đã có sẵn nội dung thật** — được biên soạn dựa
-trên thông tin xác thực (Wikipedia + nguồn tra cứu), không cần chạy lại
-`generate_qa.py` nếu chỉ cần văn bản. Việc còn thiếu là **ảnh thật**: chạy
-`collect_metadata.py` để tải ảnh về `data/images/` (script sẽ tự khớp theo
-đúng tên file đã có trong `landmarks.json`).
-
-Nếu muốn sinh thêm câu hỏi (tăng số lượng/đa dạng câu hỏi mỗi địa danh),
-vẫn có thể chạy `generate_qa.py` — script sẽ ghi đè `vqa_dataset.json`.
+`data/metadata/landmarks.json` (62 địa danh) và `data/metadata/vqa_dataset.json`
+(605 cặp Q&A) là **dữ liệu hiện hành** của hệ thống — đã soạn tay, mở rộng và
+sửa nhiều lần sau khi hai script được viết. Vì vậy cả hai script **dừng ngay**
+trừ khi đặt `HCM_ALLOW_DATA_REWRITE=1`: `collect_metadata.py` ghi đè
+`landmarks.json` chỉ bằng 15 địa danh trong `LANDMARKS`, còn `generate_qa.py`
+ghi đè toàn bộ `vqa_dataset.json`. Hai file có trong git — chạy nhầm thì khôi
+phục bằng `git checkout -- <file>` (phần sửa chưa commit sẽ mất).
 
 ## Cách chạy
 

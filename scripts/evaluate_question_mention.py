@@ -1,20 +1,6 @@
-"""
-evaluate_question_mention.py — Đo tác dụng của tên địa danh trong câu hỏi (V5.16).
-
-ai_engine.apply_question_mention: câu hỏi nêu tên địa danh nằm trong top-5 của ảnh
-thì dùng địa danh đó khi ảnh bị từ chối / nhận sang nơi khác. Đo trên tập TEST
-(split_manifest.json + unknown_test/), ngưỡng nhận diện giữ nguyên:
-  (a) ảnh đã biết + câu hỏi nêu ĐÚNG tên (tên ngắn đầu tiên trong landmark_aliases.json)
-  (b) ảnh lạ + câu hỏi nêu tên lớp top-1 của ảnh (trường hợp xấu nhất: người dùng gọi
-      nhầm đúng tên nơi giống nhất)
-  (c) ảnh lạ + câu hỏi nêu tên một địa danh ngẫu nhiên trong 50 (seed 0)
-Câu hỏi không nêu tên thì kết quả không đổi (kiểm tra lại ở cột "không nêu tên").
-
-    python scripts/evaluate_question_mention.py
-"""
-
 import json
 import random
+import io
 import sys
 from pathlib import Path
 
@@ -24,11 +10,12 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 for _s in (sys.stdout, sys.stderr):
     try:
-        _s.reconfigure(encoding="utf-8", errors="replace")
+        if isinstance(_s, io.TextIOWrapper):
+            _s.reconfigure(encoding="utf-8", errors="replace")
     except Exception:
         pass
 
-import ai_engine as E  # noqa: E402
+from hcm_tourvqa import ai_engine as E
 
 META = ROOT / "vqa_dataset" / "data" / "metadata"
 OUT = ROOT / "artifacts" / "question_mention_eval.json"
@@ -87,3 +74,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+

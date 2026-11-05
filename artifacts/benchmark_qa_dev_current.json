@@ -22,7 +22,7 @@
       "n": 134
     },
     "deployed": {
-      "hit@1": 0.8731,
+      "hit@1": 0.8806,
       "hit@3": null,
       "mrr": null,
       "n": 134
@@ -91,7 +91,7 @@
     },
     "deployed": {
       "kien_thuc_nen": {
-        "hit@1": 0.8889,
+        "hit@1": 0.9074,
         "hit@3": null,
         "mrr": null,
         "n": 54
@@ -1121,9 +1121,9 @@
       "rank_lexical": 4,
       "rank_semantic": 5,
       "rank_hybrid": 3,
-      "deployed_source": "semantic_rag_local",
-      "deployed_correct": false,
-      "deployed_matched_question": "Trước 1975, công trình này dùng để làm gì?"
+      "deployed_source": "local_date_match",
+      "deployed_correct": true,
+      "deployed_matched_question": "Dinh Độc Lập gắn liền với sự kiện lịch sử nào?"
     },
     {
       "id": "d079",
@@ -1857,10 +1857,11 @@
   "deployed_sources": {
     "fast_intent_qa": 64,
     "fast_lexical_qa": 30,
-    "semantic_rag_local": 28,
+    "semantic_rag_local": 27,
     "fast_exact_qa": 5,
     "fast_direct_fact": 4,
-    "needs_external": 3
+    "needs_external": 3,
+    "local_date_match": 1
   },
   "out_of_kb": {
     "test_set": "vqa_dataset\\data\\metadata\\qa_eval_out_of_kb.json",
@@ -1870,8 +1871,8 @@
     "false_answers": 3,
     "false_answer_rate": 0.0035,
     "by_source": {
-      "needs_external": 749,
-      "verified_practical_kb": 116,
+      "needs_external": 709,
+      "verified_practical_kb": 156,
       "semantic_rag_local": 3
     },
     "by_question": {

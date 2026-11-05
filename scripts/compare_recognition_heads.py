@@ -1,25 +1,3 @@
-"""
-compare_recognition_heads.py — V5.18: thử thay HÀM ĐIỂM THEO LỚP của tầng nhận diện.
-
-Đang dùng (V5.7–V5.17): r[c] = 0,58·max + 0,42·mean của top-5 cosine giữa ảnh hỏi và ảnh
-Reference của lớp c (truy hồi kNN, recognition_core.retrieval_class_scores).
-Thử: logistic regression (linear probe) học trên CHÍNH các vector của image index — 586 ảnh
-Reference (50 lớp) + 283 ảnh lớp nền (lớp thứ 51) — r[c] = xác suất (hoặc log-xác suất) lớp c.
-Mọi biến thể đi qua CÙNG luật quyết định và CÙNG cách dò ngưỡng (recognition_core.decide_batch
-/ sweep: điểm, margin, khoảng cách với lớp nền, trọng số zero-shot), nên chỉ khác hàm điểm.
-
-Kỷ luật đánh giá:
-  - C của logistic regression chọn bằng kiểm định chéo trên ảnh REFERENCE (không nhìn Validation).
-  - Chọn biến thể trên VALIDATION (131 ảnh đã biết + 95 ảnh lạ), quy tắc đặt trước: chỉ đổi khi
-    điểm cân bằng Validation hơn cách đang dùng >= 0,02 VÀ AUROC margin không kém hơn.
-  - Test (107 + 93) chỉ chạy khi gọi --test, sau khi đã chọn.
-
-    python scripts/compare_recognition_heads.py          # Validation
-    python scripts/compare_recognition_heads.py --test   # thêm Test (chạy MỘT lần)
-
-Kết quả: artifacts/recognition_heads.json
-"""
-
 import argparse
 import json
 import sys
@@ -31,11 +9,11 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 sys.path.insert(0, str(ROOT / "scripts"))
 
-import recog_common as rc  # noqa: E402
+import recog_common as rc
 
 rc.ensure_utf8()
 
-from recognition_core import (auroc, decide_batch, index_fingerprint, sweep, unknown_files,  # noqa: E402
+from hcm_tourvqa.recognition_core import (auroc, decide_batch, index_fingerprint, sweep, unknown_files,
                               wilson_ci)
 
 C_GRID = (0.3, 1.0, 3.0, 10.0, 30.0, 100.0, 300.0, 1000.0)
@@ -44,8 +22,6 @@ OUT = rc.ARTIFACTS / "recognition_heads.json"
 
 
 def raw_embeddings(items, name, E):
-    """Vector truy hồi (CLIP ⊕ DINOv2, như image index) của từng ảnh; cache theo khoá của
-    recog_common (đổi index / model / ảnh thì tính lại)."""
     from PIL import Image
     paths = [p for _, p in items]
     key = rc._cache_key(paths, index_fingerprint(E.INDEX_META_PATH), E.RETRIEVAL_MODEL_ID)
@@ -66,8 +42,6 @@ def raw_embeddings(items, name, E):
 
 
 def choose_C(X, y, n_classes):
-    """Kiểm định chéo 2 phần × 3 lần trên ảnh Reference + lớp nền; độ đo = top-1 trên ảnh
-    địa danh (lớp nền vẫn là một lớp khi huấn luyện). Lớp ít nhất có 2 ảnh nên chỉ chia 2 phần."""
     from sklearn.linear_model import LogisticRegression
     from sklearn.model_selection import StratifiedKFold
     scores = {}
@@ -79,8 +53,12 @@ def choose_C(X, y, n_classes):
                 m = y[te] < n_classes
                 acc.append(float((clf.predict(X[te][m]) == y[te][m]).mean()))
         scores[C] = round(float(np.mean(acc)), 4)
-    best = max(C_GRID, key=lambda c: (scores[c], -c))  # hoà -> C nhỏ hơn (điều chuẩn mạnh hơn)
+    best = max(C_GRID, key=lambda c: (scores[c], -c))
     return best, scores
+
+
+def _round(v, nd):
+    return None if v is None else round(v, nd)
 
 
 def metrics(R, Z, y, Ru, Zu, th):
@@ -91,15 +69,15 @@ def metrics(R, Z, y, Ru, Zu, th):
     fp = int(du["known"].sum())
     kacc, urej = ka / nk, 1 - fp / nu
     return {
-        "known_acc": round(kacc, 4), "known_acc_ci": [round(v, 3) for v in wilson_ci(ka, nk)],
+        "known_acc": round(kacc, 4), "known_acc_ci": [_round(v, 3) for v in wilson_ci(ka, nk)],
         "false_reject": round(float((~dk["known"]).mean()), 4),
         "wrong_class": round(float(((dk["pred"] != y) & dk["known"]).mean()), 4),
         "closed_set_top1": round(float((dk["pred"] == y).mean()), 4),
         "unknown_reject": round(urej, 4), "fpr": round(1 - urej, 4),
-        "fpr_ci": [round(v, 3) for v in wilson_ci(fp, nu)],
+        "fpr_ci": [_round(v, 3) for v in wilson_ci(fp, nu)],
         "balanced": round((kacc + urej) / 2, 4),
-        "auroc_score": round(auroc(dk["score"], du["score"]), 4),
-        "auroc_margin": round(auroc(dk["margin"], du["margin"]), 4),
+        "auroc_score": _round(auroc(dk["score"], du["score"]), 4),
+        "auroc_margin": _round(auroc(dk["margin"], du["margin"]), 4),
     }
 
 
@@ -108,11 +86,14 @@ def main():
     ap.add_argument("--test", action="store_true", help="đo thêm trên Test (sau khi đã chọn trên Validation)")
     args = ap.parse_args()
 
-    import ai_engine as E
+    from hcm_tourvqa import ai_engine as E
     from sklearn.linear_model import LogisticRegression
 
     n = len(E.LANDMARKS)
-    emb, _, labels = E.load_image_index()
+    index = E.load_image_index()
+    if index is None:
+        raise SystemExit("Chưa có image index - chạy python scripts/build_image_index.py trước.")
+    emb, _, labels = index
     emb = emb.astype(np.float64)
     sets = {"val": ("validation", rc.UNKNOWN_VAL)}
     if args.test:
@@ -126,7 +107,6 @@ def main():
         feats[s + "_u"] = rc.extract_features(u_items, f"{split}_unknown", label=f"{split} ảnh lạ")
         X[s + "_k"] = raw_embeddings(k_items, f"{split}_known", E).astype(np.float64)
         X[s + "_u"] = raw_embeddings(u_items, f"{split}_unknown", E).astype(np.float64)
-        # kiểm tra vector mới khớp đặc trưng đã lưu (cùng model, cùng index)
         for part in ("_k", "_u"):
             gap = float(np.abs(X[s + part] @ emb.T - feats[s + part]["SIMS"]).max())
             if gap > 1e-3:
@@ -184,3 +164,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+

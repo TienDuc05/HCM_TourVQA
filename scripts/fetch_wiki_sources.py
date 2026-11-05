@@ -1,14 +1,5 @@
-"""
-fetch_wiki_sources.py — Lưu bài vi.wikipedia (văn bản thuần + revid) làm nguồn cho hỏi–đáp có trích dẫn.
-
-    python scripts/fetch_wiki_sources.py <thư mục ra> <id>=<tên bài> [<id>=<tên bài> ...]
-    python scripts/fetch_wiki_sources.py <thư mục ra> --from-landmarks <id> [<id> ...]   (lấy tên bài từ landmarks.json "source")
-
-Mỗi bài -> <thư mục ra>/<id>.json {id, title, url, revid, rev_timestamp, retrieved, text}. Bài đã có thì bỏ qua
-(giữ đúng bản đã dùng để soạn câu hỏi). Kiểm tra trích dẫn: add_landmarks_v534.py / add_qa_v535.py.
-"""
-
 import json
+import io
 import sys
 import time
 from datetime import date
@@ -47,7 +38,8 @@ def fetch(title):
 def main():
     for s in (sys.stdout, sys.stderr):
         try:
-            s.reconfigure(encoding="utf-8", errors="replace")
+            if isinstance(s, io.TextIOWrapper):
+                s.reconfigure(encoding="utf-8", errors="replace")
         except Exception:
             pass
     out = Path(sys.argv[1])
@@ -73,3 +65,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+

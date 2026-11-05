@@ -1,6 +1,3 @@
-
-"""Optional BLIP visual QA with a small, explicit Vietnamese vocabulary."""
-
 import importlib
 import os
 import re
@@ -12,7 +9,7 @@ from PIL import Image
 
 ENABLE_VISUAL_QA = os.getenv("ENABLE_VISUAL_QA", "0") == "1"
 MODEL = os.getenv("VISUAL_QA_MODEL", "Salesforce/blip-vqa-base")
-_cache: tuple[Any, Any, str, Any] | bool | None = None  # (model, processor, device, torch); False = nạp lỗi
+_cache: tuple[Any, Any, str, Any] | bool | None = None
 _model_lock = threading.Lock()
 
 
@@ -28,11 +25,8 @@ def translate(question: str) -> str | None:
         return question.strip()
     if "mau gi" in q or "mau nao" in q:
         subject_text = re.split(r"\b(?:truoc|ben canh|canh|gan|phia sau)\b", q, maxsplit=1)[0]
-        # Bỏ dấu thì "tường" (wall) và "tượng" (statue) đều thành "tuong" — trước đây "Bức tường màu gì?" bị hỏi
-        # BLIP về "the statue". Câu còn dấu quyết định; câu gõ không dấu giữ cách đoán cũ ("buc tuong" -> tượng).
         raw = unicodedata.normalize("NFC", question or "").lower()
         statue = r"\btuong\b" if "tượng" in raw else (r"(?!)" if "tường" in raw else r"\bbuc tuong\b")
-        # Parts and foreground objects come before the surrounding landmark.
         subjects = [
             (r"\b(ao|ao so mi|ao thun)\b", "the person's shirt"),
             (r"\bquan (cua|nguoi|anh|chi|ong|ba)\b", "the person's trousers"),
@@ -73,7 +67,6 @@ def get_model() -> tuple[Any, Any, str, Any] | None:
         if _cache is False:
             return None
         try:
-            # Nạp trễ (chỉ khi bật ENABLE_VISUAL_QA); kiểu Any vì khai báo kiểu của transformers chưa đầy đủ.
             torch: Any = importlib.import_module("torch")
             transformers: Any = importlib.import_module("transformers")
 
@@ -106,3 +99,4 @@ def answer_visual(image: Image.Image, question: str) -> dict[str, str] | None:
     except Exception as exc:
         print("[VQA] failed:", exc)
         return None
+

@@ -1,5 +1,3 @@
-"""Small offline regressions for recognition decisions, feature caches and splits."""
-
 import hashlib
 import json
 import os
@@ -13,7 +11,8 @@ from unittest.mock import Mock, patch
 import numpy as np
 from PIL import Image
 
-from recognition_core import decide_batch, index_fingerprint
+import hcm_tourvqa
+from hcm_tourvqa.recognition_core import decide_batch, index_fingerprint
 from scripts import recog_common as rc
 from scripts import split_dataset as splits
 
@@ -132,8 +131,6 @@ class FeatureCacheTests(unittest.TestCase):
         key = rc._cache_key([first], "index", "model", "environment", labels=[0])
         self.assertNotEqual(key, rc._cache_key([second], "index", "model", "environment", labels=[0]))
         self.assertNotEqual(key, rc._cache_key([first], "index", "model", "environment", labels=[1]))
-        # Windows timestamps have coarser resolution than one nanosecond;
-        # a 10 ms change still collided with the old integer-seconds key.
         os.utime(first, ns=(100000000000, 100010000000))
         self.assertNotEqual(key, rc._cache_key([first], "index", "model", "environment", labels=[0]))
 
@@ -143,7 +140,8 @@ class FeatureCacheTests(unittest.TestCase):
         self.engine.load_image_index = Mock(return_value=(np.zeros((2, 2)), [], np.array([0, 1])))
         self.engine.recognition_features = Mock(return_value={"z": np.array([0.3, 0.1]),
                                                             "sims": np.array([0.2, 0.4])})
-        with patch.dict("sys.modules", {"ai_engine": self.engine}), \
+        with patch.dict("sys.modules", {"hcm_tourvqa.ai_engine": self.engine}), \
+                patch.object(hcm_tourvqa, "ai_engine", self.engine, create=True), \
                 patch.object(rc, "ROOT", self.root), \
                 patch.object(rc, "ARTIFACTS", self.root / "cache"):
             first = rc.extract_features([(0, image)], "fixture")
@@ -222,3 +220,4 @@ class GroupSplitTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+

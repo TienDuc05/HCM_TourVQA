@@ -1,12 +1,10 @@
-"""Verify QA guards across semantic fallback, without loading a model."""
-
 import unittest
 from types import SimpleNamespace
 from unittest.mock import Mock, patch
 
 import numpy as np
 
-import ai_engine as engine
+from hcm_tourvqa import ai_engine as engine
 
 
 class SemanticSafetyIntegrationTests(unittest.TestCase):
@@ -45,7 +43,7 @@ class SemanticSafetyIntegrationTests(unittest.TestCase):
         pack = self.fake_rag([bad, good], [0.99, 0.8])
         with patch.object(engine, "_get_rag", return_value=pack):
             result = engine.answer_via_semantic_rag(self.place, "Nhà thờ khởi công năm nào?")
-        self.assertIsNotNone(result)
+        assert result is not None
         self.assertEqual(result["matched_question"], good["question"])
         self.assertIn("1877", result["answer"])
         self.assertNotIn("1880", result["answer"])
@@ -105,3 +103,4 @@ class SemanticSafetyIntegrationTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+

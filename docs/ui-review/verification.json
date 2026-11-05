@@ -1,0 +1,34 @@
+{
+  "checks": [
+    "desktop empty state and disabled send",
+    "real image upload recognizes Dinh Doc Lap",
+    "follow-up reuses image id and archives previous answer",
+    "history expands with original answer",
+    "long answer expands inside fixed-height desktop result",
+    "clear photo resets result and history",
+    "portrait preview preserves aspect ratio",
+    "first request shows question and cancellation restores controls",
+    "feedback sends no image and returns keyboard focus",
+    "tablet and laptop widths have no horizontal overflow",
+    "mobile empty state keeps focus on photo and question",
+    "mobile sample selection does not open keyboard",
+    "mobile real answer and history",
+    "error preserves last answer and retry recovers",
+    "invalid file gives actionable error",
+    "real unknown image shows five suggestions",
+    "small phones fit content and feedback controls",
+    "no browser JavaScript errors"
+  ],
+  "screenshots": [
+    "desktop-empty.png",
+    "desktop-history.png",
+    "desktop-result.png",
+    "desktop-loading.png",
+    "desktop-dark.png",
+    "mobile-empty.png",
+    "mobile-result.png",
+    "mobile-error.png",
+    "mobile-unknown.png"
+  ],
+  "pageErrors": []
+}

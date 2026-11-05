@@ -1,16 +1,17 @@
-
+import io
 import sys
 from pathlib import Path
 
 for _stream in (sys.stdout, sys.stderr):
     try:
-        _stream.reconfigure(encoding="utf-8", errors="replace")
+        if isinstance(_stream, io.TextIOWrapper):
+            _stream.reconfigure(encoding="utf-8", errors="replace")
     except Exception:
         pass
 
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT))
-from fast_qa_engine import LANDMARK_BY_NAME, answer_known_fast
+from hcm_tourvqa.fast_qa_engine import LANDMARK_BY_NAME, answer_known_fast
 
 TESTS=[
 ("Dinh Độc Lập","Người thiết kế công trình này là ai?","Ngô Viết Thụ"),
@@ -37,3 +38,4 @@ for landmark,q,needle in TESTS:
     print(("OK" if hit else "FAIL"),"|",landmark,"|",q,"=>",r["answer"],"| intent",r["intent"])
 print(f"\\nPassed {ok}/{len(TESTS)}")
 raise SystemExit(0 if ok == len(TESTS) else 1)
+

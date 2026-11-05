@@ -1,4 +1,3 @@
-
 import html
 import json
 import os
@@ -15,13 +14,13 @@ from urllib.parse import unquote, urlparse
 
 import requests
 
-Place = dict[str, Any]  # một địa danh trong landmarks.json
+Place = dict[str, Any]
 
 UA = "HCM-TourVQA-AcademicProject/5.2"
 SESSION = requests.Session()
 SESSION.headers.update({"User-Agent": UA})
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parents[1]
 PRACTICAL_INFO_PATH = ROOT / "vqa_dataset" / "data" / "metadata" / "practical_info.json"
 
 
@@ -36,7 +35,6 @@ PRACTICAL_INFO = _load_practical_info()
 
 
 def _sub(d: Any, key: str) -> dict[str, Any]:
-    """d[key] nếu là dict (JSON của API / file thông tin thực tế), ngược lại dict rỗng."""
     v: Any = cast(dict[str, Any], d).get(key) if isinstance(d, dict) else None
     return cast(dict[str, Any], v) if isinstance(v, dict) else {}
 
@@ -45,8 +43,6 @@ _ALL_WIKIS: dict[str, str] = {
     "enwiki": "https://en.wikipedia.org/w/api.php",
     "enwikivoyage": "https://en.wikivoyage.org/w/api.php",
 }
-# V5.32: web cho người dùng phổ thông chỉ trả lời bằng tiếng Việt -> mặc định chỉ Wikipedia tiếng Việt.
-# Bật lại nguồn tiếng Anh: WIKI_SOURCES=viwiki,enwiki,enwikivoyage
 WIKIS = [(k, _ALL_WIKIS[k]) for k in (s.strip() for s in os.getenv("WIKI_SOURCES", "viwiki").split(","))
          if k in _ALL_WIKIS]
 
@@ -57,14 +53,10 @@ PRACTICAL_INTENTS: dict[str, list[str]] = {
     ],
     "ticket": [
         "gia ve", "ve bao nhieu", "mua ve", "dat ve", "co mat ve", "ticket",
-        # V5.15: cách hỏi phí thường gặp. KHÔNG dùng "mat tien" (= "mặt tiền") hay
-        # "mien phi" đơn lẻ (= "wifi miễn phí") vì bỏ dấu sẽ trùng nghĩa khác.
         "ve vao cua", "vao cua bao nhieu", "phi vao cua", "phi tham quan", "mat phi",
         "ton phi", "thu phi", "ton tien", "tham quan mat tien", "vao cua mat tien",
         "vao cua mien phi", "vao cua co mien phi", "tham quan mien phi", "tham quan co mien phi",
         "vao mien phi", "co mien phi ve",
-        # V5.37: giá theo đối tượng / miễn giảm ("Vé người lớn giá mấy chục nghìn?", "Trẻ em có được
-        # miễn vé không?" từng khớp RAG "Chợ rộng bao nhiêu?", "Ga có bán vé qua mạng không?")
         "ve nguoi lon", "ve tre em", "mien ve", "giam ve", "gia may chuc"
     ],
     "opening_hours": [
@@ -89,10 +81,7 @@ PRACTICAL_INTENTS: dict[str, list[str]] = {
     ],
     "facilities": [
         "nha ve sinh", "gui xe", "bai xe", "thang may", "thang cuon",
-        # "cho ngoi" (chỗ ngồi) bỏ dấu trùng "cho ngôi chùa" -> dùng cụm không nhập nhằng
         "cho ngoi nghi", "ghe ngoi", "wifi",
-        # V5.14: từ đồng nghĩa của "gửi xe" (câu "Có bãi đậu ô tô gần cổng không?"
-        # từng khớp câu Q&A về cổng chính)
         "bai dau", "dau xe", "do xe", "giu xe", "dau o to", "do o to"
     ],
     "nearby": [
@@ -137,16 +126,9 @@ def norm(s: str | None) -> str:
     return re.sub(r"\s+", " ", s).strip()
 
 
-# V5.16: câu hỏi phí có từ chen giữa ("vé vào nhà thờ bao nhiêu tiền", "vào chợ có mất
-# tiền không") — kiểm tra trước "access" để "vào bên trong có mất tiền không" ra ticket.
-# "mat tien" chỉ tính khi đi với khong/bao nhieu (tránh "mặt tiền").
 _TICKET_RE = re.compile(r"\bve\b.*\bbao nhieu tien\b|\bmat tien (khong|ko|k|bao nhieu)\b")
 
 
-# V5.16: lượng khách / thời tiết lúc này — không nguồn nào trả lời chắc được (kho,
-# Wikipedia, VLM). "Bưu điện có đông không?" từng khớp RAG "Công trình nào nằm ngay cạnh
-# Bưu điện?" (0,72). Bỏ dấu dễ trùng: "dong" = đồng/đóng, "mua" = mua vé, "vang" = vàng
-# -> chỉ dùng cụm đủ dài.
 _REALTIME_RE = re.compile(
     r"\bco dong (khong|ko|k)\b|\bdong (khach|nguoi|du khach)\b|\bvang (khach|nguoi|ve)\b"
     r"|\bchen chuc\b|\bthoi tiet\b|\btroi (co )?(mua|nang|lanh|nong)\b|\b(co|se) mua (khong|ko)\b"
@@ -157,16 +139,13 @@ def is_realtime_question(question: str) -> bool:
     return bool(_REALTIME_RE.search(norm(question)))
 
 
-# V5.37: chỗ ở / ăn uống quanh khu — kho không có ("Quanh khu này có khách sạn giá rẻ nào không?"
-# từng nhận địa chỉ / số phòng của Rex, Continental, Caravelle). So theo RANH GIỚI TỪ: bỏ dấu thì
-# "nhà nghĩa" chứa "nha nghi", "chó nghiệp vụ" chứa "cho nghi"; không dùng "cho o" (= "chợ ở").
 _SERVICES_RE = re.compile(
     r"\b(khach san gia re|nha nghi|homestay|cho nghi|cho luu tru|quanh khu|quan an ngon|quan an gan"
     r"|an uong gan)\b")
 
 
 def detect_practical_intent(question: str) -> str | None:
-    from fast_qa_engine import vetoed  # V5.16: "mở cửa lần đầu ngày nào" không phải giờ mở cửa
+    from .fast_qa_engine import vetoed
 
     q = norm(question)
     if _TICKET_RE.search(q):
@@ -180,12 +159,6 @@ def detect_practical_intent(question: str) -> str | None:
 
 
 def should_external_fallback(question: str, qa_result: dict[str, Any] | None) -> tuple[bool, str]:
-    """
-    Trigger external retrieval when:
-    - the question is a practical visitor question not represented in local QA;
-    - local QA says no matching fact / summary fallback;
-    - lexical match is weak.
-    """
     practical = detect_practical_intent(question)
     if practical:
         return True, practical
@@ -204,13 +177,11 @@ def should_external_fallback(question: str, qa_result: dict[str, Any] | None) ->
     return False, practical or intent or "general"
 
 
-# V5.10: bộ nhớ đệm kết quả API Wikipedia (RAM + artifacts/wiki_cache.json).
-# Hỏi lại cùng địa danh không phải gọi mạng; nội dung bài ổn định nên giữ 7 ngày.
 WIKI_CACHE_PATH = ROOT / "artifacts" / "wiki_cache.json"
 WIKI_CACHE_TTL = 7 * 24 * 3600
 _wiki_lock = threading.Lock()
 _wiki_dirty = False
-_wiki_cache: dict[str, list[Any]]  # khoá truy vấn -> [thời điểm, JSON trả về]
+_wiki_cache: dict[str, list[Any]]
 try:
     _wiki_cache = json.loads(WIKI_CACHE_PATH.read_text(encoding="utf-8"))
 except Exception:
@@ -219,8 +190,6 @@ except Exception:
 
 def _save_wiki_cache() -> None:
     global _wiki_dirty
-    # V5.39: ghi file TRONG khoá và file tạm riêng mỗi tiến trình — trước đây nhiều luồng web / nhiều
-    # script chạy song song cùng ghi một "wiki_cache.tmp", có thể làm hỏng file cache.
     with _wiki_lock:
         if not _wiki_dirty:
             return
@@ -282,8 +251,6 @@ def _extract(api: str, title: str) -> str:
         return ""
     page: dict[str, Any] = next(iter(pages.values()))
     text: str = (page.get("extract") or "").strip()
-    # Bỏ các mục cuối bài: "Xem thêm" liệt kê địa danh KHÁC (25/9: hỏi số tầng
-    # Bitexco nhận câu về tháp đôi 81 tầng ở quận 8 trong mục Xem thêm)
     tail = _TAIL_SECTIONS.search(text)
     if tail:
         text = text[:tail.start()]
@@ -304,9 +271,6 @@ def _sentences(text: str | None) -> list[str]:
     return [x.strip() for x in parts if 30 <= len(x.strip()) <= 650]
 
 
-# Remove complete phrases, rather than individual words such as "Thành" in
-# "Bến Thành" or "Hồ" in a person's name. Place types are not distinguishing
-# evidence: two churches or two museums can share all those words.
 _TITLE_CONTEXT_PHRASES = (
     "thanh pho ho chi minh", "tp ho chi minh", "ho chi minh city", "tp hcm",
     "ho chi minh thanh pho", "sai gon", "saigon", "hcmc", "cho lon", "cholon",
@@ -335,8 +299,6 @@ def _title_core(title: str) -> frozenset[str]:
 
 
 def _full_title_key(title: str) -> str:
-    # Wikipedia also uses the shorter "Bưu điện Sài Gòn". Retain its city
-    # here: a type-only name must never match the post office in another city.
     return _remove_title_phrases(norm(title), ("trung tam", "central"))
 
 
@@ -346,12 +308,6 @@ def _place_title_forms(names: tuple[str, ...]) -> tuple[tuple[str, frozenset[str
 
 
 def is_about_place(place: Place, title: str) -> bool:
-    """Accept a declared alias or the same complete distinguishing name.
-
-    Partial name overlap is unsafe (Giác Lâm vs Giác Viên, Đức Bà vs Tân
-    Định). Extra distinguishing words also reject a namesake in another city.
-    Names containing only a place type and city require the full title.
-    """
     if not title:
         return False
     names: list[str] = [place.get("landmark", ""), place.get("english_alias", "")]
@@ -379,8 +335,6 @@ def _candidate_queries(place: Place, question: str, intent: str) -> list[str]:
     ]
     for term in terms[:3]:
         queries.append(f'"{alias}" {term}')
-    # For a natural-language question, pairing it with the known place can find
-    # a relevant Wikivoyage/Wikipedia result without forcing a local QA fact.
     if len(norm(question).split()) >= 3:
         queries.append(f'"{alias}" {question}')
 
@@ -419,17 +373,13 @@ _PRICE_RE = re.compile(r"\d[\d.,]*\s*(?:đ\b|đồng|vnđ|vnd|usd|\$|dong\b)|(?:
 
 
 def _answers_time_sensitive(sentence: str, intent: str) -> bool:
-    """Câu về vé/giờ phải chứa MẪU giờ (7h30, 8:00, 8 giờ, 9 am) hoặc MẪU giá
-    (40.000đ, 5 USD) — không thì chỉ là câu cùng bài chứ không trả lời câu hỏi
-    (25/9: hỏi giờ mở cửa Bưu điện nhận câu "...người Sài Gòn bấy giờ... năm 1864")."""
     pattern = _HOURS_RE if intent == "opening_hours" else _PRICE_RE
     return bool(pattern.search(sentence))
 
 
-_QUANTITY_Q_RE = re.compile(r"\bbao nhiêu\b|\bmấy\b")  # có dấu: "mấy" khác "máy"
+_QUANTITY_Q_RE = re.compile(r"\bbao nhiêu\b|\bmấy\b")
 
 
-# Hư từ / từ hỏi / từ chung chỉ công trình — không mang nội dung câu hỏi.
 _Q_STOP = set("""
 có không là gì nào này đây đó kia nơi chỗ ở đâu bao nhiêu mấy thế sao được của và
 với về cho tôi mình bạn em anh chị ai khi lúc hay hoặc thì mà rồi chưa đã đang sẽ
@@ -442,22 +392,26 @@ def _tokens(text: str | None) -> list[str]:
     return re.findall(r"\w+", unicodedata.normalize("NFC", (text or "").lower()))
 
 
-def _relevant_to_question(sentence: str, question: str, intent: str, place: Place, source: str) -> bool:
-    """V5.10: câu Wikipedia phải thực sự nói về điều được hỏi. Trước đây chỉ
-    cần chứa tên địa danh là đạt ngưỡng (name_score = 2 > 1,2), nên 25/9: "Có
-    wifi miễn phí không?" nhận câu lịch sử; "Mấy giờ mở cửa?" (Nhà thờ Đức Bà)
-    nhận câu giờ đổ chuông; "bao nhiêu phòng" nhận câu về quyết định số 709.
+_ADDRESS_CUE = re.compile(r"(?i:\b(?:(?<!thánh )(?<!giáo )đường|(?<!thành )phố|đại lộ|công trường|quảng trường|xa lộ"
+                          r"|quốc lộ|phường|quận))\s+[A-ZĐ0-9]"
+                          r"|(?i:\bsố)\s+\d+\w?,?\s+(?:(?i:đường|phố|đại lộ|công trường)|[A-ZĐ])")
+_HISTORIC_PLACE = re.compile(r"đầu tiên|ban đầu|trước đây|thời xưa|\bnay (là|thuộc)\b|\bnăm \d{4}\b|mãi đến|về sau"
+                             r"|dời đi|đã dời")
+_ROUTE_CUE = re.compile(r"xe buýt|\bbuýt\b|tuyến (xe|buýt|số|metro)|bến xe|taxi|grab|xe ôm|metro|tàu điện|tàu thủy"
+                        r"|xe máy|ô tô|xe khách")
+_INTENT_CUE: dict[str, re.Pattern[str]] = {"street": _ADDRESS_CUE, "location": _ADDRESS_CUE,
+                                           "directions": _ROUTE_CUE, "transport": _ROUTE_CUE}
 
-    Câu tiếng Việt: chứa >= min(2, số từ nội dung) từ nội dung của câu hỏi (bỏ
-    hư từ và tên địa danh; so có dấu để "cửa" khác "của"). Câu tiếng Anh (enwiki,
-    wikivoyage): không so được từ tiếng Việt -> phải khớp gợi ý của ý định."""
+
+def _relevant_to_question(sentence: str, question: str, intent: str, place: Place, source: str) -> bool:
     lower = unicodedata.normalize("NFC", sentence.lower())
+    cue = _INTENT_CUE.get(intent)
+    if cue is not None and source == "viwiki":
+        text = unicodedata.normalize("NFC", sentence) if cue is _ADDRESS_CUE else lower
+        return bool(cue.search(text)) and not _HISTORIC_PLACE.search(lower)
     hints = INTENT_SENTENCE_HINTS.get(intent) or []
     if source != "viwiki":
         return any(h in lower for h in hints)
-    # Câu hỏi thực tế (tiện ích, đường đi, quy định...): câu tiếng Việt cũng phải chứa gợi ý
-    # của đúng ý định — 26/9 "Có bãi đậu ô tô gần cổng không?" (Đầm Sen) nhận câu về trò
-    # chơi "xe ô tô điện" vì "ô", "tô" được đếm là hai từ trùng.
     if hints and not any(h in lower for h in hints):
         return False
     name_tokens = set(_tokens(place.get("landmark", "")) + _tokens(place.get("english_alias", "")))
@@ -470,15 +424,12 @@ def _relevant_to_question(sentence: str, question: str, intent: str, place: Plac
 
 def _compose_answer(place: Place, question: str, intent: str,
                     docs: Sequence[tuple[str, str, str]]) -> dict[str, Any] | None:
-    from fast_qa_engine import answer_matches_type, expected_answer_type, fact_matches_question
+    from .fast_qa_engine import (answer_matches_type, asked_date, expected_answer_type, fact_matches_question,
+                                 mentions_asked_date)
 
-    # V5.10: câu hỏi số lượng ("bao nhiêu phòng", "cao mấy mét") chỉ nhận câu có
-    # CHỮ SỐ — 25/9 hỏi "có bao nhiêu phòng?" (Dinh Độc Lập) nhận câu về cơ quan
-    # quản lý dinh, không có con số nào.
+    asked = asked_date(question)
     q_lower = unicodedata.normalize("NFC", (question or "").lower())
     needs_number = bool(_QUANTITY_Q_RE.search(q_lower))
-    # "bao nhiêu phòng" -> phải có "<số> phòng" (không thì "Văn phòng Chính phủ" +
-    # "số 709" cũng lọt); "cao bao nhiêu?" (không có danh từ) -> chỉ cần có số.
     unit_m = re.search(r"(?:bao nhiêu|mấy)\s+(\w+)", q_lower)
     unit = unit_m.group(1) if unit_m and unit_m.group(1) not in _Q_STOP else None
     number_re = re.compile(rf"\d[\d.,]*\s*{re.escape(unit)}\b" if unit else r"\d")
@@ -490,6 +441,8 @@ def _compose_answer(place: Place, question: str, intent: str,
         for i, sent in enumerate(_sentences(text)):
             if not answer_matches_type(sent, answer_type) or not fact_matches_question(question, "", sent, place):
                 continue
+            if asked and not mentions_asked_date(sent, asked):
+                continue
             if needs_number and not number_re.search(unicodedata.normalize("NFC", sent.lower())):
                 continue
             if intent in {"ticket", "opening_hours"} and not _answers_time_sensitive(sent, intent):
@@ -500,14 +453,14 @@ def _compose_answer(place: Place, question: str, intent: str,
             ranked.append((score, source, title, i, sent))
 
     ranked.sort(key=lambda x: x[0], reverse=True)
-    if not ranked or ranked[0][0] < 1.2:
+    if not ranked or (intent not in _INTENT_CUE and ranked[0][0] < 1.2):
         return None
 
     chosen: list[str] = []
     seen: set[str] = set()
     sources: list[tuple[str, str]] = []
 
-    # Relevant sentence first, then at most two other strong sentences.
+    max_sentences = 1 if intent in _INTENT_CUE else 3
     for score, source, title, _idx, sent in ranked:
         key = norm(sent)
         if not key or key in seen:
@@ -518,14 +471,12 @@ def _compose_answer(place: Place, question: str, intent: str,
         seen.add(key)
         if (source, title) not in sources:
             sources.append((source, title))
-        if len(chosen) >= 3:
+        if len(chosen) >= max_sentences:
             break
 
     if not chosen:
         return None
 
-    # For access questions, make the response sound directly tied to the user's
-    # question instead of dumping a generic encyclopedia paragraph.
     prefix = ""
     if intent == "access":
         prefix = f"Với {place['landmark']}, "
@@ -550,9 +501,7 @@ def _compose_answer(place: Place, question: str, intent: str,
     }
 
 
-
 def answer_practical_local(place: Place, question: str, intent: str | None = None) -> dict[str, Any] | None:
-    """Use manually verified, time-sensitive practical facts before generic RAG."""
     intent = intent or detect_practical_intent(question)
     if not intent:
         return None
@@ -561,7 +510,6 @@ def answer_practical_local(place: Place, question: str, intent: str | None = Non
     item = _sub(PRACTICAL_INFO, lid)
     facts = _sub(item, "facts")
 
-    # "Can I enter/go inside/go up?" maps to access.
     lookup_intent = intent
     if lookup_intent == "visit" and "access" in facts:
         q = norm(question)
@@ -569,12 +517,12 @@ def answer_practical_local(place: Place, question: str, intent: str | None = Non
             lookup_intent = "access"
 
     fact: dict[str, Any] | None = facts.get(lookup_intent)
+    if not fact and lookup_intent == "opening_hours":
+        fact = next((f for f in facts.values() if re.search(r"\bgio\b", norm(f.get("answer", "")))), None)
     if not fact and lookup_intent == "construction_date" and re.search(
             r"\b(trung tu|tu bo|sua chua|phuc che|cai tao)\b", norm(question)):
-        from fast_qa_engine import answer_matches_type, fact_matches_question
+        from .fast_qa_engine import answer_matches_type, fact_matches_question
 
-        # Visitor facts may already record a restoration date. Reuse that
-        # verified evidence instead of going online or returning the build date.
         fact = next((candidate for candidate in facts.values()
                      if answer_matches_type(candidate.get("answer", ""), "time")
                      and fact_matches_question(question, "", candidate.get("answer", ""), place)), None)
@@ -593,10 +541,9 @@ def answer_practical_local(place: Place, question: str, intent: str | None = Non
     }
 
 
-
 def answer_external_landmark(place: Place, question: str, intent: str | None = None,
                              allow_external: bool | None = None) -> dict[str, Any] | None:
-    from fast_qa_engine import detect_intent
+    from .fast_qa_engine import detect_intent
     intent = intent or detect_practical_intent(question) or detect_intent(question)
 
     practical = answer_practical_local(place, question, intent=intent)
@@ -606,20 +553,17 @@ def answer_external_landmark(place: Place, question: str, intent: str | None = N
     if allow_external is None:
         allow_external = os.getenv("ALLOW_EXTERNAL_LOOKUP", "1") == "1"
     if not allow_external:
-        return None
+        return _location_fallback(place, intent)
 
     queries = _candidate_queries(place, question, intent)
 
-    # V5.10: lọc theo TIÊU ĐỀ trước khi tải bài (trước đây tải tới ~40 bài rồi
-    # mới để is_about_place loại), mỗi wiki dừng khi đã có 2 bài đúng địa danh,
-    # và có cache. Gọi TUẦN TỰ: Wikimedia trả 429 khi gọi API song song (đã thử).
     docs: list[tuple[str, str, str]] = []
     seen_pages: set[tuple[str, str]] = set()
     for source, api in WIKIS:
         found = 0
         for qi, query in enumerate(queries):
             if qi >= 2 and found == 0:
-                break  # tên + tên tiếng Anh không ra bài nào -> wiki này không có bài
+                break
             try:
                 hits = _search(api, query, limit=3)
             except Exception:
@@ -641,15 +585,26 @@ def answer_external_landmark(place: Place, question: str, intent: str | None = N
             break
 
     _save_wiki_cache()
-    return _compose_answer(place, question, intent, docs)
+    return _compose_answer(place, question, intent, docs) or _location_fallback(place, intent)
+
+
+def _location_fallback(place: Place, intent: str | None) -> dict[str, Any] | None:
+    district = str(place.get("district") or "")
+    if intent not in _INTENT_CUE or not district:
+        return None
+    if intent in {"directions", "transport"}:
+        tail = "Bấm nút “Chỉ đường” trên thẻ địa điểm để Google Maps chỉ đường từ vị trí hiện tại của bạn."
+    else:
+        tail = "Bấm nút “Chỉ đường” trên thẻ địa điểm để xem vị trí chính xác trên Google Maps."
+    return {
+        "answer": f"{place['landmark']} nằm ở {district}, Thành phố Hồ Chí Minh. {tail}",
+        "answer_source": "local_location",
+        "intent": intent,
+        "external_sources": [],
+    }
 
 
 def is_obviously_off_domain(question: str) -> bool:
-    """
-    The project can answer questions outside the hand-authored QA set as long as
-    they are still about the recognized place/travel experience. It should not
-    pretend to be a universal assistant.
-    """
     q = norm(question)
     off = [
         "viet code", "code java", "giai phuong trinh", "lam bai tap",
@@ -657,3 +612,4 @@ def is_obviously_off_domain(question: str) -> bool:
         "ke chuyen", "viet email"
     ]
     return any(x in q for x in off)
+

@@ -118,10 +118,10 @@ python -m venv --system-site-packages .venv_gpu
 .venv_gpu\Scripts\python.exe -m pip install --no-cache-dir torch==2.14.0+cu126 torchvision==0.29.0+cu126 --index-url https://download.pytorch.org/whl/cu126
 
 $env:HF_HUB_OFFLINE = "1"   # sau khi đã tải Salesforce/blip-vqa-base vào .hf_home
-.venv_gpu\Scripts\python.exe vqa_model\scripts\train_blip_vqa.py   # ~1 giờ trên RTX 3050 Laptop 4 GB
-.venv_gpu\Scripts\python.exe vqa_model\scripts\evaluate.py         # Test: ~5 phút
+.venv_gpu\Scripts\python.exe baseline_blip\scripts\train_blip_vqa.py   # ~1 giờ trên RTX 3050 Laptop 4 GB
+.venv_gpu\Scripts\python.exe baseline_blip\scripts\evaluate.py         # Test: ~5 phút
 python scripts\evaluate_end_to_end.py                              # hệ thống chính, cùng cặp + bảng so sánh
-.venv_gpu\Scripts\python.exe vqa_model\scripts\infer.py --image <ảnh> --question "<câu hỏi>"
+.venv_gpu\Scripts\python.exe baseline_blip\scripts\infer.py --image <ảnh> --question "<câu hỏi>"
 ```
 
 Kết quả: `checkpoints/train_log.json` (loss + dev từng epoch), `checkpoints/best_model/`
@@ -131,7 +131,7 @@ dự đoán từng cặp `artifacts/predictions_{blip,stage2}_{test,unknown,out_
 ## Cấu trúc
 
 ```
-vqa_model/
+baseline_blip/
 ├── requirements.txt
 └── scripts/
     ├── eval_common.py     # cặp (ảnh, câu hỏi) + cách chấm dùng chung với hệ thống chính

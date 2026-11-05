@@ -1,43 +1,16 @@
-"""
-audit_duplicates.py — Kiểm tra ảnh trùng lặp trong bộ dữ liệu 50 địa danh.
-
-Phát hiện (25/9) trên index thật: 24/331 ảnh Reference là BẢN SAO Y HỆT của
-ảnh thuộc địa danh KHÁC (vd cùng một file Wikimedia nằm ở cả baotangchungtich/
-và baotangtphcm/). Bộ thu thập đa nguồn đã tải cùng một ảnh cho nhiều địa
-danh khi kết quả tìm kiếm trùng nhau. Hậu quả:
-  - Trùng KHÁC lớp: ảnh bị gán nhãn sai -> index nhiễu; nếu một bản nằm ở
-    Test, bản kia ở Reference thì ảnh Test gần như chắc chắn bị nhận SAI lớp.
-  - Trùng CÙNG lớp nhưng khác tập (Reference/Validation/Test): rò rỉ dữ liệu,
-    làm độ chính xác cao giả.
-
-Ba cách nhận diện trùng (gộp bằng union-find):
-  1. MD5 nội dung file giống hệt
-  2. dHash (hash cảm quan 64 bit) lệch <= --hamming bit: bắt ảnh cùng nội dung
-     nhưng khác kích thước/nén lại
-  3. Cùng mã băm URL ở cuối tên file (NNNN_nguồn_<10 hex>.jpg)
-
-Mặc định CHỈ BÁO CÁO, không đổi dữ liệu. Với --quarantine: chuyển MỌI bản của
-nhóm trùng KHÁC lớp vào vqa_dataset/data/_quarantine/ (không xoá, không biết
-bản nào đúng nhãn nên loại cả nhóm). Hoàn tác bằng --restore.
-Sau khi cách ly phải chạy lại: python scripts/prepare_experiment.py
-
-Cách chạy:
-    python scripts/audit_duplicates.py
-    python scripts/audit_duplicates.py --quarantine
-    python scripts/audit_duplicates.py --restore
-"""
-
 import argparse
 import hashlib
 import json
 import re
+import io
 import sys
 from collections import defaultdict
 from pathlib import Path
 
 for _stream in (sys.stdout, sys.stderr):
     try:
-        _stream.reconfigure(encoding="utf-8", errors="replace")
+        if isinstance(_stream, io.TextIOWrapper):
+            _stream.reconfigure(encoding="utf-8", errors="replace")
     except Exception:
         pass
 
@@ -125,9 +98,6 @@ def audit(hamming):
     for idxs in by_url.values():
         for j in idxs[1:]:
             uf.union(idxs[0], j)
-    # dHash của ảnh gần như trơn (trắng, đen, placeholder) suy biến về toàn 0
-    # hoặc toàn 1 -> mọi ảnh trơn "trùng" nhau và union-find nối chuỗi tất cả
-    # thành một nhóm. Chỉ so dHash khi ảnh đủ chi tiết.
     def informative(h):
         return h is not None and 8 <= bin(h).count("1") <= 56
 
@@ -156,12 +126,9 @@ def audit(hamming):
 
 
 def audit_external(hamming):
-    """V5.11: trùng GIỮA các bộ ảnh — dataset 50 địa danh, ảnh lạ Validation/Test,
-    lớp nền. Bản V5.7–V5.10 chỉ quét images/ nên bỏ sót việc tập ảnh lạ chứa cùng
-    một ảnh Dinh Độc Lập 14 lần (dưới 14 tên địa danh, ở cả hai tập)."""
     sets = [("known", IMAGES), ("unknown_validation", DATA / "unknown_validation"),
             ("unknown_test", DATA / "unknown_test"), ("background", DATA / "background")]
-    try:  # V5.34: nơi lớp nền đã thành địa danh / chụp trúng địa danh — không vào index, bỏ khỏi kiểm tra
+    try:
         from collect_background import EXCLUDED as bg_excluded
     except Exception:
         bg_excluded = set()
@@ -216,8 +183,6 @@ def main():
     args = ap.parse_args()
 
     if args.quarantine_review:
-        # label_review.json (25/9, ảnh sai nhãn) + image_quality_review.json (26/9, xem lại
-        # từng ảnh gốc: không nhận ra địa danh / gần trùng / sai nhãn)
         rows = []
         for name in ("label_review.json", "image_quality_review.json"):
             path = DATA / "metadata" / name
@@ -298,7 +263,6 @@ def main():
     moved_log = json.loads(Q_LOG.read_text(encoding="utf-8")) if Q_LOG.exists() else []
     moved = 0
     to_move = {m["file"] for g in cross for m in g}
-    # Nhóm rò rỉ cùng lớp: giữ 1 bản, cách ly các bản còn lại.
     for g in leak:
         for m in g[1:]:
             to_move.add(m["file"])
@@ -320,3 +284,4 @@ def main():
 
 if __name__ == "__main__":
     raise SystemExit(main())
+

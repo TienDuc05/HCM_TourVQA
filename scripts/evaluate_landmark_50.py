@@ -1,19 +1,3 @@
-"""
-evaluate_landmark_50.py — Benchmark nhận diện địa danh trên tập TEST (V5.7).
-
-  - ảnh đã biết : phần 'test' trong split_manifest.json (chưa từng vào index,
-                  chưa từng dùng để hiệu chỉnh)
-  - ảnh lạ      : vqa_dataset/data/unknown_test/ (địa danh KHÁC hẳn với
-                  unknown_validation/ — script kiểm tra tự động)
-
-Chạy HAI luật trên CÙNG một tập Test để có bảng trước/sau cho báo cáo:
-  - V5.6 (cũ)  : tái hiện nguyên văn luật bootstrap cũ, ngưỡng cố định
-  - V5.7 (mới) : luật hợp nhất, ngưỡng đọc từ artifacts/threshold_calibration.json
-
-Cách chạy:
-    python scripts/evaluate_landmark_50.py
-"""
-
 import argparse
 import json
 import shutil
@@ -24,11 +8,11 @@ from pathlib import Path
 import numpy as np
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-import recog_common as rc  # noqa: E402
+import recog_common as rc
 
 rc.ensure_utf8()
 
-from recognition_core import (  # noqa: E402
+from hcm_tourvqa.recognition_core import (
     CALIBRATION_VERSION,
     auroc,
     decide_batch,
@@ -59,8 +43,6 @@ def summarize(pred_k, known_k, top5_k, y, known_u):
     }
     if m and n:
         out["balanced"] = (out["top1_known_accuracy"] + out["unknown_detection_recall"]) / 2
-    # V5.24: ảnh bị từ chối vẫn hiện N nút gợi ý "Là …?" (top-N của ảnh) — tỉ lệ ảnh đã biết được
-    # TỰ nhận đúng HOẶC có địa danh đúng nằm trong các nút gợi ý (người dùng bấm 1 lần).
     for k in (3, 5):
         hit = [bool(known_k[i] and correct[i]) or (not known_k[i] and int(y[i]) in top5_k[i][:k])
                for i in range(n)]
@@ -77,7 +59,7 @@ def main():
     ap.add_argument("--no-cache", action="store_true", help="Bỏ qua cache đặc trưng, chạy lại CLIP.")
     args = ap.parse_args()
 
-    import ai_engine
+    from hcm_tourvqa import ai_engine
 
     th, info = ai_engine.RECOG_THRESHOLDS, ai_engine.RECOG_THRESHOLD_INFO
     L = ai_engine.LANDMARKS
@@ -96,13 +78,12 @@ def main():
         print("[DỪNG] Chưa có image index. Chạy scripts/build_image_index.py trước.")
         return 2
 
-    # ---- Kiểm tra rò rỉ ----
     un = rc.unknown_split_report()
     if un["overlap"]:
         print(f"[DỪNG] Rò rỉ: địa danh có ảnh ở cả unknown_validation/ và unknown_test/: {un['overlap']}")
         print("Chạy lại: python scripts/collect_unknown_test.py")
         return 2
-    indexed = {m.get("file") for m in idx[1]}
+    indexed = {m["file"] for m in idx[1] if m.get("file")}
     test_rel = {str(p.relative_to(rc.ROOT)).replace("\\", "/") for _, p in rows}
     leaked = sorted(indexed & test_rel)
     if leaked:
@@ -137,7 +118,6 @@ def main():
     Rk = rc.retrieval_R(fk)
     Ru = rc.retrieval_R(fu) if fu else None
 
-    # ---- V5.7 ----
     dk = decide_batch(Rk, fk["Z"], th)
     du = decide_batch(Ru, fu["Z"], th) if fu else None
     known_u = du["known"] if du else np.zeros(0, dtype=bool)
@@ -147,8 +127,6 @@ def main():
     new["reject_reasons_unknown"] = dict(Counter(du["reason"].tolist())) if du else {}
     new["reject_reasons_known"] = dict(Counter(dk["reason"].tolist()))
 
-    # V5.34: số liệu riêng 50 địa danh cũ / 12 địa danh mới (cùng ngưỡng, cùng lượt chạy;
-    # tỉ lệ nhận nhầm ảnh lạ là chung nên không tách)
     spec = rc.ROOT / "vqa_dataset" / "data" / "metadata" / "new_landmarks_v534.json"
     new_ids = {x["id"] for x in json.loads(spec.read_text(encoding="utf-8"))["landmarks"]} if spec.exists() else set()
     by_group = {}
@@ -159,8 +137,6 @@ def main():
                           y[mask], np.zeros(0, dtype=bool))
             by_group[name] = {k: v for k, v in s.items() if not k.startswith("unknown")}
 
-    # ---- V5.6 (đối chứng) ----
-    # Luật V5.6 không biết lớp nền -> chỉ đưa ảnh Reference của 50 địa danh
     known_ref = idx[2] < n_cls
     labels = idx[2][known_ref]
     ids = [x["id"] for x in L]
@@ -171,12 +147,11 @@ def main():
     old = summarize(np.array([o[0] for o in old_k]), np.array([o[1] for o in old_k], dtype=bool),
                     [o[2] for o in old_k], y, np.array([o[1] for o in old_u], dtype=bool))
 
-    # ---- Theo lớp (V5.7) ----
     per_class = {}
-    for ci in sorted(set(y.tolist())):
-        mask = y == ci
-        ok = int(((dk["pred"] == ci) & dk["known"] & mask).sum())
-        per_class[L[ci]["id"]] = {"landmark": L[ci]["landmark"], "correct": ok,
+    for cls in sorted(set(y.tolist())):
+        mask = y == cls
+        ok = int(((dk["pred"] == cls) & dk["known"] & mask).sum())
+        per_class[L[cls]["id"]] = {"landmark": L[cls]["landmark"], "correct": ok,
                                   "total": int(mask.sum()), "accuracy": ok / int(mask.sum())}
     confusions = Counter()
     for i in range(len(y)):
@@ -195,7 +170,7 @@ def main():
 
     report = {
         "version": CALIBRATION_VERSION,
-        **new,  # giữ các khoá cũ ở cấp ngoài cùng để code/báo cáo cũ vẫn đọc được
+        **new,
         "thresholds": th,
         "thresholds_source": info["source"],
         "thresholds_warnings": info["warnings"],
@@ -254,3 +229,4 @@ def main():
 
 if __name__ == "__main__":
     raise SystemExit(main())
+

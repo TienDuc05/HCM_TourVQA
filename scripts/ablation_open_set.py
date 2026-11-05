@@ -1,16 +1,3 @@
-"""
-ablation_open_set.py — Đóng góp của lớp nền và zero-shot vào nhận diện tập mở (V5.11).
-
-Dùng đặc trưng đã lưu của prepare_experiment.py (artifacts/features_*.npz, cột
-cosine với TỪNG ảnh trong image index — gồm cả ảnh lớp nền), nên không chạy lại
-mô hình. Với mỗi biến thể: bỏ cột lớp nền và/hoặc cố định w = 0, HIỆU CHỈNH LẠI
-trên Validation bằng recognition_core.sweep, rồi đo trên Test — đúng quy trình
-của pipeline chính, chỉ khác phần bị bỏ.
-
-    python scripts/prepare_experiment.py --skip-unknown-download   (trước)
-    python scripts/ablation_open_set.py
-"""
-
 import json
 import sys
 from pathlib import Path
@@ -20,17 +7,19 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 sys.path.insert(0, str(ROOT / "scripts"))
 
-import recog_common as rc  # noqa: E402
-from recognition_core import FUSION_WEIGHT_GRID, decide_batch, retrieval_matrix, sweep, unknown_files  # noqa: E402
+import recog_common as rc
+from hcm_tourvqa.recognition_core import FUSION_WEIGHT_GRID, decide_batch, retrieval_matrix, sweep, unknown_files
 
 rc.ensure_utf8()
 
 
 def main():
-    import ai_engine
+    from hcm_tourvqa import ai_engine
     L = ai_engine.LANDMARKS
     C = len(L)
     idx = ai_engine.load_image_index()
+    if idx is None:
+        raise SystemExit("Chưa có image index - chạy python scripts/build_image_index.py trước.")
     labels = idx[2]
     has_bg = bool((labels == C).any())
     if not has_bg:
@@ -93,3 +82,4 @@ def main():
 
 if __name__ == "__main__":
     raise SystemExit(main())
+

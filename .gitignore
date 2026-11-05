@@ -13,9 +13,11 @@ vqa_dataset/data/images/
 vqa_dataset/data/unknown_validation/
 vqa_dataset/data/unknown_test/
 vqa_dataset/data/background/
+vqa_dataset/data/new_test/
 vqa_dataset/data/_*
 # Dữ liệu người dùng, cache, bản lưu cũ, mô hình lớn
 artifacts/unknown_candidates.jsonl
+artifacts/user_feedback.jsonl
 artifacts/wiki_cache.json
 artifacts/*.tmp
 artifacts/features_*.npz
@@ -23,6 +25,6 @@ artifacts/archive/
 artifacts/backbones/
 artifacts/pipeline_logs/
 artifacts/_qa_*
-vqa_model/checkpoints/
+baseline_blip/checkpoints/
 archive/
 *.zip

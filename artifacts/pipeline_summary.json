@@ -54,7 +54,7 @@
   "independent_qa_measured_version": "V5.39",
   "independent_qa_is_image_question_evaluation": false
  },
- "created_at": "2026-10-13T16:22:21",
+ "created_at": "2026-11-03T10:59:49",
  "minutes": 0.0,
  "data": {
   "known_images": 1171,
@@ -100,16 +100,16 @@
  },
  "qa_deployed_hit1": {
   "212": 0.9623,
-  "dev": 0.8731,
-  "heldout": 0.88
+  "dev": 0.8806,
+  "heldout": 0.89
  },
  "qa_out_of_kb_false_rate": 0.0035,
  "regression_tests": "15/15",
  "end_to_end": {
   "pairs": 214,
-  "correct": 0.7103,
-  "answered_wrong": 0.1308,
-  "not_answered": 0.1589,
+  "correct": 0.7243,
+  "answered_wrong": 0.1075,
+  "not_answered": 0.1682,
   "unknown_images_answered": 0.1792,
   "out_of_kb_answered_from_kb": 0.0039
  },

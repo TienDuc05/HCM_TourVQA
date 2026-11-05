@@ -1,40 +1,9 @@
-"""
-finetune_dino.py — V5.19: fine-tune DINOv2-small (phần DINO của vector truy hồi) trên GPU.
-
-Vì sao: lỗi lớn nhất còn lại là ẢNH ĐÃ BIẾT BỊ TỪ CHỐI OAN, tập trung ở các chùa/hội quán giống
-nhau — top-1 đúng nhưng margin (lớp 1 – lớp 2) nhỏ (README, V5.18). Mọi thử nghiệm trước đều
-dùng đặc trưng ĐÓNG BĂNG (đổi backbone, TTA, logistic regression). Ở đây học lại 4 khối cuối của
-DINOv2-small để kéo các địa danh giống nhau ra xa nhau.
-
-Thiết kế CỐ ĐỊNH TỪ TRƯỚC (không dò, không chọn epoch theo Validation):
-  - Dữ liệu huấn luyện: ĐÚNG các ảnh trong image index — ảnh Reference (50 lớp) + ảnh lớp nền
-    (lớp thứ 51). Không dùng ảnh Validation/Test hay ảnh lạ.
-  - Mở 4/12 khối cuối + layernorm cuối; CosFace (s = 20, m = 0,2) trên 51 lớp; lấy mẫu cân bằng
-    (lớp nền nặng bằng 3 lớp địa danh); cắt ngẫu nhiên 40–100% + đổi màu nhẹ, không lật;
-    AdamW lr 1e-5 (backbone) / 1e-3 (đầu phân loại), 15 epoch × 1.200 mẫu, lô 32.
-  - Đánh giá MÔ HÌNH CUỐI: vector truy hồi = [CLIP B/32 (giữ nguyên) ⊕ DINOv2 mới] / √2, đúng như
-    ai_engine.retrieval_embedding; dò ngưỡng bằng recognition_core.sweep (cả trọng số zero-shot và
-    lớp nền) trên Validation, so với DINOv2 gốc qua CÙNG quy trình.
-  - Quy tắc đổi: cân bằng Validation hơn >= 0,02 VÀ AUROC margin không kém. Khi đó mới dựng lại
-    index + hiệu chỉnh + đo Test (prepare_experiment) với RETRIEVAL_DINO_MODEL = thư mục mô hình.
-
-    .venv_gpu\\Scripts\\python.exe scripts\\finetune_dino.py
-
-Kết quả: artifacts/dinov2_ft/ (mô hình), artifacts/dino_finetune.json (so sánh Validation).
-
-V5.26 — bản v2, so với mô hình ĐANG DÙNG (v1) dưới mục tiêu hiện hành (FPR Validation <= 0,10):
-
-    python scripts/finetune_dino.py --unfreeze 8 --epochs 25 --baseline artifacts/dinov2_ft \
-        --max-fpr 0.10 --out artifacts/dinov2_ft_v2
-
-  Quy tắc đổi (đặt trước): nhận đúng Validation tại FPR <= 0,10 hơn mốc >= 0,02. Phần CLIP của
-  Validation được tính lại tại chỗ (bộ ảnh lạ Validation đã tăng 95 -> 170 ở V5.22).
-"""
-
+from typing import Any, cast
 import argparse
 import json
 import os
 import random
+import io
 import sys
 import time
 from pathlib import Path
@@ -43,26 +12,31 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 for _s in (sys.stdout, sys.stderr):
     try:
-        _s.reconfigure(encoding="utf-8", errors="replace")
+        if isinstance(_s, io.TextIOWrapper):
+            _s.reconfigure(encoding="utf-8", errors="replace")
     except Exception:
         pass
 os.environ.setdefault("HF_HOME", str(ROOT / ".hf_home"))
 os.environ.setdefault("HF_HUB_DISABLE_SYMLINKS_WARNING", "1")
 
-import numpy as np  # noqa: E402
-import torch  # noqa: E402
-import torch.nn.functional as F  # noqa: E402
-from PIL import Image  # noqa: E402
-from torchvision import transforms  # noqa: E402
-from transformers import AutoImageProcessor, AutoModel  # noqa: E402
+import numpy as np
+import torch
+import torch.nn.functional as F
+from PIL import Image
+from torchvision import transforms
+from transformers import AutoImageProcessor, AutoModel
 
-from recognition_core import (auroc, decide_batch, retrieval_matrix, sweep, unknown_files,  # noqa: E402
+from hcm_tourvqa.recognition_core import (auroc, decide_batch, retrieval_matrix, sweep, unknown_files,
                               wilson_ci)
 
 BASE = "facebook/dinov2-small"
-CFG = dict(unfreeze_blocks=4, scale=20.0, margin=0.2, bg_weight=3.0, lr_backbone=1e-5, lr_head=1e-3,
+CFG: dict[str, Any] = dict(unfreeze_blocks=4, scale=20.0, margin=0.2, bg_weight=3.0, lr_backbone=1e-5, lr_head=1e-3,
            epochs=15, samples_per_epoch=1200, batch=32, crop_scale=(0.4, 1.0), seed=0)
 ADOPT_MIN_GAIN = 0.02
+
+
+def _round(v, nd):
+    return None if v is None else round(v, nd)
 
 
 def landmarks():
@@ -70,7 +44,6 @@ def landmarks():
 
 
 def load_thumb(rel, side=768):
-    """Giống ai_engine.retrieval_embedding: thu nhỏ về 768 px rồi để processor cắt 224."""
     with Image.open(ROOT / rel) as im:
         img = im.convert("RGB")
     img.thumbnail((side, side), Image.Resampling.LANCZOS)
@@ -89,13 +62,11 @@ def dino_embed(model, proc, images, dev, bs=32):
 
 
 def resolve(name):
-    """Thư mục mô hình trong dự án (vd artifacts/dinov2_ft) hoặc tên trên Hugging Face."""
     local = ROOT / name
     return str(local) if local.is_dir() else name
 
 
 def evaluate(dino_parts, clip_parts, labels_idx, val_y, Zk, Zu, n, max_fpr=None):
-    """Vector truy hồi như ai_engine, rồi luật quyết định + dò ngưỡng như calibrate."""
     E_idx, E_k, E_u = ((np.concatenate([c, d], 1) / np.sqrt(2)) for c, d in zip(clip_parts, dino_parts))
     Rk, _, _ = retrieval_matrix(E_k @ E_idx.T, labels_idx, n + 1)
     Ru, _, _ = retrieval_matrix(E_u @ E_idx.T, labels_idx, n + 1)
@@ -107,13 +78,13 @@ def evaluate(dino_parts, clip_parts, labels_idx, val_y, Zk, Zu, n, max_fpr=None)
     fp = int(du["known"].sum())
     return {
         "thresholds": th,
-        "known_acc": round(ka / len(val_y), 4), "known_acc_ci": [round(v, 3) for v in wilson_ci(ka, len(val_y))],
+        "known_acc": round(ka / len(val_y), 4), "known_acc_ci": [_round(v, 3) for v in wilson_ci(ka, len(val_y))],
         "false_reject": round(float((~dk["known"]).mean()), 4),
         "closed_set_top1": round(float((dk["pred"] == val_y).mean()), 4),
         "fpr": round(fp / len(Zu), 4),
         "balanced": round((ka / len(val_y) + 1 - fp / len(Zu)) / 2, 4),
-        "auroc_score": round(auroc(dk["score"], du["score"]), 4),
-        "auroc_margin": round(auroc(dk["margin"], du["margin"]), 4),
+        "auroc_score": _round(auroc(dk["score"], du["score"]), 4),
+        "auroc_margin": _round(auroc(dk["margin"], du["margin"]), 4),
     }
 
 
@@ -129,8 +100,6 @@ class CosFace(torch.nn.Module):
 
 
 class _Tee:
-    """Ghi đồng thời ra màn hình và file log (UTF-8)."""
-
     def __init__(self, *streams):
         self.streams = streams
 
@@ -143,7 +112,7 @@ class _Tee:
         for st in self.streams:
             st.flush()
 
-    def __getattr__(self, name):  # isatty, encoding, fileno... như màn hình
+    def __getattr__(self, name):
         return getattr(self.streams[0], name)
 
 
@@ -157,7 +126,6 @@ def main():
                     help="tối đa nhận đúng với FPR Validation <= giá trị này (bỏ trống = điểm cân bằng như V5.19)")
     ap.add_argument("--out", default="artifacts/dinov2_ft", help="thư mục lưu mô hình mới")
     ap.add_argument("--overwrite", action="store_true", help="cho ghi đè thư mục --out đã có mô hình")
-    # V5.26: lần chạy v2 đầu tiên mất ở epoch 13/25 vì máy ngủ -> lưu checkpoint sau mỗi epoch
     ap.add_argument("--resume", action="store_true",
                     help="tiếp tục từ checkpoint artifacts/_ckpt_<tên out>.pt nếu có (chạy lại đúng lệnh cũ)")
     ap.add_argument("--keep-awake", action="store_true",
@@ -169,12 +137,11 @@ def main():
         sys.stdout, sys.stderr = _Tee(sys.stdout, log_file), _Tee(sys.stderr, log_file)
     if args.keep_awake and sys.platform == "win32":
         import ctypes
-        ctypes.windll.kernel32.SetThreadExecutionState(0x80000000 | 0x00000001)  # tự hết khi tiến trình kết thúc
+        ctypes.windll.kernel32.SetThreadExecutionState(0x80000000 | 0x00000001)
     CFG.update(unfreeze_blocks=args.unfreeze, epochs=args.epochs)
     out_dir = ROOT / args.out
     report_path = ROOT / ("artifacts/dino_finetune.json" if args.out == "artifacts/dinov2_ft"
                           else f"artifacts/dino_finetune_{out_dir.name}.json")
-    # artifacts/dinov2_ft là mô hình web ĐANG DÙNG (V5.20) — không ghi đè nhầm sau 1 giờ huấn luyện
     if (out_dir / "config.json").exists() and not args.overwrite:
         raise SystemExit(f"[DỪNG] {args.out} đã có mô hình. Chọn --out khác hoặc thêm --overwrite.")
     ckpt_path = ROOT / "artifacts" / f"_ckpt_{out_dir.name}.pt"
@@ -195,22 +162,18 @@ def main():
     cls_of = {x["id"]: i for i, x in enumerate(L)}
     cls_of["__background__"] = n
 
-    # --- dữ liệu: đúng các ảnh của image index (Reference + lớp nền) ---
     meta = json.loads((ROOT / "artifacts/image_index_meta.json").read_text(encoding="utf-8"))
     idx_emb = np.load(ROOT / "artifacts/image_index.npz")["embeddings"].astype(np.float64)
-    # V5.28: index có thể chứa cả ảnh Validation -> huấn luyện và so sánh CHỈ trên Reference + lớp nền
     keep_cols = [i for i, m in enumerate(meta) if m.get("split") != "validation" and not m.get("view")]
     meta, idx_emb = [meta[i] for i in keep_cols], idx_emb[keep_cols]
     idx_files = [m["file"] for m in meta]
     idx_y = np.array([cls_of[m["landmark_id"]] for m in meta])
-    clip_idx = idx_emb[:, :512] * np.sqrt(2)          # phần CLIP (đã chuẩn hoá) của index hiện tại
+    clip_idx = idx_emb[:, :512] * np.sqrt(2)
     split = json.loads((ROOT / "vqa_dataset/data/metadata/split_manifest.json").read_text(encoding="utf-8"))["classes"]
     val_files = [(cls_of[lid], f) for lid, c in split.items() for f in c["validation"]]
     val_files.sort(key=lambda t: (t[0], t[1]))
     unk_files = [str(p.relative_to(ROOT)).replace("\\", "/") for p in unknown_files(ROOT / "vqa_dataset/data/unknown_validation")]
 
-    # Zero-shot của Validation lấy từ cache đặc trưng của recog_common (cùng thứ tự ảnh). Phần CLIP
-    # tính lại tại chỗ bằng ai_engine (V5.26: cache embeddings_* cũ chỉ có 95 ảnh lạ, nay là 170).
     fk = np.load(ROOT / "artifacts/features_validation_known.npz")
     fu = np.load(ROOT / "artifacts/features_validation_unknown.npz")
     val_y = fk["y"].astype(int)
@@ -222,7 +185,7 @@ def main():
 
     print("Nạp ảnh...")
     imgs = {f: load_thumb(f) for f in idx_files + val_order + unk_order}
-    import ai_engine
+    from hcm_tourvqa import ai_engine
     clip_k = np.stack([ai_engine.clip_image_embedding(imgs[f]) for f in val_order]).astype(np.float64)
     clip_u = np.stack([ai_engine.clip_image_embedding(imgs[f]) for f in unk_order]).astype(np.float64)
 
@@ -233,7 +196,6 @@ def main():
                 dino_embed(m, proc, [imgs[f] for f in val_order], dev),
                 dino_embed(m, proc, [imgs[f] for f in unk_order], dev))
 
-    # --- mốc so sánh (DINOv2 gốc ở V5.19, mô hình đang dùng ở V5.26), cùng quy trình ---
     if ckpt is not None:
         base_res = ckpt["base_res"]
     else:
@@ -247,7 +209,6 @@ def main():
     print(f"Mốc         — Validation: cân bằng {base_res['balanced']} · nhận đúng {base_res['known_acc']} · "
           f"FPR {base_res['fpr']} · AUROC margin {base_res['auroc_margin']}")
 
-    # --- fine-tune (luôn khởi đầu từ DINOv2 gốc) ---
     model = AutoModel.from_pretrained(BASE).to(dev)
     for p in model.parameters():
         p.requires_grad = False
@@ -287,7 +248,7 @@ def main():
         losses, correct = [], 0
         for _ in range(CFG["samples_per_epoch"] // CFG["batch"]):
             pick = np.random.choice(len(idx_files), CFG["batch"], p=w)
-            x = torch.stack([aug(imgs[idx_files[i]]) for i in pick]).to(dev)
+            x = torch.stack([cast(torch.Tensor, aug(imgs[idx_files[i]])) for i in pick]).to(dev)
             y = torch.as_tensor(idx_y[pick], device=dev)
             with torch.autocast(dev.type, dtype=torch.bfloat16, enabled=dev.type == "cuda"):
                 f = model(pixel_values=x).last_hidden_state[:, 0]
@@ -309,17 +270,17 @@ def main():
                     "sched": sched.state_dict(), "log": log, "base_res": base_res,
                     "train_seconds": time.time() - t0,
                     "rng": (random.getstate(), np.random.get_state(), torch.get_rng_state())}, tmp)
-        os.replace(tmp, ckpt_path)  # ghi xong mới thay -> bị ngắt giữa chừng vẫn còn checkpoint cũ
+        os.replace(tmp, ckpt_path)
 
     ft_res = evaluate(dino_parts(model), (clip_idx, clip_k, clip_u), idx_y, val_y, Zk, Zu, n, args.max_fpr)
     print(f"Fine-tune   — Validation: cân bằng {ft_res['balanced']} · nhận đúng {ft_res['known_acc']} · "
           f"FPR {ft_res['fpr']} · AUROC margin {ft_res['auroc_margin']}")
 
-    if args.max_fpr is None:  # V5.19
+    if args.max_fpr is None:
         adopt = (ft_res["balanced"] >= base_res["balanced"] + ADOPT_MIN_GAIN
                  and ft_res["auroc_margin"] >= base_res["auroc_margin"])
         rule = f"đổi khi cân bằng Validation hơn >= {ADOPT_MIN_GAIN} và AUROC margin không kém"
-    else:  # V5.26: mục tiêu hiện hành của người dùng
+    else:
         adopt = (ft_res["known_acc"] >= base_res["known_acc"] + ADOPT_MIN_GAIN - 1e-9
                  and ft_res["fpr"] <= args.max_fpr + 1e-9)
         rule = f"đổi khi nhận đúng Validation (FPR <= {args.max_fpr}) hơn mốc >= {ADOPT_MIN_GAIN}"
@@ -336,3 +297,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+

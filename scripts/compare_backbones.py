@@ -1,21 +1,4 @@
-"""
-compare_backbones.py — So sánh backbone trích đặc trưng cho truy hồi ảnh (V5.10).
-
-CHỈ dùng Reference + Validation (+ ảnh lạ của Validation). Không đọc tập Test:
-backbone được chọn ở đây, Test chỉ chạy một lần sau đó bằng prepare_experiment.
-
-Với mỗi backbone: trích embedding (có cache trong artifacts/backbones/), tính
-điểm lớp bằng recognition_core.retrieval_matrix, dò ngưỡng bằng
-recognition_core.sweep (chỉ truy hồi ảnh, w = 0) và in:
-closed-set top-1, known acc / từ chối ảnh lạ / điểm cân bằng tại ngưỡng tốt
-nhất, AUROC (điểm, margin) và thời gian trích đặc trưng mỗi ảnh trên máy này.
-
-    python scripts/compare_backbones.py                   # tất cả
-    python scripts/compare_backbones.py --only dinov2-small,clip-b32
-    python scripts/compare_backbones.py --only clip-b32,dinov2-small,clip-b32+dinov2-small
-Tổ hợp "a+b" ghép vector của a và b (phải có a, b đứng trước trong --only).
-"""
-
+from typing import Any
 import argparse
 import json
 import sys
@@ -29,13 +12,12 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 sys.path.insert(0, str(ROOT / "scripts"))
 
-import recog_common as rc  # noqa: E402
-from recognition_core import auroc, decide_batch, retrieval_matrix, sweep, unknown_files  # noqa: E402
+import recog_common as rc
+from hcm_tourvqa.recognition_core import auroc, decide_batch, retrieval_matrix, sweep, unknown_files
 
 rc.ensure_utf8()
 CACHE = ROOT / "artifacts" / "backbones"
 
-# tên -> (họ mô hình, id HuggingFace, cách lấy vector)
 BACKBONES = {
     "clip-b32": ("clip", "openai/clip-vit-base-patch32", "proj"),
     "clip-b32-flip": ("clip", "openai/clip-vit-base-patch32", "proj+flip"),
@@ -44,9 +26,6 @@ BACKBONES = {
     "dinov2-small-gem": ("dino", "facebook/dinov2-small", "cls+gem"),
     "dinov2-base": ("dino", "facebook/dinov2-base", "cls"),
     "dinov2-base-gem": ("dino", "facebook/dinov2-base", "cls+gem"),
-    # V5.16: bộ xử lý ảnh chỉ lấy Ô VUÔNG GIỮA (cạnh ngắn 224 rồi cắt giữa) -> ảnh ngang mất
-    # hai bên. "3crop": trung bình 3 ô vuông trái/giữa/phải (trên/giữa/dưới nếu ảnh dọc);
-    # "pad": thêm viền thành hình vuông để thấy toàn bộ ảnh.
     "clip-b32-3crop": ("clip", "openai/clip-vit-base-patch32", "proj+3crop"),
     "clip-b32-pad": ("clip", "openai/clip-vit-base-patch32", "proj+pad"),
     "dinov2-small-3crop": ("dino", "facebook/dinov2-small", "cls+3crop"),
@@ -67,7 +46,7 @@ def three_crops(img):
 def pad_square(img):
     w, h = img.size
     s = max(w, h)
-    canvas = Image.new("RGB", (s, s), (124, 116, 104))  # màu trung bình ảnh, tránh viền đen
+    canvas = Image.new("RGB", (s, s), (124, 116, 104))
     canvas.paste(img, ((s - w) // 2, (s - h) // 2))
     return canvas
 
@@ -77,6 +56,8 @@ class Embedder:
         import torch
         self.torch = torch
         self.family = family
+        self.proc: Any
+        self.model: Any
         if family == "clip":
             from transformers import CLIPModel, CLIPProcessor
             self.proc = CLIPProcessor.from_pretrained(model_id)
@@ -118,7 +99,7 @@ class Embedder:
 def load_image(p):
     with Image.open(p) as im:
         img = im.convert("RGB")
-    img.thumbnail((768, 768), Image.Resampling.LANCZOS)  # giống ai_engine.clip_image_embedding
+    img.thumbnail((768, 768), Image.Resampling.LANCZOS)
     return img
 
 
@@ -140,8 +121,7 @@ def embed_set(name, split, paths, emb, mode, batch=16):
 
 
 def single_image_latency(emb, mode, paths, n=8):
-    """Thời gian 1 ảnh/lần như web (gồm cả đọc + thu nhỏ ảnh)."""
-    emb([load_image(paths[0])], mode)  # làm nóng
+    emb([load_image(paths[0])], mode)
     t0 = time.perf_counter()
     for p in paths[:n]:
         emb([load_image(p)], mode)
@@ -154,7 +134,7 @@ def main():
     args = ap.parse_args()
     names = [n for n in (args.only.split(",") if args.only else [*BACKBONES, *COMBOS]) if n]
 
-    import ai_engine
+    from hcm_tourvqa import ai_engine
     L = ai_engine.LANDMARKS
     C = len(L)
     ref = rc.split_rows("reference", L)
@@ -168,7 +148,7 @@ def main():
     loaded = {}
     embs = {}
     for name in names:
-        if "+" in name:  # tổ hợp: ghép vector (đã chuẩn hoá) của các backbone đã chạy
+        if "+" in name:
             parts = name.split("+")
             Er, Ev, Eu = (np.concatenate([embs[p][i] for p in parts], 1) / np.sqrt(len(parts))
                           for i in range(3))
@@ -224,3 +204,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+

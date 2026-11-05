@@ -85,7 +85,7 @@
     "district": "Quận 1",
     "category_group": "Kiến trúc thời Pháp",
     "type": "Nhà hát opera cổ",
-    "description": "Nhà hát Thành phố (Nhà hát Lớn Sài Gòn) được xây dựng năm 1898-1900 theo phong cách kiến trúc Gothic-Baroque của Pháp, là một trong những công trình biểu diễn nghệ thuật lâu đời nhất Việt Nam, nằm ở đầu đường Đồng Khởi.",
+    "description": "Nhà hát Thành phố (Nhà hát Lớn Sài Gòn) được xây dựng năm 1898-1900 theo phong cách Flamboyant (Gothic rực rỡ) của Pháp thời Đệ tam Cộng hòa, là một trong những công trình biểu diễn nghệ thuật lâu đời nhất Việt Nam, nằm ở đầu đường Đồng Khởi.",
     "image_file": "nhahat.jpg",
     "source": "https://vi.wikipedia.org/wiki/Nhà_hát_Thành_phố_Hồ_Chí_Minh",
     "english_alias": "Saigon Opera House",
@@ -101,7 +101,7 @@
     "district": "Quận 4",
     "category_group": "Di tích lịch sử",
     "type": "Bảo tàng Hồ Chí Minh",
-    "description": "Bến Nhà Rồng được xây dựng năm 1863 bởi hãng vận tải Pháp Messageries Maritimes, mang kiến trúc phương Tây kết hợp hai con rồng trên mái theo phong cách Á Đông. Đây là nơi ngày 5/6/1911, Nguyễn Tất Thành xuống tàu ra đi tìm đường cứu nước. Từ 1979, nơi đây trở thành Bảo tàng Hồ Chí Minh - chi nhánh TP.HCM.",
+    "description": "Bến Nhà Rồng được xây dựng năm 1863 bởi hãng vận tải Pháp Messageries Maritimes, mang kiến trúc phương Tây kết hợp hai con rồng trên mái theo phong cách Á Đông. Đây là nơi ngày 5/6/1911, Nguyễn Tất Thành xuống tàu ra đi tìm đường cứu nước. Năm 1979 nơi đây trở thành khu lưu niệm Chủ tịch Hồ Chí Minh; từ năm 1995 mang tên Bảo tàng Hồ Chí Minh - Chi nhánh TP.HCM.",
     "image_file": "bennharong.jpg",
     "source": "https://vi.wikipedia.org/wiki/Bến_Nhà_Rồng",
     "english_alias": "Nha Rong Wharf Ho Chi Minh Museum",
@@ -326,7 +326,7 @@
     "district": "Quận 3",
     "category_group": "Kiến trúc tôn giáo",
     "type": "Nhà thờ Công giáo",
-    "description": "Nhà thờ Tân Định khởi công năm 1870, khánh thành tháng 12 năm 1876, là một trong những nhà thờ Công giáo lâu đời nhất Sài Gòn. Công trình mang phong cách Roman kết hợp yếu tố Gothic, tháp chuông chính cao khoảng 58 mét, nổi tiếng với sắc hồng phủ toàn bộ mặt tiền và tháp chuông.",
+    "description": "Nhà thờ Tân Định khởi công năm 1870, khánh thành tháng 12 năm 1876, là một trong những nhà thờ Công giáo lâu đời nhất Sài Gòn. Công trình mang phong cách Roman kết hợp yếu tố Gothic, tháp chính cao 52,6 mét (trên đỉnh có cây thánh giá bằng đồng cao 3 mét), nổi tiếng với sắc hồng phủ toàn bộ mặt tiền và tháp chuông.",
     "visual_cues": [
       "pink church",
       "tall pink bell tower",
@@ -342,7 +342,7 @@
     "district": "Quận 3",
     "category_group": "Kiến trúc tôn giáo",
     "type": "Chùa Phật giáo",
-    "description": "Chùa Vĩnh Nghiêm khởi công năm 1964 và hoàn thành các hạng mục chính năm 1971, do hai hoà thượng Thích Tâm Giác và Thích Thanh Kiểm từ miền Bắc vào xây dựng, lấy nguyên mẫu từ chùa Vĩnh Nghiêm ở Bắc Giang. Kiến trúc sư Nguyễn Bá Lăng thiết kế theo lối chùa cổ miền Bắc nhưng dùng vật liệu và kỹ thuật hiện đại. Bảo tháp Quán Thế Âm bảy tầng cao khoảng 32 mét là điểm nhấn của khuôn viên.",
+    "description": "Chùa Vĩnh Nghiêm khởi công năm 1964 và hoàn thành các hạng mục chính năm 1971, do hai hoà thượng Thích Tâm Giác và Thích Thanh Kiểm từ miền Bắc vào xây dựng, lấy nguyên mẫu từ chùa Vĩnh Nghiêm ở Bắc Giang. Kiến trúc sư Nguyễn Bá Lăng thiết kế theo lối chùa cổ miền Bắc nhưng dùng vật liệu và kỹ thuật hiện đại. Bảo tháp Quán Thế Âm bảy tầng cao gần 40 mét là điểm nhấn của khuôn viên.",
     "visual_cues": [
       "large Buddhist pagoda",
       "multi-level temple roof",
@@ -390,7 +390,7 @@
     "district": "Quận 6",
     "category_group": "Chợ - thương mại",
     "type": "Chợ truyền thống",
-    "description": "Chợ Bình Tây, còn gọi là Chợ Lớn Mới, khởi công năm 1928 và hoàn thành năm 1930, do thương nhân người Hoa Quách Đàm bỏ tiền xây rồi hiến tặng thành phố. Chợ mang kiến trúc Á Đông kết hợp kỹ thuật xây dựng phương Tây, nổi bật với tháp đồng hồ ở cổng chính, nằm giữa khu Chợ Lớn.",
+    "description": "Chợ Bình Tây, còn gọi là Chợ Lớn Mới, khai thị (khánh thành) từ ngày 28 đến 30 tháng 9 năm 1928, do thương nhân người Hoa Quách Đàm bỏ tiền xây dựng. Chợ mang kiến trúc Á Đông kết hợp kỹ thuật xây dựng phương Tây, nổi bật với tháp đồng hồ ở cổng chính, nằm giữa khu Chợ Lớn.",
     "visual_cues": [
       "historic market",
       "central clock tower",
@@ -454,7 +454,7 @@
     "district": "Quận 5",
     "category_group": "Phố văn hóa",
     "type": "Phố lồng đèn",
-    "description": "Phố lồng đèn nằm trên đường Lương Nhữ Học ở khu Chợ Lớn. Từ cuối thập niên 2010, con đường thường được báo chí gọi là \"phố đèn lồng\" vì buôn bán nhiều đèn lồng dịp Trung thu. Tên đường đặt theo Lương Như Hộc (1420–1501), quan nhà Lê sơ được tôn là ông tổ nghề khắc ván in, nhưng bị ghi sai thành Lương Nhữ Học.",
+    "description": "Phố lồng đèn nằm trên đường Lương Nhữ Học ở khu Chợ Lớn. Con đường được gọi là \"phố lồng đèn\" vì buôn bán rất nhiều lồng đèn, đông nhất dịp Trung thu. Tên đường đặt theo Lương Như Hộc (1420–1501), quan nhà Lê sơ được tôn là ông tổ nghề khắc ván in, tên đường thường được cho là viết chệch thành Lương Nhữ Học.",
     "visual_cues": [
       "colorful lantern street",
       "Chinese lantern shops",
@@ -694,7 +694,7 @@
     "district": "Quận 3",
     "category_group": "Kiến trúc tôn giáo",
     "type": "Chùa Phật giáo",
-    "description": "Chùa Xá Lợi khởi công ngày 5/8/1956 và hoàn thành ngày 2/5/1958, do kiến trúc sư Trần Văn Đường và Đỗ Bá Vinh thiết kế, trên khuôn viên rộng khoảng 2.500 m². Chùa được xây để thờ xá lợi Phật tổ, là công trình Phật giáo đầu tiên ở Việt Nam làm theo lối kiến trúc mới. Tháp chuông bảy tầng cao khoảng 32 mét. Chùa gắn với sự kiện Hoà thượng Thích Quảng Đức tự thiêu năm 1963.",
+    "description": "Chùa Xá Lợi khởi công ngày 5/8/1956 và hoàn thành ngày 2/5/1958, do kiến trúc sư Trần Văn Đường và Đỗ Bá Vinh thiết kế, trên khuôn viên rộng khoảng 2.500 m². Chùa được xây để thờ xá lợi Phật tổ, là công trình Phật giáo đầu tiên ở Việt Nam làm theo lối kiến trúc mới. Tháp chuông bảy tầng cao khoảng 32 mét. Năm 1963 chùa là trung tâm của phong trào Phật giáo phản đối chính quyền Ngô Đình Diệm và bị đột kích ngày 21/8/1963; trái tim của Hoà thượng Thích Quảng Đức từng được đặt tại chùa.",
     "visual_cues": [
       "Xa Loi Pagoda Saigon",
       "tall Buddhist bell tower",

@@ -1,36 +1,28 @@
-"""
-generate_qa.py
---------------
-Sinh cặp câu hỏi - đáp án (Q&A) cho từng địa danh dựa trên metadata đã
-thu thập ở collect_metadata.py, dùng Claude API. Mỗi địa danh sẽ có
-câu hỏi thuộc 3 nhóm: nhận diện, mô tả trực quan, kiến thức nền.
-
-Cách chạy:
-    pip install anthropic
-    export ANTHROPIC_API_KEY="sk-ant-..."
-    python generate_qa.py
-
-Kết quả:
-    data/metadata/vqa_dataset.json  -> danh sách các cặp (ảnh, câu hỏi, câu trả lời, nhãn)
-"""
-
+import io as _io
+import io
 import sys as _sys
-for _stream in (_sys.stdout, _sys.stderr):  # Windows cp1252 không in được tiếng Việt
-    try:
-        _stream.reconfigure(encoding="utf-8", errors="replace")
-    except Exception:
-        pass
+for _stream in (_sys.stdout, _sys.stderr):
+    if isinstance(_stream, _io.TextIOWrapper):
+        try:
+            if isinstance(_stream, io.TextIOWrapper):
+                _stream.reconfigure(encoding="utf-8", errors="replace")
+        except Exception:
+            pass
 
+import importlib
 import json
 import os
 import time
-from anthropic import Anthropic
+from typing import Any, cast
+
+Landmark = dict[str, Any]
+QAItem = dict[str, Any]
 
 METADATA_PATH = os.path.join(os.path.dirname(__file__), "..", "data", "metadata", "landmarks.json")
 OUT_PATH = os.path.join(os.path.dirname(__file__), "..", "data", "metadata", "vqa_dataset.json")
 
 MODEL = "claude-sonnet-4-6"
-QA_PER_CATEGORY = 2  # số câu hỏi sinh ra cho mỗi nhóm / mỗi địa danh
+QA_PER_CATEGORY = 2
 
 SYSTEM_PROMPT = """\
 Bạn là trợ lý tạo dữ liệu huấn luyện cho bài toán Visual Question Answering (VQA)
@@ -57,7 +49,15 @@ CHỈ trả về JSON hợp lệ theo đúng format sau, không thêm bất kỳ
 """.format(n=QA_PER_CATEGORY)
 
 
-def build_user_prompt(landmark: dict) -> str:
+def make_client() -> Any:
+    try:
+        anthropic: Any = importlib.import_module("anthropic")
+    except ModuleNotFoundError:
+        raise SystemExit("Chưa cài thư viện anthropic. Chạy: pip install anthropic") from None
+    return anthropic.Anthropic()
+
+
+def build_user_prompt(landmark: Landmark) -> str:
     return (
         f"Địa danh: {landmark['landmark']}\n"
         f"Khu vực: {landmark['district']}, TP. Hồ Chí Minh\n"
@@ -67,9 +67,9 @@ def build_user_prompt(landmark: dict) -> str:
     )
 
 
-def generate_for_landmark(client: Anthropic, landmark: dict) -> list:
+def generate_for_landmark(client: Any, landmark: Landmark) -> list[QAItem]:
     user_prompt = build_user_prompt(landmark)
-    resp = client.messages.create(
+    resp: Any = client.messages.create(
         model=MODEL,
         max_tokens=800,
         system=SYSTEM_PROMPT,
@@ -79,14 +79,19 @@ def generate_for_landmark(client: Anthropic, landmark: dict) -> list:
     raw_text = raw_text.strip().removeprefix("```json").removeprefix("```").removesuffix("```").strip()
 
     try:
-        parsed = json.loads(raw_text)
-        qa_pairs = parsed.get("qa_pairs", [])
+        parsed: Any = json.loads(raw_text)
     except json.JSONDecodeError:
+        parsed = None
+    if not isinstance(parsed, dict):
         print(f"    [!] Không parse được JSON cho '{landmark['landmark']}', bỏ qua.")
         return []
+    qa_pairs: list[Any] = cast(dict[str, Any], parsed).get("qa_pairs") or []
 
-    enriched = []
-    for qa in qa_pairs:
+    enriched: list[QAItem] = []
+    for raw_qa in qa_pairs:
+        if not isinstance(raw_qa, dict):
+            continue
+        qa = cast(dict[str, Any], raw_qa)
         enriched.append({
             "id": f"{landmark['id']}_{qa.get('category', 'unk')}_{len(enriched)+1}",
             "landmark": landmark["landmark"],
@@ -103,10 +108,10 @@ def main():
         raise SystemExit(f"Không tìm thấy {METADATA_PATH}. Hãy chạy collect_metadata.py trước.")
 
     with open(METADATA_PATH, "r", encoding="utf-8") as f:
-        landmarks = json.load(f)
+        landmarks: list[Landmark] = json.load(f)
 
-    client = Anthropic()  # đọc API key từ biến môi trường ANTHROPIC_API_KEY
-    all_qa = []
+    client = make_client()
+    all_qa: list[QAItem] = []
 
     for landmark in landmarks:
         if not landmark.get("image_file"):
@@ -124,11 +129,9 @@ def main():
 
 
 if __name__ == "__main__":
-    # V5.25: script này GHI ĐÈ vqa_dataset.json (303 câu Q&A) — dữ liệu đã soạn tay / sửa nhiều lần sau đó (README).
-    # Dự án không có git: chạy nhầm là mất. Chỉ chạy khi cố ý, sau khi sao lưu.
-    import os as _os
-    if _os.environ.get("HCM_ALLOW_DATA_REWRITE") != "1":
-        print("[DỪNG] Script này ghi đè vqa_dataset.json (303 câu Q&A) (dữ liệu hiện hành, đã sửa tay sau khi\n"
+    if os.environ.get("HCM_ALLOW_DATA_REWRITE") != "1":
+        print("[DỪNG] Script này ghi đè vqa_dataset.json (kho Q&A hiện hành, đã sửa tay sau khi\n"
               "script được viết). Sao lưu trước, rồi đặt HCM_ALLOW_DATA_REWRITE=1 nếu thật sự muốn chạy.")
         raise SystemExit(2)
     main()
+

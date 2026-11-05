@@ -1,31 +1,25 @@
-"""
-blip_utils.py — nạp / đóng băng / sinh câu trả lời cho baseline BLIP, dùng chung cho
-train_blip_vqa.py, evaluate.py và infer.py.
-
-Chạy bằng môi trường GPU riêng `.venv_gpu` (torch bản CUDA). Python hệ thống giữ torch
-bản CPU cho web: nếu web thấy CUDA, open_world_engine.py sẽ chuyển sang Qwen3-VL — thay
-đổi hành vi của hệ thống chính, nên hai môi trường được tách riêng.
-"""
-
+from typing import Any
 import os
+import io
 import sys
 
 from eval_common import ROOT
 
-for _stream in (sys.stdout, sys.stderr):  # Windows cp1252 không in được tiếng Việt
+for _stream in (sys.stdout, sys.stderr):
     try:
-        _stream.reconfigure(encoding="utf-8", errors="replace")
+        if isinstance(_stream, io.TextIOWrapper):
+            _stream.reconfigure(encoding="utf-8", errors="replace")
     except Exception:
         pass
 
 os.environ.setdefault("HF_HOME", str(ROOT / ".hf_home"))
 os.environ.setdefault("HF_HUB_DISABLE_SYMLINKS_WARNING", "1")
 
-import torch  # noqa: E402
-from transformers import BlipForQuestionAnswering, BlipProcessor  # noqa: E402
+import torch
+from transformers import BlipForQuestionAnswering, BlipProcessor
 
-from eval_common import landmark_mentions  # noqa: E402,F401  (tiện cho evaluate.py)
-from dataset import MAX_ANSWER_TOKENS, MAX_QUESTION_TOKENS  # noqa: E402
+from eval_common import landmark_mentions
+from dataset import MAX_ANSWER_TOKENS, MAX_QUESTION_TOKENS
 
 MODEL_NAME = "Salesforce/blip-vqa-base"
 
@@ -37,18 +31,13 @@ def device():
 def load(model_dir=MODEL_NAME, dev=None):
     dev = dev or device()
     processor = BlipProcessor.from_pretrained(model_dir)
-    model = BlipForQuestionAnswering.from_pretrained(model_dir, dtype=torch.float32)
+    model: Any = BlipForQuestionAnswering.from_pretrained(model_dir, dtype=torch.float32)
     if dev.type == "cuda":
-        # bộ mã hoá ảnh bị đóng băng -> giữ bf16 cho nhẹ (tính bằng autocast bf16)
         model.vision_model.to(torch.bfloat16)
     return model.to(dev), processor
 
 
 def freeze_for_baseline(model):
-    """Đóng băng TOÀN BỘ bộ mã hoá ảnh (ViT-B/16) và lớp embedding từ; huấn luyện phần
-    hợp nhất ảnh-câu hỏi (text encoder có cross-attention) và bộ sinh câu trả lời.
-    Lý do: GPU 4 GB — để 3 lớp ViT cuối huấn luyện được (thiết kế cũ freeze_ratio=0.8)
-    cần 3,96 GiB, tràn sang RAM, chậm 3,5 lần (3,5 so với 12,3 mẫu/giây)."""
     for p in model.vision_model.parameters():
         p.requires_grad = False
     for emb in (model.text_encoder.embeddings, model.text_decoder.bert.embeddings):
@@ -59,7 +48,6 @@ def freeze_for_baseline(model):
 
 
 def save(model, processor, path):
-    """Lưu checkpoint đầy đủ ở fp32 (bộ mã hoá ảnh tạm đưa về fp32)."""
     vdtype = next(model.vision_model.parameters()).dtype
     model.vision_model.float()
     model.save_pretrained(path)
@@ -69,9 +57,6 @@ def save(model, processor, path):
 
 @torch.no_grad()
 def generate_answers(model, processor, images, questions, max_new_tokens=MAX_ANSWER_TOKENS, num_beams=1):
-    """Sinh câu trả lời cho một lô (ảnh, câu hỏi). Giống BlipForQuestionAnswering.generate
-    nhưng bộ sinh câu chỉ nhìn các token THẬT của câu hỏi (bản gốc cho cross-attention
-    nhìn cả phần đệm khi chạy theo lô — lệch với lúc huấn luyện)."""
     dev = next(model.parameters()).device
     tok = processor.tokenizer
     vdtype = next(model.vision_model.parameters()).dtype
@@ -95,12 +80,10 @@ def generate_answers(model, processor, images, questions, max_new_tokens=MAX_ANS
             num_beams=num_beams,
             do_sample=False,
         )
-    # bỏ token [DEC] đầu câu (không có trong từ điển của tokenizer)
     return [s.strip() for s in tok.batch_decode(out[:, 1:], skip_special_tokens=True)]
 
 
 def predict_pairs(model, processor, cache, pairs, batch_size=32, num_beams=1, log=None):
-    """Chạy generate_answers cho danh sách cặp {image, question}; trả về list câu trả lời."""
     model.eval()
     preds = []
     for i in range(0, len(pairs), batch_size):
@@ -110,3 +93,4 @@ def predict_pairs(model, processor, cache, pairs, batch_size=32, num_beams=1, lo
         if log and (i // batch_size) % 10 == 9:
             log(f"    {min(i + batch_size, len(pairs))}/{len(pairs)}")
     return preds
+

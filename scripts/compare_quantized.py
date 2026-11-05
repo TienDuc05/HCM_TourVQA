@@ -1,17 +1,3 @@
-"""
-compare_quantized.py — V5.26: lượng tử hoá int8 (động, các lớp Linear) CLIP + DINO có giữ được
-độ chính xác nhận diện không? (yêu cầu "tăng tốc độ nhận diện").
-
-Quy tắc ĐẶT TRƯỚC: dùng int8 chỉ khi nhận đúng Validation (hiệu chỉnh FPR <= 0,10 như web) giảm
-KHÔNG quá 0,01 so với fp32. Cả hai bản đi cùng một quy trình: dựng lại vector index (Reference +
-lớp nền) và Validation bằng chính mô hình đó, zero-shot tính từ vector CLIP của chính mô hình đó,
-dò ngưỡng bằng recognition_core.sweep (như finetune_dino.evaluate).
-
-    python scripts/compare_quantized.py
-
-Kết quả: artifacts/compare_quantized.json
-"""
-
 import copy
 import json
 import sys
@@ -23,13 +9,13 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 sys.path.insert(0, str(ROOT / "scripts"))
 
-import numpy as np  # noqa: E402
-import torch  # noqa: E402
-import torch.nn.functional as F  # noqa: E402
+import numpy as np
+import torch
+import torch.nn.functional as F
 
-import ai_engine as E  # noqa: E402
-from finetune_dino import dino_embed, evaluate, landmarks, load_thumb  # noqa: E402
-from recognition_core import unknown_files  # noqa: E402
+from hcm_tourvqa import ai_engine as E
+from finetune_dino import dino_embed, evaluate, landmarks, load_thumb
+from hcm_tourvqa.recognition_core import unknown_files
 
 MAX_FPR = 0.10
 MAX_DROP = 0.01
@@ -52,7 +38,7 @@ def main():
     cls_of = {x["id"]: i for i, x in enumerate(L)}
     cls_of["__background__"] = n
     meta = json.loads((ROOT / "artifacts/image_index_meta.json").read_text(encoding="utf-8"))
-    meta = [m for m in meta if m.get("split") != "validation" and not m.get("view")]  # V5.28: so sánh trên index Reference + nền
+    meta = [m for m in meta if m.get("split") != "validation" and not m.get("view")]
     idx_files = [m["file"] for m in meta]
     idx_y = np.array([cls_of[m["landmark_id"]] for m in meta])
     fk = np.load(ROOT / "artifacts/features_validation_known.npz")
@@ -65,7 +51,10 @@ def main():
     parts = [[imgs[f] for f in fs] for fs in (idx_files, val_order, unk_order)]
 
     cm, cp, _, _ = E.get_clip()
-    dm, dp, _, _ = E.get_dino()
+    dino = E.get_dino()
+    if dino is None:
+        raise SystemExit("Cần DINOv2 (RETRIEVAL_DINO_MODEL không được để trống).")
+    dm, dp, _, _ = dino
     protos = E.clip_landmark_prototypes()
     models = {
         "fp32": (cm.vision_model, dm),
@@ -79,7 +68,7 @@ def main():
         dino_p = [dino_embed(dino, dp, p, torch.device("cpu")) for p in parts]
         Zk, Zu = clip[1] @ protos.T.astype(np.float64), clip[2] @ protos.T.astype(np.float64)
         res[name] = evaluate(dino_p, clip, idx_y, val_y, Zk, Zu, n, MAX_FPR)
-        if name == "fp32":  # kiểm tra: zero-shot tự tính khớp cache của web
+        if name == "fp32":
             res[name]["z_gap_vs_cache"] = round(float(np.abs(Zk - fk["Z"]).max()), 6)
         print(f"{name}: nhận đúng {res[name]['known_acc']} · FPR {res[name]['fpr']} · "
               f"AUROC margin {res[name]['auroc_margin']} ({time.time() - t:.0f}s)")
@@ -95,3 +84,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+

@@ -1,44 +1,9 @@
-"""
-evaluate_qa_retrieval.py — Đánh giá TẦNG HỎI ĐÁP trên tập paraphrase.
-
-Vì sao cần script này: scripts/evaluate_landmark_50.py chỉ đo phần NHẬN DIỆN
-ẢNH (top-1/top-5 accuracy). Nhưng đề tài là hệ thống HỎI ĐÁP — cần đo thêm:
-khi đã biết đúng địa danh, hệ thống có tìm đúng câu trả lời không?
-
-Cách đo trung thực: dùng tập câu hỏi được DIỄN ĐẠT LẠI
-(qa_eval_paraphrase.json). Nếu hỏi lại đúng câu đã có trong dữ liệu thì
-kết quả luôn 100% và không nói lên điều gì.
-
-Script chạy 3 cấu hình để tạo bảng so sánh (ablation study) cho báo cáo:
-  A. Lexical      — chỉ so khớp từ vựng (baseline hiện tại)
-  B. Semantic     — chỉ dùng embedding ngữ nghĩa
-  C. Hybrid (RRF) — kết hợp cả hai bằng Reciprocal Rank Fusion
-và thêm:
-  D. Hệ thống triển khai — gọi ĐÚNG hàm web đang dùng
-     (ai_engine.answer_known_local: luật/từ vựng trước, RAG ngữ nghĩa dự
-     phòng). A/B/C chỉ là các bộ xếp hạng rời; D mới là con số người dùng
-     thực sự nhận được. D không xếp hạng nên chỉ có Hit@1 (câu trả lời trả
-     về có đúng không); câu nào phải tra mạng hoặc cần nhìn ảnh tính là sai.
-
-Độ đo: Hit@1, Hit@3, MRR — tính riêng cho từng nhóm câu hỏi.
-
-Ngoài ra đo TỈ LỆ TRẢ LỜI NHẦM của D trên qa_eval_out_of_kb.json: các câu
-hỏi hợp lệ (giá vé, gửi xe, quy định...) mà kho cục bộ không có đáp án, hỏi
-cho cả 50 địa danh. Tầng cục bộ tự trả lời những câu này là trả lời bừa —
-đúng ra phải chuyển sang practical_info.json/Wikipedia. Hit@1 cao mà tỉ lệ
-này cũng cao nghĩa là hệ thống "cái gì cũng trả lời", không đáng tin.
-
-Cách chạy:
-    python scripts/evaluate_qa_retrieval.py
-
-Cấu hình B và C cần sentence-transformers. Nếu chưa cài, script vẫn chạy
-và chỉ báo cáo cấu hình A.
-"""
-
+import io
 import sys as _sys
-for _stream in (_sys.stdout, _sys.stderr):  # Windows cp1252 không in được tiếng Việt
+for _stream in (_sys.stdout, _sys.stderr):
     try:
-        _stream.reconfigure(encoding="utf-8", errors="replace")
+        if isinstance(_stream, io.TextIOWrapper):
+            _stream.reconfigure(encoding="utf-8", errors="replace")
     except Exception:
         pass
 
@@ -51,10 +16,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
-from fast_qa_engine import question_similarity, norm, route_question  # noqa: E402
+from hcm_tourvqa.fast_qa_engine import question_similarity, norm, route_question
 
 META = ROOT / "vqa_dataset" / "data" / "metadata"
-# V5.16: QA_EVAL_FILE / QA_EVAL_OUT để chạy tập giữ riêng mà không ghi đè báo cáo chính
 EVAL_PATH = ROOT / (os.getenv("QA_EVAL_FILE") or META / "qa_eval_paraphrase.json")
 OUT_OF_KB_PATH = META / "qa_eval_out_of_kb.json"
 QA_PATH = META / "vqa_dataset.json"
@@ -64,16 +28,7 @@ RAG_MODEL = "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
 RRF_K = 60
 
 
-# ----------------------------------------------------------------------
-# Các độ đo
-# ----------------------------------------------------------------------
 def rank_of_gold(ranked_ids, gold_ids):
-    """Trả về thứ hạng (từ 1) của đáp án đúng ĐẦU TIÊN tìm được.
-
-    gold_ids là danh sách vì một số câu có nhiều đáp án hợp lệ: trong dữ
-    liệu gốc, câu "giới thiệu ngắn gọn" và "có gì nổi bật" ở nhiều địa danh
-    có đáp án giống hệt nhau, nên trả về ID nào cũng phải tính là đúng.
-    """
     for i, qid in enumerate(ranked_ids, start=1):
         if qid in gold_ids:
             return i
@@ -81,7 +36,6 @@ def rank_of_gold(ranked_ids, gold_ids):
 
 
 def summarize(ranks, total):
-    """Tính Hit@1, Hit@3, MRR từ danh sách thứ hạng."""
     hit1 = sum(1 for r in ranks if r == 1)
     hit3 = sum(1 for r in ranks if r is not None and r <= 3)
     mrr = sum(1.0 / r for r in ranks if r is not None)
@@ -94,18 +48,13 @@ def summarize(ranks, total):
     }
 
 
-# ----------------------------------------------------------------------
-# Ba chiến lược xếp hạng
-# ----------------------------------------------------------------------
 def rank_lexical(question, candidates):
-    """Cấu hình A: xếp hạng bằng độ tương đồng từ vựng (baseline)."""
     scored = [(question_similarity(question, c["question"]), c["id"]) for c in candidates]
     scored.sort(key=lambda x: x[0], reverse=True)
     return [qid for _, qid in scored]
 
 
 def rank_semantic(question, candidates, model, cache):
-    """Cấu hình B: xếp hạng bằng độ tương đồng ngữ nghĩa (embedding)."""
     import numpy as np
 
     texts = [c["question"] for c in candidates]
@@ -125,25 +74,14 @@ def rank_semantic(question, candidates, model, cache):
 
 
 def rank_hybrid(ranked_a, ranked_b, k=RRF_K):
-    """Cấu hình C: hợp nhất hai bảng xếp hạng bằng Reciprocal Rank Fusion.
-
-    RRF chỉ dùng THỨ HẠNG nên không cần chuẩn hoá điểm số giữa hai hệ
-    thống vốn có thang đo hoàn toàn khác nhau.
-    """
     scores = defaultdict(float)
     for ranked in (ranked_a, ranked_b):
         for rank, qid in enumerate(ranked, start=1):
             scores[qid] += 1.0 / (k + rank)
-    return sorted(scores, key=scores.get, reverse=True)
+    return sorted(scores, key=lambda q: scores[q], reverse=True)
 
 
-# ----------------------------------------------------------------------
-# Cấu hình D: luồng triển khai thật
-# ----------------------------------------------------------------------
 def run_deployed(engine, landmark_id, question):
-    """Gọi đúng hàm analyze() dùng cho địa danh đã nhận diện, dừng trước bước
-    tra mạng. Trả về (ans, nguồn); ans=None nếu web sẽ phải tra ngoài hoặc
-    cần nhìn ảnh (Visual QA) — tức tầng cục bộ không tự trả lời."""
     place = engine.LANDMARK_BY_ID[landmark_id]
     route = route_question(question)
     if route.get("route") == "visual":
@@ -155,15 +93,10 @@ def run_deployed(engine, landmark_id, question):
 
 
 def deployed_is_correct(ans, gold_rows):
-    """Đúng nếu câu Q&A được chọn là đáp án gold; với câu trả lời không gắn
-    câu Q&A nào (vd fast_direct_fact "Đây là Dinh Độc Lập.") thì đúng nếu
-    chứa nguyên văn đáp án gold."""
     if ans is None:
         return False
     matched = ans.get("matched_question")
     if matched:
-        # V5.16: câu Q&A khác nhưng đáp án TRÙNG NGUYÊN VĂN gold cũng là trả lời đúng
-        # (so bằng, không so "chứa" để câu tóm tắt dài không được tính đúng nhờ may).
         return (norm(matched) in {norm(r["question"]) for r in gold_rows}
                 or norm(ans.get("answer") or "") in {norm(r["answer"]) for r in gold_rows})
     text = norm(ans.get("answer") or "")
@@ -171,12 +104,6 @@ def deployed_is_correct(ans, gold_rows):
 
 
 def evaluate_out_of_kb(engine):
-    """Tỉ lệ kho Q&A tự trả lời câu hỏi mà kho không có đáp án.
-
-    `verified_practical_kb` là tầng practical_info.json có nguồn và ngày xác
-    minh. Đây chính là đích fallback đúng được mô tả trong tập kiểm thử, không
-    phải một câu trả lời suy đoán từ vqa_dataset.json.
-    """
     data = json.loads(OUT_OF_KB_PATH.read_text(encoding="utf-8"))
     sources = Counter()
     wrong_by_question = {}
@@ -203,7 +130,6 @@ def evaluate_out_of_kb(engine):
     }
 
 
-# ----------------------------------------------------------------------
 def main():
     if not EVAL_PATH.exists():
         print(f"[LỖI] Không tìm thấy {EVAL_PATH}")
@@ -213,7 +139,6 @@ def main():
     items = eval_data["items"]
     qa_all = json.loads(QA_PATH.read_text(encoding="utf-8"))
 
-    # Gom Q&A theo landmark_id (suy ra từ tiền tố của qa id)
     lm_ids = sorted({it["landmark_id"] for it in items}, key=len, reverse=True)
     by_landmark = defaultdict(list)
     for qa in qa_all:
@@ -222,7 +147,6 @@ def main():
                 by_landmark[lid].append(qa)
                 break
 
-    # Thử nạp mô hình ngữ nghĩa
     model, cache = None, {}
     try:
         from sentence_transformers import SentenceTransformer
@@ -234,10 +158,9 @@ def main():
         print("           Chỉ chạy cấu hình A (lexical). Cài đặt để có bảng so sánh đầy đủ:")
         print("           pip install sentence-transformers\n")
 
-    # Cấu hình D: import đúng module web dùng (tự nạp mô hình RAG của nó)
     engine = None
     try:
-        import ai_engine as engine
+        from hcm_tourvqa import ai_engine as engine
         if not engine._get_rag():
             print("[CẢNH BÁO] ai_engine không nạp được RAG — cấu hình D chạy thiếu tầng ngữ nghĩa.\n")
     except Exception as exc:
@@ -293,7 +216,7 @@ def main():
 
     def summarize_config(c, rs, n):
         m = summarize(rs, n)
-        if c == "deployed":  # trả về 1 đáp án, không xếp hạng -> chỉ Hit@1 có nghĩa
+        if c == "deployed":
             m["hit@3"] = m["mrr"] = None
         return m
 
@@ -317,7 +240,6 @@ def main():
     OUT_PATH.parent.mkdir(parents=True, exist_ok=True)
     OUT_PATH.write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
 
-    # ---------------- In bảng kết quả ----------------
     names = {
         "lexical": "A. Lexical (baseline)",
         "semantic": "B. Semantic RAG",
@@ -372,3 +294,4 @@ def main():
 
 if __name__ == "__main__":
     raise SystemExit(main())
+

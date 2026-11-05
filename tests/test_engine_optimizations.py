@@ -1,5 +1,3 @@
-"""Offline behavioral regressions; models and external requests are mocked."""
-
 import io
 import unittest
 from contextlib import ExitStack
@@ -8,10 +6,10 @@ from unittest.mock import patch
 import numpy as np
 from PIL import Image
 
-import ai_engine as engine
-import open_world_engine as ow
-import web_app as web
-import visual_qa as visual
+from hcm_tourvqa import ai_engine as engine
+from hcm_tourvqa import open_world_engine as ow
+from hcm_tourvqa import web_app as web
+from hcm_tourvqa import visual_qa as visual
 
 
 class RecognitionCacheTests(unittest.TestCase):
@@ -128,6 +126,36 @@ def jpeg_with_gps(size=(64, 32), lat_ref="N", lon_ref="E", latitude=10.0, orient
     return stream
 
 
+class PlaceCardTests(unittest.TestCase):
+    def card(self, lid):
+        name = next(p["landmark"] for p in web.PLACES if p["id"] == lid)
+        card = web.place_card(name)
+        assert card is not None
+        return card
+
+    def test_ticket_and_hours_are_shortened_only_when_certain(self):
+        self.assertEqual(self.card("nhahat")["ticket"], "Theo suất biểu diễn")
+        self.assertEqual(self.card("nhatho")["ticket"], "Không bán vé")
+        general = self.card("chobenthanh")
+        self.assertEqual(general["ticket"], "Thường không bán vé")
+        dinh = self.card("dinhdoclap")
+        self.assertIsNone(dinh["ticket"])
+        self.assertTrue(dinh["has_ticket_info"])
+        self.assertEqual(self.card("diadaocuchi")["hours"], "7:00–17:00")
+        l81 = self.card("landmark81")
+        self.assertIsNone(l81["hours"])
+        self.assertTrue(l81["has_hours_info"])
+        no_info = self.card("gasaigon")
+        self.assertFalse(no_info["has_ticket_info"] or no_info["has_hours_info"])
+
+    def test_card_links_and_neighbours(self):
+        card = self.card("dinhdoclap")
+        self.assertTrue(card["maps_url"].startswith("https://www.google.com/maps/search/?api=1&query="))
+        self.assertLessEqual(len(card["nearby"]), 3)
+        self.assertTrue(all(n["name"] != "Dinh Độc Lập" for n in card["nearby"]))
+        self.assertIsNone(web.place_card("Tháp Eiffel"))
+
+
 class UploadAndGPSTests(unittest.TestCase):
     def test_real_jpeg_gps_ifd_offset_and_orientation_survive_upload(self):
         for latitude_ref, longitude_ref, sign in (("N", "E", 1), ("S", "W", -1)):
@@ -135,6 +163,7 @@ class UploadAndGPSTests(unittest.TestCase):
                 image = engine.open_upload(stream)
                 self.assertIsInstance(image.getexif()[34853], int)
                 gps = engine.extract_gps(image)
+                assert gps is not None
                 self.assertAlmostEqual(gps["lat"], sign * (10 + 46 / 60))
                 self.assertAlmostEqual(gps["lon"], sign * (106 + 42 / 60))
                 self.assertEqual(image.getexif()[274], 6)
@@ -149,13 +178,95 @@ class UploadAndGPSTests(unittest.TestCase):
         with jpeg_with_gps(size=(4096, 2048)) as stream:
             with web.app.test_request_context("/api/answer", method="POST",
                                               data={"image": (stream, "photo.jpg")}):
-                image = web._read_image()
+                image, image_id = web._read_image()
                 self.assertLess(max(image.size), 4096)
                 self.assertEqual(image.getexif()[274], 6)
                 self.assertIsNotNone(engine.extract_gps(image))
                 upright = engine.prepare_image(image)
                 self.assertLessEqual(max(upright.size), 768)
                 self.assertGreater(upright.height, upright.width)
+        with web.app.test_request_context("/api/answer", method="POST", data={"image_id": image_id}):
+            again, same_id = web._read_image()
+            self.assertEqual(same_id, image_id)
+            self.assertEqual(again.size, image.size)
+            self.assertEqual(engine.extract_gps(again), engine.extract_gps(image))
+        with web.app.test_request_context("/api/answer", method="POST", data={"image_id": "khong-co"}):
+            with self.assertRaises(web.ImageExpired):
+                web._read_image()
+
+
+class WebHardeningTests(unittest.TestCase):
+    def setUp(self):
+        self.client = web.app.test_client()
+        web._rate_hits.clear()
+        self.addCleanup(web._rate_hits.clear)
+
+    @staticmethod
+    def png(size):
+        stream = io.BytesIO()
+        Image.new("L", size).save(stream, format="PNG")
+        stream.seek(0)
+        return stream
+
+    def test_security_headers_and_content_policy_allow_the_inline_theme_script(self):
+        page = self.client.get("/")
+        self.assertEqual(page.headers["X-Frame-Options"], "DENY")
+        self.assertEqual(page.headers["X-Content-Type-Options"], "nosniff")
+        csp = page.headers["Content-Security-Policy"]
+        self.assertIn("frame-ancestors 'none'", csp)
+        self.assertIn("'sha256-", csp)
+        self.assertNotIn("unsafe-inline", csp)
+        self.assertEqual(self.client.get("/api/health").headers["Referrer-Policy"], "no-referrer")
+
+    def test_file_page_origin_can_be_switched_off_for_public_servers(self):
+        with patch.object(web, "ALLOW_FILE_ORIGIN", True):
+            self.assertEqual(self.client.get("/api/landmarks", headers={"Origin": "null"})
+                             .headers.get("Access-Control-Allow-Origin"), "null")
+        with patch.object(web, "ALLOW_FILE_ORIGIN", False):
+            self.assertIsNone(self.client.get("/api/landmarks", headers={"Origin": "null"})
+                              .headers.get("Access-Control-Allow-Origin"))
+
+    def test_decompression_bomb_is_rejected_before_inference(self):
+        with patch.object(Image, "MAX_IMAGE_PIXELS", 10_000), patch.object(web, "analyze") as analyze:
+            res = self.client.post("/api/answer", data={"question": "Đây là đâu?",
+                                                       "image": (self.png((200, 200)), "bom.png")})
+        self.assertEqual(res.status_code, 400)
+        analyze.assert_not_called()
+
+    def test_rate_limit_counts_each_visitor_behind_the_tunnel_separately(self):
+        with patch.dict(web.RATE_LIMITS, {"/api/feedback": (2, 600.0)}), \
+                patch.object(web, "FEEDBACK_ENABLED", False):
+            codes = [self.client.post("/api/feedback", data={"comment": "x"},
+                                      headers={"CF-Connecting-IP": "203.0.113.5"}).status_code for _ in range(3)]
+            other = self.client.post("/api/feedback", data={"comment": "x"},
+                                     headers={"CF-Connecting-IP": "203.0.113.9"}).status_code
+        self.assertEqual(codes, [404, 404, 429])
+        self.assertEqual(other, 404)
+
+    def test_busy_server_answers_503_instead_of_queueing(self):
+        busy = web.threading.BoundedSemaphore(1)
+        busy.acquire()
+        with patch.object(web, "_INFERENCE", busy), patch.object(web, "INFERENCE_WAIT_SECONDS", 0.01), \
+                patch.object(web, "analyze") as analyze:
+            res = self.client.post("/api/answer", data={"question": "Đây là đâu?",
+                                                       "image": (self.png((32, 32)), "a.png")})
+        self.assertEqual(res.status_code, 503)
+        self.assertEqual(res.get_json()["code"], "busy")
+        analyze.assert_not_called()
+
+    def test_image_ids_are_random_even_for_the_same_photo(self):
+        data = self.png((32, 32)).getvalue()
+        self.assertNotEqual(web._remember_image(data), web._remember_image(data))
+
+    def test_unknown_uploads_are_not_logged_and_gps_is_not_sent_by_default(self):
+        with patch.dict("os.environ", {}, clear=False) as env:
+            env.pop("LOG_UNKNOWN_UPLOADS", None)
+            env.pop("REVERSE_GEOCODE", None)
+            with patch("builtins.open") as opened, patch.object(engine.requests, "get") as get:
+                engine._log_unknown({"question": "q", "gps": {"lat": 10.7, "lon": 106.7}})
+                self.assertIsNone(engine.reverse_geocode({"lat": 10.7, "lon": 106.7}))
+            opened.assert_not_called()
+            get.assert_not_called()
 
 
 class OpenWorldSafetyTests(unittest.TestCase):
@@ -225,11 +336,13 @@ class OpenWorldSafetyTests(unittest.TestCase):
 class VisualQuestionTests(unittest.TestCase):
     def test_persons_shirt_keeps_priority_over_surrounding_church(self):
         translated = visual.translate("Áo người đứng trước nhà thờ màu gì?")
+        assert translated is not None
         self.assertIn("shirt", translated)
         self.assertNotIn("building", translated)
 
     def test_vehicle_keeps_priority_over_surrounding_gate(self):
         translated = visual.translate("Chiếc xe trước cổng màu gì?")
+        assert translated is not None
         self.assertIn("vehicle", translated)
         self.assertNotIn("gate", translated)
 
@@ -246,3 +359,4 @@ class VisualQuestionTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+

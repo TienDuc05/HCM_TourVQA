@@ -1,22 +1,7 @@
-"""
-evaluate_independent_qa.py — Chấm tập QA ĐỘC LẬP (metadata/qa_test_independent.json).
-
-Khác qa_eval_paraphrase.json (chấm theo gold_qa_id — người viết phải biết kho Q&A),
-tập này chấm theo ĐÁP ÁN nên người viết không cần (và không được) xem kho:
-  - answerable: đúng nếu mỗi nhóm keywords có ít nhất một biến thể trong câu trả lời;
-  - abstain:    đúng nếu hệ thống nói chưa có thông tin (answer_source thuộc ABSTAIN).
-Địa danh được cho sẵn (landmark_id) -> đo riêng tầng hỏi đáp; nhận diện ảnh đã đo ở
-evaluate_open_set. Đi đúng đường của ai_engine.analyze() cho địa danh đã biết, trừ nhánh
-câu hỏi thị giác (cần ảnh) và VLM (chế độ CPU không dùng VLM cho câu hỏi kiến thức).
-
-    python scripts/evaluate_independent_qa.py            # chạy, ghi CSV để chấm tay
-    python scripts/evaluate_independent_qa.py --summary  # tính lại từ CSV (cột manual_grade)
-manual_grade: correct / wrong / abstained — để trống thì dùng auto_grade.
-"""
-
 import argparse
 import csv
 import json
+import io
 import sys
 from collections import Counter, defaultdict
 from datetime import datetime
@@ -26,13 +11,14 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 for _s in (sys.stdout, sys.stderr):
     try:
-        _s.reconfigure(encoding="utf-8", errors="replace")
+        if isinstance(_s, io.TextIOWrapper):
+            _s.reconfigure(encoding="utf-8", errors="replace")
     except Exception:
         pass
 
 TEST = ROOT / "vqa_dataset" / "data" / "metadata" / "qa_test_independent.json"
 CSV_OUT = ROOT / "artifacts" / "independent_qa_results.csv"
-JSON_OUT = ROOT / "artifacts" / "independent_qa_eval.json"  # V5.37: tóm tắt kèm phiên bản
+JSON_OUT = ROOT / "artifacts" / "independent_qa_eval.json"
 ABSTAIN = {"practical_info_unavailable", "general_question_unresolved", "visual_qa_required",
            "realtime_unavailable"}
 FIELDS = ["id", "landmark_id", "category", "type", "question", "expected", "system_answer",
@@ -104,7 +90,7 @@ def main():
     if args.summary:
         with CSV_OUT.open(encoding="utf-8-sig") as f:
             res = summarize(list(csv.DictReader(f)))
-        if JSON_OUT.exists():  # V5.37: giữ số chấm tự động, thêm số sau soát tay
+        if JSON_OUT.exists():
             d = json.loads(JSON_OUT.read_text(encoding="utf-8"))
             d.setdefault("auto_only", {k: d[k] for k in res if k in d})
             d.update(res, grading=f"auto (từ khoá) + soát tay {res['manual_grades_used']} dòng (cột manual_grade)")
@@ -120,8 +106,8 @@ def main():
     if CSV_OUT.exists():
         print(f"CẢNH BÁO: đã có kết quả trước ({CSV_OUT.name}) — tập độc lập chỉ nên chạy một lần.")
 
-    import ai_engine as E
-    from general_knowledge_engine import norm
+    from hcm_tourvqa import ai_engine as E
+    from hcm_tourvqa.general_knowledge_engine import norm
     places = {p["id"]: p for p in E.LANDMARKS}
     rows = []
     for it in items:
@@ -149,3 +135,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+

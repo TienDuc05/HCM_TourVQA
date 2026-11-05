@@ -1,25 +1,8 @@
-"""
-collect_web_images.py — Ảnh cho các địa danh Commons KHÔNG có ảnh (V5.16, 27/9).
-
-Nguồn, theo thứ tự ưu tiên:
-  1. Ảnh giấy phép mở (Flickr CC qua Openverse, Wikimedia) — ghi giấy phép gốc.
-  2. Ảnh minh hoạ trong bài báo / trang chính thức của địa danh — bản quyền thuộc
-     tác giả/toà soạn: CHỈ dùng nội bộ cho nghiên cứu (license = "research-only"),
-     KHÔNG phân phối lại cùng dataset. Ghi URL trang nguồn để trích dẫn.
-Không dùng mô hình nào để chọn ảnh: người xem lưới ảnh rồi loại ảnh sai.
-
-    python scripts/collect_web_images.py add <candidates.json>   # [{landmark_id, image_url, page_url, license, creator, title}]
-        (V5.18: image_url có thể là đường dẫn file trên máy — ảnh tự chụp, ghi license "own")
-    python scripts/collect_web_images.py sheets
-    python scripts/collect_web_images.py review <landmark_id> <mã bị loại ...>
-    python scripts/collect_web_images.py promote
-Sau promote: python scripts/audit_duplicates.py && python scripts/prepare_experiment.py --skip-unknown-download
-"""
-
 import argparse
 import hashlib
 import json
 import math
+import io
 import sys
 from datetime import datetime, timezone
 from io import BytesIO
@@ -30,7 +13,8 @@ from PIL import Image, ImageDraw
 
 for _s in (sys.stdout, sys.stderr):
     try:
-        _s.reconfigure(encoding="utf-8", errors="replace")
+        if isinstance(_s, io.TextIOWrapper):
+            _s.reconfigure(encoding="utf-8", errors="replace")
     except Exception:
         pass
 
@@ -39,7 +23,7 @@ DATA = ROOT / "vqa_dataset" / "data"
 IMAGES = DATA / "images"
 STAGING = DATA / "_staging_web"
 MANIFEST = STAGING / "manifest.jsonl"
-REVIEW = STAGING / "review.json"          # {lid: {"reviewed": [...], "rejected": [...]}}
+REVIEW = STAGING / "review.json"
 SHEETS = STAGING / "_sheets"
 SOURCE_LOG = DATA / "metadata" / "image_sources.jsonl"
 HEADERS = {"User-Agent": "Mozilla/5.0 (TDTU-VQA student project; research use)"}
@@ -67,7 +51,7 @@ def cmd_add(args):
                 continue
             try:
                 local = Path(c["image_url"])
-                if local.is_file():  # ảnh tự chụp: image_url là đường dẫn file trên máy
+                if local.is_file():
                     content = local.read_bytes()
                 else:
                     r = requests.get(c["image_url"], headers=HEADERS, timeout=40)
@@ -97,7 +81,7 @@ def cmd_add(args):
     print(f"Đã tải {added} ảnh vào {STAGING}")
 
 
-def cmd_sheets(args):
+def cmd_sheets(_args):
     rev = load_review()
     rows = [r for r in load_jsonl(MANIFEST) if (ROOT / r["staged_file"]).exists()
             and r["code"] not in rev.get(r["landmark_id"], {}).get("reviewed", [])]
@@ -136,7 +120,7 @@ def cmd_review(args):
     print(f"{args.landmark_id}: đã xem {len(e['reviewed'])}, loại {len(e['rejected'])}, giữ {len(e['reviewed']) - len(e['rejected'])}")
 
 
-def cmd_promote(args):
+def cmd_promote(_args):
     rev = load_review()
     n_total = 0
     with SOURCE_LOG.open("a", encoding="utf-8") as log:
@@ -175,3 +159,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+

@@ -2,31 +2,31 @@
  "test_questions": "vqa_dataset\\data\\metadata\\qa_eval_heldout_v516.json",
  "known": {
   "n": 214,
-  "contains_gold": 0.7103,
-  "nearest_correct": 0.4065,
+  "contains_gold": 0.7243,
+  "nearest_correct": 0.3738,
   "exact": 0.2103,
-  "token_f1": 0.3987,
-  "rouge_l": 0.3975,
-  "abstained": 0.1589,
+  "token_f1": 0.4008,
+  "rouge_l": 0.3996,
+  "abstained": 0.1682,
   "by_category_contains_gold": {
    "kien_thuc_nen": 0.75,
-   "mo_ta": 0.7821,
+   "mo_ta": 0.8205,
    "nhan_dien": 0.5972
   },
   "by_category_nearest_correct": {
    "kien_thuc_nen": 0.3906,
-   "mo_ta": 0.5513,
-   "nhan_dien": 0.2639
+   "mo_ta": 0.5128,
+   "nhan_dien": 0.2083
   },
-  "provenance_correct": 0.729,
+  "provenance_correct": 0.743,
   "status": {
-   "answered": 180,
+   "answered": 178,
    "rejected": 28,
-   "needs_external": 4,
+   "needs_external": 6,
    "visual_route": 2
   },
-  "answered": 0.8411,
-  "answered_wrong": 0.1308,
+  "answered": 0.8318,
+  "answered_wrong": 0.1075,
   "recognized_correct_landmark": 0.8318
  },
  "unknown": {
@@ -43,9 +43,9 @@
   "n": 770,
   "answered_from_kb": 0.0039,
   "status": {
-   "needs_external": 463,
+   "needs_external": 441,
    "rejected": 224,
-   "verified_practical": 80,
+   "verified_practical": 102,
    "answered": 3
   }
  }

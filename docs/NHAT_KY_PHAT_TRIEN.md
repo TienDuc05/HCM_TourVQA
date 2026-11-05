@@ -1544,6 +1544,212 @@ cùng dữ liệu.
   0,802, closed-set 0,855 → 0,893, AUROC 0,78/0,85 → 0,84/0,87, nhưng FPR 0,063 → 0,105; cân bằng
   +0,017 < ngưỡng 0,02 đặt trước → giữ DINOv2 gốc, không chạy Test (mục 1, đầu phần V5.19). Từ
   5/10 Smart App Control chặn torch CUDA trong `.venv_gpu` → huấn luyện trên CPU (35 phút).
+- ✅ **V5.39 (14/10) — giao diện: nhận diện Sài Gòn ngay khi vào web.** Đầu trang có đường chân trời Sài Gòn vẽ
+  bằng SVG; dải 8 ảnh mẫu (Bến Thành, Đức Bà, Bưu điện, Dinh Độc Lập, Nhà hát, Bitexco, Landmark 81, chùa Ngọc
+  Hoàng) bấm là hỏi "Đây là đâu?" ngay. Ảnh mẫu là ảnh TẬP TEST (không nằm trong chỉ mục), giấy phép mở
+  (CC BY / BY-SA / CC0, ghi nguồn ở chân trang), chọn ảnh được nhận đúng qua `/api/answer` — đây là ảnh trình diễn,
+  không phải số đo. `web_app.py` cho trang mở từ ổ đĩa tải `/samples/*`. Mô hình, dữ liệu, số liệu không đổi;
+  `tests/test_frontend.cjs` 7/7.
+  Sau đó (người dùng: "phân bổ hình ảnh sang 2 bên, đẩy phần chính lên", "mặc định 100% chia ảnh sang 2 bên và cân
+  đối", "phóng to ảnh thêm 1 chút và không tự chạy câu trả lời"): phần chính lên ngay dưới đường chân trời; 8 ảnh mẫu
+  chia hai cột hai bên (4 + 4) từ màn hình 1024 px (máy tính ở zoom 100%), rộng 124–156 px theo màn hình, ảnh thẳng
+  hàng hai bên, khoảng cách CỐ ĐỊNH 24 px — bản đầu giãn cột theo chiều cao phần chính nên mỗi lần thêm câu trả lời
+  ảnh lại xê dịch (người dùng: "nhảy ảnh nhiều quá gây khó chịu"); nay cột cao xấp xỉ khối ảnh + câu hỏi (lệch
+  ≤ 35 px) và đo vị trí 8 ảnh trước / sau khi thêm 6 câu trả lời dài ở 1920 / 1536 / 1280 px: không đổi 1 px. Màn
+  hình cao ≥ 820 px thì cột đứng yên bên cạnh lúc cuộn; màn hình hẹp hơn 1024 px thì ảnh mẫu nằm dưới phần chính.
+- ✅ **V5.39 (15/10) — sửa các điểm khó dùng của web theo danh sách nhận xét (người dùng: "sửa đi").** Mạng yếu:
+  ảnh > 1,5 MB thu nhỏ trong trình duyệt còn cạnh dài 1600 px (máy chủ chỉ cần ~1536 px), GIỮ thẻ EXIF của ảnh gốc
+  (GPS; thẻ xoay đặt về 1 vì đã vẽ lại đúng chiều — thử ảnh JPEG thật: GPS đọc lại y hệt, ảnh không bị xoay hai lần);
+  máy chủ giữ tạm ảnh trong bộ nhớ (≤ 64 MB, không ghi đĩa) và trả `image_id` — câu hỏi tiếp theo chỉ gửi mã ảnh, máy
+  chủ đã bỏ ảnh thì trả 410 và web tự gửi lại (câu trả lời bằng mã ảnh giống hệt gửi ảnh). Lúc chờ có đếm giây và nút
+  Huỷ; báo lỗi đúng nguyên nhân (quá 45 giây: mạng chậm hoặc máy chủ bận; không kết nối: máy chủ tắt hoặc mạng gián
+  đoạn); đèn mất kết nối tự kiểm tra lại mỗi 10 giây. Máy 1366×768: đầu trang + đường chân trời thấp hơn, màn hình
+  thấp thì ô ảnh thấp lại và ẩn hai nút chọn ảnh sau khi đã có ảnh (còn nút "Đổi ảnh") để thấy nút Hỏi, tên ảnh mẫu in
+  trên ảnh để thấy đủ 4 ảnh mỗi bên. Điện thoại: lời nhắc "Chưa có ảnh? Xem ảnh mẫu" trong ô ảnh, bỏ "kéo thả" trên
+  màn hình cảm ứng, mỗi dãy gợi ý một hàng vuốt ngang, nút ≥ 44 px; bỏ 2 nút gợi ý trùng tên. Câu trả lời dài mỗi câu
+  một dòng, giá vé / giờ in đậm; nguồn bấm được (trang chính thức kèm ngày kiểm tra, hoặc bài Wikipedia). Ảnh chưa
+  nhận ra: nói rõ hệ thống chỉ biết một số địa danh + danh sách tra ở chân trang (`/api/landmarks`). Thẻ "Góp ý" nhỏ ở
+  mép phải màn hình, bấm mở bảng điền (`/api/feedback`, chỉ ghi câu hỏi / câu trả lời / góp ý, KHÔNG ảnh, vào
+  `artifacts/user_feedback.jsonl` — không lên GitHub, không vào bản nộp). Chế độ tối bật bằng nút trên đầu trang (mặc
+  định vẫn sáng). Theo ý người dùng: giữ câu hỏi dưới ảnh và tên địa điểm đầu cột phải như cũ; bỏ "Không phải nơi
+  này?", sao chép / chia sẻ. Chưa làm: ảnh nhỏ trong nút gợi ý (ảnh dataset có ảnh research-only, không được phát lại),
+  giao diện tiếng Anh (người dùng chọn chỉ tiếng Việt), tên tác giả / trường ở chân trang (cần người dùng cho).
+  Kiểm thử: JS 12/12 (thêm 5), Python 62/62, hồi quy 15/15; web chạy lại 15/10, thử qua link công khai.
+  Đợt sau (người dùng chọn giữ ảnh mẫu hai bên): cột phải thành một khung riêng cao bằng cột trái (hướng dẫn "Cách
+  dùng" + "Có thể hỏi về", sau đó là câu trả lời); ô ảnh 16:9 thay 4:3 (thấp hơn 25%); nút Hỏi khi đủ ảnh + câu hỏi
+  nền vàng đồng đậm với nhãn "Hỏi về địa điểm này", chưa đủ thì xám viền nét đứt; chữ phụ / viền / chữ gợi ý đậm hơn
+  (--ink-soft #44525D, --muted #525E68, --line-strong #B1A487); nhãn "Thử với địa danh có sẵn" đầu mỗi cột ảnh mẫu.
+  Máy 1366×768: thấy đủ ảnh, câu hỏi, nút Hỏi và 4 ảnh mẫu mỗi bên không cần cuộn.
+  Sau đó (người dùng: "bớt bị nhận ra là AI"): bỏ các dấu hiệu giao diện làm sẵn trong phần người dùng thấy, không
+  đổi bố cục: emoji (📷 🖼️ 📍 🌙 ◈) -> icon SVG nét mảnh / chữ "Nền tối"; bỏ gạch ngang dài "—" và giọng "mình" trong
+  chữ giao diện và thông báo lỗi (cả thông báo của web_app.py); bỏ dòng thừa ("Câu trả lời sẽ hiện ở khung này."),
+  tiêu đề chữ in hoa giãn; "Có thể hỏi về" thành bảng hai cột; bóng đổ nhẹ, bo góc 6–8 px, logo nền phẳng. Câu gửi lên
+  máy chủ giữ nguyên ("<tên nơi> — <câu hỏi>"). Câu trả lời do máy chủ tạo (vd "Mình đã nhận diện…") CHƯA đổi — đổi
+  phải đo lại hỏi đáp. JS 12/12. Sau đó người dùng muốn "vuông hẳn": mọi góc vuông (border-radius 0, cả logo).
+  Rồi "icon giống người": vẽ lại 6 icon (logo tháp đồng hồ Bến Thành, máy ảnh, ảnh, ghim, dấu đóng) theo kiểu vẽ
+  tay hợp với đường chân trời: nét hơi lượn, vòng tròn không khép kín, góc không đều; nút "Gửi góp ý".
+  Thẻ địa điểm (người dùng thấy trang "thiếu thiếu"; mình đề xuất, người dùng đồng ý): khi đã nhận ra một nơi, dưới tên
+  có loại di tích + quận, câu giới thiệu đầu tiên, vé / giờ mở cửa, nút "Chỉ đường" (Google Maps theo tên), 3 nơi cùng
+  quận (mở bản đồ). Máy chủ (`web_app.place_card`, gửi kèm `place_card` trong /api/answer) chỉ rút gọn vé / giờ khi
+  CHẮC: "Không bán vé" khi nguồn ghi không bán / không thu phí và không có giá nào (33 nơi), "Theo suất biểu diễn"
+  (Nhà hát — trước đó quy tắc "miễn phí" bắt nhầm câu "chụp ảnh mặt tiền miễn phí"), giờ chỉ khi đúng một khung giờ
+  (4 nơi; Landmark 81 có hai khung giờ -> không rút gọn); còn lại là nút "Xem" hỏi luôn câu đó để nhận câu trả lời đầy
+  đủ có nguồn. Kiểm thử thêm: JS 13/13, Python 64/64 (thêm 2 về thẻ); web chạy lại 15/10, thử qua link công khai.
+  (17/10) SỬA: trong 79 mục thông tin tham quan chỉ 32 mục có nguồn cụ thể (URL + ngày kiểm tra); 47 mục là "quy tắc
+  chung theo loại địa điểm (không phải nguồn chính thức)". Trước đó thẻ ghi "Không bán vé" kèm "kiểm tra ngày…" cho cả
+  các mục này, và câu trả lời ghi "Thông tin tham quan có nguồn xác minh". Nay: mục không có nguồn -> thẻ ghi "Thường
+  không bán vé" (31 nơi; "Không bán vé" còn 2 nơi có nguồn: Nhà thờ Đức Bà, Bưu điện), không ghi ngày kiểm tra; câu trả
+  lời ghi "Thông tin chung theo loại địa điểm, chưa có nguồn chính thức". JS 17/17, Python 64/64.
+- ✅ **V5.39 (17–18/10) — báo cáo đồ án.** `docs/BAO_CAO_DO_AN_HCM_TourVQA.docx` (xuất từ bản soạn trên claude.ai): Chương 1–6
+  + tài liệu tham khảo (29 mục; 10 mục đã đối chiếu lại tác giả / nơi đăng trên web), lưu đồ (Hình 3.1), ERD mô hình dữ liệu
+  theo đúng tên trường các tệp JSON (Hình 4.1), biểu đồ đánh đổi ngưỡng (Biểu đồ 4.1), kiến trúc (Hình 5.1), ảnh giao diện,
+  mục 4.1.4 quy trình xây dựng dữ liệu và 2.1.9 so sánh với sản phẩm thực tế (Google Lens, Apple Visual Look Up, trợ lý AI,
+  GeoSpy, VietnamTravel). Số liệu lấy từ kết quả đo V5.39; các số lạc quan (tập đã dùng khi phát triển) đều ghi rõ. Bấm ảnh mẫu nay CHỈ nạp ảnh — người dùng tự gõ / chọn câu hỏi rồi bấm Hỏi. Bỏ dòng "62 địa danh".
+  Chụp màn hình thử ở 1920 / 1536 / 1366 / 1280 / 1024 / 520 px; JS 7/7.
+- ✅ **V5.39 (18/10) — gọn giao diện theo yêu cầu người dùng.** Bỏ dòng "kiểm tra ngày …" ở thẻ địa điểm và sau nguồn
+  câu trả lời (máy chủ không gửi trường `verified` trong `place_card` nữa; dữ liệu `last_verified` vẫn giữ). Thẻ "Góp ý" về
+  lại dạng thẻ dọc dính mép phải màn hình (trước đó đã thành chữ ở chân trang). Bỏ chân trang (lời nhắc kiểm tra giá vé,
+  danh sách địa danh, nguồn ảnh mẫu, ghi chú ảnh / góp ý, dòng tên đồ án): danh sách địa danh nay mở ngay trong câu trả lời
+  khi ảnh chưa nhận ra (nút "Xem danh sách địa danh"); nguồn + giấy phép 8 ảnh mẫu (CC BY / BY-SA bắt buộc ghi tác giả) thu
+  vào chữ nhỏ "Nguồn ảnh" cạnh tiêu đề phần ảnh mẫu, bấm mới hiện. Báo cáo sửa theo (bỏ "ngày kiểm tra" ở phần giao diện và
+  "chân trang"; số kiểm thử giao diện 13 → 17). JS 17/17, Python 64/64.
+- ✅ **V5.39 (18/10) — Pylance strict 0 lỗi ở file cuối cùng.** `ai_engine.py` 489 lỗi -> 0, `web_app.py` 4 -> 0; chỉ thêm
+  kiểu, không đổi hành vi. Bí danh `JsonDict`, `Vector`, `ImageIndex`, `ModelPack`, `RagPack`; kiểu cho mọi hàm và cache;
+  lớp của transformers ép `Any` (khai báo kiểu của thư viện chưa đủ); sentence-transformers / easyocr nạp qua importlib
+  trong cùng khối try (Pylance không thấy hai gói này); `max(best, key=best.get)` -> `key=lambda q: best[q]` (cùng kết
+  quả); `qa_seconds` khởi tạo 0.0 thay cho `locals().get(...)`; bỏ hàm `_qa_similarity` không nơi nào dùng. So với bản
+  gốc: 1.903 câu hỏi đáp giống hệt; 576 lượt nhận diện trên đặc trưng đã lưu (Test + Validation, có gợi ý tên trong câu
+  hỏi) và 10 ảnh Test chạy THẬT qua CLIP/DINO + analyze() giống hệt (cả vector đặc trưng). Khác duy nhất: thứ tự các tên
+  gọi cùng độ dài trong `LANDMARK_ALIASES` — vốn đổi theo mỗi lần chạy Python (sắp từ một set), không ảnh hưởng kết quả.
+  Python 64/64, JS 17/17.
+- ✅ **V5.39 (19/10) — rà soát độ chính xác của dữ liệu và báo cáo.** (1) 302 hỏi–đáp có trích dẫn (V5.34–V5.36):
+  trích dẫn còn nguyên văn trong bài nguồn đã lưu, mọi con số trong câu trả lời nằm trong trích dẫn, kho khớp 100% bản soạn.
+  (2) 303 hỏi–đáp gốc + mô tả 50 địa danh cũ: đối chiếu tự động con số / tên riêng với bài vi.wikipedia (tải bản mới, 48/50
+  địa danh có bài) rồi duyệt tay các mục lệch và tra web cho phần Wikipedia không có. SAI đã sửa (7 địa danh, 12 mục):
+  tháp Nhà thờ Tân Định "khoảng 58 m" -> 52,6 m (+ thánh giá 3 m); tháp Quán Thế Âm chùa Vĩnh Nghiêm "32 m" -> gần 40 m;
+  chợ Bình Tây "xây 1928–1930" -> khai thị 28–30/9/1928 (ghi chú nguồn du lịch ghi 1928–1930); Bến Nhà Rồng "từ 1979 là
+  Bảo tàng" -> 1979 khu lưu niệm, 1995 Bảo tàng HCM – Chi nhánh TP.HCM; phố lồng đèn "tên gọi có từ cuối thập niên 2010"
+  (không nguồn) -> chưa có nguồn ghi mốc, "bị ghi sai" -> "thường được cho là viết chệch"; chùa Xá Lợi "gắn với sự kiện
+  Thích Quảng Đức tự thiêu" -> trung tâm phong trào Phật giáo 1963, bị đột kích 21/8/1963, từng đặt trái tim ngài; Nhà
+  hát "Gothic – Baroque" -> Flamboyant (Gothic rực rỡ) thời Đệ tam Cộng hòa. (3) Thông tin tham quan: 24/32 mục có nguồn
+  khớp trang nguồn; sửa giờ Thảo Cầm Viên (nguồn ghi 7:00–17:30), giá / giờ / lối vào Landmark 81 SkyView (trang Vincom
+  không còn bảng giá -> giá tham khảo mia.vn, bỏ giờ SkyView không còn nguồn), thay đường dẫn chết của Nhà hát, bỏ câu
+  "cầu Ba Son người đi bộ nên ngắm từ hai bờ" (không nguồn). Sao lưu: `artifacts/archive/before_factcheck_1019/`.
+  (4) Báo cáo: các số chính khớp kết quả đo; sửa chú thích bảng 4.4.1 (4 dòng là số V5.10 trên Validation nhỏ hơn); ví dụ
+  3.10 tái hiện đúng (s₁ 0,963 / s₂ 0,870). Đo lại sau khi sửa dữ liệu: 212 / dev / giữ riêng 0,962 / 0,873 / 0,880,
+  ngoài kho 0,35%, đầu–cuối 0,710 / 0,131 / 0,159 — không đổi (câu trả lời chợ Bình Tây được viết gọn lại sau khi bản
+  đầu làm tập dev mất 1 câu do trùng từ "chợ… xây dựng"). Tập độc lập đóng băng không mở / không chạy lại.
+- ✅ **V5.39 (20/10) — sắp xếp lại cấu trúc thư mục.** 7 module ở gốc chuyển vào gói `hcm_tourvqa/` (`ai_engine`,
+  `recognition_core`, `fast_qa_engine`, `general_knowledge_engine`, `open_world_engine`, `visual_qa`, `web_app`; import
+  tương đối trong gói, script / kiểm thử import `hcm_tourvqa.<module>`); gốc chỉ còn hai lối vào `start_ai.py` (chạy web
+  bằng `python -m hcm_tourvqa.web_app`) và `run_pipeline.py`. `vqa_model/` -> `baseline_blip/` (mô hình đối chứng BLIP,
+  checkpoint đi kèm). `requirements_web/lock/ocr.txt` -> `requirements.txt` / `requirements-lock.txt` /
+  `requirements-ocr.txt`. Tệp tạm `artifacts/_qa_*_v537*.json` -> `artifacts/archive/`. KHÔNG đổi đường dẫn dữ liệu
+  (`vqa_dataset/data/...`, `artifacts/...`) vì metadata, image index và cache đặc trưng ghi sẵn các đường dẫn này. Cập nhật
+  Dockerfile (CMD `python -m hcm_tourvqa.web_app`), `make_submission.py` (thêm `hcm_tourvqa/`, `baseline_blip/`, kèm luôn
+  `Dockerfile` vào ZIP), `.gitignore`, README (cây thư mục + bảng script theo nhóm), giao diện (nhắc lệnh
+  `python start_ai.py`), báo cáo mục 5. Kiểm chứng: 64/64 + 17/17 kiểm thử (kiểm thử tráo engine giả đổi sang
+  `sys.modules["hcm_tourvqa.ai_engine"]`); soát tĩnh 128 tên import vào gói; trước / sau khi dời: 1.903 câu hỏi đáp, 576
+  lượt nhận diện và 10 ảnh analyze() thật giống hệt (khác duy nhất câu nhắc cài `requirements.txt`); chạy thử
+  `start_ai.py` ở cổng 5057 (trang, API, hỏi tiếp bằng image_id) đạt; ZIP dry-run đúng thành phần. Trong nhật ký này,
+  các mục trước 20/10 dùng đường dẫn cũ: `web_app.py` = `hcm_tourvqa/web_app.py` (tương tự 6 module kia),
+  `vqa_model/` = `baseline_blip/`, `requirements_lock.txt` = `requirements-lock.txt`.
+- ✅ **V5.39 (21/10) — chặn câu trả lời sai về ngày tháng, địa chỉ, đường đi.** Lỗi thấy khi thử web (không lấy từ
+  tập đánh giá): "Ngày 30/4/1975 ở đây xảy ra gì?" (Dinh Độc Lập) nhận vụ ném bom 8/4/1975; "Năm 1911…" (Nhà thờ) nhận sự
+  kiện 1959; "Địa chỉ ở đâu?" (Bến Thành, Nhà thờ, Dinh) nhận câu Wikipedia lạc đề (bộ lọc chỉ đòi hai tiếng "địa", "chỉ");
+  "Đường đi tới đây?" ghép "Để đến X," với câu bất kỳ ("đường dây thép… 2000 km"). Sửa: (1) `fast_qa_engine.asked_date` /
+  `mentions_asked_date` — câu hỏi nêu ngày / năm cụ thể (bỏ qua "trước / sau 1975" = giai đoạn) thì câu trả lời phải nói
+  đúng mốc đó; không thì `ai_engine.local_date_answer` tìm trong kho của đúng địa danh (ưu tiên đáp án hỏi–đáp, ghép câu
+  mô tả cùng mốc), Wikipedia cũng lọc theo mốc, vẫn không có thì web nói chưa có thông tin. (2) Hỏi địa chỉ: câu Wikipedia
+  phải có tên đường / phường / "số n + đường" viết hoa ("Thành phố Hồ…", "thánh đường Đức Bà", "Quyết định số 1272" không
+  tính), không kể vị trí cũ ("đầu tiên", "nay là", "năm 19xx"…); đường đi: phải nói phương tiện (xe buýt, taxi, metro…);
+  chỉ lấy 1 câu. Không có câu phù hợp -> `local_location`: "<nơi> nằm ở <quận>, TP.HCM" + nút "Chỉ đường" (Google Maps).
+  (3) Hỏi giờ mở cửa mà chưa có mục giờ: dùng ghi chú về giờ trong mục tham quan khác (Bến Thành, Bình Tây, Bưu điện).
+  Soát 62 địa danh × 7 câu: 0 câu trả lời sai mốc; vị trí: 32 từ kho, 150 trả quận + chỉ đường, 4 câu địa chỉ thật. Đo lại:
+  212 / dev / giữ riêng 0,962 / 0,873 -> 0,881 / 0,880, ngoài kho 0,35% — không giảm; đầu–cuối đúng 0,710 (giữ), SAI
+  0,131 -> 0,121, không trả lời 0,159 -> 0,168. Hai lần đo trung gian làm 212 / dev mất 3 câu ("…trước 1975, nơi này mang
+  tên gì?" bị coi là hỏi năm 1975; câu 30/4 lấy câu mô tả thay vì cặp hỏi–đáp) -> đã sửa trước khi chốt (hai tập này là
+  tập phát triển). Tập độc lập đóng băng không chạy lại. 68/68 + 17/17 kiểm thử (thêm 4 kiểm thử cho các lỗi trên).
+- ✅ **V5.39 (22/10) — gia cố bảo mật mức ưu tiên 1 + hình giao diện mới cho báo cáo.** Theo bảng rủi ro (câu 5–6):
+  R1 giới hạn tần suất mỗi người dùng (`RATE_ANSWER_PER_MIN` 30, describe 10, góp ý 5/10 phút; qua Cloudflare đếm theo
+  `CF-Connecting-IP`, chỉ tin header khi yêu cầu đến từ máy này) + tối đa 2 lượt suy luận đồng thời, chờ quá 20 s trả 503;
+  R2 `Image.MAX_IMAGE_PIXELS` 64 triệu + cảnh báo bom giải nén thành lỗi (ảnh 48–50 MP vẫn nhận); R6/R7 mặc định không
+  ghi câu hỏi / GPS (`LOG_UNKNOWN_UPLOADS` 0) và không gửi GPS cho Nominatim (`REVERSE_GEOCODE` 0); R8 `image_id` ngẫu
+  nhiên (`secrets.token_urlsafe`) thay cho băm nội dung ảnh; R12 Origin "null" cho trang mở từ file tắt được
+  (`ALLOW_FILE_ORIGIN=0`, Dockerfile đặt sẵn); R13 header `X-Frame-Options: DENY`, `nosniff`, `Referrer-Policy`,
+  `Permissions-Policy` và CSP (script chỉ của trang + băm SHA-256 đoạn nội tuyến chọn nền tối, font Google, ảnh `blob:`),
+  kiểm bằng Edge: 0 vi phạm CSP. Không thêm thư viện. 75/75 + 17/17 kiểm thử (thêm 7 kiểm thử bảo mật). Web khởi động
+  lại với toàn bộ sửa 21–22/10. Báo cáo: thay Hình 5.2 / 5.3 bằng ảnh chụp giao diện hiện tại (5.3 chạy thật: ảnh mẫu
+  Dinh Độc Lập + "Giờ mở cửa và giá vé?"), thêm đoạn chốt chặn hỏi đáp (mục 3.9) và đoạn bảo mật (mục 5.4), số kiểm thử 75.
+- ✅ **V5.39 (26/10) — dọn chú thích trong code.** Lịch sử thay đổi để ở nhật ký này, không để trong code: bỏ nhãn
+  phiên bản / ngày ở đầu chú thích (`# V5.16:`, `(21/10)`...), bỏ chữ IN HOA nhấn mạnh, đổi ký tự kiểu chế bản
+  (— … → ×) sang ASCII; sửa vài chú thích đã cũ (danh sách địa danh không còn ở chân trang, `--max-fpr` mặc định 0,20).
+  Chỉ đổi chú thích / docstring (so AST trước–sau) và 2 dòng trợ giúp của `run_pipeline.py`; 75/75 + 17/17 kiểm thử.
+  Tên luật V5.6 / V5.7 / V5.11 trong `recognition_core.py` giữ nguyên vì báo cáo dùng các tên này cho ablation.
+- ✅ **V5.39 (26/10) — chỉnh giao diện web (máy tính).** Bỏ khẩu hiệu ("Sài Gòn, qua từng bức ảnh", "Thành phố lúc lên
+  đèn", "Bạn đã ghé qua chưa?"), tiêu đề nói đúng việc; cả biểu mẫu nằm trong một màn hình 900 px. Thang chữ gọn
+  (12/13/15/16 px + tiêu đề), không còn chữ 10–11 px. Khung kết quả: câu trả lời ngay dưới tên địa điểm, "Về nơi này"
+  (giới thiệu, vé, giờ, chỉ đường) xuống dưới, "Lịch sử hỏi đáp" đổi thành "Câu hỏi trước" (khỏi nhầm với "Lịch sử của
+  nơi này?"); khung cao bằng cột hỏi, trả lời dài cuộn bên trong. Ảnh mở đầu có nút "Thử với ảnh này" (nạp ảnh Landmark
+  81 + điền câu hỏi, người dùng tự bấm Hỏi). Ảnh xem trước giữ đúng tỉ lệ; đang xử lý có thanh chạy + số giây + Huỷ;
+  đèn mất kết nối câu ngắn không vỡ đầu trang; ảnh chưa nhận ra có câu giải thích + gợi ý. Code: ẩn/hiện thống nhất bằng
+  `hidden`, biến màu đặt theo vai trò (`--accent`, `--link`, `--danger`), bỏ nút "Đổi ảnh" trùng chức năng, chú thích
+  tiếng Việt. Không đổi API / AI / dữ liệu; đoạn script nội tuyến giữ nguyên nên băm CSP không đổi. 18/18 kiểm thử
+  giao diện (thêm 1) + 75/75 Python; trang thật qua máy chủ: 0 lỗi JS, 0 vi phạm CSP.
+- ✅ **V5.39 (27/10) — giao diện bớt kiểu "trang mẫu".** Bỏ font có chân Lora (chỉ còn Be Vietnam Pro), tiêu đề in đậm
+  thường, không in nghiêng tô màu; tên trang "HCM TourVQA" thay logo vẽ tay + nhãn chữ in hoa; biểu mẫu chia bước
+  "1. Chọn ảnh / 2. Đặt câu hỏi"; khung trống bên phải để ảnh Landmark 81 ở trên, chữ và nút hỏi thử ở dưới (không phủ
+  lớp tối lên ảnh); biểu tượng máy ảnh / ảnh / ghim / đóng đổi sang nét hình học chuẩn; bỏ dấu "·" làm dấu ngăn cách.
+  Giữ nền kem, đỏ đất, góc vuông, ảnh thật. 24/24 kiểm thử giao diện; trang thật: 0 lỗi JS, 0 vi phạm CSP.
+- ✅ **V5.39 (27/10, tiếp) — giao diện mới, dọn Problems, bỏ chú thích.**
+  - Giao diện (chỉ máy tính): tông xanh lá (nền trắng xám), font Roboto, thanh đầu trang màu xanh + biểu tượng tháp
+    đồng hồ Bến Thành (cả favicon). Bố cục xếp dọc: "Địa danh hôm nay" (6 ảnh Reference giấy phép CC trong
+    `web/featured/`, khác 8 ảnh mẫu; thông tin trích `landmarks.json`; nút "Xem trên bản đồ", không cho hỏi bằng ảnh
+    này vì ảnh đã nằm trong chỉ mục) + giới thiệu "nhận ra 62 địa danh / Xem danh sách" → khung "Ảnh và câu hỏi" (ảnh
+    trái, câu hỏi phải) → "Kết quả" (trả lời trái, "Về nơi này" phải) → "Ảnh mẫu". Gợi ý câu hỏi chọn theo thử thật trên
+    8 ảnh mẫu: "Đây là đâu? / Xây dựng năm nào? / Giờ mở cửa và giá vé?"; "Hỏi thêm" bỏ câu đã hỏi (bỏ "Nằm ở quận
+    nào?", "Ai thiết kế?" 5/8, "Có gì đáng xem?" 0/8). Trang tự nhảy tới kết quả khi kết quả nằm ngoài màn hình.
+  - Problems của VS Code: workspace `D:\DACNTT\.vscode\settings.json` dùng Pylance `standard` (strict báo ~2.540 "kiểu
+    không xác định" cho numpy/torch/PIL), bật từ điển tiếng Việt cho cSpell; sửa ~90 lỗi thật trong script / kiểm thử
+    (`reconfigure` trên `TextIO`, giá trị `None` từ `load_image_index` / `get_dino` / `auroc` / `wilson_ci`, kiểu dict,
+    biến `ci` trùng hàm `ci()`, `Image.Resampling.BICUBIC`). Pyright `standard` trên 49 file Python: 0 lỗi.
+  - Bỏ toàn bộ comment và docstring trong code (49 file Python, JS, CSS, HTML, Dockerfile) theo yêu cầu; so AST trước /
+    sau: phần lệnh không đổi. Script thí nghiệm sẽ tính lại cache đặc trưng một lần (dấu vân tay mã nguồn đổi).
+  - Kiểm thử: 75/75 Python, 27/27 giao diện. Link công khai qua Cloudflare chạy được (link đổi mỗi lần mở lại).
+- ✅ **V5.39 (03/11) — số tầng / chiều cao / chiều dài lấy từ mô tả; công cụ đo tập Test mới.**
+  - Hỏi số tầng, chiều cao, chiều dài mà kho hỏi–đáp không có câu phù hợp: lấy câu trong mô tả `landmarks.json` có
+    đúng con số + đơn vị (`68 tầng`, `cao 262,5m`, `dài khoảng 1,5 km`), nguồn `local_description`. Câu tìm kiếm ngữ
+    nghĩa chỉ được nhận khi có đúng đơn vị (trước đây "cao bao nhiêu mét?" ở Bến Thành / Thảo Cầm Viên / Suối Tiên /
+    Đầm Sen nhận diện tích "13.056 m²", "20 ha"); câu soạn sẵn trong kho vẫn ưu tiên trước mô tả. Probe 62 địa danh × 4
+    câu: Bitexco 68 tầng / 262,5 m, Cầu Ba Son 113 m, Hồ Bán Nguyệt 1,5 km; 6 câu trả lời diện tích nay báo chưa có.
+  - Đo lại: đầu-cuối đúng 0,710 → **0,724**, sai 0,121 → **0,107** (3 cặp "Tòa tháp cao mấy tầng?" của Landmark 81 trước
+    trả "461,2 mét", nay "81 tầng"); tập giữ riêng 0,880 → 0,890; 212 câu 0,962, phát triển 0,881, ngoài kho 3/868,
+    câu địa danh mới 168/168 + 21/24 không đổi (README trước ghi 22/24 cho bộ 24 câu — số đo hiện tại là 21/24).
+    Thêm 3 kiểm thử (`MeasureQuestionTests`): 78/78 Python.
+  - `scripts/evaluate_new_test.py`: đo nhận diện trên ảnh trong `vqa_dataset/data/new_test/<mã địa danh>/` và
+    `new_test/_unknown/` bằng đúng mô hình + ngưỡng của web (không hiệu chỉnh), tự loại ảnh trùng dataset (dHash ≤ 4),
+    ghi `artifacts/benchmark_new_test.json`; `new_test/` không vào git / ZIP. Ảnh: mục "V5.39 (03/11, tiếp)".
+- ✅ **V5.39 (03/11, tiếp) — Tập Test mới từ ảnh web (không tự chụp được).**
+  - `scripts/collect_new_test_web.py`, quy tắc cố định trước khi chạy mô hình: Flickr CC qua Openverse (tên tiếng
+    Anh, rồi tên không dấu / tên gọi khác; tiêu đề hoặc tag chứa tên; mỗi tác giả 1 ảnh; cạnh ngắn ≥ 500 px; tối đa 3)
+    và `--official` cho 14 trang chính thức (ảnh theo thứ tự trang, robots.txt; ảnh không có giấy phép mở nên chỉ đo
+    trên máy). Loại ảnh trùng dataset dHash ≤ 4 (0 ảnh trùng lọt vào số đo).
+  - Kiểm nhãn bằng mắt TRƯỚC khi chạy mô hình: 169 ảnh tải về, giữ 79, loại 81 (cận cảnh hiện vật / con vật / đồ ăn,
+    người là đối tượng chính, công trình khác — "Crescent Lake" ra hồ ở Disney và Oregon, "Bảo tàng Lịch sử" ra bảo
+    tàng Hà Nội, trang Chùa Xá Lợi có ảnh Chùa Trắng Thái Lan —, bìa sách, logo), 9 ảnh trang chính thức dư khi địa
+    danh đã đủ 3. Lý do từng ảnh: `artifacts/new_test_sources.jsonl` (`label_check`, `removed_reason`).
+  - Kết quả (79 ảnh, 33/62 địa danh): tự nhận đúng **0,633** [0,52–0,73], nhận sai **0,101** [0,05–0,19], từ chối
+    0,266, top-5 0,949; tập Test cũ (đã dùng chọn phiên bản) là 0,745 / 0,028 / 0,227 / 0,972. Ảnh Flickr 45/67,
+    trang chính thức 5/12. 3/8 lần nhận sai là ảnh có địa danh khác cùng khung (Nguyễn Huệ ↔ UBND, Cầu Ánh Sao ↔ Hồ
+    Bán Nguyệt). Kết luận: tỉ lệ nhận sai thật cao hơn số trên tập cũ khoảng 3 lần; chưa sửa mô hình theo tập này.
+  - Giới hạn: n nhỏ, 29 địa danh chưa có ảnh (chùa, hội quán, phố nhỏ ít ảnh CC), nhãn do người làm đồ án tự kiểm,
+    chưa có ảnh `_unknown/` (tỉ lệ nhận nhầm ảnh lạ vẫn lấy từ tập unknown cũ 0,215).
+- ✅ **V5.39 (05/11) — thử chấm điểm lại khi nhận diện: không dùng.** `scripts/compare_rerank.py` thử mở rộng truy
+  vấn (QE, k = 1/3/5/10, α = 1/3), làm mượt cơ sở ảnh (DBA, k = 2/3/5) và kNN + điểm trung bình lớp (prototype,
+  b = 0,25/0,5) trên đúng đặc trưng hiện tại; mỗi biến thể dò lại ngưỡng trên Validation (FPR ≤ 0,20). Quy tắc đặt
+  trước: chỉ dùng nếu hơn bản hiện tại ≥ 0,02 trên Validation. Kết quả: không biến thể nào hơn (DBA k=2 hoà 0,744,
+  các biến thể khác 0,589–0,738) → giữ nguyên. Vài biến thể cao hơn trên Test mới (prototype b=0,25: 0,658) nhưng
+  không chọn theo tập Test. Số: `artifacts/rerank_comparison.json`.
 - ✅ **V5.39 (12/10) — nới ngưỡng nhận diện và tái lập toàn pipeline.** Tự nhận đúng Test 0,695 → 0,745,
   ảnh lạ bị nhận nhầm 0,140 → 0,215. Sửa pipeline luôn truyền `--max-fpr 0.20`, tách fact practical đã xác
   minh khỏi lỗi "Q&A tự trả lời ngoài kho", và sửa định tuyến sự kiện/đối tượng. Đo lại: QA giữ riêng 0,880,

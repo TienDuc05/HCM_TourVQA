@@ -1,0 +1,1571 @@
+{
+  "version": "V5.39",
+  "measured_at": "2026-11-03T23:01:20",
+  "folder": "D:\\DACNTT\\project_WEB_50_LANDMARKS_V5_6_FIXED\\vqa_dataset\\data\\new_test",
+  "thresholds_source": "calibrated",
+  "images": 79,
+  "excluded_duplicates": 0,
+  "known_images": 79,
+  "known_classes": 33,
+  "unknown_images": 0,
+  "auto_correct": {
+    "k": 50,
+    "n": 79,
+    "rate": 0.6329,
+    "ci95": [
+      0.5228,
+      0.7307
+    ]
+  },
+  "wrong_landmark": {
+    "k": 8,
+    "n": 79,
+    "rate": 0.1013,
+    "ci95": [
+      0.0522,
+      0.1873
+    ]
+  },
+  "rejected": {
+    "k": 21,
+    "n": 79,
+    "rate": 0.2658,
+    "ci95": [
+      0.1809,
+      0.3724
+    ]
+  },
+  "auto_or_in_5_suggestions": {
+    "k": 68,
+    "n": 79,
+    "rate": 0.8608,
+    "ci95": [
+      0.7676,
+      0.9204
+    ]
+  },
+  "top5": {
+    "k": 75,
+    "n": 79,
+    "rate": 0.9494,
+    "ci95": [
+      0.8769,
+      0.9801
+    ]
+  },
+  "unknown_false_accept": {
+    "k": 0,
+    "n": 0,
+    "rate": null,
+    "ci95": [
+      null,
+      null
+    ]
+  },
+  "by_source": {
+    "official_site": {
+      "auto_correct": {
+        "k": 5,
+        "n": 12,
+        "rate": 0.4167,
+        "ci95": [
+          0.1933,
+          0.6805
+        ]
+      },
+      "wrong_landmark": {
+        "k": 1,
+        "n": 12,
+        "rate": 0.0833,
+        "ci95": [
+          0.0149,
+          0.3539
+        ]
+      }
+    },
+    "openverse_flickr": {
+      "auto_correct": {
+        "k": 45,
+        "n": 67,
+        "rate": 0.6716,
+        "ci95": [
+          0.5526,
+          0.7721
+        ]
+      },
+      "wrong_landmark": {
+        "k": 7,
+        "n": 67,
+        "rate": 0.1045,
+        "ci95": [
+          0.0515,
+          0.2003
+        ]
+      }
+    }
+  },
+  "per_class": {
+    "baotanglichsu": {
+      "landmark": "Bảo tàng Lịch sử Thành phố Hồ Chí Minh",
+      "n": 2,
+      "auto_correct": 2
+    },
+    "baotangmythuat": {
+      "landmark": "Bảo tàng Mỹ thuật Thành phố Hồ Chí Minh",
+      "n": 3,
+      "auto_correct": 2
+    },
+    "baotangtonducthang": {
+      "landmark": "Bảo tàng Tôn Đức Thắng",
+      "n": 3,
+      "auto_correct": 3
+    },
+    "baotangtphcm": {
+      "landmark": "Bảo tàng Thành phố Hồ Chí Minh",
+      "n": 3,
+      "auto_correct": 3
+    },
+    "bitexco": {
+      "landmark": "Bitexco Financial Tower",
+      "n": 3,
+      "auto_correct": 3
+    },
+    "buudien": {
+      "landmark": "Bưu điện trung tâm Sài Gòn",
+      "n": 3,
+      "auto_correct": 2
+    },
+    "caubason": {
+      "landmark": "Cầu Ba Son",
+      "n": 1,
+      "auto_correct": 1
+    },
+    "causanhsao": {
+      "landmark": "Cầu Ánh Sao",
+      "n": 3,
+      "auto_correct": 0
+    },
+    "chobenthanh": {
+      "landmark": "Chợ Bến Thành",
+      "n": 2,
+      "auto_correct": 2
+    },
+    "chobinhtay": {
+      "landmark": "Chợ Bình Tây",
+      "n": 1,
+      "auto_correct": 1
+    },
+    "chuagiaclam": {
+      "landmark": "Chùa Giác Lâm",
+      "n": 2,
+      "auto_correct": 1
+    },
+    "chuangochoang": {
+      "landmark": "Chùa Ngọc Hoàng",
+      "n": 1,
+      "auto_correct": 1
+    },
+    "chuavinhnghiem": {
+      "landmark": "Chùa Vĩnh Nghiêm",
+      "n": 2,
+      "auto_correct": 1
+    },
+    "congvientaodan": {
+      "landmark": "Công viên Tao Đàn",
+      "n": 1,
+      "auto_correct": 0
+    },
+    "damsen": {
+      "landmark": "Công viên Văn hóa Đầm Sen",
+      "n": 3,
+      "auto_correct": 0
+    },
+    "diadaocuchi": {
+      "landmark": "Địa đạo Củ Chi",
+      "n": 2,
+      "auto_correct": 2
+    },
+    "dinhdoclap": {
+      "landmark": "Dinh Độc Lập",
+      "n": 2,
+      "auto_correct": 2
+    },
+    "gasaigon": {
+      "landmark": "Ga Sài Gòn",
+      "n": 3,
+      "auto_correct": 3
+    },
+    "hoconrua": {
+      "landmark": "Hồ Con Rùa",
+      "n": 2,
+      "auto_correct": 0
+    },
+    "hoiquanonlang": {
+      "landmark": "Hội quán Ôn Lăng",
+      "n": 1,
+      "auto_correct": 1
+    },
+    "kenhnhieuloc": {
+      "landmark": "Kênh Nhiêu Lộc – Thị Nghè",
+      "n": 2,
+      "auto_correct": 1
+    },
+    "khachsancaravelle": {
+      "landmark": "Khách sạn Caravelle",
+      "n": 3,
+      "auto_correct": 1
+    },
+    "khachsancontinental": {
+      "landmark": "Khách sạn Continental",
+      "n": 3,
+      "auto_correct": 1
+    },
+    "khachsanrex": {
+      "landmark": "Khách sạn Rex",
+      "n": 3,
+      "auto_correct": 1
+    },
+    "landmark81": {
+      "landmark": "Landmark 81",
+      "n": 3,
+      "auto_correct": 3
+    },
+    "nguyenhue": {
+      "landmark": "Phố đi bộ Nguyễn Huệ",
+      "n": 2,
+      "auto_correct": 0
+    },
+    "nhahat": {
+      "landmark": "Nhà hát Thành phố Hồ Chí Minh",
+      "n": 3,
+      "auto_correct": 3
+    },
+    "nhatho": {
+      "landmark": "Nhà thờ Đức Bà Sài Gòn",
+      "n": 3,
+      "auto_correct": 3
+    },
+    "nhathotandinh": {
+      "landmark": "Nhà thờ Tân Định",
+      "n": 3,
+      "auto_correct": 0
+    },
+    "rungsaccangio": {
+      "landmark": "Rừng Sác Cần Giờ",
+      "n": 2,
+      "auto_correct": 1
+    },
+    "suoitien": {
+      "landmark": "Khu du lịch Suối Tiên",
+      "n": 3,
+      "auto_correct": 3
+    },
+    "thaocamvien": {
+      "landmark": "Thảo Cầm Viên Sài Gòn",
+      "n": 3,
+      "auto_correct": 0
+    },
+    "trusoubndtphcm": {
+      "landmark": "Trụ sở Ủy ban Nhân dân Thành phố Hồ Chí Minh",
+      "n": 3,
+      "auto_correct": 3
+    }
+  },
+  "classes_without_images": [
+    "bennharong",
+    "baotangchungtich",
+    "chuabathienhau",
+    "benbachdang",
+    "cotcothungu",
+    "vietnamquoctu",
+    "hoiquannghiaan",
+    "phodongy",
+    "pholongden",
+    "nhathochatam",
+    "caumong",
+    "congvienthuthiem",
+    "baotangaodai",
+    "chuabuulong",
+    "hobannguyet",
+    "congviengiadinh",
+    "langongbachieu",
+    "chuaxaloi",
+    "nhathohuyensi",
+    "denmariamman",
+    "chotandinh",
+    "baotangphununambo",
+    "nhathothuduc",
+    "namthiennhattru",
+    "dentranhungdao",
+    "chuagiacvien",
+    "congvienlethirieng",
+    "chuaphungson",
+    "hoiquannhiphu"
+  ],
+  "rows": [
+    {
+      "file": "vqa_dataset/data/new_test/baotanglichsu/os_2aadfda41444.jpg",
+      "label": "baotanglichsu",
+      "known": true,
+      "pred": "baotanglichsu",
+      "top5": [
+        "baotanglichsu",
+        "buudien",
+        "chobenthanh",
+        "dinhdoclap",
+        "langongbachieu"
+      ],
+      "score": 0.9411,
+      "margin": 0.1576,
+      "duplicate_of": null
+    },
+    {
+      "file": "vqa_dataset/data/new_test/baotanglichsu/os_7e30655f36e9.jpg",
+      "label": "baotanglichsu",
+      "known": true,
+      "pred": "baotanglichsu",
+      "top5": [
+        "baotanglichsu",
+        "chuagiacvien",
+        "langongbachieu",
+        "chobinhtay",
+        "chuaxaloi"
+      ],
+      "score": 1.1242,
+      "margin": 0.2949,
+      "duplicate_of": null
+    },
+    {
+      "file": "vqa_dataset/data/new_test/baotangmythuat/ov_7ee123ef-162.jpg",
+      "label": "baotangmythuat",
+      "known": true,
+      "pred": "baotangmythuat",
+      "top5": [
+        "baotangmythuat",
+        "baotangtphcm",
+        "khachsanrex",
+        "khachsancontinental",
+        "baotanglichsu"
+      ],
+      "score": 0.9728,
+      "margin": 0.1541,
+      "duplicate_of": null
+    },
+    {
+      "file": "vqa_dataset/data/new_test/baotangmythuat/ov_829c93c1-7a3.jpg",
+      "label": "baotangmythuat",
+      "known": true,
+      "pred": "baotangmythuat",
+      "top5": [
+        "baotangmythuat",
+        "baotanglichsu",
+        "baotangphununambo",
+        "baotangtphcm",
+        "bennharong"
+      ],
+      "score": 1.1844,
+      "margin": 0.3188,
+      "duplicate_of": null
+    },
+    {
+      "file": "vqa_dataset/data/new_test/baotangmythuat/ov_b707d79a-523.jpg",
+      "label": "baotangmythuat",
+      "known": false,
+      "pred": "baotangtphcm",
+      "top5": [
+        "baotangtphcm",
+        "baotangphununambo",
+        "baotangmythuat",
+        "dinhdoclap",
+        "baotangaodai"
+      ],
+      "score": 0.7,
+      "margin": 0.0158,
+      "duplicate_of": null
+    },
+    {
+      "file": "vqa_dataset/data/new_test/baotangtonducthang/os_26c081833b59.jpg",
+      "label": "baotangtonducthang",
+      "known": true,
+      "pred": "baotangtonducthang",
+      "top5": [
+        "baotangtonducthang",
+        "baotangchungtich",
+        "dinhdoclap",
+        "gasaigon",
+        "khachsanrex"
+      ],
+      "score": 1.1869,
+      "margin": 0.298,
+      "duplicate_of": null
+    },
+    {
+      "file": "vqa_dataset/data/new_test/baotangtonducthang/os_4198b3e2c421.jpg",
+      "label": "baotangtonducthang",
+      "known": true,
+      "pred": "baotangtonducthang",
+      "top5": [
+        "baotangtonducthang",
+        "baotangchungtich",
+        "bitexco",
+        "khachsanrex",
+        "gasaigon"
+      ],
+      "score": 1.1084,
+      "margin": 0.2757,
+      "duplicate_of": null
+    },
+    {
+      "file": "vqa_dataset/data/new_test/baotangtonducthang/os_ef0aadb847eb.jpg",
+      "label": "baotangtonducthang",
+      "known": true,
+      "pred": "baotangtonducthang",
+      "top5": [
+        "baotangtonducthang",
+        "baotangchungtich",
+        "khachsanrex",
+        "bitexco",
+        "dinhdoclap"
+      ],
+      "score": 1.1137,
+      "margin": 0.2383,
+      "duplicate_of": null
+    },
+    {
+      "file": "vqa_dataset/data/new_test/baotangtphcm/ov_5c42755d-dc6.jpg",
+      "label": "baotangtphcm",
+      "known": true,
+      "pred": "baotangtphcm",
+      "top5": [
+        "baotangtphcm",
+        "nhahat",
+        "baotanglichsu",
+        "bennharong",
+        "baotangmythuat"
+      ],
+      "score": 1.0712,
+      "margin": 0.1823,
+      "duplicate_of": null
+    },
+    {
+      "file": "vqa_dataset/data/new_test/baotangtphcm/ov_ec807618-d15.jpg",
+      "label": "baotangtphcm",
+      "known": true,
+      "pred": "baotangtphcm",
+      "top5": [
+        "baotangtphcm",
+        "dinhdoclap",
+        "baotangchungtich",
+        "khachsanrex",
+        "baotanglichsu"
+      ],
+      "score": 0.9309,
+      "margin": 0.0801,
+      "duplicate_of": null
+    },
+    {
+      "file": "vqa_dataset/data/new_test/baotangtphcm/ov_f434e767-241.jpg",
+      "label": "baotangtphcm",
+      "known": true,
+      "pred": "baotangtphcm",
+      "top5": [
+        "baotangtphcm",
+        "baotangmythuat",
+        "nhahat",
+        "baotangphununambo",
+        "dinhdoclap"
+      ],
+      "score": 0.9862,
+      "margin": 0.2412,
+      "duplicate_of": null
+    },
+    {
+      "file": "vqa_dataset/data/new_test/bitexco/ov_2cb0a3ea-a5e.jpg",
+      "label": "bitexco",
+      "known": true,
+      "pred": "bitexco",
+      "top5": [
+        "bitexco",
+        "landmark81",
+        "khachsancaravelle",
+        "caubason",
+        "congvienthuthiem"
+      ],
+      "score": 1.1435,
+      "margin": 0.3576,
+      "duplicate_of": null
+    },
+    {
+      "file": "vqa_dataset/data/new_test/bitexco/ov_f5f2a5d5-d67.jpg",
+      "label": "bitexco",
+      "known": true,
+      "pred": "bitexco",
+      "top5": [
+        "bitexco",
+        "landmark81",
+        "khachsancaravelle",
+        "benbachdang",
+        "caubason"
+      ],
+      "score": 1.1299,
+      "margin": 0.244,
+      "duplicate_of": null
+    },
+    {
+      "file": "vqa_dataset/data/new_test/bitexco/ov_f9a9d6d7-240.jpg",
+      "label": "bitexco",
+      "known": true,
+      "pred": "bitexco",
+      "top5": [
+        "bitexco",
+        "baotangtonducthang",
+        "khachsanrex",
+        "khachsancaravelle",
+        "khachsancontinental"
+      ],
+      "score": 1.0347,
+      "margin": 0.2642,
+      "duplicate_of": null
+    },
+    {
+      "file": "vqa_dataset/data/new_test/buudien/ov_4bb06af1-848.jpg",
+      "label": "buudien",
+      "known": false,
+      "pred": "buudien",
+      "top5": [
+        "buudien",
+        "nhahat",
+        "baotangtphcm",
+        "baotangmythuat",
+        "nhatho"
+      ],
+      "score": 0.7548,
+      "margin": 0.0096,
+      "duplicate_of": null
+    },
+    {
+      "file": "vqa_dataset/data/new_test/buudien/ov_60f09c6d-aac.jpg",
+      "label": "buudien",
+      "known": true,
+      "pred": "buudien",
+      "top5": [
+        "buudien",
+        "chobinhtay",
+        "chobenthanh",
+        "baotangmythuat",
+        "nhatho"
+      ],
+      "score": 1.1732,
+      "margin": 0.4481,
+      "duplicate_of": null
+    },
+    {
+      "file": "vqa_dataset/data/new_test/buudien/ov_9a33fd8a-8d5.jpg",
+      "label": "buudien",
+      "known": true,
+      "pred": "buudien",
+      "top5": [
+        "buudien",
+        "trusoubndtphcm",
+        "bennharong",
+        "baotangmythuat",
+        "nhahat"
+      ],
+      "score": 1.0698,
+      "margin": 0.1833,
+      "duplicate_of": null
+    },
+    {
+      "file": "vqa_dataset/data/new_test/caubason/ov_b5a9dc7f-371.jpg",
+      "label": "caubason",
+      "known": true,
+      "pred": "caubason",
+      "top5": [
+        "caubason",
+        "caumong",
+        "causanhsao",
+        "hoconrua",
+        "diadaocuchi"
+      ],
+      "score": 0.8633,
+      "margin": 0.1393,
+      "duplicate_of": null
+    },
+    {
+      "file": "vqa_dataset/data/new_test/causanhsao/ov_500f82e4-25f.jpg",
+      "label": "causanhsao",
+      "known": true,
+      "pred": "hobannguyet",
+      "top5": [
+        "hobannguyet",
+        "congvienthuthiem",
+        "kenhnhieuloc",
+        "caumong",
+        "landmark81"
+      ],
+      "score": 0.9988,
+      "margin": 0.0913,
+      "duplicate_of": null
+    },
+    {
+      "file": "vqa_dataset/data/new_test/causanhsao/ov_9a955891-2df.jpg",
+      "label": "causanhsao",
+      "known": false,
+      "pred": "causanhsao",
+      "top5": [
+        "causanhsao",
+        "caumong",
+        "caubason",
+        "kenhnhieuloc",
+        "damsen"
+      ],
+      "score": 0.7321,
+      "margin": 0.04,
+      "duplicate_of": null
+    },
+    {
+      "file": "vqa_dataset/data/new_test/causanhsao/ov_ab48aec4-e64.jpg",
+      "label": "causanhsao",
+      "known": false,
+      "pred": "kenhnhieuloc",
+      "top5": [
+        "kenhnhieuloc",
+        "causanhsao",
+        "benbachdang",
+        "caubason",
+        "hobannguyet"
+      ],
+      "score": 0.7642,
+      "margin": 0.0257,
+      "duplicate_of": null
+    },
+    {
+      "file": "vqa_dataset/data/new_test/chobenthanh/ov_883d2162-276.jpg",
+      "label": "chobenthanh",
+      "known": true,
+      "pred": "chobenthanh",
+      "top5": [
+        "chobenthanh",
+        "chobinhtay",
+        "thaocamvien",
+        "buudien",
+        "pholongden"
+      ],
+      "score": 0.9982,
+      "margin": 0.1033,
+      "duplicate_of": null
+    },
+    {
+      "file": "vqa_dataset/data/new_test/chobenthanh/ov_94ede1c4-c57.jpg",
+      "label": "chobenthanh",
+      "known": true,
+      "pred": "chobenthanh",
+      "top5": [
+        "chobenthanh",
+        "chobinhtay",
+        "khachsancontinental",
+        "buudien",
+        "gasaigon"
+      ],
+      "score": 0.9882,
+      "margin": 0.1912,
+      "duplicate_of": null
+    },
+    {
+      "file": "vqa_dataset/data/new_test/chobinhtay/ov_41bade41-c00.jpg",
+      "label": "chobinhtay",
+      "known": true,
+      "pred": "chobinhtay",
+      "top5": [
+        "chobinhtay",
+        "chotandinh",
+        "chobenthanh",
+        "dentranhungdao",
+        "suoitien"
+      ],
+      "score": 1.1439,
+      "margin": 0.3343,
+      "duplicate_of": null
+    },
+    {
+      "file": "vqa_dataset/data/new_test/chuagiaclam/ov_433670ae-0b8.jpg",
+      "label": "chuagiaclam",
+      "known": true,
+      "pred": "chuagiaclam",
+      "top5": [
+        "chuagiaclam",
+        "chuaphungson",
+        "chuagiacvien",
+        "chuaxaloi",
+        "chuangochoang"
+      ],
+      "score": 1.0926,
+      "margin": 0.1011,
+      "duplicate_of": null
+    },
+    {
+      "file": "vqa_dataset/data/new_test/chuagiaclam/ov_481ac835-653.jpg",
+      "label": "chuagiaclam",
+      "known": false,
+      "pred": "chuabathienhau",
+      "top5": [
+        "chuabathienhau",
+        "hoiquannhiphu",
+        "chuangochoang",
+        "hoiquanonlang",
+        "chuagiaclam"
+      ],
+      "score": 0.9242,
+      "margin": 0.0298,
+      "duplicate_of": null
+    },
+    {
+      "file": "vqa_dataset/data/new_test/chuangochoang/ov_da9fbf89-f15.jpg",
+      "label": "chuangochoang",
+      "known": true,
+      "pred": "chuangochoang",
+      "top5": [
+        "chuangochoang",
+        "hoiquannhiphu",
+        "hoiquanonlang",
+        "hoiquannghiaan",
+        "dentranhungdao"
+      ],
+      "score": 1.2147,
+      "margin": 0.245,
+      "duplicate_of": null
+    },
+    {
+      "file": "vqa_dataset/data/new_test/chuavinhnghiem/ov_9cbdbc66-fd5.jpg",
+      "label": "chuavinhnghiem",
+      "known": false,
+      "pred": "phodongy",
+      "top5": [
+        "phodongy",
+        "baotangtonducthang",
+        "chotandinh",
+        "suoitien",
+        "chobinhtay"
+      ],
+      "score": 0.7104,
+      "margin": 0.0296,
+      "duplicate_of": null
+    },
+    {
+      "file": "vqa_dataset/data/new_test/chuavinhnghiem/ov_bbada368-442.jpg",
+      "label": "chuavinhnghiem",
+      "known": true,
+      "pred": "chuavinhnghiem",
+      "top5": [
+        "chuavinhnghiem",
+        "vietnamquoctu",
+        "chuagiaclam",
+        "kenhnhieuloc",
+        "chuaxaloi"
+      ],
+      "score": 1.0895,
+      "margin": 0.1363,
+      "duplicate_of": null
+    },
+    {
+      "file": "vqa_dataset/data/new_test/congvientaodan/ov_94b74331-662.jpg",
+      "label": "congvientaodan",
+      "known": true,
+      "pred": "thaocamvien",
+      "top5": [
+        "thaocamvien",
+        "congvientaodan",
+        "congvienlethirieng",
+        "chuagiacvien",
+        "hoconrua"
+      ],
+      "score": 0.9419,
+      "margin": 0.0849,
+      "duplicate_of": null
+    },
+    {
+      "file": "vqa_dataset/data/new_test/damsen/os_c8cdf1b6454a.jpg",
+      "label": "damsen",
+      "known": false,
+      "pred": "suoitien",
+      "top5": [
+        "suoitien",
+        "damsen",
+        "thaocamvien",
+        "congvienlethirieng",
+        "congvientaodan"
+      ],
+      "score": 0.6939,
+      "margin": 0.0285,
+      "duplicate_of": null
+    },
+    {
+      "file": "vqa_dataset/data/new_test/damsen/os_e688fc3d8bf7.jpg",
+      "label": "damsen",
+      "known": false,
+      "pred": "suoitien",
+      "top5": [
+        "suoitien",
+        "damsen",
+        "congvienlethirieng",
+        "thaocamvien",
+        "hoconrua"
+      ],
+      "score": 0.8149,
+      "margin": 0.0129,
+      "duplicate_of": null
+    },
+    {
+      "file": "vqa_dataset/data/new_test/damsen/ov_082efd50-830.jpg",
+      "label": "damsen",
+      "known": false,
+      "pred": "congvientaodan",
+      "top5": [
+        "congvientaodan",
+        "congvienlethirieng",
+        "suoitien",
+        "thaocamvien",
+        "damsen"
+      ],
+      "score": 0.9031,
+      "margin": 0.0219,
+      "duplicate_of": null
+    },
+    {
+      "file": "vqa_dataset/data/new_test/diadaocuchi/ov_01db7357-c83.jpg",
+      "label": "diadaocuchi",
+      "known": true,
+      "pred": "diadaocuchi",
+      "top5": [
+        "diadaocuchi",
+        "rungsaccangio",
+        "thaocamvien",
+        "suoitien",
+        "congvienlethirieng"
+      ],
+      "score": 1.0775,
+      "margin": 0.2338,
+      "duplicate_of": null
+    },
+    {
+      "file": "vqa_dataset/data/new_test/diadaocuchi/ov_a9aaf206-5c6.jpg",
+      "label": "diadaocuchi",
+      "known": true,
+      "pred": "diadaocuchi",
+      "top5": [
+        "diadaocuchi",
+        "baotangchungtich",
+        "rungsaccangio",
+        "suoitien",
+        "congvienlethirieng"
+      ],
+      "score": 1.0631,
+      "margin": 0.1608,
+      "duplicate_of": null
+    },
+    {
+      "file": "vqa_dataset/data/new_test/dinhdoclap/ov_798e5b99-7be.jpg",
+      "label": "dinhdoclap",
+      "known": true,
+      "pred": "dinhdoclap",
+      "top5": [
+        "dinhdoclap",
+        "khachsanrex",
+        "khachsancontinental",
+        "baotangaodai",
+        "dentranhungdao"
+      ],
+      "score": 0.932,
+      "margin": 0.2467,
+      "duplicate_of": null
+    },
+    {
+      "file": "vqa_dataset/data/new_test/dinhdoclap/ov_8a3a2473-fa6.jpg",
+      "label": "dinhdoclap",
+      "known": true,
+      "pred": "dinhdoclap",
+      "top5": [
+        "dinhdoclap",
+        "khachsanrex",
+        "hobannguyet",
+        "khachsancontinental",
+        "baotangtonducthang"
+      ],
+      "score": 1.2097,
+      "margin": 0.3535,
+      "duplicate_of": null
+    },
+    {
+      "file": "vqa_dataset/data/new_test/gasaigon/ov_8a8b7b86-3d2.jpg",
+      "label": "gasaigon",
+      "known": true,
+      "pred": "gasaigon",
+      "top5": [
+        "gasaigon",
+        "chobenthanh",
+        "baotangchungtich",
+        "baotangtonducthang",
+        "chotandinh"
+      ],
+      "score": 1.0934,
+      "margin": 0.2947,
+      "duplicate_of": null
+    },
+    {
+      "file": "vqa_dataset/data/new_test/gasaigon/ov_abcace86-d21.jpg",
+      "label": "gasaigon",
+      "known": true,
+      "pred": "gasaigon",
+      "top5": [
+        "gasaigon",
+        "baotangchungtich",
+        "khachsanrex",
+        "dinhdoclap",
+        "baotangtonducthang"
+      ],
+      "score": 1.0821,
+      "margin": 0.2337,
+      "duplicate_of": null
+    },
+    {
+      "file": "vqa_dataset/data/new_test/gasaigon/ov_cbd741c4-d5d.jpg",
+      "label": "gasaigon",
+      "known": true,
+      "pred": "gasaigon",
+      "top5": [
+        "gasaigon",
+        "khachsancontinental",
+        "kenhnhieuloc",
+        "caumong",
+        "baotangchungtich"
+      ],
+      "score": 0.9254,
+      "margin": 0.3383,
+      "duplicate_of": null
+    },
+    {
+      "file": "vqa_dataset/data/new_test/hoconrua/ov_5d756f21-c99.jpg",
+      "label": "hoconrua",
+      "known": false,
+      "pred": "congvientaodan",
+      "top5": [
+        "congvientaodan",
+        "hoconrua",
+        "thaocamvien",
+        "congvienlethirieng",
+        "congviengiadinh"
+      ],
+      "score": 0.9844,
+      "margin": 0.0204,
+      "duplicate_of": null
+    },
+    {
+      "file": "vqa_dataset/data/new_test/hoconrua/ov_b46b48c0-ba1.jpg",
+      "label": "hoconrua",
+      "known": true,
+      "pred": "nguyenhue",
+      "top5": [
+        "nguyenhue",
+        "congvientaodan",
+        "hoconrua",
+        "benbachdang",
+        "kenhnhieuloc"
+      ],
+      "score": 0.893,
+      "margin": 0.0783,
+      "duplicate_of": null
+    },
+    {
+      "file": "vqa_dataset/data/new_test/hoiquanonlang/ov_2f5c01fb-8cb.jpg",
+      "label": "hoiquanonlang",
+      "known": true,
+      "pred": "hoiquanonlang",
+      "top5": [
+        "hoiquanonlang",
+        "chuangochoang",
+        "hoiquannhiphu",
+        "hoiquannghiaan",
+        "dentranhungdao"
+      ],
+      "score": 1.0976,
+      "margin": 0.0895,
+      "duplicate_of": null
+    },
+    {
+      "file": "vqa_dataset/data/new_test/kenhnhieuloc/ov_dd74954d-5c8.jpg",
+      "label": "kenhnhieuloc",
+      "known": false,
+      "pred": "kenhnhieuloc",
+      "top5": [
+        "kenhnhieuloc",
+        "damsen",
+        "thaocamvien",
+        "baotangaodai",
+        "rungsaccangio"
+      ],
+      "score": 0.8924,
+      "margin": 0.0326,
+      "duplicate_of": null
+    },
+    {
+      "file": "vqa_dataset/data/new_test/kenhnhieuloc/ov_ec1fd2e4-bef.jpg",
+      "label": "kenhnhieuloc",
+      "known": true,
+      "pred": "kenhnhieuloc",
+      "top5": [
+        "kenhnhieuloc",
+        "caumong",
+        "causanhsao",
+        "benbachdang",
+        "congvienthuthiem"
+      ],
+      "score": 0.952,
+      "margin": 0.1139,
+      "duplicate_of": null
+    },
+    {
+      "file": "vqa_dataset/data/new_test/khachsancaravelle/os_dec2ea00dba3.jpg",
+      "label": "khachsancaravelle",
+      "known": true,
+      "pred": "landmark81",
+      "top5": [
+        "landmark81",
+        "bitexco",
+        "khachsancaravelle",
+        "khachsanrex",
+        "nguyenhue"
+      ],
+      "score": 1.0418,
+      "margin": 0.1592,
+      "duplicate_of": null
+    },
+    {
+      "file": "vqa_dataset/data/new_test/khachsancaravelle/ov_3dc7d769-509.jpg",
+      "label": "khachsancaravelle",
+      "known": false,
+      "pred": "khachsancontinental",
+      "top5": [
+        "khachsancontinental",
+        "khachsanrex",
+        "benbachdang",
+        "nguyenhue",
+        "khachsancaravelle"
+      ],
+      "score": 0.8906,
+      "margin": 0.0382,
+      "duplicate_of": null
+    },
+    {
+      "file": "vqa_dataset/data/new_test/khachsancaravelle/ov_a75842b9-c60.jpg",
+      "label": "khachsancaravelle",
+      "known": true,
+      "pred": "khachsancaravelle",
+      "top5": [
+        "khachsancaravelle",
+        "khachsanrex",
+        "khachsancontinental",
+        "nguyenhue",
+        "landmark81"
+      ],
+      "score": 1.093,
+      "margin": 0.2185,
+      "duplicate_of": null
+    },
+    {
+      "file": "vqa_dataset/data/new_test/khachsancontinental/ov_21b3be5f-6f8.jpg",
+      "label": "khachsancontinental",
+      "known": false,
+      "pred": "khachsancontinental",
+      "top5": [
+        "khachsancontinental",
+        "khachsanrex",
+        "nguyenhue",
+        "baotangtphcm",
+        "buudien"
+      ],
+      "score": 1.0067,
+      "margin": 0.0541,
+      "duplicate_of": null
+    },
+    {
+      "file": "vqa_dataset/data/new_test/khachsancontinental/ov_a22b45bc-7ed.jpg",
+      "label": "khachsancontinental",
+      "known": true,
+      "pred": "khachsancontinental",
+      "top5": [
+        "khachsancontinental",
+        "khachsanrex",
+        "nguyenhue",
+        "khachsancaravelle",
+        "nhahat"
+      ],
+      "score": 1.1698,
+      "margin": 0.1699,
+      "duplicate_of": null
+    },
+    {
+      "file": "vqa_dataset/data/new_test/khachsancontinental/ov_a8f3515e-ea9.jpg",
+      "label": "khachsancontinental",
+      "known": false,
+      "pred": "khachsancontinental",
+      "top5": [
+        "khachsancontinental",
+        "nguyenhue",
+        "khachsanrex",
+        "phodongy",
+        "khachsancaravelle"
+      ],
+      "score": 0.8027,
+      "margin": 0.0248,
+      "duplicate_of": null
+    },
+    {
+      "file": "vqa_dataset/data/new_test/khachsanrex/ov_0f7fa1e0-6ea.jpg",
+      "label": "khachsanrex",
+      "known": false,
+      "pred": "khachsanrex",
+      "top5": [
+        "khachsanrex",
+        "khachsancaravelle",
+        "khachsancontinental",
+        "dinhdoclap",
+        "gasaigon"
+      ],
+      "score": 0.883,
+      "margin": 0.0299,
+      "duplicate_of": null
+    },
+    {
+      "file": "vqa_dataset/data/new_test/khachsanrex/ov_c9c34ac0-188.jpg",
+      "label": "khachsanrex",
+      "known": false,
+      "pred": "gasaigon",
+      "top5": [
+        "gasaigon",
+        "chobenthanh",
+        "benbachdang",
+        "khachsanrex",
+        "baotangtonducthang"
+      ],
+      "score": 0.7747,
+      "margin": 0.0276,
+      "duplicate_of": null
+    },
+    {
+      "file": "vqa_dataset/data/new_test/khachsanrex/ov_dcc0dc62-f1c.jpg",
+      "label": "khachsanrex",
+      "known": true,
+      "pred": "khachsanrex",
+      "top5": [
+        "khachsanrex",
+        "khachsancontinental",
+        "dinhdoclap",
+        "phodongy",
+        "chobenthanh"
+      ],
+      "score": 0.9513,
+      "margin": 0.0887,
+      "duplicate_of": null
+    },
+    {
+      "file": "vqa_dataset/data/new_test/landmark81/ov_16cadc73-422.jpg",
+      "label": "landmark81",
+      "known": true,
+      "pred": "landmark81",
+      "top5": [
+        "landmark81",
+        "bitexco",
+        "caubason",
+        "nguyenhue",
+        "cotcothungu"
+      ],
+      "score": 1.1183,
+      "margin": 0.2384,
+      "duplicate_of": null
+    },
+    {
+      "file": "vqa_dataset/data/new_test/landmark81/ov_50b88878-4c8.jpg",
+      "label": "landmark81",
+      "known": true,
+      "pred": "landmark81",
+      "top5": [
+        "landmark81",
+        "kenhnhieuloc",
+        "benbachdang",
+        "hobannguyet",
+        "bitexco"
+      ],
+      "score": 1.0191,
+      "margin": 0.2189,
+      "duplicate_of": null
+    },
+    {
+      "file": "vqa_dataset/data/new_test/landmark81/ov_f0e6eeeb-2a2.jpg",
+      "label": "landmark81",
+      "known": true,
+      "pred": "landmark81",
+      "top5": [
+        "landmark81",
+        "bitexco",
+        "benbachdang",
+        "kenhnhieuloc",
+        "nguyenhue"
+      ],
+      "score": 1.1822,
+      "margin": 0.322,
+      "duplicate_of": null
+    },
+    {
+      "file": "vqa_dataset/data/new_test/nguyenhue/ov_5e1833cb-19e.jpg",
+      "label": "nguyenhue",
+      "known": true,
+      "pred": "trusoubndtphcm",
+      "top5": [
+        "trusoubndtphcm",
+        "nguyenhue",
+        "nhahat",
+        "buudien",
+        "khachsancontinental"
+      ],
+      "score": 1.0165,
+      "margin": 0.0849,
+      "duplicate_of": null
+    },
+    {
+      "file": "vqa_dataset/data/new_test/nguyenhue/ov_9c6369f8-881.jpg",
+      "label": "nguyenhue",
+      "known": true,
+      "pred": "trusoubndtphcm",
+      "top5": [
+        "trusoubndtphcm",
+        "nguyenhue",
+        "chuabuulong",
+        "khachsancontinental",
+        "chobenthanh"
+      ],
+      "score": 1.0193,
+      "margin": 0.1211,
+      "duplicate_of": null
+    },
+    {
+      "file": "vqa_dataset/data/new_test/nhahat/ov_7088b4dc-b38.jpg",
+      "label": "nhahat",
+      "known": true,
+      "pred": "nhahat",
+      "top5": [
+        "nhahat",
+        "trusoubndtphcm",
+        "buudien",
+        "baotangtphcm",
+        "khachsancontinental"
+      ],
+      "score": 1.1375,
+      "margin": 0.2215,
+      "duplicate_of": null
+    },
+    {
+      "file": "vqa_dataset/data/new_test/nhahat/ov_b0b4bd63-341.jpg",
+      "label": "nhahat",
+      "known": true,
+      "pred": "nhahat",
+      "top5": [
+        "nhahat",
+        "trusoubndtphcm",
+        "baotangtphcm",
+        "buudien",
+        "bennharong"
+      ],
+      "score": 1.0792,
+      "margin": 0.2456,
+      "duplicate_of": null
+    },
+    {
+      "file": "vqa_dataset/data/new_test/nhahat/ov_bedf68b6-23e.jpg",
+      "label": "nhahat",
+      "known": true,
+      "pred": "nhahat",
+      "top5": [
+        "nhahat",
+        "buudien",
+        "trusoubndtphcm",
+        "baotangmythuat",
+        "baotangtphcm"
+      ],
+      "score": 1.1356,
+      "margin": 0.3502,
+      "duplicate_of": null
+    },
+    {
+      "file": "vqa_dataset/data/new_test/nhatho/ov_4e5af3d1-2fa.jpg",
+      "label": "nhatho",
+      "known": true,
+      "pred": "nhatho",
+      "top5": [
+        "nhatho",
+        "nhathotandinh",
+        "nhathochatam",
+        "nhathohuyensi",
+        "baotangmythuat"
+      ],
+      "score": 1.0419,
+      "margin": 0.1499,
+      "duplicate_of": null
+    },
+    {
+      "file": "vqa_dataset/data/new_test/nhatho/ov_7348c090-d07.jpg",
+      "label": "nhatho",
+      "known": true,
+      "pred": "nhatho",
+      "top5": [
+        "nhatho",
+        "nhathotandinh",
+        "nhathochatam",
+        "nhathohuyensi",
+        "nhathothuduc"
+      ],
+      "score": 1.262,
+      "margin": 0.2228,
+      "duplicate_of": null
+    },
+    {
+      "file": "vqa_dataset/data/new_test/nhatho/ov_8e0f3fe0-1e8.jpg",
+      "label": "nhatho",
+      "known": true,
+      "pred": "nhatho",
+      "top5": [
+        "nhatho",
+        "nhathotandinh",
+        "nhathohuyensi",
+        "nhathochatam",
+        "baotangmythuat"
+      ],
+      "score": 1.1759,
+      "margin": 0.1781,
+      "duplicate_of": null
+    },
+    {
+      "file": "vqa_dataset/data/new_test/nhathotandinh/ov_03561fa8-c50.jpg",
+      "label": "nhathotandinh",
+      "known": false,
+      "pred": "nhathotandinh",
+      "top5": [
+        "nhathotandinh",
+        "nhatho",
+        "buudien",
+        "nhahat",
+        "denmariamman"
+      ],
+      "score": 0.8605,
+      "margin": 0.0403,
+      "duplicate_of": null
+    },
+    {
+      "file": "vqa_dataset/data/new_test/nhathotandinh/ov_6b7c5c81-bca.jpg",
+      "label": "nhathotandinh",
+      "known": true,
+      "pred": "nhathochatam",
+      "top5": [
+        "nhathochatam",
+        "nhatho",
+        "nhathohuyensi",
+        "nhathotandinh",
+        "nhathothuduc"
+      ],
+      "score": 0.8987,
+      "margin": 0.0839,
+      "duplicate_of": null
+    },
+    {
+      "file": "vqa_dataset/data/new_test/nhathotandinh/ov_ebd8032f-c84.jpg",
+      "label": "nhathotandinh",
+      "known": true,
+      "pred": "nhatho",
+      "top5": [
+        "nhatho",
+        "nhathotandinh",
+        "nhathohuyensi",
+        "baotangmythuat",
+        "nhahat"
+      ],
+      "score": 0.9727,
+      "margin": 0.0809,
+      "duplicate_of": null
+    },
+    {
+      "file": "vqa_dataset/data/new_test/rungsaccangio/os_81144b85c14f.jpg",
+      "label": "rungsaccangio",
+      "known": false,
+      "pred": "rungsaccangio",
+      "top5": [
+        "rungsaccangio",
+        "diadaocuchi",
+        "congvienlethirieng",
+        "baotangchungtich",
+        "thaocamvien"
+      ],
+      "score": 0.9921,
+      "margin": 0.0268,
+      "duplicate_of": null
+    },
+    {
+      "file": "vqa_dataset/data/new_test/rungsaccangio/ov_5abd1d81-987.jpg",
+      "label": "rungsaccangio",
+      "known": true,
+      "pred": "rungsaccangio",
+      "top5": [
+        "rungsaccangio",
+        "diadaocuchi",
+        "thaocamvien",
+        "congvienlethirieng",
+        "hoconrua"
+      ],
+      "score": 1.1454,
+      "margin": 0.2523,
+      "duplicate_of": null
+    },
+    {
+      "file": "vqa_dataset/data/new_test/suoitien/ov_58a378ce-be9.jpg",
+      "label": "suoitien",
+      "known": true,
+      "pred": "suoitien",
+      "top5": [
+        "suoitien",
+        "hoiquannghiaan",
+        "damsen",
+        "hoiquanonlang",
+        "congvienlethirieng"
+      ],
+      "score": 1.0534,
+      "margin": 0.2206,
+      "duplicate_of": null
+    },
+    {
+      "file": "vqa_dataset/data/new_test/suoitien/ov_773e624a-29b.jpg",
+      "label": "suoitien",
+      "known": true,
+      "pred": "suoitien",
+      "top5": [
+        "suoitien",
+        "chuaphungson",
+        "dentranhungdao",
+        "hoiquannhiphu",
+        "hoiquannghiaan"
+      ],
+      "score": 1.0878,
+      "margin": 0.1791,
+      "duplicate_of": null
+    },
+    {
+      "file": "vqa_dataset/data/new_test/suoitien/ov_e8d71b98-dc9.jpg",
+      "label": "suoitien",
+      "known": true,
+      "pred": "suoitien",
+      "top5": [
+        "suoitien",
+        "congvienlethirieng",
+        "damsen",
+        "chuabuulong",
+        "congvienthuthiem"
+      ],
+      "score": 0.9363,
+      "margin": 0.1471,
+      "duplicate_of": null
+    },
+    {
+      "file": "vqa_dataset/data/new_test/thaocamvien/os_95b3efedaa75.jpg",
+      "label": "thaocamvien",
+      "known": false,
+      "pred": "baotanglichsu",
+      "top5": [
+        "baotanglichsu",
+        "namthiennhattru",
+        "langongbachieu",
+        "chuagiacvien",
+        "vietnamquoctu"
+      ],
+      "score": 0.9352,
+      "margin": 0.0036,
+      "duplicate_of": null
+    },
+    {
+      "file": "vqa_dataset/data/new_test/thaocamvien/os_cfd09c13e940.jpg",
+      "label": "thaocamvien",
+      "known": false,
+      "pred": "congvientaodan",
+      "top5": [
+        "congvientaodan",
+        "congvienlethirieng",
+        "congviengiadinh",
+        "thaocamvien",
+        "damsen"
+      ],
+      "score": 0.8167,
+      "margin": 0.0195,
+      "duplicate_of": null
+    },
+    {
+      "file": "vqa_dataset/data/new_test/thaocamvien/os_dcf7cb7249f8.jpg",
+      "label": "thaocamvien",
+      "known": false,
+      "pred": "langongbachieu",
+      "top5": [
+        "langongbachieu",
+        "dentranhungdao",
+        "chuaphungson",
+        "congvientaodan",
+        "chuagiacvien"
+      ],
+      "score": 0.8522,
+      "margin": 0.0139,
+      "duplicate_of": null
+    },
+    {
+      "file": "vqa_dataset/data/new_test/trusoubndtphcm/ov_1b72765b-b50.jpg",
+      "label": "trusoubndtphcm",
+      "known": true,
+      "pred": "trusoubndtphcm",
+      "top5": [
+        "trusoubndtphcm",
+        "nhahat",
+        "buudien",
+        "bennharong",
+        "khachsancontinental"
+      ],
+      "score": 1.206,
+      "margin": 0.2557,
+      "duplicate_of": null
+    },
+    {
+      "file": "vqa_dataset/data/new_test/trusoubndtphcm/ov_89cb58a6-407.jpg",
+      "label": "trusoubndtphcm",
+      "known": true,
+      "pred": "trusoubndtphcm",
+      "top5": [
+        "trusoubndtphcm",
+        "buudien",
+        "nhahat",
+        "baotangtphcm",
+        "khachsancontinental"
+      ],
+      "score": 0.9924,
+      "margin": 0.175,
+      "duplicate_of": null
+    },
+    {
+      "file": "vqa_dataset/data/new_test/trusoubndtphcm/ov_f292bbc2-f67.jpg",
+      "label": "trusoubndtphcm",
+      "known": true,
+      "pred": "trusoubndtphcm",
+      "top5": [
+        "trusoubndtphcm",
+        "buudien",
+        "nhahat",
+        "nguyenhue",
+        "bennharong"
+      ],
+      "score": 1.2481,
+      "margin": 0.3381,
+      "duplicate_of": null
+    }
+  ]
+}

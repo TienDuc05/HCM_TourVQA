@@ -1,20 +1,10 @@
-"""
-recog_common.py — Phần dùng chung cho calibrate_recognition_thresholds.py và
-evaluate_landmark_50.py: đọc split, liệt kê ảnh unknown, trích đặc trưng CLIP
-có cache, kiểm tra rò rỉ.
-
-Cache đặc trưng (artifacts/features_<tên>.npz) lưu vector điểm THÔ của từng
-ảnh (cosine với từng ảnh Reference + cosine với prompt của 50 địa danh). Nhờ
-đó chạy lại calibrate/evaluate, hoặc so sánh luật cũ và mới, không phải chạy
-CLIP lần nữa. Cache tự bỏ khi index, model CLIP hoặc danh sách ảnh thay đổi.
-"""
-
 import hashlib
 import importlib.metadata
 import inspect
 import json
 import marshal
 import os
+import io
 import sys
 from pathlib import Path
 
@@ -32,16 +22,15 @@ ARTIFACTS = ROOT / "artifacts"
 
 
 def ensure_utf8():
-    """Windows cp1252 không in được tiếng Việt khi output bị chuyển hướng."""
     for stream in (sys.stdout, sys.stderr):
         try:
-            stream.reconfigure(encoding="utf-8", errors="replace")
+            if isinstance(stream, io.TextIOWrapper):
+                stream.reconfigure(encoding="utf-8", errors="replace")
         except Exception:
             pass
 
 
 def split_rows(split, landmarks):
-    """[(chỉ số lớp, Path ảnh)] của một tập trong split_manifest.json."""
     if not SPLIT_PATH.exists():
         return []
     data = json.loads(SPLIT_PATH.read_text(encoding="utf-8"))
@@ -56,7 +45,6 @@ def split_rows(split, landmarks):
 
 
 def _file_signature(path, *, content=False):
-    """Index files use their contents; large model files use nanosecond metadata."""
     path = Path(path)
     if not path.is_file():
         return (str(path.resolve()), None)
@@ -73,7 +61,6 @@ def _file_signature(path, *, content=False):
 
 
 def _model_signature(model_id, root):
-    """Fingerprint local weights/processors and already downloaded HF snapshots."""
     if not model_id:
         return []
     source = Path(model_id)
@@ -99,17 +86,14 @@ def _model_signature(model_id, root):
 
 
 def feature_environment_fingerprint(engine):
-    """Cache identity independent of the legacy calibration/index fingerprint.
-
-    Index contents, local model metadata, preprocessing and class prompts all
-    affect the raw features. No model loading or network access is needed.
-    """
     root = Path(engine.ROOT)
     source = []
     for name in ("prepare_image", "clip_image_embedding", "retrieval_embedding",
                  "landmark_prompts", "clip_landmark_prototypes", "recognition_features"):
         func = getattr(engine, name, None)
         try:
+            if func is None:
+                raise TypeError(name)
             code = inspect.getsource(func)
         except (OSError, TypeError):
             bytecode = getattr(func, "__code__", None)
@@ -137,8 +121,7 @@ def feature_environment_fingerprint(engine):
 
 def _cache_key(paths, index_fp, clip_model, feature_fp=None, labels=None):
     if feature_fp is None:
-        # Keep existing three-argument callers safe, including recognition-head comparisons.
-        import ai_engine
+        from hcm_tourvqa import ai_engine
         feature_fp = feature_environment_fingerprint(ai_engine)
     h = hashlib.sha1()
     h.update(f"features-v2|{index_fp}|{clip_model}|{feature_fp}".encode("utf-8"))
@@ -150,13 +133,9 @@ def _cache_key(paths, index_fp, clip_model, feature_fp=None, labels=None):
 
 
 def extract_features(items, cache_name, use_cache=True, label=""):
-    """items: [(nhãn, Path)] với nhãn = chỉ số lớp, hoặc -1 cho ảnh unknown.
-
-    Trả về dict: Z (n, C), SIMS (n, N_ref) hoặc None, y (n,), files, errors.
-    """
-    import ai_engine
+    from hcm_tourvqa import ai_engine
     from PIL import Image
-    from recognition_core import index_fingerprint
+    from hcm_tourvqa.recognition_core import index_fingerprint
 
     idx = ai_engine.load_image_index()
     index_fp = index_fingerprint(ai_engine.INDEX_META_PATH) if idx is not None else "no-index"
@@ -183,14 +162,14 @@ def extract_features(items, cache_name, use_cache=True, label=""):
             with Image.open(p) as im:
                 f = ai_engine.recognition_features(im)
         except RuntimeError:
-            raise  # lỗi nạp PyTorch/CLIP: dừng ngay, không SKIP từng ảnh
+            raise
         except Exception as exc:
             errors.append({"file": str(p), "error": str(exc)})
             continue
         Z.append(f["z"])
         SIMS.append(f["sims"] if f["sims"] is not None else np.zeros(0))
         ys.append(y)
-        files.append(str(Path(p).resolve().relative_to(ROOT)).replace("\\", "/"))  # V5.39: nhận cả đường dẫn tương đối
+        files.append(str(Path(p).resolve().relative_to(ROOT)).replace("\\", "/"))
         if i % 25 == 0 or i == len(items):
             print(f"  [{label}] {i}/{len(items)} ảnh")
 
@@ -206,13 +185,11 @@ def extract_features(items, cache_name, use_cache=True, label=""):
             "files": files, "errors": errors}
 
 
-CROSSFIT_FOLDS = 5     # V5.28: ảnh Validation nằm trong index -> chấm chéo 5 phần
-CROSSFIT_DUP = 0.92    # ảnh Validation gần trùng nhau (cosine > ngưỡng) luôn cùng một phần
+CROSSFIT_FOLDS = 5
+CROSSFIT_DUP = 0.92
 
 
 def crossfit_folds(sims_vv, y):
-    """Chia ảnh Validation vào CROSSFIT_FOLDS phần: nhóm ảnh gần trùng (union-find trên cosine
-    giữa các ảnh Validation), xếp nhóm theo (lớp, thứ tự) rồi chia xoay vòng."""
     m = len(y)
     par = list(range(m))
 
@@ -236,23 +213,15 @@ def crossfit_folds(sims_vv, y):
 
 
 def retrieval_R(feats):
-    """Ma trận điểm truy hồi theo lớp (n, C) từ ma trận sims đã lưu.
-
-    V5.28: index có thể chứa cả ảnh Validation (build_image_index mặc định). Ảnh nào của `feats`
-    nằm trong index thì được chấm CHÉO: bỏ các cột Validation cùng phần với nó (gồm chính nó),
-    để không tự khớp với mình — ước lượng đúng cho ảnh mới. Ảnh Test / ảnh lạ không nằm trong index
-    nên không đổi."""
-    import ai_engine
-    from recognition_core import retrieval_matrix
+    from hcm_tourvqa import ai_engine
+    from hcm_tourvqa.recognition_core import retrieval_matrix
     idx = ai_engine.load_image_index()
     if feats["SIMS"] is None or idx is None:
         return None
     n = len(ai_engine.LANDMARKS)
     _, meta, labels = idx
-    # V5.11: ảnh lớp nền mang nhãn n -> R thêm một cột cuối (xem recognition_core)
     n_cols = n + 1 if (labels == n).any() else n
     R, _, _ = retrieval_matrix(feats["SIMS"], labels, n_cols)
-    # cột của ảnh GỐC (không phải góc nhìn tăng cường V5.30) -> chia phần; mọi cột của ảnh -> loại
     col_of = {m["file"]: c for c, m in enumerate(meta) if m.get("split") == "validation" and not m.get("view")}
     all_cols = {}
     for c, m in enumerate(meta):
@@ -265,7 +234,6 @@ def retrieval_R(feats):
     val_cols = np.array(sorted(col_of.values()))
     pos = {c: k for k, c in enumerate(val_cols)}
     file_at = {c: m["file"] for c, m in enumerate(meta)}
-    # cosine giữa các ảnh Validation = các cột Validation (ảnh gốc) của chính các dòng này
     sims_vv = np.full((len(val_cols), len(val_cols)), -1.0)
     for i, c in zip(rows, cols):
         sims_vv[pos[c]] = feats["SIMS"][i, val_cols]
@@ -281,8 +249,7 @@ def retrieval_R(feats):
 
 
 def unknown_split_report():
-    """In số ảnh ở hai tập unknown và kiểm tra chồng lấn địa danh."""
-    from recognition_core import unknown_files, unknown_group, unknown_overlap
+    from hcm_tourvqa.recognition_core import unknown_files, unknown_group, unknown_overlap
     v = unknown_files(UNKNOWN_VAL)
     t = unknown_files(UNKNOWN_TEST)
     overlap = unknown_overlap(UNKNOWN_VAL, UNKNOWN_TEST)
@@ -293,3 +260,4 @@ def unknown_split_report():
         "test_landmarks": len({unknown_group(p) for p in t}),
         "overlap": overlap,
     }
+

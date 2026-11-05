@@ -1,27 +1,27 @@
 {
   "landmark81": {
     "landmark": "Landmark 81",
-    "last_verified": "2026-08-24",
+    "last_verified": "2026-10-19",
     "facts": {
       "access": {
-        "answer": "Có. Bạn có thể vào khu trung tâm thương mại Vincom Center Landmark 81. Nếu muốn lên Landmark 81 SkyView ở các tầng 79–81, bạn cần mua vé tại quầy SkyView ở tầng B1, qua cổng kiểm soát rồi đi thang máy được chỉ định lên tầng 79; từ đó có thể tiếp tục tham quan các tầng SkyView phía trên. Các khu căn hộ, khách sạn và văn phòng không phải khu tham quan tự do.",
-        "source_title": "Vincom Center Landmark 81 / Landmark 81 SkyView",
-        "source_url": "https://vincom.com.vn/store/landmark-81-skyview"
+        "answer": "Có. Khu trung tâm thương mại Vincom Center Landmark 81 (từ tầng hầm B1 đến tầng 5) vào tự do như một trung tâm mua sắm. Đài quan sát Landmark 81 SkyView ở các tầng 79–81 cần mua vé riêng. Các khu căn hộ, khách sạn và văn phòng không phải khu tham quan tự do.",
+        "source_title": "Vincom Center Landmark 81 — giới thiệu",
+        "source_url": "https://vincom.com.vn/vincom-center-landmark-81/gioi-thieu"
       },
       "ticket": {
-        "answer": "Landmark 81 SkyView là khu tham quan có vé riêng. Theo bảng giá hiện tại của Vincom, vé tham quan ngày thường là 300.000 đồng cho khách cao trên 1,4 m và 150.000 đồng cho trẻ dưới 1,4 m; thứ Bảy, Chủ nhật và ngày lễ là 500.000 đồng và 250.000 đồng tương ứng. Giá có thể thay đổi theo thời điểm nên nên kiểm tra lại trước khi đi.",
-        "source_title": "Landmark 81 SkyView - Vincom",
-        "source_url": "https://vincom.com.vn/store/landmark-81-skyview"
+        "answer": "Landmark 81 SkyView (tầng 79–81) là khu tham quan có vé riêng. Giá tham khảo theo mia.vn: thứ Hai–thứ Sáu 150.000–300.000đ/người, thứ Bảy, Chủ nhật và ngày lễ 250.000–500.000đ/người tuỳ loại vé. Trang Vincom hiện không còn công bố bảng giá, nên bạn nên kiểm tra tại quầy vé SkyView trước khi mua.",
+        "source_title": "mia.vn — Landmark 81 có gì chơi? (giá tham khảo)",
+        "source_url": "https://mia.vn/cam-nang-du-lich/landmark-81-co-gi-choi-18985"
       },
       "opening_hours": {
-        "answer": "Khu trung tâm thương mại Vincom Center Landmark 81 hiện mở khoảng 10:00–22:00 từ thứ Hai đến thứ Sáu và 09:30–22:00 vào thứ Bảy, Chủ nhật. Riêng SkyView có lịch hoạt động riêng; trang Vincom hiện công bố giờ hoạt động ngày thường là 10:00–21:30. Bạn nên kiểm tra lại lịch SkyView trước khi đến.",
+        "answer": "Khu trung tâm thương mại Vincom Center Landmark 81 hiện mở khoảng 10:00–22:00 từ thứ Hai đến thứ Sáu và 09:30–22:00 vào thứ Bảy, Chủ nhật. Riêng SkyView có lịch hoạt động riêng, bạn nên kiểm tra trước khi đến.",
         "source_title": "Vincom Center Landmark 81 / Landmark 81 SkyView",
         "source_url": "https://vincom.com.vn/vincom-center-landmark-81/gioi-thieu"
       },
       "visit": {
         "answer": "Có thể tham quan Landmark 81 theo hai mức: khu trung tâm thương mại ở các tầng công cộng có thể vào như một trung tâm mua sắm bình thường; nếu muốn trải nghiệm tầm nhìn trên cao thì mua vé Landmark 81 SkyView. SkyView nằm ở các tầng cao nhất 79–81, có khu quan sát thành phố và các trải nghiệm dành cho khách tham quan.",
-        "source_title": "Landmark 81 SkyView - Vincom",
-        "source_url": "https://vincom.com.vn/store/landmark-81-skyview"
+        "source_title": "Vincom Center Landmark 81 — giới thiệu",
+        "source_url": "https://vincom.com.vn/vincom-center-landmark-81/gioi-thieu"
       }
     }
   },
@@ -102,10 +102,10 @@
   },
   "thaocamvien": {
     "landmark": "Thảo Cầm Viên Sài Gòn",
-    "last_verified": "2026-09-03",
+    "last_verified": "2026-10-19",
     "facts": {
       "opening_hours": {
-        "answer": "Thảo Cầm Viên mở cửa tất cả các ngày kể cả lễ Tết, khung giờ tham quan chính khoảng 7h00 đến 17h00-18h30 (một số nguồn ghi 17h30); riêng 5h00-6h30/6h45 sáng dành cho người dân vào tập thể dục, dưỡng sinh.",
+        "answer": "Thảo Cầm Viên mở cửa tất cả các ngày, kể cả lễ Tết. Khung giờ tham quan chính 7:00–17:30; 5:00–6:30 sáng dành cho người dân vào tập thể dục, dưỡng sinh.",
         "source_title": "Giá vé Thảo Cầm Viên Sài Gòn cập nhật mới nhất 2026 - Vietair",
         "source_url": "https://vietair.com.vn/du-lich-trong-nuoc/gia-ve-thao-cam-vien.html"
       },
@@ -228,12 +228,12 @@
   },
   "nhahat": {
     "landmark": "Nhà hát Thành phố Hồ Chí Minh",
-    "last_verified": "2026-09-27",
+    "last_verified": "2026-10-19",
     "facts": {
       "ticket": {
-        "answer": "Nhà hát Thành phố không bán vé tham quan tự do như bảo tàng; vé bán theo từng suất biểu diễn (giá tuỳ chương trình), mua tại quầy vé của nhà hát hoặc qua đơn vị tổ chức. Bạn có thể ngắm và chụp ảnh mặt tiền miễn phí.",
-        "source_title": "Các trang hướng dẫn du lịch (chưa có trang chính thức công bố giá chung)",
-        "source_url": "https://www.vietnamairlines.com/us/vi/plan-book/travel/travel-guide/nha-hat-thanh-pho-ho-chi-minh"
+        "answer": "Nhà hát Thành phố không bán vé tham quan tự do như bảo tàng; vé bán theo từng suất biểu diễn (giá tuỳ chương trình), mua tại quầy vé hoặc trên website của nhà hát. Bạn có thể ngắm và chụp ảnh mặt tiền miễn phí.",
+        "source_title": "Vinpearl — Nhà hát Thành phố (cẩm nang du lịch)",
+        "source_url": "https://vinpearl.com/vi/nha-hat-thanh-pho-lac-vao-the-gioi-nghe-thuat-mong-mo-giua-sai-gon"
       }
     }
   },
@@ -339,7 +339,7 @@
     "last_verified": "2026-09-27",
     "facts": {
       "ticket": {
-        "answer": "Cầu Ba Son là cầu giao thông, không bán vé — bạn có thể đến tự do. Cầu dành cho xe; người đi bộ nên ngắm từ hai bờ sông.",
+        "answer": "Cầu Ba Son là cầu giao thông, không bán vé — bạn có thể đến tự do. Cầu đẹp nhất khi ngắm từ hai bờ sông, nhất là buổi tối khi lên đèn.",
         "source_title": "Quy tắc chung theo loại địa điểm (không phải nguồn chính thức riêng của địa danh)",
         "source_url": ""
       }

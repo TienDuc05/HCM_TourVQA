@@ -22,7 +22,7 @@
       "n": 100
     },
     "deployed": {
-      "hit@1": 0.88,
+      "hit@1": 0.89,
       "hit@3": null,
       "mrr": null,
       "n": 100
@@ -103,7 +103,7 @@
         "n": 32
       },
       "mo_ta": {
-        "hit@1": 0.881,
+        "hit@1": 0.9048,
         "hit@3": null,
         "mrr": null,
         "n": 42
@@ -328,9 +328,9 @@
       "rank_lexical": 1,
       "rank_semantic": 1,
       "rank_hybrid": 1,
-      "deployed_source": "semantic_rag_local",
-      "deployed_correct": false,
-      "deployed_matched_question": "Chiều cao của Landmark 81 là bao nhiêu?"
+      "deployed_source": "fast_lexical_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Toà nhà có bao nhiêu tầng?"
     },
     {
       "id": "h018",
@@ -1173,9 +1173,9 @@
       "rank_lexical": 1,
       "rank_semantic": 2,
       "rank_hybrid": 1,
-      "deployed_source": "semantic_rag_local",
+      "deployed_source": "needs_external",
       "deployed_correct": false,
-      "deployed_matched_question": "Năm 1878 người Pháp đã xây gì tại đây?"
+      "deployed_matched_question": null
     },
     {
       "id": "h083",
@@ -1414,10 +1414,10 @@
   ],
   "deployed_sources": {
     "fast_intent_qa": 38,
-    "semantic_rag_local": 30,
-    "fast_lexical_qa": 27,
+    "semantic_rag_local": 28,
+    "fast_lexical_qa": 28,
     "fast_direct_fact": 3,
-    "needs_external": 1,
+    "needs_external": 2,
     "visual_route": 1
   },
   "out_of_kb": {
@@ -1428,8 +1428,8 @@
     "false_answers": 3,
     "false_answer_rate": 0.0035,
     "by_source": {
-      "needs_external": 749,
-      "verified_practical_kb": 116,
+      "needs_external": 709,
+      "verified_practical_kb": 156,
       "semantic_rag_local": 3
     },
     "by_question": {

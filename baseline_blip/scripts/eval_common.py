@@ -1,39 +1,4 @@
-"""
-eval_common.py — dữ liệu và cách chấm DÙNG CHUNG cho baseline BLIP (giai đoạn 1)
-và hệ thống chính (giai đoạn 2), để hai bên được đo trên CÙNG cặp (ảnh, câu hỏi)
-và chấm bằng CÙNG một hàm.
-
-Chia dữ liệu (giống hệt hệ thống chính — vqa_dataset/data/metadata/split_manifest.json):
-  - Huấn luyện : ảnh Reference của 50 địa danh × câu hỏi trong kho Q&A
-                 (vqa_dataset.json + cách hỏi khác qa_alt_questions.json — hệ thống
-                 chính cũng dùng đúng hai nguồn này làm khoá tra cứu).
-  - Chọn mô hình (dev): ảnh Validation × qa_eval_paraphrase.json (212 câu diễn đạt lại).
-  - Báo cáo (test)    : ảnh Test × qa_eval_heldout_v516.json (100 câu giữ riêng) — chạy
-                        MỘT lần với checkpoint đã chọn, không dùng để chỉnh gì.
-
-Vì sao KHÔNG chia theo địa danh như bản baseline cũ (split_dataset.py): câu hỏi ở đây
-là kiến thức riêng của từng địa danh ("Chợ Bến Thành xây năm nào?"). Địa danh không có
-trong tập huấn luyện thì không mô hình nào trả lời được — kết quả ≈ 0 do cách chia,
-không nói gì về mô hình. Hệ thống chính cũng "biết" cả 50 địa danh (ảnh Reference +
-kho Q&A), nên so sánh công bằng là: cùng biết 50 địa danh, cùng thử trên ẢNH CHƯA THẤY
-và CÂU HỎI DIỄN ĐẠT KHÁC.
-
-Cách chấm (mọi so sánh đều không dấu, không phân biệt hoa thường, bỏ dấu câu — tokenizer
-tiếng Anh của BLIP bỏ dấu tiếng Việt nên câu sinh ra không có dấu):
-  - contains_gold   : câu trả lời chứa NGUYÊN VĂN đáp án gold. ĐỘ ĐO CHUNG cho cả hai hệ
-                      thống (chặt, đối xứng).
-  - nearest_correct : câu trả lời được quy về đáp án GẦN NHẤT trong 303 đáp án của kho
-                      (token-F1); đúng nếu đáp án gần nhất là đáp án gold. CHỈ dùng cho BLIP
-                      (câu sinh ngắn, một ý) — mức chấm DỄ DÃI với baseline: không cần chép
-                      đúng nguyên văn. Không áp dụng được cho hệ thống chính: nó trả đáp án
-                      trong kho KÈM ngữ cảnh (trung vị 41 từ, vd "Quận 1." -> "Dinh Độc Lập nằm
-                      tại Quận 1, … do kiến trúc sư Ngô Viết Thụ thiết kế."), nên đáp án "gần
-                      nhất" theo token-F1 thường là một câu khác trùng phần ngữ cảnh.
-  - token_f1, rouge_l : độ trùng từ với đáp án gold (mềm, tham khảo; phạt câu dài).
-Hệ thống chính còn được chấm theo tiêu chí của scripts/evaluate_qa_retrieval.py (cấu hình
-D): câu Q&A được chọn là gold (và đúng địa danh).
-"""
-
+from typing import Any
 import json
 import re
 import unicodedata
@@ -56,7 +21,6 @@ ARTIFACTS = ROOT / "artifacts"
 
 IMAGE_EXT = {".jpg", ".jpeg", ".png", ".webp", ".bmp"}
 
-# Câu hỏi chung cho ảnh NGOÀI 50 địa danh (không có đáp án đúng — hành vi đúng là từ chối).
 UNKNOWN_QUESTIONS = [
     "Đây là địa danh nào?",
     "Công trình này được xây dựng năm nào?",
@@ -69,24 +33,17 @@ def _read(path):
 
 
 def norm(text):
-    """Không dấu, chữ thường, bỏ dấu câu ('đ' -> 'd'). Dùng cho MỌI phép so sánh."""
     t = unicodedata.normalize("NFD", (text or "").lower().replace("đ", "d"))
     t = "".join(ch for ch in t if unicodedata.category(ch) != "Mn")
     t = re.sub(r"[^a-z0-9\s]", " ", t)
     return " ".join(t.split())
 
 
-# ---------------------------------------------------------------------------
-# Kho Q&A, ảnh, cặp (ảnh, câu hỏi)
-# ---------------------------------------------------------------------------
-
 def load_landmarks():
     return _read(LANDMARKS_PATH)
 
 
 def load_kb():
-    """qa_id -> {landmark_id, question, answer, category, variants}. variants = câu hỏi
-    gốc + các cách hỏi khác (qa_alt_questions.json)."""
     name_to_id = {x["landmark"]: x["id"] for x in load_landmarks()}
     alt = _read(ALT_PATH).get("items", {})
     kb = {}
@@ -106,13 +63,10 @@ def load_kb():
 
 
 def image_split():
-    """landmark_id -> {"reference": [...], "validation": [...], "test": [...]} (đường dẫn tương đối ROOT)."""
     return _read(SPLIT_PATH)["classes"]
 
 
 def build_pairs(split_name, questions_path):
-    """Mỗi ảnh của tập `split_name` ghép với MỌI câu hỏi (của file questions_path) thuộc
-    cùng địa danh. Thứ tự cố định để hai hệ thống chạy trên cùng danh sách."""
     by_lid = defaultdict(list)
     for it in _read(questions_path)["items"]:
         by_lid[it["landmark_id"]].append(it)
@@ -143,8 +97,6 @@ def build_unknown_pairs():
 
 
 def build_out_of_kb_pairs():
-    """14 câu hỏi thực tế (vé, gửi xe, quy định...) mà kho không có đáp án × ảnh Test ĐẦU
-    TIÊN của mỗi địa danh có ảnh Test. Hành vi đúng: không tự trả lời bằng kho Q&A."""
     qs = _read(OUT_OF_KB_PATH)["questions"]
     pairs = []
     for lid, c in image_split().items():
@@ -161,17 +113,12 @@ _ALIASES = None
 
 
 def landmark_mentions(text):
-    """Các địa danh (trong 50) được nhắc tên trong câu trả lời (không dấu, theo ranh giới từ)."""
     global _ALIASES
     if _ALIASES is None:
         _ALIASES = {lid: [norm(n) for n in names] for lid, names in _read(ALIASES_PATH)["aliases"].items()}
     t = f" {norm(text)} "
     return [lid for lid, names in _ALIASES.items() if any(f" {n} " in t for n in names)]
 
-
-# ---------------------------------------------------------------------------
-# Chấm điểm
-# ---------------------------------------------------------------------------
 
 def token_f1(a, b):
     ta, tb = a.split(), b.split()
@@ -220,7 +167,6 @@ class Grader:
         best, best_texts = self.nearest(p)
         return {
             "abstained": False,
-            # đáp án gần nhất phải là gold, và không hoà với đáp án KHÁC gold
             "nearest_correct": best > 0 and best_texts <= gold,
             "contains_gold": any(f" {g} " in f" {p} " for g in gold),
             "exact": p in gold,
@@ -232,7 +178,7 @@ class Grader:
 
 def summarize(rows, keys=("contains_gold", "nearest_correct", "exact", "token_f1", "rouge_l", "abstained")):
     n = len(rows)
-    out = {"n": n}
+    out: dict[str, Any] = {"n": n}
     for k in keys:
         out[k] = round(sum(float(r[k]) for r in rows) / n, 4) if n else None
     by_cat = defaultdict(list)
@@ -255,3 +201,4 @@ def write_jsonl(path, rows):
 def read_jsonl(path):
     with Path(path).open(encoding="utf-8") as f:
         return [json.loads(line) for line in f if line.strip()]
+

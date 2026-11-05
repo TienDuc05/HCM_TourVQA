@@ -2884,8 +2884,8 @@
     "false_answers": 3,
     "false_answer_rate": 0.0035,
     "by_source": {
-      "needs_external": 749,
-      "verified_practical_kb": 116,
+      "needs_external": 709,
+      "verified_practical_kb": 156,
       "semantic_rag_local": 3
     },
     "by_question": {

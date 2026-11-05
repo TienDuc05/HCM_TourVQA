@@ -1,17 +1,5 @@
-"""
-check_new_landmarks_qa.py — Kiểm tra nhanh hỏi-đáp của 12 địa danh V5.34 qua đúng luồng web
-(evaluate_qa_retrieval.run_deployed: luật/từ vựng -> RAG ngữ nghĩa, dừng trước tra mạng).
-
-  (1) 168 câu hỏi NGUYÊN VĂN trong kho -> phải trả đúng câu trả lời (kiểm tra nạp dữ liệu)
-  (2) 24 câu DIỄN ĐẠT LẠI (2/địa danh, viết 8/10 trước khi chạy). Người viết cũng là người soạn
-      kho -> chỉ là phép thử nhanh, KHÔNG phải tập held-out độc lập như qa_eval_heldout_v516.
-
-    python scripts/check_new_landmarks_qa.py
-    python scripts/check_new_landmarks_qa.py --version v535   (6 địa danh V5.35 + hỏi–đáp bổ sung
-                                                               cho 10 địa danh cũ; 18 câu diễn đạt lại)
-"""
-
 import json
+import io
 import sys
 from pathlib import Path
 
@@ -19,15 +7,15 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 for _s in (sys.stdout, sys.stderr):
     try:
-        _s.reconfigure(encoding="utf-8", errors="replace")
+        if isinstance(_s, io.TextIOWrapper):
+            _s.reconfigure(encoding="utf-8", errors="replace")
     except Exception:
         pass
 
-from evaluate_qa_retrieval import run_deployed, deployed_is_correct  # noqa: E402
+from evaluate_qa_retrieval import run_deployed, deployed_is_correct
 
 META = Path(__file__).resolve().parents[1] / "vqa_dataset" / "data" / "metadata"
 
-# (id địa danh, câu diễn đạt lại, câu hỏi gốc trong kho có đáp án đúng)
 PARAPHRASES = [
     ("dentranhungdao", "Đền này xây năm bao nhiêu?", "Đền được xây dựng năm nào?"),
     ("dentranhungdao", "Tượng Đức Thánh Trần trong đền làm bằng gì, cao bao nhiêu?", "Tượng Trần Hưng Đạo trong đền như thế nào?"),
@@ -55,7 +43,6 @@ PARAPHRASES = [
     ("rungsaccangio", "Ở rừng có những con vật gì nổi bật?", "Động vật nổi bật ở Rừng Sác là gì?"),
 ]
 
-# V5.35 (viết 8/10 trước khi chạy): 2 câu/địa danh mới + 6 câu cho hỏi–đáp bổ sung của địa danh cũ
 PARAPHRASES_V535 = [
     ("truonglehongphong", "Trường này có từ năm nào?", "Trường được thành lập năm nào?"),
     ("truonglehongphong", "Kiến trúc trường theo phong cách gì?", "Kiến trúc của trường có gì đặc biệt?"),
@@ -73,14 +60,12 @@ PARAPHRASES_V535 = [
     ("nhatho", "Hai tháp chuông nhà thờ cao mấy mét?", "Tháp chuông nhà thờ cao bao nhiêu?"),
     ("chobenthanh", "Tên Bến Thành có nghĩa là gì?", "Vì sao chợ có tên là Bến Thành?"),
     ("landmark81", "Landmark 81 do công ty nào thiết kế?", "Ai thiết kế Landmark 81?"),
-    # (bỏ 8/10: câu kho "Thảo Cầm Viên mở cửa cho công chúng khi nào?" bị loại khỏi kho)
-    ("bennharong", "Tại sao có tên Nhà Rồng?", "Tên gọi Nhà Rồng bắt nguồn từ đâu?"),  # câu kho đổi chữ 8/10
+    ("bennharong", "Tại sao có tên Nhà Rồng?", "Tên gọi Nhà Rồng bắt nguồn từ đâu?"),
 ]
 
 
-# V5.36 (viết 9/10 trước khi chạy): 8 câu cho hỏi–đáp bổ sung của 8 địa danh V5.34
 PARAPHRASES_V536 = [
-    ("kenhnhieuloc", "Lưu vực kênh Nhiêu Lộc lớn cỡ nào?", "Lưu vực thoát nước của kênh Nhiêu Lộc gồm những gì?"),  # câu kho đổi chữ 9/10
+    ("kenhnhieuloc", "Lưu vực kênh Nhiêu Lộc lớn cỡ nào?", "Lưu vực thoát nước của kênh Nhiêu Lộc gồm những gì?"),
     ("kenhnhieuloc", "Hồi xưa con kênh này dùng vào việc gì?", "Ngày xưa kênh dùng để làm gì?"),
     ("congvienlethirieng", "Bà Lê Thị Riêng mất như thế nào?", "Bà Lê Thị Riêng hy sinh thế nào?"),
     ("rungsaccangio", "Rừng Cần Giờ được ai khôi phục?", "Ai trồng lại rừng Cần Giờ?"),
@@ -92,14 +77,13 @@ PARAPHRASES_V536 = [
 
 def main():
     import argparse
-    import ai_engine as E
+    from hcm_tourvqa import ai_engine as E
     ap = argparse.ArgumentParser()
     ap.add_argument("--version", default="v534", help="v534 (mặc định), v535 hoặc v536")
     version = ap.parse_args().version
     doc = json.loads((META / f"new_landmarks_{version}.json").read_text(encoding="utf-8"))
     paraphrases = {"v534": PARAPHRASES, "v535": PARAPHRASES_V535, "v536": PARAPHRASES_V536}[version]
     name_of = {x["id"]: x["landmark"] for x in E.LANDMARKS}
-    # hỏi–đáp bổ sung cho địa danh đã có được kiểm tra nguyên văn như địa danh mới
     spec = doc["landmarks"] + [{"id": x["id"], "qa": x["qa"]} for x in doc.get("extra_qa", [])]
     kb = json.loads((META / "vqa_dataset.json").read_text(encoding="utf-8"))
     rows_of = {}
@@ -124,7 +108,6 @@ def main():
     for f in fails:
         print("    sai:", f)
     ok2 = 0
-    # địa danh bị bỏ sau kiểm tra Validation (V5.35: truonglehongphong, khachsangrand) không còn trong kho
     paraphrases = [p for p in paraphrases if p[0] in name_of]
     for lid, q, gold_q in paraphrases:
         good, src, got = run(lid, q, gold_q)
@@ -135,3 +118,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+

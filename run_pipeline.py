@@ -1,34 +1,3 @@
-"""
-run_pipeline.py — TÁI LẬP toàn bộ số liệu hiện hành bằng 1 lệnh (V5.23, 6/10/2026).
-
-    python run_pipeline.py                 # ~7–15 phút trên CPU (dùng cache đặc trưng nếu còn hợp lệ)
-    python run_pipeline.py --with-blip     # thêm đo baseline BLIP (cần .venv_gpu + GPU)
-    python run_pipeline.py --summary-only  # chỉ in lại bảng số liệu từ kết quả đã có
-
-Các bước (log từng bước: artifacts/pipeline_logs/):
-  1. scripts/audit_duplicates.py          ảnh trùng / rò rỉ giữa các bộ ảnh — có vấn đề thì DỪNG
-  2. scripts/prepare_experiment.py --skip-unknown-download --max-fpr 0.20
-                                          nhận diện: GIỮ split, index, hiệu chỉnh ngưỡng trên
-                                          Validation (ảnh lạ bị nhận nhầm <= 20%), đo Test
-  3. scripts/evaluate_question_mention.py tên địa danh trong câu hỏi
-  4. scripts/evaluate_qa_retrieval.py     hỏi đáp (địa danh cho trước): tập 212 câu, tập phát
-                                          triển qa_dev_v521, tập GIỮ RIÊNG qa_eval_heldout_v516,
-                                          và 14 câu ngoài kho × mọi địa danh
-  5. scripts/test_paraphrases.py          kiểm thử hồi quy
-  6. scripts/evaluate_end_to_end.py --tag current
-                                          đầu-cuối: ảnh + câu hỏi -> câu trả lời
-  7. (--with-blip) vqa_model/scripts/evaluate.py bằng .venv_gpu
-Cuối cùng in bảng tóm tắt và ghi artifacts/pipeline_summary.json.
-
-KHÔNG tải dữ liệu từ mạng, KHÔNG cài thư viện, KHÔNG chia lại tập (split giữ nguyên — xem
-README "Tái lập số liệu"). Benchmark Test đã tham gia chọn phiên bản ở V5.30/V5.35;
-tập giữ riêng QA đã dùng để sửa ở V5.37. Giữ rõ giới hạn đó khi báo cáo số liệu.
-
-Bản cũ (giai đoạn đầu: giải nén project.zip, tải ảnh Wikipedia, cài thư viện, fine-tune BLIP
-chia train/test theo địa danh) lưu ở artifacts/legacy/run_pipeline_v1.py — không chạy được với
-dataset hiện tại (ảnh nằm trong images/<id>/, các script đã đổi tham số).
-"""
-
 import argparse
 import io
 import json
@@ -42,8 +11,8 @@ from datetime import datetime
 from pathlib import Path
 from typing import Any, cast
 
-for _stream in (sys.stdout, sys.stderr):  # Windows cp1252 không in được tiếng Việt
-    if isinstance(_stream, io.TextIOWrapper):  # None khi chạy bằng pythonw; chỉ TextIOWrapper có reconfigure
+for _stream in (sys.stdout, sys.stderr):
+    if isinstance(_stream, io.TextIOWrapper):
         try:
             _stream.reconfigure(encoding="utf-8", errors="replace")
         except (OSError, ValueError):
@@ -61,7 +30,7 @@ def child_env(extra: dict[str, str] | None = None, online: bool = False) -> dict
     env = {**os.environ, "PYTHONUTF8": "1", "PYTHONIOENCODING": "utf-8",
            "HF_HOME": str(ROOT / ".hf_home"), "HF_HUB_DISABLE_SYMLINKS_WARNING": "1"}
     if not online:
-        env["HF_HUB_OFFLINE"] = "1"  # chỉ dùng mô hình đã có trong .hf_home
+        env["HF_HUB_OFFLINE"] = "1"
     env.update(extra or {})
     return env
 
@@ -84,18 +53,15 @@ def run_step(n: int | str, name: str, cmd: Sequence[str | Path], env: dict[str, 
 
 
 def sub(d: dict[str, Any], key: str) -> dict[str, Any]:
-    """d[key] nếu là dict, ngược lại dict rỗng (kết quả JSON có thể thiếu mục)."""
     return d.get(key) or {}
 
 
 def load(path: str) -> dict[str, Any]:
-    """Kết quả JSON trong artifacts/ (rỗng nếu chưa có)."""
     p = ART / path
     return json.loads(p.read_text(encoding="utf-8")) if p.exists() else {}
 
 
 def evaluation_coverage() -> dict[str, dict[str, Any]]:
-    """Đếm phạm vi từ metadata, không chạy mô hình hoặc sửa bộ đánh giá."""
     def read_meta(name: str) -> Any:
         path = META / name
         return json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
@@ -134,18 +100,15 @@ def main() -> None:
     ap.add_argument("--online", action="store_true", help="cho phép tải mô hình từ Hugging Face nếu thiếu")
     ap.add_argument("--summary-only", action="store_true", help="chỉ in bảng tóm tắt từ kết quả đã có, không chạy lại")
     ap.add_argument("--allow-missing-images", action="store_true",
-                    help="(V5.37) vẫn chạy khi thiếu ảnh trong split — số liệu sẽ khác báo cáo")
+                    help="vẫn chạy khi thiếu ảnh trong split — số liệu sẽ khác báo cáo")
     ap.add_argument("--recognition-max-fpr", type=float, default=0.20,
-                    help="giới hạn FPR trên Validation khi hiệu chỉnh nhận diện (V5.39: 0.20)")
+                    help="giới hạn FPR trên Validation khi hiệu chỉnh nhận diện (mặc định 0.20)")
     args = ap.parse_args()
     env = child_env(online=args.online)
     started = time.time()
     version = (ROOT / "VERSION").read_text(encoding="utf-8").strip() if (ROOT / "VERSION").exists() else "?"
     print(f"HCM TourVQA {version} — tái lập số liệu ({datetime.now():%Y-%m-%d %H:%M})\n")
     if not args.summary_only:
-        # V5.37: bản nộp không kèm 58 ảnh báo chí (giấy phép chỉ nghiên cứu nội bộ). Thiếu ảnh thì bước
-        # chia tập sẽ dựng lại split không có chúng -> số liệu KHÁC báo cáo. Dừng và giải thích thay vì
-        # âm thầm cho số khác.
         split = json.loads((META / "split_manifest.json").read_text(encoding="utf-8"))["classes"]
         missing = [f for c in split.values() for sp in ("reference", "validation", "test")
                    for f in c.get(sp, []) if not (ROOT / f).exists()]
@@ -164,7 +127,6 @@ def main() -> None:
                      "QA_EVAL_OUT": "artifacts/benchmark_qa_heldout_current.json"}, "benchmark_qa_heldout_current.json"),
     }
     if not args.summary_only:
-        # 1. Dữ liệu sạch trước đã: ảnh trùng khác nhãn / rò rỉ giữa các tập làm mọi số liệu sai.
         run_step(1, "audit_duplicates", [PY, "scripts/audit_duplicates.py"], env)
         audit = load("duplicate_audit.json") or {}
         problems = {k: len(audit.get(k) or ()) for k in ("cross_class", "cross_split_same_class", "cross_set")}
@@ -182,16 +144,15 @@ def main() -> None:
         run_step(6, "end_to_end", [PY, "scripts/evaluate_end_to_end.py", "--tag", "current"], env)
         if args.with_blip:
             if VENV_GPU.exists():
-                run_step(7, "blip_baseline", [VENV_GPU, "vqa_model/scripts/evaluate.py"], env, allow_fail=True)
+                run_step(7, "blip_baseline", [VENV_GPU, "baseline_blip/scripts/evaluate.py"], env, allow_fail=True)
             else:
-                print("[7] bỏ qua BLIP: chưa có .venv_gpu (xem vqa_model/README.md)")
+                print("[7] bỏ qua BLIP: chưa có .venv_gpu (xem baseline_blip/README.md)")
 
     audit = load("duplicate_audit.json") or {}
     tlog = LOGS / "5_test_paraphrases.log"
     m = re.search(r"Passed (\d+)/(\d+)", tlog.read_text(encoding="utf-8", errors="replace")) if tlog.exists() else None
     tests = f"{m.group(1)}/{m.group(2)}" if m else "chưa chạy"
 
-    # ---------------- tóm tắt ----------------
     rec = load("benchmark_landmark_50.json") or {}
     cal = load("threshold_calibration.json") or {}
     men = load("question_mention_eval.json") or {}
@@ -203,7 +164,6 @@ def main() -> None:
     coverage = evaluation_coverage()
     recorded_version = previous_summary.get("metrics_version") or previous_summary.get("version") or "không ghi phiên bản"
     if not m and args.summary_only:
-        # V5.39: bản nộp không kèm artifacts/pipeline_logs/ -> giữ kết quả hồi quy đã ghi, không ghi đè "chưa chạy"
         tests = previous_summary.get("regression_tests") or tests
 
     def d_hit(r: dict[str, Any]) -> Any:
@@ -213,7 +173,6 @@ def main() -> None:
         "version": version,
         "metrics_version": recorded_version if args.summary_only else version,
         "metrics_recomputed": not args.summary_only,
-        # V5.39: phần đã đo lại riêng (khi không chạy được toàn bộ) — giữ qua các lần --summary-only
         "partial_remeasure": previous_summary.get("partial_remeasure") if args.summary_only else None,
         "coverage": coverage,
         "evaluation_notes": {
@@ -253,7 +212,7 @@ def main() -> None:
     def f(x: Any, nd: int = 3) -> str:
         if x is None:
             return "–"
-        if isinstance(x, (list, tuple)):  # khoảng tin cậy
+        if isinstance(x, (list, tuple)):
             vals = cast("Sequence[Any]", x)
             return "[" + "–".join(f"{v:.2f}" for v in vals) + "]"
         return f"{x:.{nd}f}" if isinstance(x, float) else str(x)
@@ -308,3 +267,4 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+

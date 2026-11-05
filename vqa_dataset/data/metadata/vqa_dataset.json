@@ -261,7 +261,7 @@
     "image_file": "nhahat.jpg",
     "category": "mo_ta",
     "question": "Công trình mang phong cách kiến trúc nào?",
-    "answer": "Kiến trúc Gothic - Baroque của Pháp."
+    "answer": "Phong cách Flamboyant (Gothic rực rỡ) của Pháp cuối thế kỷ 19, thời Đệ tam Cộng hòa."
   },
   {
     "id": "nhahat_mo_ta_2",
@@ -749,7 +749,7 @@
     "image_file": "nhathotandinh.jpg",
     "category": "mo_ta",
     "question": "Tháp chuông chính cao khoảng bao nhiêu?",
-    "answer": "Khoảng 58 mét."
+    "answer": "Tháp chính cao 52,6 mét; trên đỉnh có cây thánh giá bằng đồng cao 3 mét."
   },
   {
     "id": "nhathotandinh_kien_thuc_nen_1",
@@ -861,7 +861,7 @@
     "image_file": "chobinhtay.jpg",
     "category": "kien_thuc_nen",
     "question": "Chợ được xây dựng trong khoảng thời gian nào?",
-    "answer": "Từ năm 1928 đến năm 1930."
+    "answer": "Khai thị từ ngày 28 đến 30 tháng 9 năm 1928 (một số trang du lịch ghi 1928–1930)."
   },
   {
     "id": "chuavinhnghiem_nhan_dien_1",
@@ -885,7 +885,7 @@
     "image_file": "chuavinhnghiem.jpg",
     "category": "mo_ta",
     "question": "Bảo tháp Quán Thế Âm có mấy tầng?",
-    "answer": "Bảy tầng, cao khoảng 32 mét."
+    "answer": "Bảy tầng, cao gần 40 mét."
   },
   {
     "id": "chuavinhnghiem_mo_ta_2",
@@ -1429,7 +1429,7 @@
     "image_file": "pholongden.jpg",
     "category": "kien_thuc_nen",
     "question": "Tên đường Lương Nhữ Học được đặt theo ai?",
-    "answer": "Theo Lương Như Hộc (1420–1501), quan nhà Lê sơ được tôn là ông tổ nghề khắc ván in; tên đường bị ghi sai thành Lương Nhữ Học."
+    "answer": "Theo Lương Như Hộc (1420–1501), quan nhà Lê sơ được tôn là ông tổ nghề khắc ván in; tên đường thường được cho là viết chệch thành Lương Nhữ Học."
   },
   {
     "id": "pholongden_kien_thuc_nen_2",
@@ -1437,7 +1437,7 @@
     "image_file": "pholongden.jpg",
     "category": "kien_thuc_nen",
     "question": "Tên gọi phố đèn lồng xuất hiện từ khi nào?",
-    "answer": "Từ cuối thập niên 2010, do báo chí thường gọi như vậy."
+    "answer": "Chưa có nguồn ghi rõ mốc thời gian. Con phố nổi tiếng nhờ cộng đồng người Hoa ở Chợ Lớn làm và bán lồng đèn, đông nhất dịp Trung thu."
   },
   {
     "id": "nhathochatam_nhan_dien_1",

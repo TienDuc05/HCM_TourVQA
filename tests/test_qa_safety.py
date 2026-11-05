@@ -1,10 +1,8 @@
-"""Offline regressions for event, object and source selection in landmark QA."""
-
 import unittest
 from unittest.mock import patch
 
-import fast_qa_engine as fast
-import general_knowledge_engine as knowledge
+from hcm_tourvqa import fast_qa_engine as fast
+from hcm_tourvqa import general_knowledge_engine as knowledge
 
 
 class LocalQaSafetyTests(unittest.TestCase):
@@ -29,7 +27,7 @@ class LocalQaSafetyTests(unittest.TestCase):
         self.assertEqual(local["answer_source"], "fast_no_matching_fact")
         self.assertTrue(fallback)
         practical = knowledge.answer_practical_local(place, question, intent)
-        self.assertIsNotNone(practical)
+        assert practical is not None
         self.assertIn("7/2017", practical["answer"])
         self.assertNotIn("1877", practical["answer"])
         self.assertEqual(practical["answer_source"], "verified_practical_kb")
@@ -117,6 +115,7 @@ class WikipediaQaSafetyTests(unittest.TestCase):
                 fast.LANDMARK_BY_ID["bitexco"], "Bitexco sửa chữa năm nào?", allow_external=False))
             result = knowledge.answer_external_landmark(
                 fast.LANDMARK_BY_ID["nhatho"], "Nhà thờ Đức Bà trùng tu năm nào?", allow_external=False)
+            assert result is not None
             self.assertIn("7/2017", result["answer"])
 
     def test_near_names_and_different_cities_are_rejected(self):
@@ -155,7 +154,7 @@ class WikipediaQaSafetyTests(unittest.TestCase):
                 patch.object(knowledge, "_save_wiki_cache"):
             result = knowledge.answer_external_landmark(place, "Chùa Giác Lâm được xây dựng năm nào?", "construction_date", allow_external=True)
         extract.assert_called_once_with("offline-api", "Chùa Giác Lâm")
-        self.assertIsNotNone(result)
+        assert result is not None
         self.assertIn("1744", result["answer"])
         self.assertEqual(result["external_sources"], [{"wiki": "viwiki", "title": "Chùa Giác Lâm"}])
 
@@ -168,5 +167,92 @@ class WikipediaQaSafetyTests(unittest.TestCase):
         self.assertIsNone(knowledge._compose_answer(place, "Nhà thờ Đức Bà trùng tu năm nào?", "construction_date", docs))
 
 
+class AskedDateAndLocationTests(unittest.TestCase):
+    def test_asked_date_parsing_and_matching(self):
+        self.assertEqual(fast.asked_date("Ngày 30/4/1975 ở đây xảy ra gì?"), ("1975", (30, 4)))
+        self.assertEqual(fast.asked_date("Ngày 30 tháng 4 năm 1975 có gì?"), ("1975", (30, 4)))
+        self.assertEqual(fast.asked_date("Năm 1911 ở đây có sự kiện gì?"), ("1911", None))
+        self.assertIsNone(fast.asked_date("Giá vé 40.000 đồng phải không?"))
+        asked = ("1975", (30, 4))
+        self.assertTrue(fast.mentions_asked_date("Lúc 11 giờ 30 phút ngày 30 tháng 4 năm 1975, xe tăng...", asked))
+        self.assertTrue(fast.mentions_asked_date("gắn liền với sự kiện 30/4/1975", asked))
+        self.assertFalse(fast.mentions_asked_date("Ngày 8 tháng 4 năm 1975, phi công ... ném bom dinh", asked))
+
+    def test_date_question_never_gets_an_event_from_another_date(self):
+        from hcm_tourvqa import ai_engine as engine
+
+        wrong = {"answer": "Ngày 8 tháng 4 năm 1975, phi công Nguyễn Thành Trung lái máy bay F-5E ném bom dinh.",
+                 "answer_source": "semantic_rag_local", "matched_question": "Dinh Độc Lập bị ném bom năm 1975 như thế nào?",
+                 "rag_score": 0.9, "intents": set()}
+        place = engine.LANDMARK_BY_ID["dinhdoclap"]
+        with patch.object(engine, "_get_rag", return_value=False), \
+                patch.object(engine, "answer_via_semantic_rag", return_value=wrong):
+            ans, _ext = engine.answer_known_local(place, "Ngày 30/4/1975 ở đây xảy ra gì?")
+        self.assertNotIn("8 tháng 4", ans["answer"])
+        if ans["answer"]:
+            self.assertTrue(fast.mentions_asked_date(ans["answer"], ("1975", (30, 4))))
+        dated = engine.local_date_answer(place, ("1975", (30, 4)))
+        assert dated is not None
+        self.assertIn("30/4/1975", dated["answer"])
+
+    def test_address_needs_a_real_street_and_directions_need_transport(self):
+        place = fast.LANDMARK_BY_ID["chobenthanh"]
+        docs = [("viwiki", "Chợ Bến Thành",
+                 "Tại bốn cửa chợ gắn phù điêu mang biểu tượng, địa điểm chợ chỉ hiện diện trong sách vở của Thành phố "
+                 "Hồ Chí Minh. Chợ nằm giữa các đường Phan Bội Châu - Phan Chu Trinh - Lê Thánh Tôn tại phường Bến "
+                 "Thành. Đường dây thép Sài Gòn – Hà Nội dài 2000 km đã chính thức hoạt động.")]
+        address = knowledge._compose_answer(place, "Địa chỉ ở đâu?", "street", docs)
+        assert address is not None
+        self.assertTrue(address["answer"].startswith("Chợ nằm giữa các đường Phan Bội Châu"))
+        self.assertNotIn("Đường dây thép", address["answer"])
+        self.assertIsNone(knowledge._compose_answer(place, "Đường đi tới đây?", "directions", docs))
+        fallback = knowledge.answer_external_landmark(place, "Đường đi tới đây?", intent="directions",
+                                                      allow_external=False)
+        assert fallback is not None
+        self.assertEqual(fallback["answer_source"], "local_location")
+        self.assertIn("Quận 1", fallback["answer"])
+
+    def test_opening_hours_reuse_a_note_about_hours_from_another_fact(self):
+        practical = knowledge.answer_practical_local(fast.LANDMARK_BY_ID["chobenthanh"], "Giờ mở cửa?")
+        assert practical is not None
+        self.assertIn("Giờ", practical["answer"])
+
+
+class MeasureQuestionTests(unittest.TestCase):
+    def test_floors_and_height_come_from_the_description_when_the_kb_has_no_pair(self):
+        from hcm_tourvqa import ai_engine as engine
+
+        place = engine.LANDMARK_BY_ID["bitexco"]
+        with patch.object(engine, "answer_via_semantic_rag", return_value=None):
+            floors, floors_ext = engine.answer_known_local(place, "Toà nhà có bao nhiêu tầng?")
+            height, _ext = engine.answer_known_local(place, "Công trình cao bao nhiêu mét?")
+        self.assertEqual(floors["answer_source"], "local_description")
+        self.assertIn("68 tầng", floors["answer"])
+        self.assertIsNone(floors_ext)
+        self.assertIn("262,5m", height["answer"])
+        self.assertIsNone(engine.local_measure_answer(engine.LANDMARK_BY_ID["chobenthanh"], "floor_count"))
+
+    def test_an_area_is_never_given_as_a_height(self):
+        from hcm_tourvqa import ai_engine as engine
+
+        area = {"answer": "13.056 m², nằm giữa các đường Phan Bội Châu, Phan Chu Trinh.",
+                "answer_source": "semantic_rag_local", "matched_question": "Chợ rộng bao nhiêu?",
+                "rag_score": 0.99, "intents": {"height"}}
+        with patch.object(engine, "answer_via_semantic_rag", return_value=area):
+            ans, _ext = engine.answer_known_local(engine.LANDMARK_BY_ID["chobenthanh"], "Công trình cao bao nhiêu mét?")
+        self.assertNotIn("m²", ans["answer"])
+
+    def test_a_matching_kb_answer_still_wins_over_the_description(self):
+        from hcm_tourvqa import ai_engine as engine
+
+        statue = {"answer": "Bằng đồng, cao 1,7 m.", "answer_source": "semantic_rag_local",
+                  "matched_question": "Tượng Đức Thánh Trần làm bằng gì?", "rag_score": 0.99, "intents": {"height"}}
+        with patch.object(engine, "answer_via_semantic_rag", return_value=statue):
+            ans, _ext = engine.answer_known_local(engine.LANDMARK_BY_ID["dentranhungdao"],
+                                                  "Tượng Đức Thánh Trần trong đền làm bằng gì, cao bao nhiêu?")
+        self.assertEqual(ans["answer_source"], "semantic_rag_local")
+
+
 if __name__ == "__main__":
     unittest.main()
+

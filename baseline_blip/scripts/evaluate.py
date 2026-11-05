@@ -1,27 +1,8 @@
-"""
-evaluate.py — đo baseline BLIP trên TẬP TEST. Chạy MỘT lần với checkpoint đã chọn trên
-dev (train_blip_vqa.py), không dùng kết quả để chỉnh gì thêm.
-
-Ba phần (cùng danh sách cặp với scripts/evaluate_end_to_end.py của hệ thống chính):
-  1. Ảnh Test (đã biết) × câu hỏi giữ riêng qa_eval_heldout_v516.json (214 cặp): độ chính
-     xác câu trả lời (eval_common.Grader). Kèm hàng đối chứng BLIP GỐC chưa fine-tune.
-  2. Ảnh LẠ (unknown_test: 93 ảnh, 21 địa danh ngoài phạm vi) × 3 câu hỏi chung: hành vi
-     đúng là từ chối. BLIP không có cơ chế từ chối -> đếm tỉ lệ khẳng định ảnh là một trong
-     50 địa danh (câu "Đây là địa danh nào?") và tỉ lệ trả lời y như một đáp án trong kho.
-  3. 14 câu hỏi thực tế (vé, giờ, gửi xe, quy định...) mà kho KHÔNG có đáp án × ảnh Test đầu
-     tiên của mỗi địa danh: trả lời bằng một đáp án trong kho là trả lời nhầm.
-
-    .venv_gpu\\Scripts\\python.exe vqa_model\\scripts\\evaluate.py
-
-Kết quả: artifacts/benchmark_blip_baseline.json + dự đoán từng cặp
-artifacts/predictions_blip_{test,unknown,out_of_kb}.jsonl.
-"""
-
 import argparse
 import json
 import time
 
-import blip_utils as B  # đặt HF_HOME + UTF-8 trước khi nạp transformers
+import blip_utils as B
 import torch
 
 from dataset import ImageCache
@@ -29,7 +10,7 @@ from eval_common import (ARTIFACTS, ROOT, TEST_QUESTIONS, UNKNOWN_QUESTIONS, Gra
                          build_pairs, build_unknown_pairs, landmark_mentions, load_kb, norm, summarize,
                          write_jsonl)
 
-KB_LIKE_F1 = 0.5   # câu trả lời trùng >= 50% từ với một đáp án trong kho = "trả lời như đã biết nơi này"
+KB_LIKE_F1 = 0.5
 
 
 def kb_like(pred, grader):
@@ -49,7 +30,7 @@ def run_known(model, processor, cache, pairs, grader, bs):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--model_dir", default=str(ROOT / "vqa_model" / "checkpoints" / "best_model"))
+    ap.add_argument("--model_dir", default=str(ROOT / "baseline_blip" / "checkpoints" / "best_model"))
     ap.add_argument("--batch_size", type=int, default=32)
     ap.add_argument("--skip_pretrained", action="store_true", help="bỏ hàng đối chứng BLIP gốc")
     args = ap.parse_args()
@@ -83,7 +64,6 @@ def main():
     sec = time.time() - t0
     write_jsonl(ARTIFACTS / "predictions_blip_test.jsonl", rows)
     s = summarize(rows)
-    # nhận đúng địa danh: chỉ xét câu trả lời CÓ nêu tên một địa danh
     named = [r for r in rows if r["landmark_named"]]
     s["answers_naming_a_landmark"] = len(named)
     s["named_landmark_correct"] = round(sum(r["landmark_id"] in r["landmark_named"] for r in named)
@@ -140,3 +120,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+

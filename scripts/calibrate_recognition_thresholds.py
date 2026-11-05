@@ -1,25 +1,3 @@
-"""
-calibrate_recognition_thresholds.py — Hiệu chỉnh ngưỡng nhận diện tập mở (V5.7).
-
-CHỈ dùng tập Validation:
-  - ảnh đã biết: phần 'validation' trong split_manifest.json
-  - ảnh ngoài phạm vi: vqa_dataset/data/unknown_validation/
-
-Sửa 3 lỗi của bản V5.6:
-  1. Bản cũ dò các ngưỡng mà recognize_open_set() gần như không dùng. Bản
-     này dò đúng 4 tham số của luật đang chạy (recognition_core.decide_batch).
-  2. Bản cũ chỉ IN lệnh $env:... ra màn hình -> evaluate/web không bao giờ
-     dùng ngưỡng đã dò. Bản này GHI artifacts/threshold_calibration.json và
-     ai_engine tự nạp.
-  3. Bản cũ vẫn chạy khi không có ảnh unknown — khi đó thuật toán chỉ tối ưu
-     độ chính xác trên ảnh đã biết và chọn ngưỡng dễ dãi nhất (nguyên nhân
-     FPR 84,6%). Bản này DỪNG, trừ khi cố ý cho phép bằng --allow-no-unknown.
-
-Cách chạy:
-    python scripts/calibrate_recognition_thresholds.py
-    python scripts/calibrate_recognition_thresholds.py --max-fpr 0.2
-"""
-
 import argparse
 import sys
 from pathlib import Path
@@ -27,11 +5,11 @@ from pathlib import Path
 import numpy as np
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-import recog_common as rc  # noqa: E402
+import recog_common as rc
 
 rc.ensure_utf8()
 
-from recognition_core import (  # noqa: E402
+from hcm_tourvqa.recognition_core import (
     CALIBRATION_VERSION,
     auroc,
     decide_batch,
@@ -51,7 +29,7 @@ def main():
     ap.add_argument("--no-cache", action="store_true", help="Bỏ qua cache đặc trưng, chạy lại CLIP.")
     args = ap.parse_args()
 
-    import ai_engine
+    from hcm_tourvqa import ai_engine
 
     print("=" * 78)
     print(f"THRESHOLD CALIBRATION V{CALIBRATION_VERSION} • CHỈ DÙNG VALIDATION")
@@ -96,7 +74,6 @@ def main():
 
     best, ranked = sweep(Rk, Zk, yk, Ru, Zu, max_fpr=args.max_fpr)
 
-    # Bảng ablation theo trọng số hợp nhất w (w=0: chỉ truy hồi ảnh).
     print("\nCấu hình tốt nhất theo từng trọng số zero-shot w (trên Validation):")
     print(f"  {'w':>4} {'đồng thuận':>10} {'T':>7} {'M':>7} {'đúng&nhận':>10} {'từ chối lạ':>10} {'cân bằng':>9}")
     seen = set()
@@ -112,9 +89,8 @@ def main():
               f"{c['accept_score']:>7.4f} {c['accept_margin']:>7.4f} {c['known_acc']:>10.4f} "
               f"{c['unknown_reject']:>10.4f} {c['balanced']:>9.4f}")
 
-    # Độ đo không phụ thuộc ngưỡng với w đã chọn.
     dk = decide_batch(Rk, Zk, {**best, "accept_score": -np.inf, "accept_margin": -np.inf})
-    du = decide_batch(Ru, Zu, {**best, "accept_score": -np.inf, "accept_margin": -np.inf}) if fu else None
+    du = decide_batch(Ru, Zu, {**best, "accept_score": -np.inf, "accept_margin": -np.inf}) if Zu is not None else None
     closed_top1 = float((dk["pred"] == yk).mean())
     au_score = auroc(dk["score"], du["score"]) if du else None
     au_margin = auroc(dk["margin"], du["margin"]) if du else None
@@ -162,3 +138,4 @@ def main():
 
 if __name__ == "__main__":
     raise SystemExit(main())
+

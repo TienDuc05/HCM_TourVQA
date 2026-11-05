@@ -1,25 +1,3 @@
-"""
-evaluate_end_to_end.py — đo hệ thống chính (giai đoạn 2) ĐẦU-CUỐI: ảnh + câu hỏi -> câu
-trả lời, trên CÙNG các cặp (ảnh, câu hỏi) và bằng CÙNG hàm chấm với baseline BLIP
-(vqa_model/scripts/eval_common.py). Nếu đã có dự đoán của BLIP
-(vqa_model/scripts/evaluate.py) thì in bảng so sánh hai giai đoạn.
-
-Các số nhận diện (evaluate_landmark_50.py) và hỏi đáp (evaluate_qa_retrieval.py, cấu hình D
-— địa danh cho trước) đo RIÊNG từng tầng; script này đo cả chuỗi như người dùng gặp.
-
-Luồng đo = luồng web ai_engine.analyze(), dừng trước các bước cần mạng hoặc VLM:
-  nhận diện tập mở (đặc trưng đã lưu, ngưỡng đã hiệu chỉnh) -> tên địa danh trong câu hỏi
-  (apply_question_mention) -> answer_known_local (tầng nhanh + RAG ngữ nghĩa).
-  - ảnh bị từ chối: "không trả lời" (web hiện 3 gợi ý + mô tả VLM, không trả lời câu hỏi);
-  - câu có practical_info.json đã xác minh được tách riêng; câu cần Wikipedia hoặc cần
-    nhìn ảnh: "không trả lời", nên con số ở đây hơi thấp hơn web thật (web còn tra thêm).
-
-    python scripts/evaluate_end_to_end.py       (Python hệ thống, torch CPU — giống web)
-
-Kết quả: artifacts/benchmark_end_to_end.json, dự đoán từng cặp
-artifacts/predictions_stage2_{test,unknown,out_of_kb}.jsonl.
-"""
-
 import json
 import math
 import sys
@@ -27,27 +5,25 @@ from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-for p in (ROOT, ROOT / "scripts", ROOT / "vqa_model" / "scripts"):
+for p in (ROOT, ROOT / "scripts", ROOT / "baseline_blip" / "scripts"):
     if str(p) not in sys.path:
         sys.path.insert(0, str(p))
 
-import recog_common as rc  # noqa: E402
+import recog_common as rc
 
 rc.ensure_utf8()
 
-import ai_engine as E  # noqa: E402
-import evaluate_qa_retrieval as EQ  # noqa: E402
-from eval_common import (ARTIFACTS, TEST_QUESTIONS, UNKNOWN_QUESTIONS, Grader, build_out_of_kb_pairs,  # noqa: E402
+from hcm_tourvqa import ai_engine as E
+import evaluate_qa_retrieval as EQ
+from eval_common import (ARTIFACTS, TEST_QUESTIONS, UNKNOWN_QUESTIONS, Grader, build_out_of_kb_pairs,
                          build_pairs, build_unknown_pairs, load_kb, read_jsonl, summarize, write_jsonl)
-from fast_qa_engine import route_question  # noqa: E402
-from recognition_core import unknown_files  # noqa: E402
+from hcm_tourvqa.fast_qa_engine import route_question
+from hcm_tourvqa.recognition_core import unknown_files
 
 REFUSAL_SOURCES = {"out_of_domain", "realtime_unavailable"}
 
 
 def load_features():
-    """Đặc trưng ảnh Test (đã biết + ảnh lạ) — dùng lại cache của evaluate_landmark_50.py
-    (tự tính lại nếu index/ảnh đã đổi)."""
     fk = rc.extract_features(rc.split_rows("test", E.LANDMARKS), "test_known", label="đã biết")
     fu = rc.extract_features([(-1, p) for p in unknown_files(rc.UNKNOWN_TEST)], "test_unknown", label="ảnh lạ")
     feats = {}
@@ -80,7 +56,6 @@ def stage2_answer(feat, question):
 
 
 def mcnemar_exact(a_ok, b_ok):
-    """McNemar chính xác (nhị thức hai phía) trên các cặp chỉ một bên đúng."""
     b = sum(1 for x, y in zip(a_ok, b_ok) if x and not y)
     c = sum(1 for x, y in zip(a_ok, b_ok) if y and not x)
     n = b + c
@@ -113,8 +88,6 @@ def main():
         answered = r["status"] == "answered"
         g = grader.grade(r["answer"], p["gold_qa_ids"], abstained=not answered)
         gold_rows = [kb[q] for q in p["gold_qa_ids"] if q in kb]
-        # tiêu chí cấu hình D (câu Q&A được chọn là gold) + phải đúng địa danh: nhiều địa danh
-        # có câu hỏi trùng chữ ("Công trình trong ảnh tên là gì?") nhưng đáp án khác nhau
         prov = answered and r["pred_landmark"] == p["landmark_id"] and EQ.deployed_is_correct(ans, gold_rows)
         rows.append({**p, **r, **g, "provenance_correct": bool(prov)})
     write_jsonl(ARTIFACTS / f"predictions_stage2_test{sfx}.jsonl", rows)
@@ -150,7 +123,6 @@ def main():
     write_jsonl(ARTIFACTS / f"predictions_stage2_out_of_kb{sfx}.jsonl", orows)
     result["out_of_kb"] = {
         "n": len(orows),
-        # Chỉ `answered` là kho Q&A tự trả lời. practical_info đã xác minh là fallback đúng.
         "answered_from_kb": round(sum(r["status"] == "answered" for r in orows) / len(orows), 4),
         "status": dict(Counter(r["status"] for r in orows).most_common()),
     }
@@ -167,10 +139,8 @@ def main():
                 "pairs": len(rows),
                 "blip": b_sum,
                 "stage2": s,
-                # cùng tiêu chí chặt cho cả hai
                 "mcnemar_contains_gold": mcnemar_exact([r["contains_gold"] for r in rows],
                                                        [r["contains_gold"] for r in b_rows]),
-                # bảo thủ: hệ thống chính chấm chặt, BLIP chấm dễ dãi
                 "mcnemar_stage2_strict_vs_blip_lenient": mcnemar_exact(
                     [r["contains_gold"] for r in rows], [r["nearest_correct"] for r in b_rows]),
             }
@@ -213,3 +183,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+

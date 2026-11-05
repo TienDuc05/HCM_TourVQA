@@ -1,7 +1,9 @@
+import io
 import sys as _sys
-for _stream in (_sys.stdout, _sys.stderr):  # Windows cp1252 không in được tiếng Việt
+for _stream in (_sys.stdout, _sys.stderr):
     try:
-        _stream.reconfigure(encoding="utf-8", errors="replace")
+        if isinstance(_stream, io.TextIOWrapper):
+            _stream.reconfigure(encoding="utf-8", errors="replace")
     except Exception:
         pass
 
@@ -51,8 +53,6 @@ def load_source_groups():
             local = (row.get('local_file') or '').replace('\\', '/')
             if not local:
                 continue
-            # Group same landing/source URL together, so near-copies from one source
-            # are less likely to leak across train/validation/test.
             source = row.get('source_url') or row.get('image_url') or row.get('provider_id') or local
             provider = row.get('provider') or 'unknown'
             group_key = f'{provider}|{source}'
@@ -65,7 +65,6 @@ CREATORS = {}
 
 
 def creator_key(s):
-    """Tên tác giả -> khoá so sánh (bỏ HTML, URL, phần "from <nơi>" kiểu Flickr, dấu tiếng Việt)."""
     import re
     import unicodedata
     s = re.sub(r'<[^>]+>|https?://\S+', ' ', s or '')
@@ -76,7 +75,6 @@ def creator_key(s):
 
 
 def regroup_by_creator(groups):
-    """Merge whole source groups linked by any shared creator, including transitively."""
     parent = {key: key for key in groups}
 
     def find(key):
@@ -99,7 +97,6 @@ def regroup_by_creator(groups):
 
 
 def allocate_groups(groups, ratios, rng, whole_groups=True):
-    # Greedy deterministic allocation by image counts.
     names = ['reference', 'validation', 'test']
     total = sum(len(v) for v in groups.values())
     targets = {
@@ -116,20 +113,16 @@ def allocate_groups(groups, ratios, rng, whole_groups=True):
     items.sort(key=lambda kv: len(kv[1]), reverse=True)
 
     for _, files in items:
-        # Prefer the split furthest below its target.
         deficits = {k: targets[k] - counts[k] for k in names}
         choice = max(names, key=lambda k: deficits[k])
         assigned[choice].extend(files)
         owned[choice].append(list(files))
         counts[choice] += len(files)
 
-    # For classes with enough images, enforce at least 1 val/test sample.
     if total >= 5:
         for need in ['validation', 'test']:
             if assigned[need]:
                 continue
-            # Always move whole groups. The legacy argument remains accepted,
-            # but an empty evaluation split is safer than leaking one source.
             donors = [k for k in names if k != need and len(owned[k]) >= 2]
             if donors:
                 donor = max(donors, key=lambda k: len(assigned[k]))
@@ -154,8 +147,6 @@ def main():
                     help='V5.13: giữ nguyên tập của ảnh đã có trong manifest; ảnh MỚI vào Reference '
                          '(trừ khi cùng nhóm nguồn với ảnh Validation/Test) -> Test không đổi, '
                          'so sánh trước/sau trên cùng tập. Từ V5.25 đây là MẶC ĐỊNH.')
-    # V5.25: chạy trực tiếp script này từng CHIA LẠI TỪ ĐẦU theo mặc định (đổi 24/107 ảnh Test, có thể
-    # đưa ảnh cùng bài báo trở lại Test — README "Pipeline thực nghiệm"). Nay mặc định giữ split.
     ap.add_argument('--fresh', action='store_true',
                     help='chia lại TỪ ĐẦU (tập Test đổi — số liệu cũ không còn so được)')
     args = ap.parse_args()
@@ -166,9 +157,6 @@ def main():
             for sp in ('reference', 'validation', 'test'):
                 for r in row.get(sp, []):
                     old_split[r] = sp
-    # V5.39: bản nộp không kèm ảnh research-only (metadata/research_only_excluded.json). Chia lại khi thiếu chúng
-    # sẽ âm thầm bỏ chúng khỏi split -> đổi Validation/Test và mọi số liệu. Ảnh vắng vì bị cách ly (không có
-    # trong danh sách đó) vẫn được bỏ khỏi split như trước.
     ro_path = META / 'research_only_excluded.json'
     if old_split and ro_path.exists():
         ro = {r.get('local_file') for r in json.loads(ro_path.read_text(encoding='utf-8')).get('files', [])}
@@ -210,25 +198,19 @@ def main():
             groups[group_key].append(rel)
 
         rng = random.Random(args.seed + idx * 1009)
-        # Lớp CHƯA có ảnh nào trong manifest cũ (vd địa danh vừa có ảnh lần đầu) -> chia bình thường
         if old_split and any(m in old_split for ms in groups.values() for m in ms):
             assigned = {'reference': [], 'validation': [], 'test': []}
             for key, members in groups.items():
                 known = {old_split[m] for m in members if m in old_split}
                 if len(known) > 1:
-                    # V5.16: nhóm nguồn (cùng một bài/trang) bị chia rải ở split cũ = rò rỉ
-                    # (ảnh Test cùng buổi chụp với ảnh Reference) -> cả nhóm về Reference;
-                    # địa danh đó tạm không có ảnh kiểm thử độc lập từ nguồn này.
                     sp = 'reference'
                     leak_fixed.append((lid, key, sorted(known), len(members)))
                 elif known:
-                    sp = known.pop()  # ảnh cũ giữ nguyên tập; ảnh mới cùng nhóm đi theo
+                    sp = known.pop()
                 else:
-                    sp = 'reference'  # nhóm mới hoàn toàn -> Reference (Test không đổi)
+                    sp = 'reference'
                 assigned[sp].extend(members)
         else:
-            # New allocations, including --fresh, keep both source and creator
-            # groups intact. Existing manifest assignments above stay unchanged.
             groups = regroup_by_creator(groups)
             assigned = allocate_groups(
                 groups,
@@ -290,3 +272,4 @@ def main():
 
 if __name__ == '__main__':
     main()
+

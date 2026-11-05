@@ -1,27 +1,5 @@
-"""
-add_landmarks_v534.py — Thêm 12 địa danh mới (V5.34, 8/10/2026): 50 -> 62 lớp.
-
-Nguồn: vqa_dataset/data/metadata/new_landmarks_v534.json (soạn tay) + bài vi.wikipedia đã
-lưu ở metadata/wiki_sources_v534/<id>.json (có revid). Trước khi ghi, script KIỂM TRA:
-  - mỗi câu trích 'evidence' có NGUYÊN VĂN trong bài (chỉ chuẩn hoá khoảng trắng)
-  - mọi con số trong câu trả lời đều có trong trích dẫn của nó; con số trong mô tả có trong bài
-  - id / tên / danh mục Commons không trùng 50 địa danh cũ và không trùng tập ảnh lạ
-    (unknown_validation/ + unknown_test/ — trùng sẽ làm rò rỉ đánh giá từ chối ảnh lạ)
-
-    python scripts/add_landmarks_v534.py check      (chỉ kiểm tra)
-    python scripts/add_landmarks_v534.py apply      (sao lưu artifacts/archive/before_v534/, rồi ghi)
-    python scripts/add_landmarks_v534.py check --version v535   (V5.35: new_landmarks_v535.json,
-                                                                 wiki_sources_v535/, before_v535/)
-
-apply ghi thêm (không sửa mục cũ, chạy lại không nhân đôi): landmarks.json,
-landmark_aliases.json, vqa_dataset.json, commons_categories.json; và đưa ảnh lớp nền ĐÃ DUYỆT
-của các nơi được nâng thành địa danh (background_place_ids) vào _staging/ như ảnh chờ xem —
-chúng đi cùng đường với ảnh Commons mới: sheets -> review -> promote.
-V5.35: spec có thêm "extra_qa" = [{"id": <địa danh ĐÃ CÓ>, "qa": [...]}] — hỏi–đáp bổ sung, kiểm tra
-trích dẫn y hệt (bài nguồn ở cùng thư mục wiki_sources), không trùng câu hỏi đã có của địa danh đó.
-"""
-
 import argparse
+import io
 import json
 import re
 import shutil
@@ -30,11 +8,11 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from collect_commons_category import (  # noqa: E402
+from collect_commons_category import (
     ROOT, META, STAGING, MANIFEST as STAGING_MANIFEST, SOURCE_LOG, load_jsonl, load_json,
 )
-import collect_background as BG  # noqa: E402
-from collect_unknown_test import UNKNOWN_LANDMARKS, UNKNOWN_VALIDATION_ONLY  # noqa: E402
+import collect_background as BG
+from collect_unknown_test import UNKNOWN_LANDMARKS, UNKNOWN_VALIDATION_ONLY
 
 SPEC_PATH = META / "new_landmarks_v534.json"
 WIKI_DIR = META / "wiki_sources_v534"
@@ -75,11 +53,10 @@ def check_qa(lid, qas, text, errors, existing=()):
 
 
 def check_extra(extra, spec, errors):
-    """V5.35: hỏi–đáp bổ sung cho địa danh đã có."""
     lms = {x["id"]: x for x in json.loads((META / "landmarks.json").read_text(encoding="utf-8"))}
     lms.update({x["id"]: x for x in spec})
     kb = json.loads((META / "vqa_dataset.json").read_text(encoding="utf-8"))
-    pending = {(x["id"], q["question"]) for x in extra for q in x["qa"]}  # chạy lại sau apply
+    pending = {(x["id"], q["question"]) for x in extra for q in x["qa"]}
     for item in extra:
         lid = item["id"]
         if lid not in lms:
@@ -96,11 +73,10 @@ def check_extra(extra, spec, errors):
 
 
 def check(spec):
-    """Trả về danh sách lỗi (rỗng = đạt)."""
     errors = []
     old = json.loads((META / "landmarks.json").read_text(encoding="utf-8"))
     new_ids = {x["id"] for x in spec}
-    old = [x for x in old if x["id"] not in new_ids]  # chạy lại sau apply
+    old = [x for x in old if x["id"] not in new_ids]
     old_ids, old_names = {x["id"] for x in old}, {x["landmark"] for x in old}
     unknown_ids = {uid for uid, _ in UNKNOWN_LANDMARKS + UNKNOWN_VALIDATION_ONLY}
     unknown_cats = BG.unknown_categories()
@@ -133,7 +109,6 @@ def check(spec):
 
 
 def background_rows(pids):
-    """Ảnh lớp nền đã xem và không bị loại của các nơi pids (trước khi bị loại khỏi lớp nền)."""
     review = load_json(BG.REVIEW_PATH)
     ok = set(review.get("reviewed", [])) - set(review.get("rejected", []))
     return [r for r in load_jsonl(BG.MANIFEST)
@@ -145,7 +120,7 @@ def apply(spec, extra=()):
                "split_manifest.json"]
     BACKUP.mkdir(parents=True, exist_ok=True)
     for name in targets:
-        if not (BACKUP / name).exists():  # giữ bản trước lần apply đầu tiên
+        if not (BACKUP / name).exists():
             shutil.copy2(META / name, BACKUP / name)
     if STAGING_MANIFEST.exists() and not (BACKUP / "staging_manifest.jsonl").exists():
         shutil.copy2(STAGING_MANIFEST, BACKUP / "staging_manifest.jsonl")
@@ -186,7 +161,6 @@ def apply(spec, extra=()):
                 "files_upper_bound": None, "note": f"{SPEC_PATH.stem[-4:].upper()}: địa danh mới, chỉ danh mục chính",
                 "include_subcats": [],
             })
-    # V5.35: hỏi–đáp bổ sung cho địa danh đã có — đánh số tiếp theo từng nhãn
     name_of = {x["id"]: x["landmark"] for x in lms}
     n_extra = 0
     for item in extra:
@@ -209,8 +183,6 @@ def apply(spec, extra=()):
     (META / "commons_categories.json").write_text(json.dumps(cats, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"landmarks.json +{n_lm} (tổng {len(lms)}) | vqa_dataset.json +{n_qa} (tổng {len(qa)})")
 
-    # Ảnh lớp nền -> _staging (chờ xem như ảnh Commons mới). Sao chép, không xoá ảnh lớp nền:
-    # collect_background.PROMOTED_TO_KNOWN loại các nơi này khỏi lớp nền.
     staged = {r["title"] for r in load_jsonl(STAGING_MANIFEST)}
     in_dataset = {("File:" + r["title"]) if not str(r.get("title", "")).startswith("File:") else r["title"]
                   for r in load_jsonl(SOURCE_LOG) if r.get("title")}
@@ -243,7 +215,8 @@ def main():
     global SPEC_PATH, WIKI_DIR, BACKUP
     for stream in (sys.stdout, sys.stderr):
         try:
-            stream.reconfigure(encoding="utf-8", errors="replace")
+            if isinstance(stream, io.TextIOWrapper):
+                stream.reconfigure(encoding="utf-8", errors="replace")
         except Exception:
             pass
     ap = argparse.ArgumentParser(description="Thêm địa danh / hỏi–đáp có kiểm tra nguồn (V5.34, V5.35).")

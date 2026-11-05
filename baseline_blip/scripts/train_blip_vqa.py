@@ -1,18 +1,3 @@
-"""
-train_blip_vqa.py — fine-tune baseline BLIP (Salesforce/blip-vqa-base) end-to-end:
-ảnh + câu hỏi -> câu trả lời, trên ảnh Reference của 50 địa danh và kho Q&A.
-
-Chọn checkpoint theo độ chính xác trên DEV (ảnh Validation × 212 câu diễn đạt lại,
-xem eval_common.py), KHÔNG nhìn tập Test. Đo Test bằng evaluate.py.
-
-Chạy (môi trường GPU riêng, xem vqa_model/README.md):
-    .venv_gpu\\Scripts\\python.exe vqa_model\\scripts\\train_blip_vqa.py
-
-Siêu tham số cố định từ trước (không dò): 10 epoch, lô 8, Adafactor lr 5e-5 (giá trị mặc
-định của bản cũ), khởi động 10% rồi giảm tuyến tính, sinh câu tham lam (greedy).
-Adafactor thay AdamW vì AdamW cần 6,2 GiB trên GPU 4 GB.
-"""
-
 import argparse
 import json
 import random
@@ -20,7 +5,7 @@ import shutil
 import time
 from pathlib import Path
 
-import blip_utils as B  # đặt HF_HOME + UTF-8 trước khi nạp transformers
+import blip_utils as B
 import numpy as np
 import torch
 from torch.utils.data import DataLoader
@@ -39,7 +24,7 @@ def evaluate_dev(model, processor, cache, pairs, grader, batch_size):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--output_dir", default=str(ROOT / "vqa_model" / "checkpoints"))
+    ap.add_argument("--output_dir", default=str(ROOT / "baseline_blip" / "checkpoints"))
     ap.add_argument("--epochs", type=int, default=10)
     ap.add_argument("--batch_size", type=int, default=8)
     ap.add_argument("--lr", type=float, default=5e-5)
@@ -57,7 +42,7 @@ def main():
     dev = B.device()
     if dev.type != "cuda":
         print("CẢNH BÁO: không thấy GPU — huấn luyện trên CPU sẽ mất nhiều giờ. "
-              "Dùng .venv_gpu (torch bản CUDA), xem vqa_model/README.md.")
+              "Dùng .venv_gpu (torch bản CUDA), xem baseline_blip/README.md.")
     out_dir = Path(args.output_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
 
@@ -159,7 +144,6 @@ def main():
         if args.max_steps and step >= args.max_steps:
             break
         if epoch < args.epochs:
-            # Điểm chạy tiếp (--resume): máy ngủ / tác vụ bị dừng thì chỉ mất tối đa một epoch.
             B.save(model, processor, last_dir)
             torch.save({"epoch": epoch, "step": step, "best": best, "log": log,
                         "optimizer": opt.state_dict(), "scheduler": sched.state_dict(),
@@ -169,10 +153,11 @@ def main():
                        state_path)
 
     if last_dir.exists() and not args.max_steps:
-        shutil.rmtree(last_dir)  # chỉ cần khi đang huấn luyện; best_model là checkpoint dùng để đo
+        shutil.rmtree(last_dir)
     print(f"\nXong sau {log['total_minutes']} phút. Epoch tốt nhất trên dev: {log['best_epoch']} "
-          f"(đúng {best:.4f}). Đo Test: python vqa_model/scripts/evaluate.py")
+          f"(đúng {best:.4f}). Đo Test: python baseline_blip/scripts/evaluate.py")
 
 
 if __name__ == "__main__":
     main()
+

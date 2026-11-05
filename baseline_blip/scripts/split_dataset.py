@@ -1,25 +1,9 @@
-"""
-split_dataset.py — KHÔNG CÒN DÙNG từ V5.17 (giữ lại để đối chiếu thiết kế cũ).
-
-Chia theo địa danh khiến địa danh ở tập test chưa từng được học, trong khi câu hỏi là kiến
-thức riêng của từng địa danh -> độ chính xác ≈ 0 do cách chia, không đo được gì. Baseline
-nay dùng chung split ẢNH của hệ thống chính (split_manifest.json), xem eval_common.py.
-
-split_dataset.py
------------------
-Chia danh sách landmark id thành 3 tập train/val/test theo tỉ lệ 70/15/15.
-QUAN TRỌNG: chia theo ĐỊA DANH chứ không theo từng cặp Q&A riêng lẻ, để
-tránh việc cùng một địa danh vừa xuất hiện ở train vừa ở test (rò rỉ dữ liệu
--> đánh giá không phản ánh đúng khả năng tổng quát hoá của mô hình).
-
-Cách chạy:
-    python split_dataset.py --metadata ../../vqa_dataset/data/metadata/landmarks.json
-"""
-
+import io
 import sys as _sys
-for _stream in (_sys.stdout, _sys.stderr):  # Windows cp1252 không in được tiếng Việt
+for _stream in (_sys.stdout, _sys.stderr):
     try:
-        _stream.reconfigure(encoding="utf-8", errors="replace")
+        if isinstance(_stream, io.TextIOWrapper):
+            _stream.reconfigure(encoding="utf-8", errors="replace")
     except Exception:
         pass
 
@@ -40,7 +24,6 @@ def split_ids(landmark_ids, train_ratio=0.7, val_ratio=0.15, seed=42):
     val_ids = ids[n_train:n_train + n_val]
     test_ids = ids[n_train + n_val:]
 
-    # Đảm bảo test không rỗng khi tổng số địa danh nhỏ
     if not test_ids:
         test_ids = [val_ids.pop()] if val_ids else [train_ids.pop()]
 
@@ -70,3 +53,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+

@@ -1,7 +1,9 @@
+import io
 import sys as _sys
-for _stream in (_sys.stdout, _sys.stderr):  # Windows cp1252 không in được tiếng Việt
+for _stream in (_sys.stdout, _sys.stderr):
     try:
-        _stream.reconfigure(encoding="utf-8", errors="replace") # type: ignore
+        if isinstance(_stream, io.TextIOWrapper):
+            _stream.reconfigure(encoding="utf-8", errors="replace")
     except Exception:
         pass
 
@@ -9,15 +11,15 @@ import glob
 import json
 import os
 import time
+from typing import Any
+
 import requests
 
 WIKI_API = "https://vi.wikipedia.org/w/api.php"
 HEADERS = {"User-Agent": "TDTU-VQA-Dataset/1.0 (student project; contact: n/a)"}
 MAX_RETRIES = 5
-BASE_DELAY = 3  # giây, tăng dần theo cấp số nhân mỗi lần retry
+BASE_DELAY = 3
 
-# Danh sách địa danh du lịch tại TP. Hồ Chí Minh:
-# (id, tên tra cứu Wikipedia, quận/khu vực, nhóm loại hình, loại công trình cụ thể)
 LANDMARKS = [
     ("dinhdoclap",   "Dinh Độc Lập",                  "Quận 1",    "Di tích lịch sử",     "Di tích lịch sử cấp quốc gia đặc biệt"),
     ("nhatho",       "Nhà thờ Đức Bà Sài Gòn",         "Quận 1",    "Kiến trúc tôn giáo",  "Nhà thờ Công giáo"),
@@ -40,8 +42,7 @@ OUT_META = os.path.join(os.path.dirname(__file__), "..", "data", "metadata", "la
 OUT_IMG_DIR = os.path.join(os.path.dirname(__file__), "..", "data", "images")
 
 
-def request_with_retry(params):
-    """Gọi Wikipedia API, tự retry với backoff nếu bị 429 (rate limit)."""
+def request_with_retry(params: dict[str, Any]) -> requests.Response:
     for attempt in range(1, MAX_RETRIES + 1):
         r = requests.get(WIKI_API, params=params, headers=HEADERS, timeout=15)
         if r.status_code == 429:
@@ -55,8 +56,7 @@ def request_with_retry(params):
 
 
 def get_summary(title: str) -> str:
-    """Lấy đoạn tóm tắt đầu bài viết Wikipedia (dùng làm mô tả ngắn)."""
-    params = {
+    params: dict[str, Any] = {
         "action": "query", "prop": "extracts", "exintro": True,
         "explaintext": True, "titles": title, "format": "json", "redirects": 1,
     }
@@ -68,13 +68,8 @@ def get_summary(title: str) -> str:
     return ". ".join(sentences[:3]).strip()
 
 
-def get_lead_image_url(title: str) -> str:
-    """Lấy URL ảnh THUMBNAIL (không phải ảnh gốc full-size) của bài viết.
-    Wikimedia giới hạn tốc độ tải ảnh gốc rất chặt và khuyến nghị dùng
-    thumbnail cho các use-case như thế này — xem thông báo lỗi 429 gốc:
-    "... instead use thumbnail images in sizes listed on https://w.wiki/GHai"
-    Ảnh 500px là quá đủ cho việc huấn luyện VQA."""
-    params = {
+def get_lead_image_url(title: str) -> str | None:
+    params: dict[str, Any] = {
         "action": "query", "prop": "pageimages", "piprop": "thumbnail",
         "pithumbsize": 500, "titles": title, "format": "json", "redirects": 1,
     }
@@ -85,16 +80,14 @@ def get_lead_image_url(title: str) -> str:
     return thumb["source"] if thumb else None
 
 
-def download_image(url: str, dest_path: str):
+def download_image(url: str, dest_path: str) -> None:
     r = requests.get(url, headers=HEADERS, timeout=20)
     r.raise_for_status()
     with open(dest_path, "wb") as f:
         f.write(r.content)
 
 
-def existing_image_for(lid: str):
-    """Trả về tên file ảnh đã có sẵn trên đĩa cho id này (nếu có), để bỏ
-    qua tải lại khi chạy script nhiều lần do bị rate-limit giữa chừng."""
+def existing_image_for(lid: str) -> str | None:
     matches = glob.glob(os.path.join(OUT_IMG_DIR, f"{lid}.*"))
     return os.path.basename(matches[0]) if matches else None
 
@@ -103,8 +96,7 @@ def main():
     os.makedirs(OUT_IMG_DIR, exist_ok=True)
     os.makedirs(os.path.dirname(OUT_META), exist_ok=True)
 
-    # Đọc kết quả cũ (nếu có) để giữ lại mô tả đã lấy từ lần chạy trước.
-    old_results = {}
+    old_results: dict[str, dict[str, Any]] = {}
     if os.path.exists(OUT_META):
         try:
             with open(OUT_META, "r", encoding="utf-8") as f:
@@ -113,14 +105,10 @@ def main():
         except Exception:
             pass
 
-    results = []
-    failed = []
+    results: list[dict[str, Any]] = []
+    failed: list[str] = []
 
     for lid, title, district, category_group, ltype in LANDMARKS:
-        # Chỉ cần TÌM THẤY file ảnh trên đĩa (bất kể phần mở rộng hoa/thường)
-        # là bỏ qua tải lại — không so sánh chuỗi tên file (dễ lệch hoa/thường
-        # giữa các lần chạy, ví dụ "x.jpg" vs "x.JPG", khiến logic bỏ qua
-        # không hoạt động và lãng phí quota gọi API không cần thiết).
         existing_img = existing_image_for(lid)
         if existing_img:
             print(f"[=] Bỏ qua '{title}' — đã có ảnh {existing_img} trên đĩa.")
@@ -137,7 +125,7 @@ def main():
         print(f"[+] Đang xử lý: {title}")
         try:
             desc = get_summary(title)
-            time.sleep(2.5)  # nghỉ giữa 2 request để tránh bị rate-limit
+            time.sleep(2.5)
             img_url = get_lead_image_url(title)
         except Exception as e:
             print(f"    Lỗi khi lấy dữ liệu cho '{title}': {e}")
@@ -166,7 +154,7 @@ def main():
             "source": f"https://vi.wikipedia.org/wiki/{title.replace(' ', '_')}",
         })
 
-        time.sleep(3)  # nghỉ giữa các địa danh để tránh bị rate-limit
+        time.sleep(3)
 
     with open(OUT_META, "w", encoding="utf-8") as f:
         json.dump(results, f, ensure_ascii=False, indent=2)
@@ -179,12 +167,11 @@ def main():
 
 
 if __name__ == "__main__":
-    # V5.25: script này GHI ĐÈ landmarks.json (mô tả 50 địa danh) — dữ liệu đã soạn tay / sửa nhiều lần sau đó (README).
-    # Dự án không có git: chạy nhầm là mất. Chỉ chạy khi cố ý, sau khi sao lưu.
-    import os as _os
-    if _os.environ.get("HCM_ALLOW_DATA_REWRITE") != "1":
-        print("[DỪNG] Script này ghi đè landmarks.json (mô tả 50 địa danh) (dữ liệu hiện hành, đã sửa tay sau khi\n"
-            "script được viết). Sao lưu trước, rồi đặt HCM_ALLOW_DATA_REWRITE=1 nếu thật sự muốn chạy.")
+    if os.environ.get("HCM_ALLOW_DATA_REWRITE") != "1":
+        print(f"[DỪNG] Script này ghi đè landmarks.json (metadata hiện hành, đã sửa tay sau khi script được viết)\n"
+              f"chỉ bằng {len(LANDMARKS)} địa danh trong LANDMARKS. Sao lưu trước, rồi đặt HCM_ALLOW_DATA_REWRITE=1\n"
+              "nếu thật sự muốn chạy.")
+
         raise SystemExit(2)
     main()
 
