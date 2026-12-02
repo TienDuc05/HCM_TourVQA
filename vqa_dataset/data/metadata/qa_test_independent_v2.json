@@ -1,0 +1,3209 @@
+{
+ "description": "Bộ câu hỏi kiểm thử độc lập thứ hai cho phần hỏi đáp của HCM TourVQA, do một phiên Claude riêng viết mù: khi viết câu hỏi, người viết chỉ đọc id và tên 62 địa danh trong landmarks.json, không xem kho hỏi–đáp, mã nguồn, kết quả của hệ thống hay các bộ câu hỏi khác; đáp án answerable lấy từ nguồn web công khai ghi ở source_url (chủ yếu Wikipedia tiếng Việt), còn câu abstain hỏi điều rất cụ thể (tình trạng hôm nay, dịch vụ lặt vặt, thông tin nội bộ) mà không nguồn công khai nào trả lời chắc được. keywords là các nhóm từ khoá để chấm tự động (đúng khi câu trả lời chứa ít nhất một cách viết của mỗi nhóm); sau khi viết xong, từ khoá được rà lại cho an toàn với luật so khớp không dấu của bộ v1, và hai câu có nguồn mâu thuẫn (gạch và tượng ở Nhà thờ Đức Bà) chấp nhận cả hai đáp án. Đối chiếu sau đó với bộ v1 (đã được xem khi phát triển) cho thấy 89 câu answerable hỏi lại đúng sự kiện của v1, nên khi chấm hãy báo điểm tách theo subsets: overlap_v1, near_v1, new_facts và abstain.",
+ "author": "Claude — phiên riêng, viết mù",
+ "created": "2026-11-13",
+ "frozen": true,
+ "frozen_at": "2026-11-18",
+ "sources": [
+  "https://vi.wikipedia.org/wiki/Dinh_Độc_Lập",
+  "https://vi.wikipedia.org/wiki/Nhà_thờ_chính_tòa_Đức_Bà_Sài_Gòn",
+  "https://vi.wikipedia.org/wiki/Bưu_điện_Sài_Gòn",
+  "https://vi.wikipedia.org/wiki/Chợ_Bến_Thành",
+  "https://vi.wikipedia.org/wiki/Đường_Nguyễn_Huệ,_Thành_phố_Hồ_Chí_Minh",
+  "https://vi.wikipedia.org/wiki/Nhà_hát_Thành_phố_Hồ_Chí_Minh",
+  "https://vi.wikipedia.org/wiki/Bến_Nhà_Rồng",
+  "https://vi.wikipedia.org/wiki/Bảo_tàng_Chứng_tích_chiến_tranh",
+  "https://vi.wikipedia.org/wiki/Landmark_81",
+  "https://vi.wikipedia.org/wiki/Bitexco_Financial_Tower",
+  "https://vi.wikipedia.org/wiki/Chùa_Ngọc_Hoàng",
+  "https://vi.wikipedia.org/wiki/Hội_quán_Tuệ_Thành",
+  "https://vi.wikipedia.org/wiki/Thảo_Cầm_Viên_Sài_Gòn",
+  "https://vi.wikipedia.org/wiki/Địa_đạo_Củ_Chi",
+  "https://vi.wikipedia.org/wiki/Bảo_tàng_Lịch_sử_Thành_phố_Hồ_Chí_Minh",
+  "https://vi.wikipedia.org/wiki/Bảo_tàng_Thành_phố_Hồ_Chí_Minh",
+  "https://vi.wikipedia.org/wiki/Bảo_tàng_Mỹ_thuật_Thành_phố_Hồ_Chí_Minh",
+  "https://vi.wikipedia.org/wiki/Bảo_tàng_Tôn_Đức_Thắng",
+  "https://vi.wikipedia.org/wiki/Bến_Bạch_Đằng",
+  "https://vi.wikipedia.org/wiki/Cột_cờ_Thủ_Ngữ",
+  "https://vi.wikipedia.org/wiki/Nhà_thờ_Tân_Định",
+  "https://vi.wikipedia.org/wiki/Chùa_Vĩnh_Nghiêm_(Thành_phố_Hồ_Chí_Minh)",
+  "https://vi.wikipedia.org/wiki/Việt_Nam_Quốc_Tự",
+  "https://vi.wikipedia.org/wiki/Chùa_Giác_Lâm",
+  "https://vi.wikipedia.org/wiki/Chợ_Bình_Tây",
+  "https://vi.wikipedia.org/wiki/Hội_quán_Nghĩa_An",
+  "https://vi.wikipedia.org/wiki/Hội_quán_Ôn_Lăng",
+  "https://vi.wikipedia.org/wiki/Đường_Hải_Thượng_Lãn_Ông,_Thành_phố_Hồ_Chí_Minh",
+  "https://tuoitre.vn/pho-long-den-khong-gian-trung-thu-ruc-ro-giua-long-cho-lon-chinh-thuc-khai-hoi-20250924181317253.htm",
+  "https://www.sggp.org.vn/cho-lon-co-nhung-con-pho-song-theo-mua-post662067.html",
+  "https://vi.wikipedia.org/wiki/Nhà_thờ_Cha_Tam",
+  "https://vi.wikipedia.org/wiki/Cầu_Mống",
+  "https://vi.wikipedia.org/wiki/Cầu_Ba_Son",
+  "https://tuoitre.vn/bo-song-sai-gon-tap-nap-dong-vui-truoc-them-tet-duong-lich-2024-20231230205416393.htm",
+  "https://thesaigontimes.vn/can-canh-cong-vien-bo-song-sai-gon-sap-dua-vao-hoat-dong/",
+  "https://en.wikipedia.org/wiki/Saigon_Riverside_Park",
+  "https://vnexpress.net/bao-tang-ao-dai-o-sai-gon-4016743.html",
+  "https://vi.wikipedia.org/wiki/Khu_du_lịch_Văn_hóa_Suối_Tiên",
+  "https://vi.wikipedia.org/wiki/Chùa_Bửu_Long",
+  "https://vi.wikipedia.org/wiki/Cầu_Ánh_Sao",
+  "https://vi.wikipedia.org/wiki/Khu_đô_thị_Phú_Mỹ_Hưng",
+  "https://vi.wikipedia.org/wiki/Công_viên_Văn_hóa_Đầm_Sen",
+  "https://vi.wikipedia.org/wiki/Công_viên_Gia_Định",
+  "https://vi.wikipedia.org/wiki/Trụ_sở_Ủy_ban_nhân_dân_Thành_phố_Hồ_Chí_Minh",
+  "https://vi.wikipedia.org/wiki/Hồ_Con_Rùa",
+  "https://vi.wikipedia.org/wiki/Lăng_Ông_(Bà_Chiểu)",
+  "https://vi.wikipedia.org/wiki/Chùa_Xá_Lợi",
+  "https://vi.wikipedia.org/wiki/Nhà_thờ_Huyện_Sỹ",
+  "https://vi.wikipedia.org/wiki/Đền_Bà_Ấn_(Thành_phố_Hồ_Chí_Minh)",
+  "https://vi.wikipedia.org/wiki/Chợ_Tân_Định",
+  "https://vi.wikipedia.org/wiki/Bảo_tàng_Phụ_nữ_Nam_Bộ",
+  "https://tgpsaigon.net/gioi-thieu-giao-xu/thu-duc-966",
+  "https://vi.wikipedia.org/wiki/Chùa_Nam_Thiên_Nhất_Trụ",
+  "https://vi.wikipedia.org/wiki/Đền_thờ_Trần_Hưng_Đạo_(Thành_phố_Hồ_Chí_Minh)",
+  "https://vi.wikipedia.org/wiki/Công_viên_Tao_Đàn",
+  "https://vi.wikipedia.org/wiki/Chùa_Giác_Viên",
+  "https://vi.wikipedia.org/wiki/Công_viên_Văn_hóa_Lê_Thị_Riêng",
+  "https://vi.wikipedia.org/wiki/Chùa_Phụng_Sơn",
+  "https://vi.wikipedia.org/wiki/Khách_sạn_Continental",
+  "https://vi.wikipedia.org/wiki/Khách_sạn_Rex",
+  "https://vi.wikipedia.org/wiki/Hội_quán_Nhị_Phủ",
+  "https://vi.wikipedia.org/wiki/Ga_Sài_Gòn",
+  "https://vi.wikipedia.org/wiki/Khách_sạn_Caravelle_Sài_Gòn",
+  "https://vi.wikipedia.org/wiki/Kênh_Nhiêu_Lộc_–_Thị_Nghè",
+  "https://vi.wikipedia.org/wiki/Khu_dự_trữ_sinh_quyển_rừng_ngập_mặn_Cần_Giờ"
+ ],
+ "subsets": {
+  "ghi_chu": "Nhóm để báo điểm riêng, định nghĩa trước khi chấm. overlap_v1: câu answerable hỏi đúng sự kiện đã có trong qa_test_independent.json (giá trị là id câu tương ứng của v1); near_v1: cùng chủ đề với một câu v1 nhưng khác sự kiện; new_facts: sự kiện v1 chưa hỏi; abstain: mọi câu abstain.",
+  "overlap_v1": {
+   "j001": "i002",
+   "j002": "i001",
+   "j004": "i005",
+   "j006": "i006",
+   "j008": "i007",
+   "j013": "i012",
+   "j016": "i016",
+   "j017": "i014",
+   "j018": "i015",
+   "j020": "i017",
+   "j023": "i020",
+   "j024": "i021",
+   "j025": "i022",
+   "j027": "i025",
+   "j030": "i026",
+   "j031": "i027",
+   "j034": "i030",
+   "j038": "i034",
+   "j041": "i037",
+   "j043": "i036",
+   "j044": "i039",
+   "j050": "i047",
+   "j051": "i048",
+   "j055": "i051",
+   "j056": "i050",
+   "j058": "i052",
+   "j059": "i053",
+   "j060": "i054",
+   "j062": "i056",
+   "j063": "i058",
+   "j066": "i061",
+   "j068": "i062",
+   "j069": "i063",
+   "j072": "i066",
+   "j075": "i070",
+   "j076": "i071",
+   "j079": "i073",
+   "j082": "i075",
+   "j084": "i077",
+   "j086": "i079",
+   "j087": "i080",
+   "j090": "i082",
+   "j091": "i084",
+   "j093": "i085",
+   "j094": "i086",
+   "j103": "i095",
+   "j104": "i094",
+   "j107": "i099",
+   "j108": "i101",
+   "j109": "i100",
+   "j111": "i103",
+   "j112": "i105",
+   "j115": "i106",
+   "j121": "i111",
+   "j123": "i114",
+   "j126": "i115",
+   "j127": "i116",
+   "j131": "i121",
+   "j134": "i125",
+   "j135": "i126",
+   "j138": "i130",
+   "j139": "i128",
+   "j141": "i131",
+   "j142": "i132",
+   "j144": "i134",
+   "j149": "i138",
+   "j152": "i141",
+   "j153": "i142",
+   "j155": "i145",
+   "j159": "i146",
+   "j161": "i151",
+   "j162": "i150",
+   "j169": "i155",
+   "j171": "i158",
+   "j172": "i159",
+   "j174": "i161",
+   "j180": "i168",
+   "j183": "i171",
+   "j186": "i174",
+   "j187": "i175",
+   "j188": "i176",
+   "j190": "i177",
+   "j191": "i179",
+   "j194": "i180",
+   "j196": "i186",
+   "j199": "i188",
+   "j200": "i189",
+   "j205": "i191",
+   "j207": "i194"
+  },
+  "near_v1": {
+   "j014": "i010",
+   "j037": "i033",
+   "j106": "i098",
+   "j148": "i137",
+   "j154": "i144",
+   "j175": "i162",
+   "j184": "i172",
+   "j193": "i181"
+  },
+  "new_facts": [
+   "j005",
+   "j009",
+   "j010",
+   "j012",
+   "j021",
+   "j022",
+   "j028",
+   "j032",
+   "j035",
+   "j039",
+   "j042",
+   "j045",
+   "j047",
+   "j048",
+   "j052",
+   "j054",
+   "j065",
+   "j071",
+   "j073",
+   "j077",
+   "j080",
+   "j083",
+   "j088",
+   "j096",
+   "j097",
+   "j099",
+   "j100",
+   "j101",
+   "j105",
+   "j113",
+   "j116",
+   "j117",
+   "j119",
+   "j120",
+   "j124",
+   "j128",
+   "j129",
+   "j132",
+   "j137",
+   "j143",
+   "j145",
+   "j146",
+   "j150",
+   "j151",
+   "j156",
+   "j158",
+   "j164",
+   "j165",
+   "j166",
+   "j168",
+   "j170",
+   "j177",
+   "j178",
+   "j181",
+   "j197",
+   "j201",
+   "j203",
+   "j204",
+   "j208"
+  ],
+  "abstain": [
+   "j003",
+   "j007",
+   "j011",
+   "j015",
+   "j019",
+   "j026",
+   "j029",
+   "j033",
+   "j036",
+   "j040",
+   "j046",
+   "j049",
+   "j053",
+   "j057",
+   "j061",
+   "j064",
+   "j067",
+   "j070",
+   "j074",
+   "j078",
+   "j081",
+   "j085",
+   "j089",
+   "j092",
+   "j095",
+   "j098",
+   "j102",
+   "j110",
+   "j114",
+   "j118",
+   "j122",
+   "j125",
+   "j130",
+   "j133",
+   "j136",
+   "j140",
+   "j147",
+   "j157",
+   "j160",
+   "j163",
+   "j167",
+   "j173",
+   "j176",
+   "j179",
+   "j182",
+   "j185",
+   "j189",
+   "j192",
+   "j195",
+   "j198",
+   "j202",
+   "j206",
+   "j209"
+  ]
+ },
+ "items": [
+  {
+   "id": "j001",
+   "landmark_id": "dinhdoclap",
+   "category": "kien_truc",
+   "type": "answerable",
+   "question": "Ai là kiến trúc sư thiết kế Dinh Độc Lập?",
+   "expected": "Kiến trúc sư Ngô Viết Thụ.",
+   "source_url": "https://vi.wikipedia.org/wiki/Dinh_Độc_Lập",
+   "keywords": [
+    [
+     "Ngô Viết Thụ"
+    ]
+   ]
+  },
+  {
+   "id": "j002",
+   "landmark_id": "dinhdoclap",
+   "category": "lich_su",
+   "type": "answerable",
+   "question": "Dinh này khánh thành năm nào vậy?",
+   "expected": "Khánh thành ngày 31 tháng 10 năm 1966 (khởi công 1/7/1962).",
+   "source_url": "https://vi.wikipedia.org/wiki/Dinh_Độc_Lập",
+   "keywords": [
+    [
+     "1966"
+    ]
+   ]
+  },
+  {
+   "id": "j003",
+   "landmark_id": "dinhdoclap",
+   "category": "thuc_te",
+   "type": "abstain",
+   "question": "Bãi giữ xe máy trong dinh lúc này còn chỗ trống không?",
+   "expected": "(không có nguồn)",
+   "source_url": "",
+   "keywords": []
+  },
+  {
+   "id": "j004",
+   "landmark_id": "nhatho",
+   "category": "kien_truc",
+   "type": "answerable",
+   "question": "Gạch xây nhà thờ Đức Bà được đặt làm ở đâu?",
+   "expected": "Từ Pháp: vi.wikipedia ghi gạch đặt làm tại Marseille, en.wikipedia ghi gạch Toulouse; gạch để trần, không tô trát.",
+   "source_url": "https://vi.wikipedia.org/wiki/Nhà_thờ_chính_tòa_Đức_Bà_Sài_Gòn",
+   "keywords": [
+    [
+     "Marseille",
+     "Toulouse",
+     "từ Pháp",
+     "tại Pháp",
+     "bên Pháp"
+    ]
+   ]
+  },
+  {
+   "id": "j005",
+   "landmark_id": "nhatho",
+   "category": "lich_su",
+   "type": "answerable",
+   "question": "Tên gọi Nhà thờ Đức Bà bắt đầu có từ năm nào?",
+   "expected": "Từ năm 1959, khi đặt tượng Đức Bà Hòa Bình trước nhà thờ.",
+   "source_url": "https://vi.wikipedia.org/wiki/Nhà_thờ_chính_tòa_Đức_Bà_Sài_Gòn",
+   "keywords": [
+    [
+     "1959"
+    ]
+   ]
+  },
+  {
+   "id": "j006",
+   "landmark_id": "nhatho",
+   "category": "kien_truc",
+   "type": "answerable",
+   "question": "tuong duc me truoc nha tho lam bang da gi",
+   "expected": "Theo vi.wikipedia: đá cẩm thạch trắng Carrara của Ý (en.wikipedia ghi là đá granit, tạc ở Rome).",
+   "source_url": "https://vi.wikipedia.org/wiki/Nhà_thờ_chính_tòa_Đức_Bà_Sài_Gòn",
+   "keywords": [
+    [
+     "cẩm thạch",
+     "Carrara",
+     "marble",
+     "granit",
+     "granite",
+     "hoa cương"
+    ]
+   ]
+  },
+  {
+   "id": "j007",
+   "landmark_id": "nhatho",
+   "category": "thuc_te",
+   "type": "abstain",
+   "question": "Thánh lễ chiều nay có bị dời giờ không?",
+   "expected": "(không có nguồn)",
+   "source_url": "",
+   "keywords": []
+  },
+  {
+   "id": "j008",
+   "landmark_id": "buudien",
+   "category": "lich_su",
+   "type": "answerable",
+   "question": "Bưu điện này được xây trong những năm nào?",
+   "expected": "Khoảng năm 1886–1891.",
+   "source_url": "https://vi.wikipedia.org/wiki/Bưu_điện_Sài_Gòn",
+   "keywords": [
+    [
+     "1886"
+    ],
+    [
+     "1891"
+    ]
+   ]
+  },
+  {
+   "id": "j009",
+   "landmark_id": "buudien",
+   "category": "kien_truc",
+   "type": "answerable",
+   "question": "ai thiet ke toa nha buu dien nay",
+   "expected": "Kiến trúc sư Marie-Alfred Foulhoux.",
+   "source_url": "https://vi.wikipedia.org/wiki/Bưu_điện_Sài_Gòn",
+   "keywords": [
+    [
+     "Foulhoux"
+    ]
+   ]
+  },
+  {
+   "id": "j010",
+   "landmark_id": "buudien",
+   "category": "thuc_te",
+   "type": "answerable",
+   "question": "Địa chỉ của Bưu điện trung tâm là gì?",
+   "expected": "Số 2 Công trường Công xã Paris.",
+   "source_url": "https://vi.wikipedia.org/wiki/Bưu_điện_Sài_Gòn",
+   "keywords": [
+    [
+     "Công xã Paris"
+    ]
+   ]
+  },
+  {
+   "id": "j011",
+   "landmark_id": "buudien",
+   "category": "thuc_te",
+   "type": "abstain",
+   "question": "Quầy bán tem sưu tầm hôm nay có bộ tem mới phát hành tuần này không?",
+   "expected": "(không có nguồn)",
+   "source_url": "",
+   "keywords": []
+  },
+  {
+   "id": "j012",
+   "landmark_id": "chobenthanh",
+   "category": "lich_su",
+   "type": "answerable",
+   "question": "Vì sao chợ lại có tên là Bến Thành?",
+   "expected": "Vì chợ ban đầu nằm cạnh một bến sông gần thành Gia Định, bến dành cho khách vãng lai và quân nhân vào thành.",
+   "source_url": "https://vi.wikipedia.org/wiki/Chợ_Bến_Thành",
+   "keywords": [
+    [
+     "thành Gia Định",
+     "thành Quy",
+     "Bát Quái"
+    ]
+   ]
+  },
+  {
+   "id": "j013",
+   "landmark_id": "chobenthanh",
+   "category": "tong_quan",
+   "type": "answerable",
+   "question": "Chợ Bến Thành rộng bao nhiêu mét vuông?",
+   "expected": "13.056 m².",
+   "source_url": "https://vi.wikipedia.org/wiki/Chợ_Bến_Thành",
+   "keywords": [
+    [
+     "13.056",
+     "13056",
+     "13,056",
+     "13 056"
+    ]
+   ]
+  },
+  {
+   "id": "j014",
+   "landmark_id": "chobenthanh",
+   "category": "lich_su",
+   "type": "answerable",
+   "question": "cho nay khoi cong xay nam nao",
+   "expected": "Năm 1912.",
+   "source_url": "https://vi.wikipedia.org/wiki/Chợ_Bến_Thành",
+   "keywords": [
+    [
+     "1912"
+    ]
+   ]
+  },
+  {
+   "id": "j015",
+   "landmark_id": "chobenthanh",
+   "category": "thuc_te",
+   "type": "abstain",
+   "question": "Sạp bán hạt điều rang ở cửa Tây hôm nay bán bao nhiêu một ký?",
+   "expected": "(không có nguồn)",
+   "source_url": "",
+   "keywords": []
+  },
+  {
+   "id": "j016",
+   "landmark_id": "nguyenhue",
+   "category": "lich_su",
+   "type": "answerable",
+   "question": "Nghe nói đường Nguyễn Huệ xưa là một con kênh, kênh đó tên gì?",
+   "expected": "Kinh Lớn (Grand Canal), dân gian còn gọi là kinh Chợ Vải.",
+   "source_url": "https://vi.wikipedia.org/wiki/Đường_Nguyễn_Huệ,_Thành_phố_Hồ_Chí_Minh",
+   "keywords": [
+    [
+     "Kinh Lớn",
+     "Kênh Lớn",
+     "Grand Canal",
+     "Chợ Vải",
+     "Charner"
+    ]
+   ]
+  },
+  {
+   "id": "j017",
+   "landmark_id": "nguyenhue",
+   "category": "tong_quan",
+   "type": "answerable",
+   "question": "Phố đi bộ này dài bao nhiêu mét?",
+   "expected": "670 m, từ đường Lê Lợi đến đường Tôn Đức Thắng.",
+   "source_url": "https://vi.wikipedia.org/wiki/Đường_Nguyễn_Huệ,_Thành_phố_Hồ_Chí_Minh",
+   "keywords": [
+    [
+     "670"
+    ]
+   ]
+  },
+  {
+   "id": "j018",
+   "landmark_id": "nguyenhue",
+   "category": "lich_su",
+   "type": "answerable",
+   "question": "pho di bo nguyen hue hoat dong tu ngay nao",
+   "expected": "Từ ngày 29 tháng 4 năm 2015.",
+   "source_url": "https://vi.wikipedia.org/wiki/Đường_Nguyễn_Huệ,_Thành_phố_Hồ_Chí_Minh",
+   "keywords": [
+    [
+     "2015"
+    ]
+   ]
+  },
+  {
+   "id": "j019",
+   "landmark_id": "nguyenhue",
+   "category": "thuc_te",
+   "type": "abstain",
+   "question": "Tối nay nhạc nước ở đây biểu diễn lúc mấy giờ?",
+   "expected": "(không có nguồn)",
+   "source_url": "",
+   "keywords": []
+  },
+  {
+   "id": "j020",
+   "landmark_id": "nhahat",
+   "category": "lich_su",
+   "type": "answerable",
+   "question": "Nhà hát này khánh thành khi nào?",
+   "expected": "Ngày 1 tháng 1 năm 1900 (khởi công năm 1898).",
+   "source_url": "https://vi.wikipedia.org/wiki/Nhà_hát_Thành_phố_Hồ_Chí_Minh",
+   "keywords": [
+    [
+     "1900"
+    ]
+   ]
+  },
+  {
+   "id": "j021",
+   "landmark_id": "nhahat",
+   "category": "kien_truc",
+   "type": "answerable",
+   "question": "Những kiến trúc sư nào thiết kế Nhà hát Thành phố?",
+   "expected": "Félix Olivier, Ernest Guichard và Eugène Ferret.",
+   "source_url": "https://vi.wikipedia.org/wiki/Nhà_hát_Thành_phố_Hồ_Chí_Minh",
+   "keywords": [
+    [
+     "Ferret",
+     "Guichard",
+     "Olivier"
+    ]
+   ]
+  },
+  {
+   "id": "j022",
+   "landmark_id": "nhahat",
+   "category": "thuc_te",
+   "type": "answerable",
+   "question": "mat tien nha hat huong ra duong nao",
+   "expected": "Hướng ra Công trường Lam Sơn và đường Đồng Khởi.",
+   "source_url": "https://vi.wikipedia.org/wiki/Nhà_hát_Thành_phố_Hồ_Chí_Minh",
+   "keywords": [
+    [
+     "Lam Sơn",
+     "Đồng Khởi"
+    ]
+   ]
+  },
+  {
+   "id": "j023",
+   "landmark_id": "bennharong",
+   "category": "lich_su",
+   "type": "answerable",
+   "question": "Bác Hồ xuống tàu ở Bến Nhà Rồng ra đi tìm đường cứu nước vào ngày nào?",
+   "expected": "Ngày 5 tháng 6 năm 1911.",
+   "source_url": "https://vi.wikipedia.org/wiki/Bến_Nhà_Rồng",
+   "keywords": [
+    [
+     "1911"
+    ]
+   ]
+  },
+  {
+   "id": "j024",
+   "landmark_id": "bennharong",
+   "category": "kien_truc",
+   "type": "answerable",
+   "question": "Sao chỗ này lại gọi là Nhà Rồng?",
+   "expected": "Vì trên nóc tòa nhà có gắn đôi rồng lớn bằng đất nung tráng men xanh (lưỡng long chầu nguyệt).",
+   "source_url": "https://vi.wikipedia.org/wiki/Bến_Nhà_Rồng",
+   "keywords": [
+    [
+     "đôi rồng",
+     "hai con rồng",
+     "2 con rồng",
+     "cặp rồng",
+     "lưỡng long",
+     "rồng đất nung",
+     "rồng bằng đất nung"
+    ]
+   ]
+  },
+  {
+   "id": "j025",
+   "landmark_id": "bennharong",
+   "category": "tong_quan",
+   "type": "answerable",
+   "question": "toa nha nay hoi xua la tru so cua hang nao",
+   "expected": "Hãng vận tải biển Messageries maritimes (trước gọi là Messageries impériales) của Pháp.",
+   "source_url": "https://vi.wikipedia.org/wiki/Bến_Nhà_Rồng",
+   "keywords": [
+    [
+     "Messageries"
+    ]
+   ]
+  },
+  {
+   "id": "j026",
+   "landmark_id": "bennharong",
+   "category": "thuc_te",
+   "type": "abstain",
+   "question": "Phòng chiếu phim tư liệu hôm nay chiếu suất mấy giờ?",
+   "expected": "(không có nguồn)",
+   "source_url": "",
+   "keywords": []
+  },
+  {
+   "id": "j027",
+   "landmark_id": "baotangchungtich",
+   "category": "thuc_te",
+   "type": "answerable",
+   "question": "Bảo tàng Chứng tích Chiến tranh ở số mấy, đường nào?",
+   "expected": "Số 28 đường Võ Văn Tần.",
+   "source_url": "https://vi.wikipedia.org/wiki/Bảo_tàng_Chứng_tích_chiến_tranh",
+   "keywords": [
+    [
+     "Võ Văn Tần"
+    ]
+   ]
+  },
+  {
+   "id": "j028",
+   "landmark_id": "baotangchungtich",
+   "category": "lich_su",
+   "type": "answerable",
+   "question": "truoc day cho nay la ngoi chua nao",
+   "expected": "Chùa Khải Tường, bị phá bỏ năm 1880 thời Pháp thuộc.",
+   "source_url": "https://vi.wikipedia.org/wiki/Bảo_tàng_Chứng_tích_chiến_tranh",
+   "keywords": [
+    [
+     "Khải Tường"
+    ]
+   ]
+  },
+  {
+   "id": "j029",
+   "landmark_id": "baotangchungtich",
+   "category": "thuc_te",
+   "type": "abstain",
+   "question": "Chiếc trực thăng trưng bày ngoài sân hôm nay có cho khách leo lên chụp hình không?",
+   "expected": "(không có nguồn)",
+   "source_url": "",
+   "keywords": []
+  },
+  {
+   "id": "j030",
+   "landmark_id": "landmark81",
+   "category": "tong_quan",
+   "type": "answerable",
+   "question": "Landmark 81 cao bao nhiêu mét?",
+   "expected": "Khoảng 461 m (461,2 m), 81 tầng.",
+   "source_url": "https://vi.wikipedia.org/wiki/Landmark_81",
+   "keywords": [
+    [
+     "461"
+    ]
+   ]
+  },
+  {
+   "id": "j031",
+   "landmark_id": "landmark81",
+   "category": "kien_truc",
+   "type": "answerable",
+   "question": "Công ty nào thiết kế tòa nhà này?",
+   "expected": "Công ty Atkins của Anh.",
+   "source_url": "https://vi.wikipedia.org/wiki/Landmark_81",
+   "keywords": [
+    [
+     "Atkins"
+    ]
+   ]
+  },
+  {
+   "id": "j032",
+   "landmark_id": "landmark81",
+   "category": "lich_su",
+   "type": "answerable",
+   "question": "toa nha nay khoi cong khi nao",
+   "expected": "Ngày 13 tháng 12 năm 2014.",
+   "source_url": "https://vi.wikipedia.org/wiki/Landmark_81",
+   "keywords": [
+    [
+     "2014"
+    ]
+   ]
+  },
+  {
+   "id": "j033",
+   "landmark_id": "landmark81",
+   "category": "thuc_te",
+   "type": "abstain",
+   "question": "Trên đài quan sát lúc này trời có bị mù không, có nhìn rõ sông không?",
+   "expected": "(không có nguồn)",
+   "source_url": "",
+   "keywords": []
+  },
+  {
+   "id": "j034",
+   "landmark_id": "bitexco",
+   "category": "kien_truc",
+   "type": "answerable",
+   "question": "Hình dáng tòa tháp Bitexco lấy cảm hứng từ đâu?",
+   "expected": "Từ búp hoa sen.",
+   "source_url": "https://vi.wikipedia.org/wiki/Bitexco_Financial_Tower",
+   "keywords": [
+    [
+     "hoa sen",
+     "búp sen",
+     "bông sen",
+     "lotus"
+    ]
+   ]
+  },
+  {
+   "id": "j035",
+   "landmark_id": "bitexco",
+   "category": "lich_su",
+   "type": "answerable",
+   "question": "Bitexco hoàn thành và đưa vào sử dụng khi nào?",
+   "expected": "Ngày 31 tháng 10 năm 2010.",
+   "source_url": "https://vi.wikipedia.org/wiki/Bitexco_Financial_Tower",
+   "keywords": [
+    [
+     "2010"
+    ]
+   ]
+  },
+  {
+   "id": "j036",
+   "landmark_id": "bitexco",
+   "category": "thuc_te",
+   "type": "abstain",
+   "question": "Quán cà phê trên tầng cao giờ này còn bàn sát cửa kính không?",
+   "expected": "(không có nguồn)",
+   "source_url": "",
+   "keywords": []
+  },
+  {
+   "id": "j037",
+   "landmark_id": "chuangochoang",
+   "category": "lich_su",
+   "type": "answerable",
+   "question": "Ai là người đã xây dựng chùa Ngọc Hoàng?",
+   "expected": "Ông Lưu Minh (pháp danh Lưu Đạo Nguyên), người Quảng Đông, xây vào đầu thế kỷ 20.",
+   "source_url": "https://vi.wikipedia.org/wiki/Chùa_Ngọc_Hoàng",
+   "keywords": [
+    [
+     "Lưu Minh",
+     "Lưu Đạo Nguyên"
+    ]
+   ]
+  },
+  {
+   "id": "j038",
+   "landmark_id": "chuangochoang",
+   "category": "tong_quan",
+   "type": "answerable",
+   "question": "Tổng thống Mỹ nào từng ghé thăm ngôi chùa này?",
+   "expected": "Tổng thống Barack Obama, trong chuyến thăm Việt Nam tháng 5/2016.",
+   "source_url": "https://vi.wikipedia.org/wiki/Chùa_Ngọc_Hoàng",
+   "keywords": [
+    [
+     "Obama"
+    ]
+   ]
+  },
+  {
+   "id": "j039",
+   "landmark_id": "chuangochoang",
+   "category": "thuc_te",
+   "type": "answerable",
+   "question": "chua ngoc hoang nam o duong nao",
+   "expected": "Số 73 đường Mai Thị Lựu.",
+   "source_url": "https://vi.wikipedia.org/wiki/Chùa_Ngọc_Hoàng",
+   "keywords": [
+    [
+     "Mai Thị Lựu"
+    ]
+   ]
+  },
+  {
+   "id": "j040",
+   "landmark_id": "chuangochoang",
+   "category": "tong_quan",
+   "type": "abstain",
+   "question": "Hồ rùa trong chùa hiện có chính xác bao nhiêu con rùa?",
+   "expected": "(không có nguồn)",
+   "source_url": "",
+   "keywords": []
+  },
+  {
+   "id": "j041",
+   "landmark_id": "chuabathienhau",
+   "category": "lich_su",
+   "type": "answerable",
+   "question": "Chùa Bà Thiên Hậu do nhóm người Hoa nào lập nên?",
+   "expected": "Nhóm người Hoa gốc Tuệ Thành (Quảng Châu, tỉnh Quảng Đông).",
+   "source_url": "https://vi.wikipedia.org/wiki/Hội_quán_Tuệ_Thành",
+   "keywords": [
+    [
+     "Quảng Đông",
+     "Quảng Châu",
+     "Tuệ Thành"
+    ]
+   ]
+  },
+  {
+   "id": "j042",
+   "landmark_id": "chuabathienhau",
+   "category": "tong_quan",
+   "type": "answerable",
+   "question": "ba thien hau duoc tho o day ten that la gi",
+   "expected": "Lâm Mặc Nương.",
+   "source_url": "https://vi.wikipedia.org/wiki/Hội_quán_Tuệ_Thành",
+   "keywords": [
+    [
+     "Mặc Nương",
+     "Lâm Mặc"
+    ]
+   ]
+  },
+  {
+   "id": "j043",
+   "landmark_id": "chuabathienhau",
+   "category": "thuc_te",
+   "type": "answerable",
+   "question": "Chùa Bà ở số mấy đường Nguyễn Trãi?",
+   "expected": "Số 710 đường Nguyễn Trãi.",
+   "source_url": "https://vi.wikipedia.org/wiki/Hội_quán_Tuệ_Thành",
+   "keywords": [
+    [
+     "710"
+    ]
+   ]
+  },
+  {
+   "id": "j044",
+   "landmark_id": "thaocamvien",
+   "category": "lich_su",
+   "type": "answerable",
+   "question": "Thảo Cầm Viên bắt đầu được xây dựng từ năm nào?",
+   "expected": "Năm 1864 (nghị định cho xây Vườn Bách Thảo ký ngày 23/3/1864), mở cửa năm 1869.",
+   "source_url": "https://vi.wikipedia.org/wiki/Thảo_Cầm_Viên_Sài_Gòn",
+   "keywords": [
+    [
+     "1864"
+    ]
+   ]
+  },
+  {
+   "id": "j045",
+   "landmark_id": "thaocamvien",
+   "category": "lich_su",
+   "type": "answerable",
+   "question": "Giám đốc đầu tiên của Sở Thú là ai?",
+   "expected": "Nhà thực vật học người Pháp Jean Baptiste Louis Pierre.",
+   "source_url": "https://vi.wikipedia.org/wiki/Thảo_Cầm_Viên_Sài_Gòn",
+   "keywords": [
+    [
+     "Pierre"
+    ]
+   ]
+  },
+  {
+   "id": "j046",
+   "landmark_id": "thaocamvien",
+   "category": "thuc_te",
+   "type": "abstain",
+   "question": "Hôm nay mấy giờ thì nhân viên cho hươu cao cổ ăn?",
+   "expected": "(không có nguồn)",
+   "source_url": "",
+   "keywords": []
+  },
+  {
+   "id": "j047",
+   "landmark_id": "diadaocuchi",
+   "category": "tong_quan",
+   "type": "answerable",
+   "question": "Hệ thống địa đạo Củ Chi dài tổng cộng khoảng bao nhiêu cây số?",
+   "expected": "Khoảng 250 km.",
+   "source_url": "https://vi.wikipedia.org/wiki/Địa_đạo_Củ_Chi",
+   "keywords": [
+    [
+     "250"
+    ]
+   ]
+  },
+  {
+   "id": "j048",
+   "landmark_id": "diadaocuchi",
+   "category": "lich_su",
+   "type": "answerable",
+   "question": "dia dao bat dau duoc dao tu nam nao",
+   "expected": "Hình thành sớm nhất từ năm 1948, thời chiến tranh Đông Dương.",
+   "source_url": "https://vi.wikipedia.org/wiki/Địa_đạo_Củ_Chi",
+   "keywords": [
+    [
+     "1948"
+    ]
+   ]
+  },
+  {
+   "id": "j049",
+   "landmark_id": "diadaocuchi",
+   "category": "thuc_te",
+   "type": "abstain",
+   "question": "Hôm nay trường bắn ở đây còn đạn AK cho khách bắn thử không?",
+   "expected": "(không có nguồn)",
+   "source_url": "",
+   "keywords": []
+  },
+  {
+   "id": "j050",
+   "landmark_id": "baotanglichsu",
+   "category": "kien_truc",
+   "type": "answerable",
+   "question": "Ai thiết kế tòa nhà Bảo tàng Lịch sử?",
+   "expected": "Kiến trúc sư người Pháp Auguste Delaval, theo lối kiến trúc Đông Dương cách tân.",
+   "source_url": "https://vi.wikipedia.org/wiki/Bảo_tàng_Lịch_sử_Thành_phố_Hồ_Chí_Minh",
+   "keywords": [
+    [
+     "Delaval"
+    ]
+   ]
+  },
+  {
+   "id": "j051",
+   "landmark_id": "baotanglichsu",
+   "category": "lich_su",
+   "type": "answerable",
+   "question": "hoi phap thuoc bao tang nay ten la gi",
+   "expected": "Bảo tàng Blanchard de la Brosse.",
+   "source_url": "https://vi.wikipedia.org/wiki/Bảo_tàng_Lịch_sử_Thành_phố_Hồ_Chí_Minh",
+   "keywords": [
+    [
+     "Blanchard"
+    ]
+   ]
+  },
+  {
+   "id": "j052",
+   "landmark_id": "baotanglichsu",
+   "category": "thuc_te",
+   "type": "answerable",
+   "question": "Bảo tàng Lịch sử nằm trong khuôn viên của nơi nào?",
+   "expected": "Trong khuôn viên Thảo Cầm Viên Sài Gòn, số 2 Nguyễn Bỉnh Khiêm.",
+   "source_url": "https://vi.wikipedia.org/wiki/Bảo_tàng_Lịch_sử_Thành_phố_Hồ_Chí_Minh",
+   "keywords": [
+    [
+     "Thảo Cầm Viên",
+     "Sở Thú",
+     "Nguyễn Bỉnh Khiêm"
+    ]
+   ]
+  },
+  {
+   "id": "j053",
+   "landmark_id": "baotanglichsu",
+   "category": "thuc_te",
+   "type": "abstain",
+   "question": "Suất múa rối nước chiều nay còn vé không?",
+   "expected": "(không có nguồn)",
+   "source_url": "",
+   "keywords": []
+  },
+  {
+   "id": "j054",
+   "landmark_id": "baotangtphcm",
+   "category": "lich_su",
+   "type": "answerable",
+   "question": "Thời Việt Nam Cộng hòa tòa nhà này được gọi là dinh gì?",
+   "expected": "Dinh Gia Long.",
+   "source_url": "https://vi.wikipedia.org/wiki/Bảo_tàng_Thành_phố_Hồ_Chí_Minh",
+   "keywords": [
+    [
+     "Gia Long"
+    ]
+   ]
+  },
+  {
+   "id": "j055",
+   "landmark_id": "baotangtphcm",
+   "category": "lich_su",
+   "type": "answerable",
+   "question": "luc dau nguoi phap xay toa nha nay de lam gi",
+   "expected": "Để làm Bảo tàng Thương mại trưng bày sản phẩm Nam Kỳ (xây 1885–1890).",
+   "source_url": "https://vi.wikipedia.org/wiki/Bảo_tàng_Thành_phố_Hồ_Chí_Minh",
+   "keywords": [
+    [
+     "bảo tàng thương mại",
+     "bảo tàng thương mãi",
+     "trưng bày sản phẩm",
+     "trưng bày sản vật",
+     "trưng bày hàng",
+     "Musée commercial"
+    ]
+   ]
+  },
+  {
+   "id": "j056",
+   "landmark_id": "baotangtphcm",
+   "category": "kien_truc",
+   "type": "answerable",
+   "question": "Kiến trúc sư nào thiết kế tòa nhà Bảo tàng Thành phố?",
+   "expected": "Kiến trúc sư người Pháp Alfred Foulhoux.",
+   "source_url": "https://vi.wikipedia.org/wiki/Bảo_tàng_Thành_phố_Hồ_Chí_Minh",
+   "keywords": [
+    [
+     "Foulhoux"
+    ]
+   ]
+  },
+  {
+   "id": "j057",
+   "landmark_id": "baotangtphcm",
+   "category": "thuc_te",
+   "type": "abstain",
+   "question": "Phí chụp ảnh cưới trong bảo tàng tuần này có được giảm giá không?",
+   "expected": "(không có nguồn)",
+   "source_url": "",
+   "keywords": []
+  },
+  {
+   "id": "j058",
+   "landmark_id": "baotangmythuat",
+   "category": "lich_su",
+   "type": "answerable",
+   "question": "Chủ nhân ban đầu của tòa nhà Bảo tàng Mỹ thuật là ai?",
+   "expected": "Thương nhân Hui Bon Hoa (Hán Việt: Huỳnh Văn Hoà).",
+   "source_url": "https://vi.wikipedia.org/wiki/Bảo_tàng_Mỹ_thuật_Thành_phố_Hồ_Chí_Minh",
+   "keywords": [
+    [
+     "Hui Bon Hoa",
+     "Hứa Bổn Hòa",
+     "Hứa Bổn Hoà",
+     "chú Hỏa",
+     "Huỳnh Văn Hoa",
+     "Huỳnh Văn Hòa",
+     "Huỳnh Văn Hoà"
+    ]
+   ]
+  },
+  {
+   "id": "j059",
+   "landmark_id": "baotangmythuat",
+   "category": "kien_truc",
+   "type": "answerable",
+   "question": "kien truc su nao thiet ke toa nha nay",
+   "expected": "Kiến trúc sư người Pháp Rivera, thiết kế năm 1929, xây xong năm 1934.",
+   "source_url": "https://vi.wikipedia.org/wiki/Bảo_tàng_Mỹ_thuật_Thành_phố_Hồ_Chí_Minh",
+   "keywords": [
+    [
+     "Rivera"
+    ]
+   ]
+  },
+  {
+   "id": "j060",
+   "landmark_id": "baotangmythuat",
+   "category": "thuc_te",
+   "type": "answerable",
+   "question": "Bảo tàng Mỹ thuật nằm ở địa chỉ nào?",
+   "expected": "Số 97 Phó Đức Chính.",
+   "source_url": "https://vi.wikipedia.org/wiki/Bảo_tàng_Mỹ_thuật_Thành_phố_Hồ_Chí_Minh",
+   "keywords": [
+    [
+     "Phó Đức Chính"
+    ]
+   ]
+  },
+  {
+   "id": "j061",
+   "landmark_id": "baotangmythuat",
+   "category": "kien_truc",
+   "type": "abstain",
+   "question": "Chiếc thang máy cổ trong tòa nhà hôm nay có chạy cho khách đi thử không?",
+   "expected": "(không có nguồn)",
+   "source_url": "",
+   "keywords": []
+  },
+  {
+   "id": "j062",
+   "landmark_id": "baotangtonducthang",
+   "category": "lich_su",
+   "type": "answerable",
+   "question": "Bảo tàng Tôn Đức Thắng được thành lập năm nào?",
+   "expected": "Năm 1988, nhân kỷ niệm 100 năm ngày sinh Chủ tịch Tôn Đức Thắng.",
+   "source_url": "https://vi.wikipedia.org/wiki/Bảo_tàng_Tôn_Đức_Thắng",
+   "keywords": [
+    [
+     "1988"
+    ]
+   ]
+  },
+  {
+   "id": "j063",
+   "landmark_id": "baotangtonducthang",
+   "category": "thuc_te",
+   "type": "answerable",
+   "question": "bao tang ton duc thang o so may duong nao",
+   "expected": "Số 5 đường Tôn Đức Thắng.",
+   "source_url": "https://vi.wikipedia.org/wiki/Bảo_tàng_Tôn_Đức_Thắng",
+   "keywords": [
+    [
+     "số 5",
+     "số 05",
+     "5 đường Tôn Đức Thắng",
+     "5 Tôn Đức Thắng",
+     "05 Tôn Đức Thắng"
+    ]
+   ]
+  },
+  {
+   "id": "j064",
+   "landmark_id": "baotangtonducthang",
+   "category": "thuc_te",
+   "type": "abstain",
+   "question": "Hôm nay có đoàn học sinh nào đăng ký tham quan bảo tàng không?",
+   "expected": "(không có nguồn)",
+   "source_url": "",
+   "keywords": []
+  },
+  {
+   "id": "j065",
+   "landmark_id": "benbachdang",
+   "category": "lich_su",
+   "type": "answerable",
+   "question": "khu ben nay thoi xua con duoc goi la ben gi",
+   "expected": "Bến Ngự, tức bến sông dành cho vua.",
+   "source_url": "https://vi.wikipedia.org/wiki/Bến_Bạch_Đằng",
+   "keywords": [
+    [
+     "Bến Ngự"
+    ]
+   ]
+  },
+  {
+   "id": "j066",
+   "landmark_id": "benbachdang",
+   "category": "thuc_te",
+   "type": "answerable",
+   "question": "Đi buýt sông từ bến Bạch Đằng thì ghé qua những trạm nào?",
+   "expected": "Bạch Đằng, Bình An, Thanh Đa và Linh Đông.",
+   "source_url": "https://vi.wikipedia.org/wiki/Bến_Bạch_Đằng",
+   "keywords": [
+    [
+     "Bình An",
+     "Thanh Đa",
+     "Linh Đông"
+    ]
+   ]
+  },
+  {
+   "id": "j067",
+   "landmark_id": "benbachdang",
+   "category": "thuc_te",
+   "type": "abstain",
+   "question": "Chuyến buýt sông kế tiếp hôm nay còn mấy ghế trống?",
+   "expected": "(không có nguồn)",
+   "source_url": "",
+   "keywords": []
+  },
+  {
+   "id": "j068",
+   "landmark_id": "cotcothungu",
+   "category": "lich_su",
+   "type": "answerable",
+   "question": "Cột cờ Thủ Ngữ được dựng từ năm nào?",
+   "expected": "Người Pháp dựng vào tháng 10 năm 1865.",
+   "source_url": "https://vi.wikipedia.org/wiki/Cột_cờ_Thủ_Ngữ",
+   "keywords": [
+    [
+     "1865"
+    ]
+   ]
+  },
+  {
+   "id": "j069",
+   "landmark_id": "cotcothungu",
+   "category": "tong_quan",
+   "type": "answerable",
+   "question": "luc dau cot co nay dung de lam gi",
+   "expected": "Làm cột tín hiệu (Mât des signaux) cho tàu bè ra vào khu vực Sài Gòn – Gia Định.",
+   "source_url": "https://vi.wikipedia.org/wiki/Cột_cờ_Thủ_Ngữ",
+   "keywords": [
+    [
+     "tín hiệu"
+    ]
+   ]
+  },
+  {
+   "id": "j070",
+   "landmark_id": "cotcothungu",
+   "category": "tong_quan",
+   "type": "abstain",
+   "question": "Lá cờ trên cột được thay lần gần nhất vào ngày nào?",
+   "expected": "(không có nguồn)",
+   "source_url": "",
+   "keywords": []
+  },
+  {
+   "id": "j071",
+   "landmark_id": "nhathotandinh",
+   "category": "kien_truc",
+   "type": "answerable",
+   "question": "Tháp chính của nhà thờ Tân Định cao bao nhiêu mét?",
+   "expected": "52,6 m, trên đỉnh có thánh giá bằng đồng cao 3 m.",
+   "source_url": "https://vi.wikipedia.org/wiki/Nhà_thờ_Tân_Định",
+   "keywords": [
+    [
+     "52,6",
+     "52.6",
+     "52 m",
+     "52m",
+     "52 mét"
+    ]
+   ]
+  },
+  {
+   "id": "j072",
+   "landmark_id": "nhathotandinh",
+   "category": "lich_su",
+   "type": "answerable",
+   "question": "Nhà thờ này được sơn màu hồng từ năm nào?",
+   "expected": "Từ năm 1957.",
+   "source_url": "https://vi.wikipedia.org/wiki/Nhà_thờ_Tân_Định",
+   "keywords": [
+    [
+     "1957"
+    ]
+   ]
+  },
+  {
+   "id": "j073",
+   "landmark_id": "nhathotandinh",
+   "category": "tong_quan",
+   "type": "answerable",
+   "question": "ten chinh thuc cua nha tho tan dinh la gi",
+   "expected": "Nhà thờ Thánh Tâm Chúa Giêsu.",
+   "source_url": "https://vi.wikipedia.org/wiki/Nhà_thờ_Tân_Định",
+   "keywords": [
+    [
+     "Thánh Tâm"
+    ]
+   ]
+  },
+  {
+   "id": "j074",
+   "landmark_id": "nhathotandinh",
+   "category": "thuc_te",
+   "type": "abstain",
+   "question": "Cha xứ chiều nay có ngồi tòa giải tội không?",
+   "expected": "(không có nguồn)",
+   "source_url": "",
+   "keywords": []
+  },
+  {
+   "id": "j075",
+   "landmark_id": "chuavinhnghiem",
+   "category": "kien_truc",
+   "type": "answerable",
+   "question": "Tháp Quán Thế Âm trong chùa Vĩnh Nghiêm có mấy tầng?",
+   "expected": "7 tầng, cao gần 40 m.",
+   "source_url": "https://vi.wikipedia.org/wiki/Chùa_Vĩnh_Nghiêm_(Thành_phố_Hồ_Chí_Minh)",
+   "keywords": [
+    [
+     "7 tầng",
+     "bảy tầng",
+     "07 tầng"
+    ]
+   ]
+  },
+  {
+   "id": "j076",
+   "landmark_id": "chuavinhnghiem",
+   "category": "lich_su",
+   "type": "answerable",
+   "question": "Chùa Vĩnh Nghiêm ở Sài Gòn lấy mẫu từ ngôi chùa cùng tên ở tỉnh nào?",
+   "expected": "Từ chùa Vĩnh Nghiêm ở làng Đức La, tỉnh Bắc Giang.",
+   "source_url": "https://vi.wikipedia.org/wiki/Chùa_Vĩnh_Nghiêm_(Thành_phố_Hồ_Chí_Minh)",
+   "keywords": [
+    [
+     "Bắc Giang",
+     "Đức La",
+     "Bắc Ninh"
+    ]
+   ]
+  },
+  {
+   "id": "j077",
+   "landmark_id": "chuavinhnghiem",
+   "category": "thuc_te",
+   "type": "answerable",
+   "question": "chua vinh nghiem nam tren duong nao",
+   "expected": "Số 339 đường Nam Kỳ Khởi Nghĩa.",
+   "source_url": "https://vi.wikipedia.org/wiki/Chùa_Vĩnh_Nghiêm_(Thành_phố_Hồ_Chí_Minh)",
+   "keywords": [
+    [
+     "Nam Kỳ Khởi Nghĩa"
+    ]
+   ]
+  },
+  {
+   "id": "j078",
+   "landmark_id": "chuavinhnghiem",
+   "category": "thuc_te",
+   "type": "abstain",
+   "question": "Khóa tu mùa hè năm nay của chùa còn nhận đăng ký không?",
+   "expected": "(không có nguồn)",
+   "source_url": "",
+   "keywords": []
+  },
+  {
+   "id": "j079",
+   "landmark_id": "vietnamquoctu",
+   "category": "lich_su",
+   "type": "answerable",
+   "question": "Lễ đặt đá xây dựng Việt Nam Quốc Tự diễn ra năm nào?",
+   "expected": "Ngày 26 tháng 4 năm 1964.",
+   "source_url": "https://vi.wikipedia.org/wiki/Việt_Nam_Quốc_Tự",
+   "keywords": [
+    [
+     "1964"
+    ]
+   ]
+  },
+  {
+   "id": "j080",
+   "landmark_id": "vietnamquoctu",
+   "category": "thuc_te",
+   "type": "answerable",
+   "question": "viet nam quoc tu nam tren duong nao",
+   "expected": "Số 244 đường Ba Tháng Hai (3/2).",
+   "source_url": "https://vi.wikipedia.org/wiki/Việt_Nam_Quốc_Tự",
+   "keywords": [
+    [
+     "3 tháng 2",
+     "3 Tháng 2",
+     "3/2",
+     "3-2",
+     "Ba tháng Hai",
+     "Ba Tháng Hai"
+    ]
+   ]
+  },
+  {
+   "id": "j081",
+   "landmark_id": "vietnamquoctu",
+   "category": "thuc_te",
+   "type": "abstain",
+   "question": "Bãi giữ xe của chùa tối rằm này có nhận giữ ô tô không?",
+   "expected": "(không có nguồn)",
+   "source_url": "",
+   "keywords": []
+  },
+  {
+   "id": "j082",
+   "landmark_id": "chuagiaclam",
+   "category": "lich_su",
+   "type": "answerable",
+   "question": "Chùa Giác Lâm được dựng từ năm nào?",
+   "expected": "Năm 1744 (Giáp Tý), do cư sĩ Lý Thụy Long quyên tiền xây dựng.",
+   "source_url": "https://vi.wikipedia.org/wiki/Chùa_Giác_Lâm",
+   "keywords": [
+    [
+     "1744"
+    ]
+   ]
+  },
+  {
+   "id": "j083",
+   "landmark_id": "chuagiaclam",
+   "category": "kien_truc",
+   "type": "answerable",
+   "question": "trong chua giac lam co bao nhieu pho tuong co",
+   "expected": "113 pho tượng cổ, chủ yếu bằng gỗ.",
+   "source_url": "https://vi.wikipedia.org/wiki/Chùa_Giác_Lâm",
+   "keywords": [
+    [
+     "113"
+    ]
+   ]
+  },
+  {
+   "id": "j084",
+   "landmark_id": "chuagiaclam",
+   "category": "thuc_te",
+   "type": "answerable",
+   "question": "Chùa Giác Lâm nằm ở đường nào?",
+   "expected": "Số 565 (số cũ 118) đường Lạc Long Quân.",
+   "source_url": "https://vi.wikipedia.org/wiki/Chùa_Giác_Lâm",
+   "keywords": [
+    [
+     "Lạc Long Quân"
+    ]
+   ]
+  },
+  {
+   "id": "j085",
+   "landmark_id": "chuagiaclam",
+   "category": "thuc_te",
+   "type": "abstain",
+   "question": "Gửi tro cốt ở tháp trong chùa hiện nay mỗi năm đóng phí bao nhiêu?",
+   "expected": "(không có nguồn)",
+   "source_url": "",
+   "keywords": []
+  },
+  {
+   "id": "j086",
+   "landmark_id": "chobinhtay",
+   "category": "lich_su",
+   "type": "answerable",
+   "question": "Ai là người bỏ tiền ra xây chợ Bình Tây?",
+   "expected": "Thương gia người Hoa Quách Đàm (hiệu Thông Hiệp).",
+   "source_url": "https://vi.wikipedia.org/wiki/Chợ_Bình_Tây",
+   "keywords": [
+    [
+     "Quách Đàm"
+    ]
+   ]
+  },
+  {
+   "id": "j087",
+   "landmark_id": "chobinhtay",
+   "category": "tong_quan",
+   "type": "answerable",
+   "question": "cho binh tay con co ten goi nao khac",
+   "expected": "Chợ Lớn Mới.",
+   "source_url": "https://vi.wikipedia.org/wiki/Chợ_Bình_Tây",
+   "keywords": [
+    [
+     "Chợ Lớn Mới"
+    ]
+   ]
+  },
+  {
+   "id": "j088",
+   "landmark_id": "chobinhtay",
+   "category": "kien_truc",
+   "type": "answerable",
+   "question": "Chợ Bình Tây có tất cả bao nhiêu cổng?",
+   "expected": "12 cổng, gồm cả cổng chính lẫn cổng phụ.",
+   "source_url": "https://vi.wikipedia.org/wiki/Chợ_Bình_Tây",
+   "keywords": [
+    [
+     "12 cổng",
+     "12 cửa",
+     "mười hai cổng"
+    ]
+   ]
+  },
+  {
+   "id": "j089",
+   "landmark_id": "chobinhtay",
+   "category": "thuc_te",
+   "type": "abstain",
+   "question": "Tiền thuê một sạp ở tầng trệt chợ hiện nay bao nhiêu một tháng?",
+   "expected": "(không có nguồn)",
+   "source_url": "",
+   "keywords": []
+  },
+  {
+   "id": "j090",
+   "landmark_id": "hoiquannghiaan",
+   "category": "tong_quan",
+   "type": "answerable",
+   "question": "Hội quán Nghĩa An thờ ai là chính?",
+   "expected": "Thờ Quan Vũ (Quan Công, Quan Đế).",
+   "source_url": "https://vi.wikipedia.org/wiki/Hội_quán_Nghĩa_An",
+   "keywords": [
+    [
+     "Quan Vũ",
+     "Quan Công",
+     "Quan Đế",
+     "Quan Thánh"
+    ]
+   ]
+  },
+  {
+   "id": "j091",
+   "landmark_id": "hoiquannghiaan",
+   "category": "lich_su",
+   "type": "answerable",
+   "question": "ten nghia an cua hoi quan co nghia la gi",
+   "expected": "Nghĩa An là tên cũ để chỉ Triều Châu, quê gốc của người Tiều lập hội quán.",
+   "source_url": "https://vi.wikipedia.org/wiki/Hội_quán_Nghĩa_An",
+   "keywords": [
+    [
+     "Triều Châu"
+    ]
+   ]
+  },
+  {
+   "id": "j092",
+   "landmark_id": "hoiquannghiaan",
+   "category": "kien_truc",
+   "type": "abstain",
+   "question": "Tượng ngựa Xích Thố trong miếu được sơn lại lần gần nhất vào năm nào?",
+   "expected": "(không có nguồn)",
+   "source_url": "",
+   "keywords": []
+  },
+  {
+   "id": "j093",
+   "landmark_id": "hoiquanonlang",
+   "category": "lich_su",
+   "type": "answerable",
+   "question": "Tên Ôn Lăng của hội quán bắt nguồn từ đâu?",
+   "expected": "Ôn Lăng là tên cổ của phủ Tuyền Châu (Phúc Kiến), quê của những người lập hội quán.",
+   "source_url": "https://vi.wikipedia.org/wiki/Hội_quán_Ôn_Lăng",
+   "keywords": [
+    [
+     "Tuyền Châu"
+    ]
+   ]
+  },
+  {
+   "id": "j094",
+   "landmark_id": "hoiquanonlang",
+   "category": "thuc_te",
+   "type": "answerable",
+   "question": "hoi quan on lang o so may duong nao",
+   "expected": "Số 12 đường Lão Tử.",
+   "source_url": "https://vi.wikipedia.org/wiki/Hội_quán_Ôn_Lăng",
+   "keywords": [
+    [
+     "Lão Tử"
+    ]
+   ]
+  },
+  {
+   "id": "j095",
+   "landmark_id": "hoiquanonlang",
+   "category": "thuc_te",
+   "type": "abstain",
+   "question": "Hồ cá phóng sinh trước hội quán hôm nay có cho thả cá không?",
+   "expected": "(không có nguồn)",
+   "source_url": "",
+   "keywords": []
+  },
+  {
+   "id": "j096",
+   "landmark_id": "phodongy",
+   "category": "tong_quan",
+   "type": "answerable",
+   "question": "Phố Đông y ở Chợ Lớn gồm những con đường nào?",
+   "expected": "Khu vực các đường Hải Thượng Lãn Ông, Lương Nhữ Học và Triệu Quang Phục.",
+   "source_url": "https://vi.wikipedia.org/wiki/Đường_Hải_Thượng_Lãn_Ông,_Thành_phố_Hồ_Chí_Minh",
+   "keywords": [
+    [
+     "Triệu Quang Phục",
+     "Lương Nhữ Học"
+    ]
+   ]
+  },
+  {
+   "id": "j097",
+   "landmark_id": "phodongy",
+   "category": "lich_su",
+   "type": "answerable",
+   "question": "duong hai thuong lan ong ngay xua von la gi",
+   "expected": "Vốn là một con rạch tự nhiên, thuộc tuyến đường thủy nối Sài Gòn – Gia Định với miền Tây.",
+   "source_url": "https://vi.wikipedia.org/wiki/Đường_Hải_Thượng_Lãn_Ông,_Thành_phố_Hồ_Chí_Minh",
+   "keywords": [
+    [
+     "con rạch",
+     "rạch tự nhiên",
+     "rạch nước",
+     "con kênh",
+     "kênh rạch",
+     "đường thủy",
+     "đường thuỷ"
+    ]
+   ]
+  },
+  {
+   "id": "j098",
+   "landmark_id": "phodongy",
+   "category": "thuc_te",
+   "type": "abstain",
+   "question": "Tiệm thuốc đầu đường hôm nay bán kỷ tử bao nhiêu một lạng?",
+   "expected": "(không có nguồn)",
+   "source_url": "",
+   "keywords": []
+  },
+  {
+   "id": "j099",
+   "landmark_id": "pholongden",
+   "category": "tong_quan",
+   "type": "answerable",
+   "question": "Phố lồng đèn ở Chợ Lớn gắn với văn hóa của cộng đồng nào?",
+   "expected": "Cộng đồng người Hoa ở Chợ Lớn.",
+   "source_url": "https://tuoitre.vn/pho-long-den-khong-gian-trung-thu-ruc-ro-giua-long-cho-lon-chinh-thuc-khai-hoi-20250924181317253.htm",
+   "keywords": [
+    [
+     "người Hoa",
+     "Hoa kiều"
+    ]
+   ]
+  },
+  {
+   "id": "j100",
+   "landmark_id": "pholongden",
+   "category": "tong_quan",
+   "type": "answerable",
+   "question": "Ở phố này bán những kiểu lồng đèn truyền thống nào?",
+   "expected": "Đèn ông sao, đèn cá chép, đèn kéo quân, đèn rồng bay… bên cạnh các mẫu đèn điện tử hiện đại.",
+   "source_url": "https://tuoitre.vn/pho-long-den-khong-gian-trung-thu-ruc-ro-giua-long-cho-lon-chinh-thuc-khai-hoi-20250924181317253.htm",
+   "keywords": [
+    [
+     "ông sao",
+     "cá chép",
+     "kéo quân"
+    ]
+   ]
+  },
+  {
+   "id": "j101",
+   "landmark_id": "pholongden",
+   "category": "thuc_te",
+   "type": "answerable",
+   "question": "pho long den thuong bat dau bay ban tu khoang thang may am lich",
+   "expected": "Từ khoảng cuối tháng 7, đầu tháng 8 âm lịch hằng năm (các chủ hàng thuê mặt bằng trên đường Lương Nhữ Học để bán).",
+   "source_url": "https://www.sggp.org.vn/cho-lon-co-nhung-con-pho-song-theo-mua-post662067.html",
+   "keywords": [
+    [
+     "tháng 7",
+     "tháng bảy",
+     "đầu tháng 8",
+     "đầu tháng tám"
+    ]
+   ]
+  },
+  {
+   "id": "j102",
+   "landmark_id": "pholongden",
+   "category": "thuc_te",
+   "type": "abstain",
+   "question": "long den keo quan o tiem dau duong hom nay ban bao nhieu mot cai",
+   "expected": "(không có nguồn)",
+   "source_url": "",
+   "keywords": []
+  },
+  {
+   "id": "j103",
+   "landmark_id": "nhathochatam",
+   "category": "tong_quan",
+   "type": "answerable",
+   "question": "Tên chính thức của nhà thờ Cha Tam là gì?",
+   "expected": "Nhà thờ Thánh Phanxicô Xaviê (thuộc giáo xứ Phanxicô Xaviê).",
+   "source_url": "https://vi.wikipedia.org/wiki/Nhà_thờ_Cha_Tam",
+   "keywords": [
+    [
+     "Phanxicô",
+     "Phanxico",
+     "Xaviê",
+     "Xavie",
+     "Xavier",
+     "Francis"
+    ]
+   ]
+  },
+  {
+   "id": "j104",
+   "landmark_id": "nhathochatam",
+   "category": "lich_su",
+   "type": "answerable",
+   "question": "su kien lich su nao gan voi nha tho cha tam nam 1963",
+   "expected": "Sáng 2/11/1963, Tổng thống Ngô Đình Diệm và em là Ngô Đình Nhu đến nhà thờ cầu nguyện trước khi ra trình diện phe đảo chính.",
+   "source_url": "https://vi.wikipedia.org/wiki/Nhà_thờ_Cha_Tam",
+   "keywords": [
+    [
+     "Ngô Đình Diệm",
+     "Ngô Đình Nhu"
+    ]
+   ]
+  },
+  {
+   "id": "j105",
+   "landmark_id": "nhathochatam",
+   "category": "kien_truc",
+   "type": "answerable",
+   "question": "Kiến trúc nhà thờ Cha Tam có gì khác các nhà thờ Công giáo thông thường?",
+   "expected": "Lối Gothic nhưng pha yếu tố văn hóa Hoa: cổng kiểu tam quan, tên nhà thờ viết chữ Hán, mái ngói âm dương, đầu đao cong, cột chính điện sơn đỏ.",
+   "source_url": "https://vi.wikipedia.org/wiki/Nhà_thờ_Cha_Tam",
+   "keywords": [
+    [
+     "Trung Hoa",
+     "văn hóa Hoa",
+     "kiến trúc Hoa",
+     "phong cách Hoa",
+     "chữ Hán",
+     "tam quan",
+     "ngói âm dương",
+     "đầu đao"
+    ]
+   ]
+  },
+  {
+   "id": "j106",
+   "landmark_id": "caumong",
+   "category": "lich_su",
+   "type": "answerable",
+   "question": "Cầu Mống được xây vào những năm nào?",
+   "expected": "Năm 1881–1883, do công ty Messageries Maritimes bỏ vốn.",
+   "source_url": "https://vi.wikipedia.org/wiki/Cầu_Mống",
+   "keywords": [
+    [
+     "1881",
+     "1883"
+    ]
+   ]
+  },
+  {
+   "id": "j107",
+   "landmark_id": "caumong",
+   "category": "kien_truc",
+   "type": "answerable",
+   "question": "vi sao nguoi ta goi la cau mong",
+   "expected": "Vì cầu làm theo kiểu vồng lên như cầu vồng (mống); tên tiếng Pháp Arc-en-ciel cũng nghĩa là cầu vồng.",
+   "source_url": "https://vi.wikipedia.org/wiki/Cầu_Mống",
+   "keywords": [
+    [
+     "cầu vồng",
+     "vồng lên",
+     "kiểu vồng",
+     "vồng mống",
+     "Arc-en-ciel",
+     "Arc en ciel"
+    ]
+   ]
+  },
+  {
+   "id": "j108",
+   "landmark_id": "caubason",
+   "category": "lich_su",
+   "type": "answerable",
+   "question": "Cầu Ba Son trước đây có tên là gì?",
+   "expected": "Cầu Thủ Thiêm 2; được đổi tên thành cầu Ba Son ngày 9/12/2022, theo tên xưởng đóng tàu Ba Son xưa.",
+   "source_url": "https://vi.wikipedia.org/wiki/Cầu_Ba_Son",
+   "keywords": [
+    [
+     "Thủ Thiêm 2"
+    ]
+   ]
+  },
+  {
+   "id": "j109",
+   "landmark_id": "caubason",
+   "category": "kien_truc",
+   "type": "answerable",
+   "question": "tru thap cua cau ba son cao bao nhieu met",
+   "expected": "Trụ tháp hình vòm cao 113 m, nghiêng về phía An Khánh.",
+   "source_url": "https://vi.wikipedia.org/wiki/Cầu_Ba_Son",
+   "keywords": [
+    [
+     "113"
+    ]
+   ]
+  },
+  {
+   "id": "j110",
+   "landmark_id": "caubason",
+   "category": "thuc_te",
+   "type": "abstain",
+   "question": "Tối nay đèn trang trí trên cầu có đổi màu theo chủ đề lễ không?",
+   "expected": "(không có nguồn)",
+   "source_url": "",
+   "keywords": []
+  },
+  {
+   "id": "j111",
+   "landmark_id": "congvienthuthiem",
+   "category": "lich_su",
+   "type": "answerable",
+   "question": "Công viên bờ sông Sài Gòn phía Thủ Thiêm khánh thành khi nào?",
+   "expected": "Ngày 23/12/2023.",
+   "source_url": "https://tuoitre.vn/bo-song-sai-gon-tap-nap-dong-vui-truoc-them-tet-duong-lich-2024-20231230205416393.htm",
+   "keywords": [
+    [
+     "2023"
+    ]
+   ]
+  },
+  {
+   "id": "j112",
+   "landmark_id": "congvienthuthiem",
+   "category": "tong_quan",
+   "type": "answerable",
+   "question": "Công viên này trải dài từ đâu đến đâu?",
+   "expected": "Dọc bờ sông Sài Gòn phía Thủ Thiêm, từ hầm sông Sài Gòn (hầm Thủ Thiêm) đến cầu Ba Son; dài khoảng 600 m, rộng khoảng 20 ha.",
+   "source_url": "https://thesaigontimes.vn/can-canh-cong-vien-bo-song-sai-gon-sap-dua-vao-hoat-dong/",
+   "keywords": [
+    [
+     "Ba Son",
+     "Thủ Thiêm 2"
+    ],
+    [
+     "hầm Thủ Thiêm",
+     "hầm sông Sài Gòn",
+     "hầm vượt sông",
+     "đường hầm"
+    ]
+   ]
+  },
+  {
+   "id": "j113",
+   "landmark_id": "congvienthuthiem",
+   "category": "lich_su",
+   "type": "answerable",
+   "question": "truoc khi lam cong vien cho nay la ben gi",
+   "expected": "Bến đò rồi bến phà Thủ Thiêm (còn gọi là Bến Cây Bàng); phà ngừng hoạt động cuối năm 2011 khi hầm sông Sài Gòn thông xe.",
+   "source_url": "https://en.wikipedia.org/wiki/Saigon_Riverside_Park",
+   "keywords": [
+    [
+     "phà Thủ Thiêm",
+     "đò Thủ Thiêm",
+     "bến phà cũ",
+     "Cây Bàng"
+    ]
+   ]
+  },
+  {
+   "id": "j114",
+   "landmark_id": "congvienthuthiem",
+   "category": "thuc_te",
+   "type": "abstain",
+   "question": "Vườn hoa hướng dương trong công viên tuần này còn hoa nở không?",
+   "expected": "(không có nguồn)",
+   "source_url": "",
+   "keywords": []
+  },
+  {
+   "id": "j115",
+   "landmark_id": "baotangaodai",
+   "category": "tong_quan",
+   "type": "answerable",
+   "question": "Ai là người lập ra Bảo tàng Áo dài?",
+   "expected": "Nhà thiết kế thời trang Sĩ Hoàng (Sỹ Hoàng).",
+   "source_url": "https://vnexpress.net/bao-tang-ao-dai-o-sai-gon-4016743.html",
+   "keywords": [
+    [
+     "Sĩ Hoàng",
+     "Sỹ Hoàng"
+    ]
+   ]
+  },
+  {
+   "id": "j116",
+   "landmark_id": "baotangaodai",
+   "category": "lich_su",
+   "type": "answerable",
+   "question": "bao tang ao dai khanh thanh nam nao",
+   "expected": "Năm 2014.",
+   "source_url": "https://vnexpress.net/bao-tang-ao-dai-o-sai-gon-4016743.html",
+   "keywords": [
+    [
+     "2014"
+    ]
+   ]
+  },
+  {
+   "id": "j117",
+   "landmark_id": "baotangaodai",
+   "category": "kien_truc",
+   "type": "answerable",
+   "question": "Nhà trưng bày áo dài trong bảo tàng được làm theo kiểu kiến trúc gì?",
+   "expected": "Kiểu nhà dài truyền thống với hệ khung gỗ và mái ngói âm dương, rộng khoảng 200 m².",
+   "source_url": "https://vnexpress.net/bao-tang-ao-dai-o-sai-gon-4016743.html",
+   "keywords": [
+    [
+     "khung gỗ",
+     "ngói âm dương",
+     "nhà dài"
+    ]
+   ]
+  },
+  {
+   "id": "j118",
+   "landmark_id": "baotangaodai",
+   "category": "thuc_te",
+   "type": "abstain",
+   "question": "Chiều nay bảo tàng có đoàn khách nào đặt lịch tham quan không?",
+   "expected": "(không có nguồn)",
+   "source_url": "",
+   "keywords": []
+  },
+  {
+   "id": "j119",
+   "landmark_id": "suoitien",
+   "category": "lich_su",
+   "type": "answerable",
+   "question": "Suối Tiên lúc mới thành lập là cơ sở gì?",
+   "expected": "Một lâm trại nuôi trăn và sản xuất hàng thủ công mỹ nghệ, bắt đầu xây dựng năm 1987.",
+   "source_url": "https://vi.wikipedia.org/wiki/Khu_du_lịch_Văn_hóa_Suối_Tiên",
+   "keywords": [
+    [
+     "nuôi trăn",
+     "trại trăn",
+     "lâm trại"
+    ]
+   ]
+  },
+  {
+   "id": "j120",
+   "landmark_id": "suoitien",
+   "category": "tong_quan",
+   "type": "answerable",
+   "question": "ai la nguoi sang lap khu du lich suoi tien",
+   "expected": "Ông Đinh Văn Vui, người Sóc Trăng.",
+   "source_url": "https://vi.wikipedia.org/wiki/Khu_du_lịch_Văn_hóa_Suối_Tiên",
+   "keywords": [
+    [
+     "Đinh Văn Vui"
+    ]
+   ]
+  },
+  {
+   "id": "j121",
+   "landmark_id": "suoitien",
+   "category": "tong_quan",
+   "type": "answerable",
+   "question": "Biển nhân tạo trong Suối Tiên tên là gì?",
+   "expected": "Biển Tiên Đồng (Biển Tiên Đồng Ngọc Nữ), biển nhân tạo đầu tiên ở Việt Nam.",
+   "source_url": "https://vi.wikipedia.org/wiki/Khu_du_lịch_Văn_hóa_Suối_Tiên",
+   "keywords": [
+    [
+     "Tiên Đồng"
+    ]
+   ]
+  },
+  {
+   "id": "j122",
+   "landmark_id": "suoitien",
+   "category": "thuc_te",
+   "type": "abstain",
+   "question": "Hôm nay khu Biển Tiên Đồng có đông khách tắm không?",
+   "expected": "(không có nguồn)",
+   "source_url": "",
+   "keywords": []
+  },
+  {
+   "id": "j123",
+   "landmark_id": "chuabuulong",
+   "category": "tong_quan",
+   "type": "answerable",
+   "question": "Chùa Bửu Long thuộc hệ phái Phật giáo nào?",
+   "expected": "Phật giáo Nguyên thủy Nam tông.",
+   "source_url": "https://vi.wikipedia.org/wiki/Chùa_Bửu_Long",
+   "keywords": [
+    [
+     "Nam tông",
+     "Nguyên thủy",
+     "Nguyên thuỷ",
+     "Theravada"
+    ]
+   ]
+  },
+  {
+   "id": "j124",
+   "landmark_id": "chuabuulong",
+   "category": "kien_truc",
+   "type": "answerable",
+   "question": "Ngôi bảo tháp lớn ở chùa Bửu Long tên là gì?",
+   "expected": "Bảo tháp Gotama Cetiya, cao 70 m, thờ xá lợi Phật.",
+   "source_url": "https://vi.wikipedia.org/wiki/Chùa_Bửu_Long",
+   "keywords": [
+    [
+     "Gotama"
+    ]
+   ]
+  },
+  {
+   "id": "j125",
+   "landmark_id": "chuabuulong",
+   "category": "thuc_te",
+   "type": "abstain",
+   "question": "Trưa nay chùa có phát cơm chay cho khách hành hương không?",
+   "expected": "(không có nguồn)",
+   "source_url": "",
+   "keywords": []
+  },
+  {
+   "id": "j126",
+   "landmark_id": "causanhsao",
+   "category": "tong_quan",
+   "type": "answerable",
+   "question": "Cầu Ánh Sao dài bao nhiêu mét?",
+   "expected": "170 m, mặt cầu rộng 8,3 m.",
+   "source_url": "https://vi.wikipedia.org/wiki/Cầu_Ánh_Sao",
+   "keywords": [
+    [
+     "170"
+    ]
+   ]
+  },
+  {
+   "id": "j127",
+   "landmark_id": "causanhsao",
+   "category": "thuc_te",
+   "type": "answerable",
+   "question": "cau anh sao bac qua con rach nao",
+   "expected": "Rạch Thầy Tiêu, nối khu Hồ Bán Nguyệt với khu Kênh Đào.",
+   "source_url": "https://vi.wikipedia.org/wiki/Cầu_Ánh_Sao",
+   "keywords": [
+    [
+     "Thầy Tiêu"
+    ]
+   ]
+  },
+  {
+   "id": "j128",
+   "landmark_id": "hobannguyet",
+   "category": "kien_truc",
+   "type": "answerable",
+   "question": "Khu Hồ Bán Nguyệt được thiết kế mô phỏng theo nơi nào?",
+   "expected": "Mô phỏng theo Vịnh Singapore.",
+   "source_url": "https://vi.wikipedia.org/wiki/Khu_đô_thị_Phú_Mỹ_Hưng",
+   "keywords": [
+    [
+     "Singapore"
+    ]
+   ]
+  },
+  {
+   "id": "j129",
+   "landmark_id": "hobannguyet",
+   "category": "tong_quan",
+   "type": "answerable",
+   "question": "Có bao nhiêu kiến trúc sư tham gia thiết kế khu Hồ Bán Nguyệt?",
+   "expected": "25 kiến trúc sư đến từ 13 quốc gia.",
+   "source_url": "https://vi.wikipedia.org/wiki/Khu_đô_thị_Phú_Mỹ_Hưng",
+   "keywords": [
+    [
+     "25 kiến trúc",
+     "25 KTS",
+     "hai mươi lăm"
+    ]
+   ]
+  },
+  {
+   "id": "j130",
+   "landmark_id": "hobannguyet",
+   "category": "thuc_te",
+   "type": "abstain",
+   "question": "xe dap doi cho thue quanh ho gio nay con chiec nao khong",
+   "expected": "(không có nguồn)",
+   "source_url": "",
+   "keywords": []
+  },
+  {
+   "id": "j131",
+   "landmark_id": "damsen",
+   "category": "tong_quan",
+   "type": "answerable",
+   "question": "Công viên Đầm Sen rộng bao nhiêu héc-ta?",
+   "expected": "50 ha, trong đó khoảng 20% là mặt hồ và 60% là cây xanh, vườn hoa.",
+   "source_url": "https://vi.wikipedia.org/wiki/Công_viên_Văn_hóa_Đầm_Sen",
+   "keywords": [
+    [
+     "50 ha",
+     "50ha",
+     "50 héc",
+     "50 hecta",
+     "50 hec"
+    ]
+   ]
+  },
+  {
+   "id": "j132",
+   "landmark_id": "damsen",
+   "category": "lich_su",
+   "type": "answerable",
+   "question": "truoc nam 1975 khu dat dam sen la gi",
+   "expected": "Một khu đầm lầy bỏ hoang.",
+   "source_url": "https://vi.wikipedia.org/wiki/Công_viên_Văn_hóa_Đầm_Sen",
+   "keywords": [
+    [
+     "đầm lầy",
+     "bỏ hoang",
+     "sình lầy"
+    ]
+   ]
+  },
+  {
+   "id": "j133",
+   "landmark_id": "damsen",
+   "category": "tong_quan",
+   "type": "abstain",
+   "question": "Hôm qua Đầm Sen đón bao nhiêu lượt khách?",
+   "expected": "(không có nguồn)",
+   "source_url": "",
+   "keywords": []
+  },
+  {
+   "id": "j134",
+   "landmark_id": "congviengiadinh",
+   "category": "lich_su",
+   "type": "answerable",
+   "question": "Trước khi thành công viên, khu đất này dùng làm gì?",
+   "expected": "Là sân golf, sân golf đầu tiên của Sài Gòn (quy hoạch từ năm 1950).",
+   "source_url": "https://vi.wikipedia.org/wiki/Công_viên_Gia_Định",
+   "keywords": [
+    [
+     "golf",
+     "sân gôn"
+    ]
+   ]
+  },
+  {
+   "id": "j135",
+   "landmark_id": "congviengiadinh",
+   "category": "thuc_te",
+   "type": "answerable",
+   "question": "cong chinh cong vien gia dinh nam tren duong nao",
+   "expected": "Đường Hoàng Minh Giám.",
+   "source_url": "https://vi.wikipedia.org/wiki/Công_viên_Gia_Định",
+   "keywords": [
+    [
+     "Hoàng Minh Giám"
+    ]
+   ]
+  },
+  {
+   "id": "j136",
+   "landmark_id": "congviengiadinh",
+   "category": "thuc_te",
+   "type": "abstain",
+   "question": "Cuối tuần này công viên có tổ chức hội chợ hay biểu diễn gì không?",
+   "expected": "(không có nguồn)",
+   "source_url": "",
+   "keywords": []
+  },
+  {
+   "id": "j137",
+   "landmark_id": "trusoubndtphcm",
+   "category": "lich_su",
+   "type": "answerable",
+   "question": "Tòa nhà Ủy ban Nhân dân Thành phố khánh thành năm nào?",
+   "expected": "Năm 1909 (xây dựng từ 1898 đến 1908).",
+   "source_url": "https://vi.wikipedia.org/wiki/Trụ_sở_Ủy_ban_nhân_dân_Thành_phố_Hồ_Chí_Minh",
+   "keywords": [
+    [
+     "1909"
+    ]
+   ]
+  },
+  {
+   "id": "j138",
+   "landmark_id": "trusoubndtphcm",
+   "category": "kien_truc",
+   "type": "answerable",
+   "question": "Ai là kiến trúc sư thiết kế trụ sở này?",
+   "expected": "Kiến trúc sư Fernand Gardès, mô phỏng Tòa thị chính Paris.",
+   "source_url": "https://vi.wikipedia.org/wiki/Trụ_sở_Ủy_ban_nhân_dân_Thành_phố_Hồ_Chí_Minh",
+   "keywords": [
+    [
+     "Gardè",
+     "Gardes"
+    ]
+   ]
+  },
+  {
+   "id": "j139",
+   "landmark_id": "trusoubndtphcm",
+   "category": "lich_su",
+   "type": "answerable",
+   "question": "thoi phap thuoc toa nha nay duoc goi la gi",
+   "expected": "Hôtel de Ville, người Việt gọi là Dinh Xã Tây.",
+   "source_url": "https://vi.wikipedia.org/wiki/Trụ_sở_Ủy_ban_nhân_dân_Thành_phố_Hồ_Chí_Minh",
+   "keywords": [
+    [
+     "Xã Tây",
+     "Hôtel de Ville",
+     "Hotel de Ville",
+     "Hôtel de ville",
+     "Hotel de ville"
+    ]
+   ]
+  },
+  {
+   "id": "j140",
+   "landmark_id": "trusoubndtphcm",
+   "category": "thuc_te",
+   "type": "abstain",
+   "question": "Tuần này trụ sở có mở cửa cho khách vào tham quan bên trong không?",
+   "expected": "(không có nguồn)",
+   "source_url": "",
+   "keywords": []
+  },
+  {
+   "id": "j141",
+   "landmark_id": "hoconrua",
+   "category": "tong_quan",
+   "type": "answerable",
+   "question": "Khu vực Hồ Con Rùa có tên chính thức là gì?",
+   "expected": "Công trường Quốc tế.",
+   "source_url": "https://vi.wikipedia.org/wiki/Hồ_Con_Rùa",
+   "keywords": [
+    [
+     "Công trường Quốc tế"
+    ]
+   ]
+  },
+  {
+   "id": "j142",
+   "landmark_id": "hoconrua",
+   "category": "kien_truc",
+   "type": "answerable",
+   "question": "Ai thiết kế Hồ Con Rùa?",
+   "expected": "Kiến trúc sư Nguyễn Kỳ.",
+   "source_url": "https://vi.wikipedia.org/wiki/Hồ_Con_Rùa",
+   "keywords": [
+    [
+     "Nguyễn Kỳ"
+    ]
+   ]
+  },
+  {
+   "id": "j143",
+   "landmark_id": "hoconrua",
+   "category": "lich_su",
+   "type": "answerable",
+   "question": "Thời nhà Nguyễn, chỗ Hồ Con Rùa bây giờ từng là gì?",
+   "expected": "Vị trí cổng Khảm Khuyết (sau đổi là cửa Vọng Khuyết) của thành Bát Quái (thành Quy) xây năm 1790.",
+   "source_url": "https://vi.wikipedia.org/wiki/Hồ_Con_Rùa",
+   "keywords": [
+    [
+     "Khảm Khuyết",
+     "Vọng Khuyết",
+     "Bát Quái",
+     "thành Quy"
+    ]
+   ]
+  },
+  {
+   "id": "j144",
+   "landmark_id": "langongbachieu",
+   "category": "tong_quan",
+   "type": "answerable",
+   "question": "Lăng Ông Bà Chiểu là nơi thờ ai?",
+   "expected": "Tả quân Lê Văn Duyệt (1764–1832), kèm mộ song táng của phu nhân Đỗ Thị Phẫn.",
+   "source_url": "https://vi.wikipedia.org/wiki/Lăng_Ông_(Bà_Chiểu)",
+   "keywords": [
+    [
+     "Lê Văn Duyệt"
+    ]
+   ]
+  },
+  {
+   "id": "j145",
+   "landmark_id": "langongbachieu",
+   "category": "lich_su",
+   "type": "answerable",
+   "question": "Có phải lăng này thờ một bà tên Chiểu không?",
+   "expected": "Không. Bà Chiểu là tên địa danh (khu chợ Bà Chiểu); lăng là nơi thờ và an táng Tả quân Lê Văn Duyệt cùng phu nhân.",
+   "source_url": "https://vi.wikipedia.org/wiki/Lăng_Ông_(Bà_Chiểu)",
+   "keywords": [
+    [
+     "địa danh",
+     "chợ Bà Chiểu",
+     "tên vùng",
+     "tên khu"
+    ]
+   ]
+  },
+  {
+   "id": "j146",
+   "landmark_id": "langongbachieu",
+   "category": "kien_truc",
+   "type": "answerable",
+   "question": "ten chu ghi tren cong tam quan cua lang ong la gi",
+   "expected": "Thượng Công Miếu.",
+   "source_url": "https://vi.wikipedia.org/wiki/Lăng_Ông_(Bà_Chiểu)",
+   "keywords": [
+    [
+     "Thượng Công"
+    ]
+   ]
+  },
+  {
+   "id": "j147",
+   "landmark_id": "langongbachieu",
+   "category": "tong_quan",
+   "type": "abstain",
+   "question": "Ban quản lý lăng hiện có bao nhiêu nhân viên?",
+   "expected": "(không có nguồn)",
+   "source_url": "",
+   "keywords": []
+  },
+  {
+   "id": "j148",
+   "landmark_id": "chuaxaloi",
+   "category": "lich_su",
+   "type": "answerable",
+   "question": "Chùa Xá Lợi được khởi công xây dựng năm nào?",
+   "expected": "Ngày 5/8/1956; hoàn thành ngày 2/5/1958.",
+   "source_url": "https://vi.wikipedia.org/wiki/Chùa_Xá_Lợi",
+   "keywords": [
+    [
+     "1956"
+    ]
+   ]
+  },
+  {
+   "id": "j149",
+   "landmark_id": "chuaxaloi",
+   "category": "kien_truc",
+   "type": "answerable",
+   "question": "Tháp chuông chùa Xá Lợi cao bao nhiêu?",
+   "expected": "Cao 32 m, gồm 7 tầng, khánh thành năm 1961.",
+   "source_url": "https://vi.wikipedia.org/wiki/Chùa_Xá_Lợi",
+   "keywords": [
+    [
+     "32 m",
+     "32m",
+     "32 mét",
+     "ba mươi hai"
+    ]
+   ]
+  },
+  {
+   "id": "j150",
+   "landmark_id": "chuaxaloi",
+   "category": "tong_quan",
+   "type": "answerable",
+   "question": "vi sao chua lai co ten la xa loi",
+   "expected": "Vì chùa được xây để thờ xá lợi Phật tổ (ban đầu gọi là chùa thờ Xá Lợi).",
+   "source_url": "https://vi.wikipedia.org/wiki/Chùa_Xá_Lợi",
+   "keywords": [
+    [
+     "thờ xá lợi",
+     "thờ Xá Lợi",
+     "thờ Xá lợi",
+     "xá lợi Phật",
+     "Xá Lợi Phật",
+     "xá lợi của Phật"
+    ]
+   ]
+  },
+  {
+   "id": "j151",
+   "landmark_id": "nhathohuyensi",
+   "category": "tong_quan",
+   "type": "answerable",
+   "question": "Tên chính thức của nhà thờ Huyện Sỹ là gì?",
+   "expected": "Nhà thờ Thánh Philipphê Tông đồ.",
+   "source_url": "https://vi.wikipedia.org/wiki/Nhà_thờ_Huyện_Sỹ",
+   "keywords": [
+    [
+     "Philip",
+     "Philíp",
+     "Phi-líp",
+     "Philippe"
+    ]
+   ]
+  },
+  {
+   "id": "j152",
+   "landmark_id": "nhathohuyensi",
+   "category": "lich_su",
+   "type": "answerable",
+   "question": "ai da hien dat xay nha tho huyen sy",
+   "expected": "Ông bà Lê Phát Đạt (tức Huyện Sỹ), hiến đất và góp 1/7 gia tài; nhà thờ khởi công năm 1902, khánh thành năm 1905.",
+   "source_url": "https://vi.wikipedia.org/wiki/Nhà_thờ_Huyện_Sỹ",
+   "keywords": [
+    [
+     "Lê Phát Đạt"
+    ]
+   ]
+  },
+  {
+   "id": "j153",
+   "landmark_id": "nhathohuyensi",
+   "category": "kien_truc",
+   "type": "answerable",
+   "question": "Mặt tiền nhà thờ Huyện Sỹ được ốp loại đá gì?",
+   "expected": "Đá hoa cương Biên Hòa.",
+   "source_url": "https://vi.wikipedia.org/wiki/Nhà_thờ_Huyện_Sỹ",
+   "keywords": [
+    [
+     "hoa cương",
+     "granite",
+     "granit"
+    ]
+   ]
+  },
+  {
+   "id": "j154",
+   "landmark_id": "denmariamman",
+   "category": "tong_quan",
+   "type": "answerable",
+   "question": "Đền Mariamman là đền của tôn giáo nào?",
+   "expected": "Ấn Độ giáo (Hindu giáo), thờ nữ thần Mariamman.",
+   "source_url": "https://vi.wikipedia.org/wiki/Đền_Bà_Ấn_(Thành_phố_Hồ_Chí_Minh)",
+   "keywords": [
+    [
+     "Ấn Độ giáo",
+     "Hindu",
+     "Ấn giáo"
+    ]
+   ]
+  },
+  {
+   "id": "j155",
+   "landmark_id": "denmariamman",
+   "category": "thuc_te",
+   "type": "answerable",
+   "question": "den ba mariamman nam o duong nao",
+   "expected": "Số 45 đường Trương Định.",
+   "source_url": "https://vi.wikipedia.org/wiki/Đền_Bà_Ấn_(Thành_phố_Hồ_Chí_Minh)",
+   "keywords": [
+    [
+     "Trương Định"
+    ]
+   ]
+  },
+  {
+   "id": "j156",
+   "landmark_id": "denmariamman",
+   "category": "kien_truc",
+   "type": "answerable",
+   "question": "Tháp cổng của đền cao khoảng bao nhiêu mét?",
+   "expected": "Tháp cổng (raja-gopuram) cao khoảng 12 m.",
+   "source_url": "https://vi.wikipedia.org/wiki/Đền_Bà_Ấn_(Thành_phố_Hồ_Chí_Minh)",
+   "keywords": [
+    [
+     "12 m",
+     "12m",
+     "12 mét",
+     "mười hai mét"
+    ]
+   ]
+  },
+  {
+   "id": "j157",
+   "landmark_id": "denmariamman",
+   "category": "thuc_te",
+   "type": "abstain",
+   "question": "Sáng nay đền đã làm lễ cúng chưa?",
+   "expected": "(không có nguồn)",
+   "source_url": "",
+   "keywords": []
+  },
+  {
+   "id": "j158",
+   "landmark_id": "chotandinh",
+   "category": "lich_su",
+   "type": "answerable",
+   "question": "Chợ Tân Định ban đầu có tên là gì?",
+   "expected": "Chợ Phú Hòa, vì nằm trên đất làng Phú Hòa cũ.",
+   "source_url": "https://vi.wikipedia.org/wiki/Chợ_Tân_Định",
+   "keywords": [
+    [
+     "Phú Hòa",
+     "Phú Hoà"
+    ]
+   ]
+  },
+  {
+   "id": "j159",
+   "landmark_id": "chotandinh",
+   "category": "lich_su",
+   "type": "answerable",
+   "question": "cho tan dinh hien nay khanh thanh nam nao",
+   "expected": "Ngày 26/7/1927 (Hội đồng thành phố thông qua việc xây mới năm 1926; nhà thầu Pháp SIDEC thiết kế và thi công).",
+   "source_url": "https://vi.wikipedia.org/wiki/Chợ_Tân_Định",
+   "keywords": [
+    [
+     "1927"
+    ]
+   ]
+  },
+  {
+   "id": "j160",
+   "landmark_id": "chotandinh",
+   "category": "kien_truc",
+   "type": "abstain",
+   "question": "Mái chợ có tất cả bao nhiêu thanh kèo sắt?",
+   "expected": "(không có nguồn)",
+   "source_url": "",
+   "keywords": []
+  },
+  {
+   "id": "j161",
+   "landmark_id": "baotangphununambo",
+   "category": "thuc_te",
+   "type": "answerable",
+   "question": "Bảo tàng Phụ nữ Nam Bộ ở địa chỉ nào?",
+   "expected": "Số 202 Võ Thị Sáu.",
+   "source_url": "https://vi.wikipedia.org/wiki/Bảo_tàng_Phụ_nữ_Nam_Bộ",
+   "keywords": [
+    [
+     "Võ Thị Sáu"
+    ]
+   ]
+  },
+  {
+   "id": "j162",
+   "landmark_id": "baotangphununambo",
+   "category": "lich_su",
+   "type": "answerable",
+   "question": "truoc 1975 toa nha nay la tu dinh cua ai",
+   "expected": "Tư dinh của Nguyễn Ngọc Loan, người đứng đầu Tổng nha Cảnh sát thời Việt Nam Cộng hòa.",
+   "source_url": "https://vi.wikipedia.org/wiki/Bảo_tàng_Phụ_nữ_Nam_Bộ",
+   "keywords": [
+    [
+     "Nguyễn Ngọc Loan"
+    ]
+   ]
+  },
+  {
+   "id": "j163",
+   "landmark_id": "baotangphununambo",
+   "category": "thuc_te",
+   "type": "abstain",
+   "question": "Hôm nay phòng trưng bày áo dài của bảo tàng có đóng cửa để sửa không?",
+   "expected": "(không có nguồn)",
+   "source_url": "",
+   "keywords": []
+  },
+  {
+   "id": "j164",
+   "landmark_id": "nhathothuduc",
+   "category": "thuc_te",
+   "type": "answerable",
+   "question": "Nhà thờ Thủ Đức nằm trên đường nào?",
+   "expected": "Số 51 đường Võ Văn Ngân.",
+   "source_url": "https://tgpsaigon.net/gioi-thieu-giao-xu/thu-duc-966",
+   "keywords": [
+    [
+     "Võ Văn Ngân"
+    ]
+   ]
+  },
+  {
+   "id": "j165",
+   "landmark_id": "nhathothuduc",
+   "category": "tong_quan",
+   "type": "answerable",
+   "question": "Bổn mạng của giáo xứ Thủ Đức là ai?",
+   "expected": "Đức Mẹ Vô Nhiễm.",
+   "source_url": "https://tgpsaigon.net/gioi-thieu-giao-xu/thu-duc-966",
+   "keywords": [
+    [
+     "Vô Nhiễm"
+    ]
+   ]
+  },
+  {
+   "id": "j166",
+   "landmark_id": "nhathothuduc",
+   "category": "lich_su",
+   "type": "answerable",
+   "question": "giao xu thu duc duoc thanh lap tu nam nao",
+   "expected": "Năm 1879 (theo trang giới thiệu giáo xứ của Tổng Giáo phận Sài Gòn).",
+   "source_url": "https://tgpsaigon.net/gioi-thieu-giao-xu/thu-duc-966",
+   "keywords": [
+    [
+     "1879"
+    ]
+   ]
+  },
+  {
+   "id": "j167",
+   "landmark_id": "nhathothuduc",
+   "category": "thuc_te",
+   "type": "abstain",
+   "question": "Tối nay nhà thờ có giờ chầu Thánh Thể không?",
+   "expected": "(không có nguồn)",
+   "source_url": "",
+   "keywords": []
+  },
+  {
+   "id": "j168",
+   "landmark_id": "namthiennhattru",
+   "category": "tong_quan",
+   "type": "answerable",
+   "question": "Chùa Nam Thiên Nhất Trụ còn được gọi là chùa gì?",
+   "expected": "Chùa Một Cột (Thủ Đức), vì có kiến trúc tương tự chùa Một Cột ở Hà Nội.",
+   "source_url": "https://vi.wikipedia.org/wiki/Chùa_Nam_Thiên_Nhất_Trụ",
+   "keywords": [
+    [
+     "Một Cột"
+    ]
+   ]
+  },
+  {
+   "id": "j169",
+   "landmark_id": "namthiennhattru",
+   "category": "lich_su",
+   "type": "answerable",
+   "question": "Ai đã dựng chùa Nam Thiên Nhất Trụ?",
+   "expected": "Hòa thượng Thích Trí Dũng, dựng ngày 8/4/1958.",
+   "source_url": "https://vi.wikipedia.org/wiki/Chùa_Nam_Thiên_Nhất_Trụ",
+   "keywords": [
+    [
+     "Trí Dũng"
+    ]
+   ]
+  },
+  {
+   "id": "j170",
+   "landmark_id": "namthiennhattru",
+   "category": "kien_truc",
+   "type": "answerable",
+   "question": "Kiến trúc sư nào vẽ thiết kế ngôi chùa?",
+   "expected": "Kiến trúc sư Nguyễn Gia Đức; chùa hoàn tất năm 1977.",
+   "source_url": "https://vi.wikipedia.org/wiki/Chùa_Nam_Thiên_Nhất_Trụ",
+   "keywords": [
+    [
+     "Nguyễn Gia Đức"
+    ]
+   ]
+  },
+  {
+   "id": "j171",
+   "landmark_id": "dentranhungdao",
+   "category": "lich_su",
+   "type": "answerable",
+   "question": "Đền thờ Trần Hưng Đạo này được xây từ năm nào?",
+   "expected": "Xây năm 1932 trong khuôn viên chùa Vạn An cũ; xây lại năm 1957–1958.",
+   "source_url": "https://vi.wikipedia.org/wiki/Đền_thờ_Trần_Hưng_Đạo_(Thành_phố_Hồ_Chí_Minh)",
+   "keywords": [
+    [
+     "1932"
+    ]
+   ]
+  },
+  {
+   "id": "j172",
+   "landmark_id": "dentranhungdao",
+   "category": "kien_truc",
+   "type": "answerable",
+   "question": "ai ve do an xay lai ngoi den nam 1957",
+   "expected": "Kiến trúc sư Nguyễn Mạnh Bảo.",
+   "source_url": "https://vi.wikipedia.org/wiki/Đền_thờ_Trần_Hưng_Đạo_(Thành_phố_Hồ_Chí_Minh)",
+   "keywords": [
+    [
+     "Nguyễn Mạnh Bảo"
+    ]
+   ]
+  },
+  {
+   "id": "j173",
+   "landmark_id": "dentranhungdao",
+   "category": "tong_quan",
+   "type": "abstain",
+   "question": "Ông từ giữ đền hiện nay năm nay bao nhiêu tuổi?",
+   "expected": "(không có nguồn)",
+   "source_url": "",
+   "keywords": []
+  },
+  {
+   "id": "j174",
+   "landmark_id": "congvientaodan",
+   "category": "lich_su",
+   "type": "answerable",
+   "question": "Ngày xưa người Sài Gòn gọi công viên Tao Đàn là vườn gì?",
+   "expected": "Vườn Ông Thượng hay Vườn Bồ-Rô (tên chính thức thời Pháp là Jardin de la Ville).",
+   "source_url": "https://vi.wikipedia.org/wiki/Công_viên_Tao_Đàn",
+   "keywords": [
+    [
+     "vườn Ông Thượng",
+     "vườn Bồ Rô",
+     "Bồ-Rô",
+     "Jardin de la Ville"
+    ]
+   ]
+  },
+  {
+   "id": "j175",
+   "landmark_id": "congvientaodan",
+   "category": "thuc_te",
+   "type": "answerable",
+   "question": "con duong nao chay giua chia cong vien tao dan lam hai",
+   "expected": "Đường Trương Định.",
+   "source_url": "https://vi.wikipedia.org/wiki/Công_viên_Tao_Đàn",
+   "keywords": [
+    [
+     "Trương Định"
+    ]
+   ]
+  },
+  {
+   "id": "j176",
+   "landmark_id": "congvientaodan",
+   "category": "thuc_te",
+   "type": "abstain",
+   "question": "Sáng nay hội chơi chim ở quán cà phê trong công viên có họp không?",
+   "expected": "(không có nguồn)",
+   "source_url": "",
+   "keywords": []
+  },
+  {
+   "id": "j177",
+   "landmark_id": "chuagiacvien",
+   "category": "tong_quan",
+   "type": "answerable",
+   "question": "Chùa Giác Viên còn có tên dân gian là gì?",
+   "expected": "Chùa Hố Đất, vì trước đây ở bên rạch Hố Đất.",
+   "source_url": "https://vi.wikipedia.org/wiki/Chùa_Giác_Viên",
+   "keywords": [
+    [
+     "Hố Đất"
+    ]
+   ]
+  },
+  {
+   "id": "j178",
+   "landmark_id": "chuagiacvien",
+   "category": "kien_truc",
+   "type": "answerable",
+   "question": "Trong chùa có tất cả bao nhiêu pho tượng?",
+   "expected": "153 pho tượng lớn nhỏ, đa số bằng gỗ.",
+   "source_url": "https://vi.wikipedia.org/wiki/Chùa_Giác_Viên",
+   "keywords": [
+    [
+     "153"
+    ]
+   ]
+  },
+  {
+   "id": "j179",
+   "landmark_id": "chuagiacvien",
+   "category": "thuc_te",
+   "type": "abstain",
+   "question": "Sư trụ trì hôm nay có ở chùa để tiếp khách không?",
+   "expected": "(không có nguồn)",
+   "source_url": "",
+   "keywords": []
+  },
+  {
+   "id": "j180",
+   "landmark_id": "congvienlethirieng",
+   "category": "lich_su",
+   "type": "answerable",
+   "question": "Trước năm 1975 khu đất công viên Lê Thị Riêng là gì?",
+   "expected": "Là một phần Nghĩa địa Đô Thành (nghĩa địa Chí Hòa – Chợ Quán).",
+   "source_url": "https://vi.wikipedia.org/wiki/Công_viên_Văn_hóa_Lê_Thị_Riêng",
+   "keywords": [
+    [
+     "nghĩa địa",
+     "nghĩa trang"
+    ]
+   ]
+  },
+  {
+   "id": "j181",
+   "landmark_id": "congvienlethirieng",
+   "category": "tong_quan",
+   "type": "answerable",
+   "question": "le thi rieng la ai ma duoc dat ten cho cong vien",
+   "expected": "Bà là cán bộ phụ vận của Khu ủy Sài Gòn – Gia Định, Phó hội trưởng Hội Liên hiệp Phụ nữ Giải phóng miền Nam.",
+   "source_url": "https://vi.wikipedia.org/wiki/Công_viên_Văn_hóa_Lê_Thị_Riêng",
+   "keywords": [
+    [
+     "phụ vận",
+     "Liên hiệp phụ nữ",
+     "Hội Phụ nữ",
+     "phong trào phụ nữ",
+     "cán bộ phụ nữ"
+    ]
+   ]
+  },
+  {
+   "id": "j182",
+   "landmark_id": "congvienlethirieng",
+   "category": "thuc_te",
+   "type": "abstain",
+   "question": "Hồ câu cá giải trí trong công viên hôm nay thả loại cá gì?",
+   "expected": "(không có nguồn)",
+   "source_url": "",
+   "keywords": []
+  },
+  {
+   "id": "j183",
+   "landmark_id": "chuaphungson",
+   "category": "tong_quan",
+   "type": "answerable",
+   "question": "Chùa Phụng Sơn còn được dân gian gọi là chùa gì?",
+   "expected": "Chùa Gò.",
+   "source_url": "https://vi.wikipedia.org/wiki/Chùa_Phụng_Sơn",
+   "keywords": [
+    [
+     "chùa Gò"
+    ]
+   ]
+  },
+  {
+   "id": "j184",
+   "landmark_id": "chuaphungson",
+   "category": "lich_su",
+   "type": "answerable",
+   "question": "khao co o khu dat chua nay tim thay hien vat cua nen van hoa nao",
+   "expected": "Văn hóa Óc Eo (các đợt khai quật năm 1988 và 1991).",
+   "source_url": "https://vi.wikipedia.org/wiki/Chùa_Phụng_Sơn",
+   "keywords": [
+    [
+     "Óc Eo"
+    ]
+   ]
+  },
+  {
+   "id": "j185",
+   "landmark_id": "chuaphungson",
+   "category": "tong_quan",
+   "type": "abstain",
+   "question": "Cây mai trong sân chùa năm nay đã nở hoa chưa?",
+   "expected": "(không có nguồn)",
+   "source_url": "",
+   "keywords": []
+  },
+  {
+   "id": "j186",
+   "landmark_id": "khachsancontinental",
+   "category": "lich_su",
+   "type": "answerable",
+   "question": "Khách sạn Continental khánh thành năm nào?",
+   "expected": "Năm 1880 (bắt đầu xây năm 1878).",
+   "source_url": "https://vi.wikipedia.org/wiki/Khách_sạn_Continental",
+   "keywords": [
+    [
+     "1880"
+    ]
+   ]
+  },
+  {
+   "id": "j187",
+   "landmark_id": "khachsancontinental",
+   "category": "tong_quan",
+   "type": "answerable",
+   "question": "nha van nao viet nguoi my tram lang tung o khach san nay",
+   "expected": "Văn hào Anh Graham Greene.",
+   "source_url": "https://vi.wikipedia.org/wiki/Khách_sạn_Continental",
+   "keywords": [
+    [
+     "Greene"
+    ]
+   ]
+  },
+  {
+   "id": "j188",
+   "landmark_id": "khachsancontinental",
+   "category": "thuc_te",
+   "type": "answerable",
+   "question": "Khách sạn Continental nằm ở số mấy đường Đồng Khởi?",
+   "expected": "Số 132–134 đường Đồng Khởi.",
+   "source_url": "https://vi.wikipedia.org/wiki/Khách_sạn_Continental",
+   "keywords": [
+    [
+     "132"
+    ]
+   ]
+  },
+  {
+   "id": "j189",
+   "landmark_id": "khachsancontinental",
+   "category": "thuc_te",
+   "type": "abstain",
+   "question": "Căn phòng mà Graham Greene từng ở tối nay còn trống không?",
+   "expected": "(không có nguồn)",
+   "source_url": "",
+   "keywords": []
+  },
+  {
+   "id": "j190",
+   "landmark_id": "khachsanrex",
+   "category": "lich_su",
+   "type": "answerable",
+   "question": "Tòa nhà khách sạn Rex ban đầu dùng để làm gì?",
+   "expected": "Xây năm 1927 cho doanh nhân Pháp Bainier, ban đầu là nhà để xe và nơi bán ô tô (Citroën) hai tầng.",
+   "source_url": "https://vi.wikipedia.org/wiki/Khách_sạn_Rex",
+   "keywords": [
+    [
+     "xe ô tô",
+     "bán ô tô",
+     "xe hơi",
+     "garage",
+     "gara",
+     "ga-ra",
+     "Citroën",
+     "Citroen",
+     "nhà để xe"
+    ]
+   ]
+  },
+  {
+   "id": "j191",
+   "landmark_id": "khachsanrex",
+   "category": "thuc_te",
+   "type": "answerable",
+   "question": "khach san rex o so may duong nguyen hue",
+   "expected": "Số 141 đường Nguyễn Huệ.",
+   "source_url": "https://vi.wikipedia.org/wiki/Khách_sạn_Rex",
+   "keywords": [
+    [
+     "141"
+    ]
+   ]
+  },
+  {
+   "id": "j192",
+   "landmark_id": "khachsanrex",
+   "category": "thuc_te",
+   "type": "abstain",
+   "question": "Quầy bar trên sân thượng tối nay có ban nhạc chơi không?",
+   "expected": "(không có nguồn)",
+   "source_url": "",
+   "keywords": []
+  },
+  {
+   "id": "j193",
+   "landmark_id": "hoiquannhiphu",
+   "category": "lich_su",
+   "type": "answerable",
+   "question": "Vì sao hội quán này lại có tên là Nhị Phủ?",
+   "expected": "Vì do người Hoa đồng hương ở hai phủ Tuyền Châu và Chương Châu (tỉnh Phúc Kiến) cùng lập nên, khoảng năm 1730.",
+   "source_url": "https://vi.wikipedia.org/wiki/Hội_quán_Nhị_Phủ",
+   "keywords": [
+    [
+     "Tuyền Châu",
+     "Chương Châu"
+    ]
+   ]
+  },
+  {
+   "id": "j194",
+   "landmark_id": "hoiquannhiphu",
+   "category": "tong_quan",
+   "type": "answerable",
+   "question": "mieu nhi phu tho vi than nao la chinh",
+   "expected": "Thờ Bổn Đầu Công (Ông Bổn).",
+   "source_url": "https://vi.wikipedia.org/wiki/Hội_quán_Nhị_Phủ",
+   "keywords": [
+    [
+     "Ông Bổn",
+     "Bổn Đầu"
+    ]
+   ]
+  },
+  {
+   "id": "j195",
+   "landmark_id": "hoiquannhiphu",
+   "category": "tong_quan",
+   "type": "abstain",
+   "question": "Lễ vía Ông Bổn năm nay ban quản trị quyên góp được bao nhiêu tiền?",
+   "expected": "(không có nguồn)",
+   "source_url": "",
+   "keywords": []
+  },
+  {
+   "id": "j196",
+   "landmark_id": "gasaigon",
+   "category": "tong_quan",
+   "type": "answerable",
+   "question": "Ga Sài Gòn còn có tên cũ là gì?",
+   "expected": "Ga Hòa Hưng.",
+   "source_url": "https://vi.wikipedia.org/wiki/Ga_Sài_Gòn",
+   "keywords": [
+    [
+     "Hòa Hưng",
+     "Hoà Hưng"
+    ]
+   ]
+  },
+  {
+   "id": "j197",
+   "landmark_id": "gasaigon",
+   "category": "lich_su",
+   "type": "answerable",
+   "question": "ga sai gon dau tien do phap xay nam o khu vuc nao",
+   "expected": "Ở khu vực đường Hàm Nghi, gần chợ Bến Thành (khánh thành năm 1885).",
+   "source_url": "https://vi.wikipedia.org/wiki/Ga_Sài_Gòn",
+   "keywords": [
+    [
+     "Hàm Nghi"
+    ]
+   ]
+  },
+  {
+   "id": "j198",
+   "landmark_id": "gasaigon",
+   "category": "thuc_te",
+   "type": "abstain",
+   "question": "Chuyến tàu SE2 tối nay có bị trễ giờ không?",
+   "expected": "(không có nguồn)",
+   "source_url": "",
+   "keywords": []
+  },
+  {
+   "id": "j199",
+   "landmark_id": "khachsancaravelle",
+   "category": "lich_su",
+   "type": "answerable",
+   "question": "Khách sạn Caravelle khai trương năm nào?",
+   "expected": "Vào đêm vọng Giáng sinh năm 1959 (bắt đầu xây năm 1957).",
+   "source_url": "https://vi.wikipedia.org/wiki/Khách_sạn_Caravelle_Sài_Gòn",
+   "keywords": [
+    [
+     "1959"
+    ]
+   ]
+  },
+  {
+   "id": "j200",
+   "landmark_id": "khachsancaravelle",
+   "category": "tong_quan",
+   "type": "answerable",
+   "question": "vi sao khach san lai co ten la caravelle",
+   "expected": "Do hãng Air France (một bên góp vốn) đề nghị, theo tên dòng máy bay phản lực Caravelle hãng vừa mua.",
+   "source_url": "https://vi.wikipedia.org/wiki/Khách_sạn_Caravelle_Sài_Gòn",
+   "keywords": [
+    [
+     "máy bay",
+     "Air France",
+     "phản lực"
+    ]
+   ]
+  },
+  {
+   "id": "j201",
+   "landmark_id": "khachsancaravelle",
+   "category": "kien_truc",
+   "type": "answerable",
+   "question": "Ai là kiến trúc sư thiết kế tòa nhà Caravelle?",
+   "expected": "Kiến trúc sư Nguyễn Văn Hoa.",
+   "source_url": "https://vi.wikipedia.org/wiki/Khách_sạn_Caravelle_Sài_Gòn",
+   "keywords": [
+    [
+     "Nguyễn Văn Hoa"
+    ]
+   ]
+  },
+  {
+   "id": "j202",
+   "landmark_id": "khachsancaravelle",
+   "category": "thuc_te",
+   "type": "abstain",
+   "question": "Phòng nhìn ra Nhà hát Thành phố tối nay còn trống không?",
+   "expected": "(không có nguồn)",
+   "source_url": "",
+   "keywords": []
+  },
+  {
+   "id": "j203",
+   "landmark_id": "kenhnhieuloc",
+   "category": "tong_quan",
+   "type": "answerable",
+   "question": "Kênh Nhiêu Lộc – Thị Nghè dài bao nhiêu?",
+   "expected": "Gần 9 km (kênh chính dài 9.470 m).",
+   "source_url": "https://vi.wikipedia.org/wiki/Kênh_Nhiêu_Lộc_–_Thị_Nghè",
+   "keywords": [
+    [
+     "9 km",
+     "9km",
+     "9,4",
+     "9.4",
+     "9.470",
+     "9470",
+     "9 cây số",
+     "chín cây số",
+     "chín ki"
+    ]
+   ]
+  },
+  {
+   "id": "j204",
+   "landmark_id": "kenhnhieuloc",
+   "category": "lich_su",
+   "type": "answerable",
+   "question": "ten thi nghe bat nguon tu dau",
+   "expected": "Từ bà Nguyễn Thị Khánh, con gái Nguyễn Cửu Vân, người đã bắc cầu qua rạch để đi lại.",
+   "source_url": "https://vi.wikipedia.org/wiki/Kênh_Nhiêu_Lộc_–_Thị_Nghè",
+   "keywords": [
+    [
+     "Nguyễn Thị Khánh",
+     "Nguyễn Cửu Vân"
+    ]
+   ]
+  },
+  {
+   "id": "j205",
+   "landmark_id": "kenhnhieuloc",
+   "category": "thuc_te",
+   "type": "answerable",
+   "question": "Hai con đường chạy dọc hai bờ kênh tên là gì?",
+   "expected": "Đường Hoàng Sa và đường Trường Sa.",
+   "source_url": "https://vi.wikipedia.org/wiki/Kênh_Nhiêu_Lộc_–_Thị_Nghè",
+   "keywords": [
+    [
+     "Hoàng Sa"
+    ],
+    [
+     "Trường Sa"
+    ]
+   ]
+  },
+  {
+   "id": "j206",
+   "landmark_id": "kenhnhieuloc",
+   "category": "thuc_te",
+   "type": "abstain",
+   "question": "Chuyến tàu du lịch trên kênh tối nay còn vé không?",
+   "expected": "(không có nguồn)",
+   "source_url": "",
+   "keywords": []
+  },
+  {
+   "id": "j207",
+   "landmark_id": "rungsaccangio",
+   "category": "lich_su",
+   "type": "answerable",
+   "question": "Rừng ngập mặn Cần Giờ được UNESCO công nhận là khu dự trữ sinh quyển thế giới năm nào?",
+   "expected": "Ngày 21/1/2000.",
+   "source_url": "https://vi.wikipedia.org/wiki/Khu_dự_trữ_sinh_quyển_rừng_ngập_mặn_Cần_Giờ",
+   "keywords": [
+    [
+     "2000"
+    ]
+   ]
+  },
+  {
+   "id": "j208",
+   "landmark_id": "rungsaccangio",
+   "category": "thuc_te",
+   "type": "answerable",
+   "question": "rung can gio cach trung tam thanh pho bao xa",
+   "expected": "Khoảng 60 km.",
+   "source_url": "https://vi.wikipedia.org/wiki/Khu_dự_trữ_sinh_quyển_rừng_ngập_mặn_Cần_Giờ",
+   "keywords": [
+    [
+     "60 km",
+     "60km",
+     "60 cây",
+     "sáu mươi"
+    ]
+   ]
+  },
+  {
+   "id": "j209",
+   "landmark_id": "rungsaccangio",
+   "category": "tong_quan",
+   "type": "abstain",
+   "question": "Hiện trong khu rừng có chính xác bao nhiêu con khỉ?",
+   "expected": "(không có nguồn)",
+   "source_url": "",
+   "keywords": []
+  }
+ ]
+}

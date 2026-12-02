@@ -55,7 +55,7 @@ def vlm_can_answer_questions() -> bool:
         return False
     try:
         return _choose_model()[1] == "strong"
-    except Exception:
+    except (ImportError, OSError):
         return False
 
 
@@ -115,7 +115,7 @@ def _load_model_unlocked() -> VLMPack | None:
             cls = getattr(transformers, cls_name)
             model_cls = cls
             break
-        except Exception as exc:
+        except AttributeError as exc:
             errors.append(f"{cls_name}: {exc}")
 
     if model_cls is None:
@@ -164,7 +164,7 @@ def _json_from_text(text: str | None) -> dict[str, Any]:
         return {}
     try:
         return json.loads(m.group(0))
-    except Exception:
+    except ValueError:
         return {}
 
 
@@ -315,7 +315,7 @@ def _wiki_search(query: str | None, lang: str = "vi", limit: int = 5) -> list[st
         r.raise_for_status()
         hits: list[dict[str, Any]] = r.json().get("query", {}).get("search", [])
         return [x.get("title", "") for x in hits if x.get("title")]
-    except Exception:
+    except (requests.RequestException, ValueError):
         return []
 
 
@@ -344,7 +344,7 @@ def _wiki_extract(title: str, lang: str = "vi") -> dict[str, str] | None:
         if not extract:
             return None
         return {"title": info.get("title") or title, "extract": extract[:3000], "lang": lang}
-    except Exception:
+    except (requests.RequestException, ValueError):
         return None
 
 

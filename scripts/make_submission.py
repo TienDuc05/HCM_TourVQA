@@ -22,6 +22,30 @@ TOP_FILES = ["*.py", "VERSION", "README.md", "requirements*.txt", ".gitignore", 
 SKIP_PREFIXES = ["baseline_blip/checkpoints/", "artifacts/archive/", "artifacts/backbones/",
                  "artifacts/pipeline_logs/", "artifacts/_qa_", "vqa_dataset/data/new_test/"]
 STORED = {".jpg", ".jpeg", ".png", ".webp", ".npz", ".safetensors", ".zip"}
+KHOA_PREFIX = "source_code/Source"
+KHOA_REPORT = {"baocao.docx": ROOT / "docs" / "BAO_CAO_DO_AN_HCM_TourVQA.docx",
+               "baocao.pdf": ROOT / "docs" / "BAO_CAO_DO_AN_HCM_TourVQA.pdf"}
+KHOA_README = (
+    "HCM TourVQA {version} - hệ thống hỏi đáp trực quan về địa danh TP.HCM\n"
+    "\n"
+    "Mã nguồn và dữ liệu chạy được nằm trong thư mục Source/ (ảnh, chỉ mục ảnh, DINOv2 đã tinh chỉnh).\n"
+    "Không kèm 58 ảnh báo chí giấy phép chỉ dùng nội bộ; danh sách và nguồn:\n"
+    "Source/vqa_dataset/data/metadata/research_only_excluded.json\n"
+    "\n"
+    "Chạy ứng dụng web (Windows, Python 3.12, không cần GPU):\n"
+    "  cd Source\n"
+    "  python -m venv .venv\n"
+    "  .venv\\Scripts\\python.exe -m pip install -r requirements-lock.txt --extra-index-url https://download.pytorch.org/whl/cpu\n"
+    "  .venv\\Scripts\\python.exe start_ai.py\n"
+    "  Mở http://127.0.0.1:5000 - lần chạy đầu cần mạng để tải CLIP ViT-B/32 và MiniLM (khoảng 1-2 GB), sau đó chạy offline.\n"
+    "\n"
+    "Xem số liệu đã đo: .venv\\Scripts\\python.exe run_pipeline.py --summary-only\n"
+    "Kiểm thử: .venv\\Scripts\\python.exe -m unittest discover -s tests\n"
+    "Chạy lại toàn bộ số liệu cần đủ ảnh; bản nộp thiếu 58 ảnh nói trên nên run_pipeline.py sẽ dừng và giải thích.\n"
+    "\n"
+    "Toàn văn README của dự án:\n"
+    "========================================================================\n"
+)
 
 
 def research_only_files():
@@ -90,6 +114,10 @@ def main():
                     help="runtime: gồm ảnh/index/DINOv2; source: mã, metadata và kết quả nhỏ")
     ap.add_argument("--max-size-mib", type=float, default=1536,
                     help="dừng nếu tổng tệp trước nén vượt mức này; mặc định 1536 MiB")
+    ap.add_argument("--khoa", metavar="MSSV1_MSSV2",
+                    help="đóng gói theo mẫu nộp của khoa: <tên>.zip gồm baocao.docx/pdf và source_code/Source + readme.txt")
+    ap.add_argument("--attach", type=Path, action="append", default=[],
+                    help="tệp đặt ở gốc ZIP theo mẫu khoa (vd. kehoach.pdf, 'baocao - turnitin.pdf'); lặp lại được")
     args = ap.parse_args()
 
     ro = research_only_files()
@@ -102,8 +130,18 @@ def main():
     files = collect(excluded, args.mode)
     report_rel = "vqa_dataset/data/metadata/research_only_excluded.json"
     files.pop(report_rel, None)
-    name = f"HCM_TourVQA_{VERSION}"
-    default_name = ROOT.name if args.mode == "runtime" else f"{ROOT.name}_source"
+    name = KHOA_PREFIX if args.khoa else f"HCM_TourVQA_{VERSION}"
+    default_name = args.khoa or (ROOT.name if args.mode == "runtime" else f"{ROOT.name}_source")
+    extras = {}
+    if args.khoa:
+        extras = {arc: p for arc, p in KHOA_REPORT.items()}
+        extras.update({p.name: p for p in args.attach})
+        absent = [str(p) for p in extras.values() if not p.is_file()]
+        if absent:
+            raise SystemExit(f"[DỪNG] Không thấy tệp: {absent}")
+        print("Tệp ở gốc ZIP: " + ", ".join(sorted(extras)))
+        if not {"kehoach.pdf", "baocao - turnitin.pdf"} <= set(extras):
+            print("Lưu ý: chưa có kehoach.pdf và/hoặc 'baocao - turnitin.pdf' (thêm bằng --attach).")
     zpath = (args.output or Path(args.out) / f"{default_name}.zip").resolve()
     if zpath.suffix.lower() != ".zip":
         raise SystemExit("[DỪNG] --output phải là đường dẫn .zip.")
@@ -129,6 +167,8 @@ def main():
     if args.max_size_mib <= 0 or total > args.max_size_mib * 2**20:
         raise SystemExit("[DỪNG] Vượt giới hạn dung lượng hoặc giới hạn không hợp lệ. "
                          "Dùng --mode source hoặc tăng --max-size-mib sau khi xem thống kê.")
+    if args.khoa and total >= 2 * 10**9:
+        raise SystemExit("[DỪNG] source_code từ 2 GB trở lên: theo mẫu khoa phải nộp link.txt trỏ tới source.zip.")
     if args.dry_run:
         print("Dry-run xong: chưa tạo ZIP/thư mục, metadata giữ nguyên.")
         return
@@ -141,15 +181,22 @@ def main():
             ctype = zipfile.ZIP_STORED if p.suffix.lower() in STORED else zipfile.ZIP_DEFLATED
             z.write(p, f"{name}/{rel}", compress_type=ctype)
         z.writestr(f"{name}/{report_rel}", excluded_report)
+        if args.khoa:
+            readme = KHOA_README.format(version=VERSION) + (ROOT / "README.md").read_text(encoding="utf-8")
+            z.writestr("source_code/readme.txt", readme.encode("utf-8-sig"))
+            for arc, p in extras.items():
+                z.write(p, arc)
 
     with zipfile.ZipFile(tmp) as z:
         bad = z.testzip()
         names = z.namelist()
-    leaked = [n for n in names if n.split("/", 1)[1] in excluded]
+    leaked = [n for n in names if n.startswith(f"{name}/") and n[len(name) + 1:] in excluded]
     forbidden = [n for n in names if any(s in n for s in ("/.hf_home/", "/.venv_gpu/", "__pycache__", "/_quarantine/",
                                                           "/_staging", "/checkpoints/", "/archive/", "/pipeline_logs/"))]
     must += [report_rel, "README.md"]
     missing = [m for m in must if f"{name}/{m}" not in names]
+    if args.khoa:
+        missing += [arc for arc in ["source_code/readme.txt", *extras] if arc not in names]
     print(f"   testzip: {'OK' if bad is None else 'LỖI ' + bad} · ảnh research-only lọt vào: {len(leaked)} · "
           f"thư mục cấm: {len(forbidden)} · thiếu tệp bắt buộc: {missing or 'không'}")
     if bad is not None or leaked or forbidden or missing:

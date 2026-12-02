@@ -1,0 +1,152 @@
+{
+ "args": {
+  "unfreeze": 4,
+  "epochs": 15,
+  "baseline": "artifacts/dinov2_ft",
+  "max_fpr": 0.2,
+  "out": "artifacts/dinov2_ft_v2",
+  "overwrite": false,
+  "resume": false,
+  "keep_awake": true,
+  "log": "C:/Users/ltduc/AppData/Local/Temp/claude/2f3a5d255f81e19b/2fa34ab1-3812-4fe7-b16b-ae6d31112e43/scratchpad/ft2/train.log"
+ },
+ "config": {
+  "unfreeze_blocks": 4,
+  "scale": 20.0,
+  "margin": 0.2,
+  "bg_weight": 3.0,
+  "lr_backbone": 1e-05,
+  "lr_head": 0.001,
+  "epochs": 15,
+  "samples_per_epoch": 1200,
+  "batch": 32,
+  "crop_scale": [
+   0.4,
+   1.0
+  ],
+  "seed": 0
+ },
+ "train_log": [
+  {
+   "epoch": 1,
+   "loss": 7.579,
+   "train_acc": 0.0058
+  },
+  {
+   "epoch": 2,
+   "loss": 3.6607,
+   "train_acc": 0.2767
+  },
+  {
+   "epoch": 3,
+   "loss": 2.1105,
+   "train_acc": 0.5542
+  },
+  {
+   "epoch": 4,
+   "loss": 1.375,
+   "train_acc": 0.6942
+  },
+  {
+   "epoch": 5,
+   "loss": 1.0686,
+   "train_acc": 0.7575
+  },
+  {
+   "epoch": 6,
+   "loss": 0.8637,
+   "train_acc": 0.8067
+  },
+  {
+   "epoch": 7,
+   "loss": 0.7381,
+   "train_acc": 0.8383
+  },
+  {
+   "epoch": 8,
+   "loss": 0.6618,
+   "train_acc": 0.8483
+  },
+  {
+   "epoch": 9,
+   "loss": 0.5922,
+   "train_acc": 0.8725
+  },
+  {
+   "epoch": 10,
+   "loss": 0.5425,
+   "train_acc": 0.8883
+  },
+  {
+   "epoch": 11,
+   "loss": 0.487,
+   "train_acc": 0.8883
+  },
+  {
+   "epoch": 12,
+   "loss": 0.4367,
+   "train_acc": 0.8983
+  },
+  {
+   "epoch": 13,
+   "loss": 0.512,
+   "train_acc": 0.8958
+  },
+  {
+   "epoch": 14,
+   "loss": 0.4396,
+   "train_acc": 0.8958
+  },
+  {
+   "epoch": 15,
+   "loss": 0.4476,
+   "train_acc": 0.9058
+  }
+ ],
+ "train_minutes": 32.7,
+ "validation": {
+  "mốc: artifacts/dinov2_ft": {
+   "thresholds": {
+    "fusion_weight": 1.0,
+    "accept_score": 0.839893,
+    "accept_margin": 0.056976,
+    "require_agreement": false,
+    "background_margin": 0.01284
+   },
+   "known_acc": 0.7081,
+   "known_acc_ci": [
+    0.639,
+    0.769
+   ],
+   "false_reject": 0.2595,
+   "closed_set_top1": 0.8054,
+   "fpr": 0.1941,
+   "balanced": 0.757,
+   "auroc_score": 0.8173,
+   "auroc_margin": 0.8102
+  },
+  "fine-tune: artifacts/dinov2_ft_v2": {
+   "thresholds": {
+    "fusion_weight": 0.0,
+    "accept_score": 0.635808,
+    "accept_margin": 0.025342,
+    "require_agreement": false,
+    "background_margin": -0.038143
+   },
+   "known_acc": 0.7297,
+   "known_acc_ci": [
+    0.662,
+    0.789
+   ],
+   "false_reject": 0.2162,
+   "closed_set_top1": 0.8054,
+   "fpr": 0.1824,
+   "balanced": 0.7737,
+   "auroc_score": 0.8475,
+   "auroc_margin": 0.8378
+  }
+ },
+ "rule": "đổi khi nhận đúng Validation (FPR <= 0.2) hơn mốc >= 0.02",
+ "adopt": true,
+ "model_dir": "artifacts/dinov2_ft_v2"
+}

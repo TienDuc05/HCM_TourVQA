@@ -27,8 +27,7 @@ VENV_GPU = ROOT / ".venv_gpu" / "Scripts" / "python.exe"
 
 
 def child_env(extra: dict[str, str] | None = None, online: bool = False) -> dict[str, str]:
-    env = {**os.environ, "PYTHONUTF8": "1", "PYTHONIOENCODING": "utf-8",
-           "HF_HOME": str(ROOT / ".hf_home"), "HF_HUB_DISABLE_SYMLINKS_WARNING": "1"}
+    env = {**os.environ, "PYTHONUTF8": "1", "PYTHONIOENCODING": "utf-8","HF_HOME": str(ROOT / ".hf_home"), "HF_HUB_DISABLE_SYMLINKS_WARNING": "1"}
     if not online:
         env["HF_HUB_OFFLINE"] = "1"
     env.update(extra or {})
@@ -36,7 +35,7 @@ def child_env(extra: dict[str, str] | None = None, online: bool = False) -> dict
 
 
 def run_step(n: int | str, name: str, cmd: Sequence[str | Path], env: dict[str, str],
-             allow_fail: bool = False) -> tuple[int, Path]:
+            allow_fail: bool = False) -> tuple[int, Path]:
     LOGS.mkdir(parents=True, exist_ok=True)
     log = LOGS / f"{n}_{name}.log"
     print(f"[{n}] {name} ...", end=" ", flush=True)
@@ -82,15 +81,15 @@ def evaluation_coverage() -> dict[str, dict[str, Any]]:
         "recognition": {"configured_classes": len(class_ids), "classes_with_test_images": len(test_ids),
                         "classes_without_test_images": sorted(class_ids - test_ids)},
         "qa_heldout": {"classes": len(qa_ids), "questions": len(heldout_items),
-                       "used_for_development": True},
+                    "used_for_development": True},
         "end_to_end": {"classes": len(e2e_ids),
-                       "known_test_images": sum(len(split[lid]["test"]) for lid in e2e_ids),
-                       "excluded_test_images": sum(len(split[lid]["test"]) for lid in excluded_ids),
-                       "excluded_landmark_ids": sorted(excluded_ids)},
+                    "known_test_images": sum(len(split[lid]["test"]) for lid in e2e_ids),
+                    "excluded_test_images": sum(len(split[lid]["test"]) for lid in excluded_ids),
+                    "excluded_landmark_ids": sorted(excluded_ids)},
         "qa_independent": {"classes": len(independent_ids), "questions": len(independent_items),
-                           "frozen": bool(independent.get("frozen")),
-                           "placeholder": not independent_items,
-                           "author": independent.get("author"), "created": independent.get("created")},
+                        "frozen": bool(independent.get("frozen")),
+                        "placeholder": not independent_items,
+                        "author": independent.get("author"), "created": independent.get("created")},
     }
 
 
@@ -101,8 +100,8 @@ def main() -> None:
     ap.add_argument("--summary-only", action="store_true", help="chỉ in bảng tóm tắt từ kết quả đã có, không chạy lại")
     ap.add_argument("--allow-missing-images", action="store_true",
                     help="vẫn chạy khi thiếu ảnh trong split — số liệu sẽ khác báo cáo")
-    ap.add_argument("--recognition-max-fpr", type=float, default=0.20,
-                    help="giới hạn FPR trên Validation khi hiệu chỉnh nhận diện (mặc định 0.20)")
+    ap.add_argument("--recognition-max-fpr", type=float, default=0.10,
+                    help="giới hạn FPR trên Validation khi hiệu chỉnh nhận diện (mặc định 0.10, từ V5.50)")
     args = ap.parse_args()
     env = child_env(online=args.online)
     started = time.time()
@@ -111,7 +110,7 @@ def main() -> None:
     if not args.summary_only:
         split = json.loads((META / "split_manifest.json").read_text(encoding="utf-8"))["classes"]
         missing = [f for c in split.values() for sp in ("reference", "validation", "test")
-                   for f in c.get(sp, []) if not (ROOT / f).exists()]
+                for f in c.get(sp, []) if not (ROOT / f).exists()]
         if missing and not args.allow_missing_images:
             raise SystemExit(
                 f"[DỪNG] Thiếu {len(missing)} ảnh trong split (vd {missing[0]}). Bản nộp không kèm ảnh báo chí "
@@ -122,9 +121,9 @@ def main() -> None:
     qa_runs: dict[str, tuple[dict[str, str], str]] = {
         "212": ({}, "benchmark_qa_retrieval.json"),
         "dev": ({"QA_EVAL_FILE": "vqa_dataset/data/metadata/qa_dev_v521.json",
-                 "QA_EVAL_OUT": "artifacts/benchmark_qa_dev_current.json"}, "benchmark_qa_dev_current.json"),
+                "QA_EVAL_OUT": "artifacts/benchmark_qa_dev_current.json"}, "benchmark_qa_dev_current.json"),
         "heldout": ({"QA_EVAL_FILE": "vqa_dataset/data/metadata/qa_eval_heldout_v516.json",
-                     "QA_EVAL_OUT": "artifacts/benchmark_qa_heldout_current.json"}, "benchmark_qa_heldout_current.json"),
+                    "QA_EVAL_OUT": "artifacts/benchmark_qa_heldout_current.json"}, "benchmark_qa_heldout_current.json"),
     }
     if not args.summary_only:
         run_step(1, "audit_duplicates", [PY, "scripts/audit_duplicates.py"], env)
@@ -132,14 +131,14 @@ def main() -> None:
         problems = {k: len(audit.get(k) or ()) for k in ("cross_class", "cross_split_same_class", "cross_set")}
         if any(problems.values()):
             raise SystemExit(f"[DỪNG] Kiểm tra ảnh trùng phát hiện vấn đề {problems} — xem "
-                             "artifacts/duplicate_audit.json, xử lý (audit_duplicates.py --quarantine) rồi chạy lại.")
+                            "artifacts/duplicate_audit.json, xử lý (audit_duplicates.py --quarantine) rồi chạy lại.")
 
         run_step(2, "recognition", [PY, "scripts/prepare_experiment.py", "--skip-unknown-download",
-                                     "--max-fpr", str(args.recognition_max_fpr)], env)
+                                    "--max-fpr", str(args.recognition_max_fpr)], env)
         run_step(3, "question_mention", [PY, "scripts/evaluate_question_mention.py"], env)
         for i, (name, (extra, _)) in enumerate(qa_runs.items()):
             run_step(f"4{'abc'[i]}", f"qa_{name}", [PY, "scripts/evaluate_qa_retrieval.py"],
-                     child_env(extra, online=args.online))
+                child_env(extra, online=args.online))
         run_step(5, "test_paraphrases", [PY, "scripts/test_paraphrases.py"], env)
         run_step(6, "end_to_end", [PY, "scripts/evaluate_end_to_end.py", "--tag", "current"], env)
         if args.with_blip:
@@ -191,7 +190,7 @@ def main() -> None:
             "auto_or_suggest_top3", "auto_or_suggest_top5")},
         "thresholds": cal.get("decision"),
         "question_mention": {"known_with_correct_name": sub(men, "known_accuracy").get("question_with_correct_name"),
-                             "unknown_with_random_name": sub(men, "unknown_false_accept").get("question_names_random_landmark")},
+                            "unknown_with_random_name": sub(men, "unknown_false_accept").get("question_names_random_landmark")},
         "qa_deployed_hit1": {k: d_hit(v) for k, v in qa.items()},
         "qa_out_of_kb_false_rate": sub(qa["212"], "out_of_kb").get("false_answer_rate"),
         "regression_tests": tests,
@@ -205,7 +204,7 @@ def main() -> None:
         },
         "blip_baseline_test_correct": sub(blip, "finetuned_known").get("contains_gold"),
         "independent_qa": {"measured_version": independent.get("version"),
-                           "answerable": independent.get("answerable"), "abstain": independent.get("abstain")},
+                        "answerable": independent.get("answerable"), "abstain": independent.get("abstain")},
     }
     (ART / "pipeline_summary.json").write_text(json.dumps(s, ensure_ascii=False, indent=1), encoding="utf-8")
 
@@ -233,35 +232,35 @@ def main() -> None:
             print(f"  Riêng {', '.join(pr['parts'])}: đo lại trên {pr['version']} ({pr['date']}; {pr['how']}).")
     print("Test nhận diện đã dùng để chọn phiên bản (V5.30/V5.35); số liệu cần Test mới để xác nhận.")
     print(f"Phạm vi: nhận diện {coverage['recognition']['configured_classes']} lớp, "
-          f"{coverage['recognition']['classes_with_test_images']} lớp có ảnh Test; "
-          f"QA giữ riêng {coverage['qa_heldout']['classes']} lớp / {coverage['qa_heldout']['questions']} câu.")
+        f"{coverage['recognition']['classes_with_test_images']} lớp có ảnh Test; "
+        f"QA giữ riêng {coverage['qa_heldout']['classes']} lớp / {coverage['qa_heldout']['questions']} câu.")
     print(f"Nhận diện (Test {f(r['known_test_images'])} ảnh đã biết + {f(r['unknown_test_images'])} ảnh lạ):")
     print(f"  nhận đúng {f(r['top1_known_accuracy'])} {f(r['top1_known_accuracy_ci95'])} · top-1 closed-set "
-          f"{f(r['closed_set_top1'])} · top-5 {f(r['top5_recall'])}")
+        f"{f(r['closed_set_top1'])} · top-5 {f(r['top5_recall'])}")
     print(f"  từ chối oan {f(r['known_rejected_rate'])} · nhận sai địa danh {f(r['known_misidentified_rate'])} · "
-          f"ảnh lạ bị nhận nhầm {f(r['unknown_false_positive_rate'])} {f(r['unknown_false_positive_rate_ci95'])}")
+        f"ảnh lạ bị nhận nhầm {f(r['unknown_false_positive_rate'])} {f(r['unknown_false_positive_rate_ci95'])}")
     print(f"  tự nhận đúng HOẶC đúng nằm trong 5 nút gợi ý khi bị từ chối: {f(r['auto_or_suggest_top5'])} "
-          f"(3 nút: {f(r['auto_or_suggest_top3'])})")
+        f"(3 nút: {f(r['auto_or_suggest_top3'])})")
     print(f"  AUROC điểm / margin {f(r['auroc_score'])} / {f(r['auroc_margin'])} · ngưỡng {s['thresholds']}")
     print(f"  câu hỏi nêu đúng tên: {f(s['question_mention']['known_with_correct_name'])} · ảnh lạ + tên ngẫu "
-          f"nhiên: {f(s['question_mention']['unknown_with_random_name'])}")
+        f"nhiên: {f(s['question_mention']['unknown_with_random_name'])}")
     q = s["qa_deployed_hit1"]
     print(f"Hỏi đáp (luồng web, địa danh cho trước) Hit@1: tập giữ riêng {f(q['heldout'])} · tập phát triển "
-          f"{f(q['dev'])} · tập 212 câu {f(q['212'])} (cả ba đã dùng để sửa nên lạc quan; "
-          "bộ độc lập gốc cũng đã dùng từ V5.37, cần bộ mới để đánh giá khách quan)")
+        f"{f(q['dev'])} · tập 212 câu {f(q['212'])} (cả ba đã dùng để sửa nên lạc quan; "
+        "bộ độc lập gốc cũng đã dùng từ V5.37, cần bộ mới để đánh giá khách quan)")
     print(f"  trả lời nhầm câu ngoài kho {f(s['qa_out_of_kb_false_rate'], 4)} · kiểm thử hồi quy {tests}")
     print(f"Đầu-cuối ({f(e['pairs'])} cặp, {coverage['end_to_end']['known_test_images']} ảnh / "
-          f"{coverage['end_to_end']['classes']} lớp cũ × câu giữ riêng): đúng {f(e['correct'])} · sai "
-          f"{f(e['answered_wrong'])} · không trả lời {f(e['not_answered'])}")
+        f"{coverage['end_to_end']['classes']} lớp cũ × câu giữ riêng): đúng {f(e['correct'])} · sai "
+        f"{f(e['answered_wrong'])} · không trả lời {f(e['not_answered'])}")
     print(f"  chưa chấm {coverage['end_to_end']['excluded_test_images']} ảnh Test của "
-          f"{len(coverage['end_to_end']['excluded_landmark_ids'])} lớp không có câu giữ riêng.")
+        f"{len(coverage['end_to_end']['excluded_landmark_ids'])} lớp không có câu giữ riêng.")
     print(f"  ảnh lạ bị trả lời {f(e['unknown_images_answered'])} · câu ngoài kho trả lời bằng kho "
-          f"{f(e['out_of_kb_answered_from_kb'], 4)}")
+        f"{f(e['out_of_kb_answered_from_kb'], 4)}")
     if s["blip_baseline_test_correct"] is not None:
         print(f"Baseline BLIP (giai đoạn 1, đo 2/10 trên index V5.17): đúng {f(s['blip_baseline_test_correct'])}")
     iq = coverage["qa_independent"]
     print(f"QA độc lập: {iq['questions']} câu / {iq['classes']} lớp · frozen={iq['frozen']} · "
-          f"phiên bản đã đo {independent.get('version') or 'chưa có kết quả'} (địa danh cho trước).")
+        f"phiên bản đã đo {independent.get('version') or 'chưa có kết quả'} (địa danh cho trước).")
     print(f"\nXong sau {s['minutes']} phút -> artifacts/pipeline_summary.json")
 
 

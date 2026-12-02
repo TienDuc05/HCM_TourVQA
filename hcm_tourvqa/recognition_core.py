@@ -357,7 +357,7 @@ def index_fingerprint(meta_path: PathLike) -> str | None:
     try:
         meta: list[dict[str, Any]] = json.loads(mp.read_text(encoding="utf-8"))
         files = sorted(f"{m.get('landmark_id')}|{m.get('file')}" for m in meta)
-    except Exception:
+    except (OSError, ValueError, AttributeError, TypeError):
         return None
     return hashlib.sha1("\n".join(files).encode("utf-8")).hexdigest()[:16]
 
@@ -377,7 +377,7 @@ def load_thresholds(calib_path: str | os.PathLike[str], index_meta_path: str | o
         data: dict[str, Any] | None
         try:
             data = json.loads(p.read_text(encoding="utf-8"))
-        except Exception as exc:
+        except (OSError, ValueError) as exc:
             data = None
             warnings.append(f"Không đọc được {p.name}: {exc}")
         if data is not None:
@@ -413,7 +413,7 @@ def load_thresholds(calib_path: str | os.PathLike[str], index_meta_path: str | o
             try:
                 th[key] = convert(raw)
                 overrides.append(env)
-            except Exception:
+            except (TypeError, ValueError):
                 warnings.append(f"Bỏ qua {env}={raw!r}: không đúng định dạng.")
     return th, info
 

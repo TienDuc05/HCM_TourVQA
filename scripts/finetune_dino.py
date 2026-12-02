@@ -117,7 +117,8 @@ class _Tee:
 
 
 def main():
-    ap = argparse.ArgumentParser(description="Fine-tune DINOv2-small cho vector truy hồi, so trên Validation.")
+    ap = argparse.ArgumentParser(description="Fine-tune DINOv2 cho vector truy hồi, so trên Validation.")
+    ap.add_argument("--model", default=BASE, help="mô hình DINOv2 gốc để fine-tune (mặc định facebook/dinov2-small)")
     ap.add_argument("--unfreeze", type=int, default=CFG["unfreeze_blocks"], help="số khối cuối được học (mặc định 4)")
     ap.add_argument("--epochs", type=int, default=CFG["epochs"], help="số epoch (mặc định 15)")
     ap.add_argument("--baseline", default=BASE,
@@ -148,7 +149,8 @@ def main():
     ckpt = None
     if args.resume and ckpt_path.exists():
         ckpt = torch.load(ckpt_path, map_location="cpu", weights_only=False)
-        if ckpt["cfg"] != CFG or ckpt["baseline"] != args.baseline or ckpt["max_fpr"] != args.max_fpr:
+        if (ckpt["cfg"] != CFG or ckpt["baseline"] != args.baseline or ckpt["max_fpr"] != args.max_fpr
+                or ckpt.get("model_name", BASE) != args.model):
             raise SystemExit(f"[DỪNG] {ckpt_path.name} được tạo với cấu hình khác — xoá nó hoặc dùng --out khác.")
         print(f"Tiếp tục từ {ckpt_path.name}: đã xong {ckpt['epoch']}/{CFG['epochs']} epoch")
     elif ckpt_path.exists():
@@ -189,7 +191,7 @@ def main():
     clip_k = np.stack([ai_engine.clip_image_embedding(imgs[f]) for f in val_order]).astype(np.float64)
     clip_u = np.stack([ai_engine.clip_image_embedding(imgs[f]) for f in unk_order]).astype(np.float64)
 
-    proc = AutoImageProcessor.from_pretrained(BASE)
+    proc = AutoImageProcessor.from_pretrained(args.model)
 
     def dino_parts(m):
         return (dino_embed(m, proc, [imgs[f] for f in idx_files], dev),
@@ -209,7 +211,7 @@ def main():
     print(f"Mốc         — Validation: cân bằng {base_res['balanced']} · nhận đúng {base_res['known_acc']} · "
           f"FPR {base_res['fpr']} · AUROC margin {base_res['auroc_margin']}")
 
-    model = AutoModel.from_pretrained(BASE).to(dev)
+    model = AutoModel.from_pretrained(args.model).to(dev)
     for p in model.parameters():
         p.requires_grad = False
     blocks = model.encoder.layer[-CFG["unfreeze_blocks"]:]
@@ -265,7 +267,7 @@ def main():
         print(f"  epoch {ep}/{CFG['epochs']} loss {log[-1]['loss']:.4f} train_acc {log[-1]['train_acc']:.3f} "
               f"({time.time() - t0:.0f}s)")
         tmp = ckpt_path.with_suffix(".tmp")
-        torch.save({"epoch": ep, "cfg": CFG, "baseline": args.baseline, "max_fpr": args.max_fpr,
+        torch.save({"epoch": ep, "cfg": CFG, "baseline": args.baseline, "max_fpr": args.max_fpr, "model_name": args.model,
                     "model": model.state_dict(), "head": head.state_dict(), "opt": opt.state_dict(),
                     "sched": sched.state_dict(), "log": log, "base_res": base_res,
                     "train_seconds": time.time() - t0,

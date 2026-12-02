@@ -4,25 +4,25 @@
   "num_landmarks": 50,
   "overall": {
     "lexical": {
-      "hit@1": 0.5075,
-      "hit@3": 0.7388,
-      "mrr": 0.6475,
+      "hit@1": 0.4627,
+      "hit@3": 0.6493,
+      "mrr": 0.5986,
       "n": 134
     },
     "semantic": {
-      "hit@1": 0.3507,
-      "hit@3": 0.5821,
-      "mrr": 0.5207,
+      "hit@1": 0.3134,
+      "hit@3": 0.5149,
+      "mrr": 0.4649,
       "n": 134
     },
     "hybrid": {
-      "hit@1": 0.4254,
-      "hit@3": 0.7313,
-      "mrr": 0.5954,
+      "hit@1": 0.3507,
+      "hit@3": 0.6567,
+      "mrr": 0.5317,
       "n": 134
     },
     "deployed": {
-      "hit@1": 0.8806,
+      "hit@1": 0.8582,
       "hit@3": null,
       "mrr": null,
       "n": 134
@@ -31,67 +31,67 @@
   "by_category": {
     "lexical": {
       "kien_thuc_nen": {
-        "hit@1": 0.5926,
-        "hit@3": 0.8519,
-        "mrr": 0.7342,
+        "hit@1": 0.5741,
+        "hit@3": 0.7778,
+        "mrr": 0.7089,
         "n": 54
       },
       "nhan_dien": {
-        "hit@1": 0.3182,
-        "hit@3": 0.5227,
-        "mrr": 0.4733,
+        "hit@1": 0.2955,
+        "hit@3": 0.4545,
+        "mrr": 0.4277,
         "n": 44
       },
       "mo_ta": {
-        "hit@1": 0.6111,
-        "hit@3": 0.8333,
-        "mrr": 0.7306,
+        "hit@1": 0.5,
+        "hit@3": 0.6944,
+        "mrr": 0.642,
         "n": 36
       }
     },
     "semantic": {
       "kien_thuc_nen": {
-        "hit@1": 0.3148,
-        "hit@3": 0.537,
-        "mrr": 0.4888,
+        "hit@1": 0.2778,
+        "hit@3": 0.4444,
+        "mrr": 0.4281,
         "n": 54
       },
       "nhan_dien": {
         "hit@1": 0.25,
-        "hit@3": 0.5,
-        "mrr": 0.4384,
+        "hit@3": 0.4773,
+        "mrr": 0.4108,
         "n": 44
       },
       "mo_ta": {
-        "hit@1": 0.5278,
-        "hit@3": 0.75,
-        "mrr": 0.6691,
+        "hit@1": 0.4444,
+        "hit@3": 0.6667,
+        "mrr": 0.5863,
         "n": 36
       }
     },
     "hybrid": {
       "kien_thuc_nen": {
-        "hit@1": 0.4074,
-        "hit@3": 0.8333,
-        "mrr": 0.6086,
+        "hit@1": 0.3333,
+        "hit@3": 0.7222,
+        "mrr": 0.5477,
         "n": 54
       },
       "nhan_dien": {
-        "hit@1": 0.3182,
-        "hit@3": 0.5,
-        "mrr": 0.4789,
+        "hit@1": 0.2955,
+        "hit@3": 0.4773,
+        "mrr": 0.4433,
         "n": 44
       },
       "mo_ta": {
-        "hit@1": 0.5833,
-        "hit@3": 0.8611,
-        "mrr": 0.7177,
+        "hit@1": 0.4444,
+        "hit@3": 0.7778,
+        "mrr": 0.6157,
         "n": 36
       }
     },
     "deployed": {
       "kien_thuc_nen": {
-        "hit@1": 0.9074,
+        "hit@1": 0.8889,
         "hit@3": null,
         "mrr": null,
         "n": 54
@@ -103,7 +103,7 @@
         "n": 44
       },
       "mo_ta": {
-        "hit@1": 0.8333,
+        "hit@1": 0.7778,
         "hit@3": null,
         "mrr": null,
         "n": 36
@@ -159,9 +159,9 @@
       "rank_lexical": 2,
       "rank_semantic": 3,
       "rank_hybrid": 3,
-      "deployed_source": "semantic_rag_local",
+      "deployed_source": "needs_external",
       "deployed_correct": false,
-      "deployed_matched_question": "Bảo tàng Chứng tích Chiến tranh ở địa chỉ nào?"
+      "deployed_matched_question": null
     },
     {
       "id": "d005",
@@ -221,9 +221,9 @@
       "gold": [
         "baotangmythuat_nhan_dien_1"
       ],
-      "rank_lexical": 4,
-      "rank_semantic": 6,
-      "rank_hybrid": 5,
+      "rank_lexical": 5,
+      "rank_semantic": 8,
+      "rank_hybrid": 7,
       "deployed_source": "fast_intent_qa",
       "deployed_correct": true,
       "deployed_matched_question": "Đây là công trình nào?"
@@ -235,8 +235,8 @@
         "baotangphununambo_kien_thuc_nen_2"
       ],
       "rank_lexical": 1,
-      "rank_semantic": 5,
-      "rank_hybrid": 1,
+      "rank_semantic": 9,
+      "rank_hybrid": 2,
       "deployed_source": "fast_lexical_qa",
       "deployed_correct": true,
       "deployed_matched_question": "Bảo tàng quản lý bao nhiêu hiện vật?"
@@ -273,9 +273,9 @@
       "gold": [
         "baotangtphcm_kien_thuc_nen_1"
       ],
-      "rank_lexical": 3,
-      "rank_semantic": 6,
-      "rank_hybrid": 5,
+      "rank_lexical": 5,
+      "rank_semantic": 14,
+      "rank_hybrid": 12,
       "deployed_source": "fast_intent_qa",
       "deployed_correct": true,
       "deployed_matched_question": "Toà nhà được xây dựng trong khoảng thời gian nào?"
@@ -286,9 +286,9 @@
       "gold": [
         "baotangtphcm_kien_thuc_nen_2"
       ],
-      "rank_lexical": 1,
-      "rank_semantic": 3,
-      "rank_hybrid": 2,
+      "rank_lexical": 4,
+      "rank_semantic": 7,
+      "rank_hybrid": 5,
       "deployed_source": "fast_intent_qa",
       "deployed_correct": true,
       "deployed_matched_question": "Thời Việt Nam Cộng hòa toà nhà được gọi là gì?"
@@ -300,11 +300,11 @@
         "baotangtphcm_mo_ta_2"
       ],
       "rank_lexical": 1,
-      "rank_semantic": 2,
-      "rank_hybrid": 1,
-      "deployed_source": "fast_lexical_qa",
-      "deployed_correct": true,
-      "deployed_matched_question": "Ban đầu toà nhà được xây để làm gì?"
+      "rank_semantic": 4,
+      "rank_hybrid": 2,
+      "deployed_source": "needs_external",
+      "deployed_correct": false,
+      "deployed_matched_question": null
     },
     {
       "id": "d016",
@@ -312,9 +312,9 @@
       "gold": [
         "baotangtphcm_nhan_dien_1"
       ],
-      "rank_lexical": 5,
-      "rank_semantic": 6,
-      "rank_hybrid": 5,
+      "rank_lexical": 10,
+      "rank_semantic": 14,
+      "rank_hybrid": 13,
       "deployed_source": "fast_intent_qa",
       "deployed_correct": true,
       "deployed_matched_question": "Đây là công trình nào?"
@@ -326,7 +326,7 @@
         "benbachdang_kien_thuc_nen_2"
       ],
       "rank_lexical": 1,
-      "rank_semantic": 2,
+      "rank_semantic": 3,
       "rank_hybrid": 1,
       "deployed_source": "fast_intent_qa",
       "deployed_correct": true,
@@ -351,12 +351,12 @@
       "gold": [
         "benbachdang_mo_ta_2"
       ],
-      "rank_lexical": 3,
-      "rank_semantic": 1,
-      "rank_hybrid": 1,
-      "deployed_source": "semantic_rag_local",
-      "deployed_correct": true,
-      "deployed_matched_question": "Người dân thường đến đây vào dịp nào?"
+      "rank_lexical": 6,
+      "rank_semantic": 2,
+      "rank_hybrid": 3,
+      "deployed_source": "needs_external",
+      "deployed_correct": false,
+      "deployed_matched_question": null
     },
     {
       "id": "d020",
@@ -364,9 +364,9 @@
       "gold": [
         "benbachdang_nhan_dien_1"
       ],
-      "rank_lexical": 5,
-      "rank_semantic": 4,
-      "rank_hybrid": 4,
+      "rank_lexical": 12,
+      "rank_semantic": 8,
+      "rank_hybrid": 11,
       "deployed_source": "fast_intent_qa",
       "deployed_correct": true,
       "deployed_matched_question": "Đây là địa danh nào?"
@@ -432,9 +432,9 @@
       "rank_lexical": 10,
       "rank_semantic": 7,
       "rank_hybrid": 9,
-      "deployed_source": "semantic_rag_local",
+      "deployed_source": "needs_external",
       "deployed_correct": false,
-      "deployed_matched_question": "Bến Nhà Rồng thuộc phường nào?"
+      "deployed_matched_question": null
     },
     {
       "id": "d026",
@@ -471,9 +471,9 @@
       "rank_lexical": 1,
       "rank_semantic": 7,
       "rank_hybrid": 2,
-      "deployed_source": "semantic_rag_local",
-      "deployed_correct": true,
-      "deployed_matched_question": "Đài quan sát trên đỉnh toà nhà tên là gì?"
+      "deployed_source": "needs_external",
+      "deployed_correct": false,
+      "deployed_matched_question": null
     },
     {
       "id": "d029",
@@ -573,8 +573,8 @@
         "caubason_kien_thuc_nen_2"
       ],
       "rank_lexical": 2,
-      "rank_semantic": 1,
-      "rank_hybrid": 1,
+      "rank_semantic": 3,
+      "rank_hybrid": 2,
       "deployed_source": "fast_intent_qa",
       "deployed_correct": true,
       "deployed_matched_question": "Tên cũ của cầu là gì?"
@@ -598,9 +598,9 @@
       "gold": [
         "caumong_mo_ta_1"
       ],
-      "rank_lexical": 2,
+      "rank_lexical": 5,
       "rank_semantic": 1,
-      "rank_hybrid": 1,
+      "rank_hybrid": 2,
       "deployed_source": "semantic_rag_local",
       "deployed_correct": true,
       "deployed_matched_question": "Vì sao cầu có tên là cầu Mống?"
@@ -612,8 +612,8 @@
         "caumong_mo_ta_2"
       ],
       "rank_lexical": 1,
-      "rank_semantic": 6,
-      "rank_hybrid": 3,
+      "rank_semantic": 10,
+      "rank_hybrid": 4,
       "deployed_source": "fast_intent_qa",
       "deployed_correct": true,
       "deployed_matched_question": "Cầu dài bao nhiêu mét?"
@@ -624,7 +624,7 @@
       "gold": [
         "caumong_nhan_dien_2"
       ],
-      "rank_lexical": 2,
+      "rank_lexical": 3,
       "rank_semantic": 1,
       "rank_hybrid": 1,
       "deployed_source": "fast_intent_qa",
@@ -638,7 +638,7 @@
         "causanhsao_kien_thuc_nen_2"
       ],
       "rank_lexical": 1,
-      "rank_semantic": 5,
+      "rank_semantic": 8,
       "rank_hybrid": 3,
       "deployed_source": "fast_exact_qa",
       "deployed_correct": true,
@@ -651,11 +651,11 @@
         "causanhsao_mo_ta_1"
       ],
       "rank_lexical": 2,
-      "rank_semantic": 4,
-      "rank_hybrid": 2,
-      "deployed_source": "semantic_rag_local",
+      "rank_semantic": 6,
+      "rank_hybrid": 3,
+      "deployed_source": "needs_external",
       "deployed_correct": false,
-      "deployed_matched_question": "Cầu nằm trong khu đô thị nào?"
+      "deployed_matched_question": null
     },
     {
       "id": "d043",
@@ -666,9 +666,9 @@
       "rank_lexical": 1,
       "rank_semantic": 2,
       "rank_hybrid": 1,
-      "deployed_source": "semantic_rag_local",
+      "deployed_source": "needs_external",
       "deployed_correct": false,
-      "deployed_matched_question": "Cổng có tháp đồng hồ của chợ gọi là cổng gì?"
+      "deployed_matched_question": null
     },
     {
       "id": "d044",
@@ -679,7 +679,7 @@
       "rank_lexical": 1,
       "rank_semantic": 1,
       "rank_hybrid": 1,
-      "deployed_source": "fast_lexical_qa",
+      "deployed_source": "semantic_rag_local",
       "deployed_correct": true,
       "deployed_matched_question": "Ai là người bỏ tiền xây dựng ngôi chợ?"
     },
@@ -690,7 +690,7 @@
         "chobinhtay_kien_thuc_nen_2"
       ],
       "rank_lexical": 2,
-      "rank_semantic": 2,
+      "rank_semantic": 5,
       "rank_hybrid": 2,
       "deployed_source": "fast_exact_qa",
       "deployed_correct": true,
@@ -705,9 +705,9 @@
       "rank_lexical": 1,
       "rank_semantic": 1,
       "rank_hybrid": 1,
-      "deployed_source": "semantic_rag_local",
-      "deployed_correct": false,
-      "deployed_matched_question": "Ai là người bỏ tiền xây dựng ngôi chợ?"
+      "deployed_source": "fast_intent_qa",
+      "deployed_correct": true,
+      "deployed_matched_question": "Chợ Bình Tây còn có tên gọi nào khác?"
     },
     {
       "id": "d047",
@@ -716,8 +716,8 @@
         "chotandinh_kien_thuc_nen_2"
       ],
       "rank_lexical": 1,
-      "rank_semantic": 3,
-      "rank_hybrid": 1,
+      "rank_semantic": 4,
+      "rank_hybrid": 2,
       "deployed_source": "fast_intent_qa",
       "deployed_correct": true,
       "deployed_matched_question": "Chợ mới được khánh thành khi nào?"
@@ -741,7 +741,7 @@
       "gold": [
         "chotandinh_nhan_dien_1"
       ],
-      "rank_lexical": 3,
+      "rank_lexical": 4,
       "rank_semantic": 1,
       "rank_hybrid": 1,
       "deployed_source": "fast_direct_fact",
@@ -754,7 +754,7 @@
       "gold": [
         "chotandinh_nhan_dien_2"
       ],
-      "rank_lexical": 3,
+      "rank_lexical": 4,
       "rank_semantic": 1,
       "rank_hybrid": 2,
       "deployed_source": "fast_intent_qa",
@@ -809,9 +809,9 @@
       "rank_lexical": 7,
       "rank_semantic": 11,
       "rank_hybrid": 8,
-      "deployed_source": "semantic_rag_local",
+      "deployed_source": "needs_external",
       "deployed_correct": false,
-      "deployed_matched_question": "Tượng gốm trên mái chùa Bà Thiên Hậu do đâu làm?"
+      "deployed_matched_question": null
     },
     {
       "id": "d055",
@@ -820,7 +820,7 @@
         "chuabuulong_mo_ta_2"
       ],
       "rank_lexical": 1,
-      "rank_semantic": 1,
+      "rank_semantic": 2,
       "rank_hybrid": 1,
       "deployed_source": "fast_intent_qa",
       "deployed_correct": true,
@@ -832,7 +832,7 @@
       "gold": [
         "chuabuulong_nhan_dien_1"
       ],
-      "rank_lexical": 2,
+      "rank_lexical": 5,
       "rank_semantic": 1,
       "rank_hybrid": 2,
       "deployed_source": "fast_intent_qa",
@@ -846,8 +846,8 @@
         "chuagiaclam_nhan_dien_2"
       ],
       "rank_lexical": 1,
-      "rank_semantic": 4,
-      "rank_hybrid": 1,
+      "rank_semantic": 11,
+      "rank_hybrid": 4,
       "deployed_source": "fast_intent_qa",
       "deployed_correct": true,
       "deployed_matched_question": "Chùa nằm ở quận nào?"
@@ -898,8 +898,8 @@
         "chuavinhnghiem_kien_thuc_nen_1"
       ],
       "rank_lexical": 3,
-      "rank_semantic": 5,
-      "rank_hybrid": 4,
+      "rank_semantic": 13,
+      "rank_hybrid": 8,
       "deployed_source": "fast_exact_qa",
       "deployed_correct": true,
       "deployed_matched_question": "Chùa được xây dựng trong khoảng thời gian nào?"
@@ -911,8 +911,8 @@
         "chuaxaloi_kien_thuc_nen_1"
       ],
       "rank_lexical": 1,
-      "rank_semantic": 3,
-      "rank_hybrid": 1,
+      "rank_semantic": 5,
+      "rank_hybrid": 2,
       "deployed_source": "fast_intent_qa",
       "deployed_correct": true,
       "deployed_matched_question": "Chùa được xây dựng trong khoảng thời gian nào?"
@@ -936,7 +936,7 @@
       "gold": [
         "chuaxaloi_nhan_dien_1"
       ],
-      "rank_lexical": 5,
+      "rank_lexical": 8,
       "rank_semantic": 2,
       "rank_hybrid": 4,
       "deployed_source": "fast_intent_qa",
@@ -950,7 +950,7 @@
         "congviengiadinh_kien_thuc_nen_2"
       ],
       "rank_lexical": 1,
-      "rank_semantic": 4,
+      "rank_semantic": 5,
       "rank_hybrid": 1,
       "deployed_source": "fast_intent_qa",
       "deployed_correct": true,
@@ -962,9 +962,9 @@
       "gold": [
         "congviengiadinh_nhan_dien_1"
       ],
-      "rank_lexical": 4,
+      "rank_lexical": 7,
       "rank_semantic": 2,
-      "rank_hybrid": 4,
+      "rank_hybrid": 5,
       "deployed_source": "fast_direct_fact",
       "deployed_correct": true,
       "deployed_matched_question": null
@@ -1002,8 +1002,8 @@
         "cotcothungu_mo_ta_2"
       ],
       "rank_lexical": 1,
-      "rank_semantic": 2,
-      "rank_hybrid": 1,
+      "rank_semantic": 4,
+      "rank_hybrid": 2,
       "deployed_source": "fast_intent_qa",
       "deployed_correct": true,
       "deployed_matched_question": "Cột cờ cao bao nhiêu mét?"
@@ -1014,9 +1014,9 @@
       "gold": [
         "cotcothungu_nhan_dien_1"
       ],
-      "rank_lexical": 6,
-      "rank_semantic": 6,
-      "rank_hybrid": 6,
+      "rank_lexical": 10,
+      "rank_semantic": 10,
+      "rank_hybrid": 10,
       "deployed_source": "fast_intent_qa",
       "deployed_correct": true,
       "deployed_matched_question": "Đây là công trình nào?"
@@ -1028,7 +1028,7 @@
         "damsen_kien_thuc_nen_1"
       ],
       "rank_lexical": 1,
-      "rank_semantic": 5,
+      "rank_semantic": 6,
       "rank_hybrid": 3,
       "deployed_source": "semantic_rag_local",
       "deployed_correct": true,
@@ -1041,8 +1041,8 @@
         "damsen_kien_thuc_nen_2"
       ],
       "rank_lexical": 1,
-      "rank_semantic": 6,
-      "rank_hybrid": 3,
+      "rank_semantic": 10,
+      "rank_hybrid": 5,
       "deployed_source": "fast_exact_qa",
       "deployed_correct": true,
       "deployed_matched_question": "Công viên bắt đầu đưa vào sử dụng từ năm nào?"
@@ -1067,8 +1067,8 @@
         "denmariamman_kien_thuc_nen_2"
       ],
       "rank_lexical": 1,
-      "rank_semantic": 4,
-      "rank_hybrid": 2,
+      "rank_semantic": 8,
+      "rank_hybrid": 3,
       "deployed_source": "fast_intent_qa",
       "deployed_correct": true,
       "deployed_matched_question": "Đền thuộc tôn giáo nào?"
@@ -1183,9 +1183,9 @@
       "gold": [
         "hobannguyet_mo_ta_1"
       ],
-      "rank_lexical": 3,
-      "rank_semantic": 2,
-      "rank_hybrid": 2,
+      "rank_lexical": 4,
+      "rank_semantic": 3,
+      "rank_hybrid": 3,
       "deployed_source": "fast_intent_qa",
       "deployed_correct": true,
       "deployed_matched_question": "Khu Hồ Bán Nguyệt được thiết kế mô phỏng theo đâu?"
@@ -1196,9 +1196,9 @@
       "gold": [
         "hobannguyet_nhan_dien_1"
       ],
-      "rank_lexical": 6,
-      "rank_semantic": 5,
-      "rank_hybrid": 6,
+      "rank_lexical": 10,
+      "rank_semantic": 8,
+      "rank_hybrid": 9,
       "deployed_source": "fast_intent_qa",
       "deployed_correct": true,
       "deployed_matched_question": "Đây là địa danh nào?"
@@ -1210,8 +1210,8 @@
         "hoconrua_mo_ta_2"
       ],
       "rank_lexical": 1,
-      "rank_semantic": 1,
-      "rank_hybrid": 1,
+      "rank_semantic": 3,
+      "rank_hybrid": 2,
       "deployed_source": "fast_lexical_qa",
       "deployed_correct": true,
       "deployed_matched_question": "Khu vực quanh hồ có hoạt động gì?"
@@ -1222,7 +1222,7 @@
       "gold": [
         "hoiquannghiaan_kien_thuc_nen_1"
       ],
-      "rank_lexical": 2,
+      "rank_lexical": 5,
       "rank_semantic": 1,
       "rank_hybrid": 1,
       "deployed_source": "fast_lexical_qa",
@@ -1236,8 +1236,8 @@
         "hoiquannghiaan_kien_thuc_nen_2"
       ],
       "rank_lexical": 1,
-      "rank_semantic": 5,
-      "rank_hybrid": 3,
+      "rank_semantic": 13,
+      "rank_hybrid": 6,
       "deployed_source": "fast_intent_qa",
       "deployed_correct": true,
       "deployed_matched_question": "Hội quán được công nhận di tích cấp quốc gia năm nào?"
@@ -1248,9 +1248,9 @@
       "gold": [
         "hoiquannghiaan_mo_ta_1"
       ],
-      "rank_lexical": 5,
-      "rank_semantic": 3,
-      "rank_hybrid": 5,
+      "rank_lexical": 12,
+      "rank_semantic": 7,
+      "rank_hybrid": 10,
       "deployed_source": "fast_lexical_qa",
       "deployed_correct": true,
       "deployed_matched_question": "Vị thần được thờ chính ở đây là ai?"
@@ -1261,9 +1261,9 @@
       "gold": [
         "hoiquannghiaan_mo_ta_2"
       ],
-      "rank_lexical": 3,
+      "rank_lexical": 5,
       "rank_semantic": 1,
-      "rank_hybrid": 2,
+      "rank_hybrid": 1,
       "deployed_source": "semantic_rag_local",
       "deployed_correct": false,
       "deployed_matched_question": null
@@ -1274,7 +1274,7 @@
       "gold": [
         "hoiquannghiaan_nhan_dien_2"
       ],
-      "rank_lexical": 1,
+      "rank_lexical": 2,
       "rank_semantic": 1,
       "rank_hybrid": 1,
       "deployed_source": "fast_intent_qa",
@@ -1287,9 +1287,9 @@
       "gold": [
         "hoiquanonlang_mo_ta_1"
       ],
-      "rank_lexical": 4,
-      "rank_semantic": 2,
-      "rank_hybrid": 3,
+      "rank_lexical": 9,
+      "rank_semantic": 3,
+      "rank_hybrid": 5,
       "deployed_source": "fast_lexical_qa",
       "deployed_correct": true,
       "deployed_matched_question": "Vị thần được thờ chính ở hội quán là ai?"
@@ -1301,7 +1301,7 @@
         "hoiquanonlang_nhan_dien_2"
       ],
       "rank_lexical": 1,
-      "rank_semantic": 3,
+      "rank_semantic": 5,
       "rank_hybrid": 1,
       "deployed_source": "fast_intent_qa",
       "deployed_correct": true,
@@ -1339,9 +1339,9 @@
       "gold": [
         "langongbachieu_mo_ta_2"
       ],
-      "rank_lexical": 1,
-      "rank_semantic": 4,
-      "rank_hybrid": 1,
+      "rank_lexical": 2,
+      "rank_semantic": 9,
+      "rank_hybrid": 7,
       "deployed_source": "semantic_rag_local",
       "deployed_correct": true,
       "deployed_matched_question": "Quần thể lăng gồm những phần nào?"
@@ -1352,9 +1352,9 @@
       "gold": [
         "langongbachieu_nhan_dien_1"
       ],
-      "rank_lexical": 5,
-      "rank_semantic": 5,
-      "rank_hybrid": 5,
+      "rank_lexical": 9,
+      "rank_semantic": 9,
+      "rank_hybrid": 10,
       "deployed_source": "fast_intent_qa",
       "deployed_correct": true,
       "deployed_matched_question": "Đây là công trình nào?"
@@ -1366,7 +1366,7 @@
         "langongbachieu_nhan_dien_2"
       ],
       "rank_lexical": 1,
-      "rank_semantic": 2,
+      "rank_semantic": 3,
       "rank_hybrid": 1,
       "deployed_source": "fast_intent_qa",
       "deployed_correct": true,
@@ -1379,8 +1379,8 @@
         "namthiennhattru_kien_thuc_nen_2"
       ],
       "rank_lexical": 1,
-      "rank_semantic": 6,
-      "rank_hybrid": 3,
+      "rank_semantic": 8,
+      "rank_hybrid": 4,
       "deployed_source": "fast_intent_qa",
       "deployed_correct": true,
       "deployed_matched_question": "Ai là kiến trúc sư thiết kế chùa?"
@@ -1535,8 +1535,8 @@
         "nhathochatam_kien_thuc_nen_1"
       ],
       "rank_lexical": 1,
-      "rank_semantic": 5,
-      "rank_hybrid": 3,
+      "rank_semantic": 8,
+      "rank_hybrid": 4,
       "deployed_source": "fast_intent_qa",
       "deployed_correct": true,
       "deployed_matched_question": "Nhà thờ được khánh thành năm nào?"
@@ -1548,8 +1548,8 @@
         "nhathohuyensi_kien_thuc_nen_1"
       ],
       "rank_lexical": 2,
-      "rank_semantic": 6,
-      "rank_hybrid": 5,
+      "rank_semantic": 10,
+      "rank_hybrid": 6,
       "deployed_source": "fast_intent_qa",
       "deployed_correct": true,
       "deployed_matched_question": "Nhà thờ được xây dựng khi nào?"
@@ -1561,8 +1561,8 @@
         "nhathotandinh_kien_thuc_nen_2"
       ],
       "rank_lexical": 1,
-      "rank_semantic": 4,
-      "rank_hybrid": 1,
+      "rank_semantic": 8,
+      "rank_hybrid": 2,
       "deployed_source": "fast_intent_qa",
       "deployed_correct": true,
       "deployed_matched_question": "Nhà thờ mang phong cách kiến trúc nào?"
@@ -1573,9 +1573,9 @@
       "gold": [
         "nhathotandinh_nhan_dien_1"
       ],
-      "rank_lexical": 5,
-      "rank_semantic": 6,
-      "rank_hybrid": 5,
+      "rank_lexical": 13,
+      "rank_semantic": 14,
+      "rank_hybrid": 13,
       "deployed_source": "fast_intent_qa",
       "deployed_correct": true,
       "deployed_matched_question": "Đây là công trình nào?"
@@ -1599,12 +1599,12 @@
       "gold": [
         "phodongy_kien_thuc_nen_1"
       ],
-      "rank_lexical": 3,
+      "rank_lexical": 5,
       "rank_semantic": 2,
       "rank_hybrid": 2,
-      "deployed_source": "semantic_rag_local",
+      "deployed_source": "needs_external",
       "deployed_correct": false,
-      "deployed_matched_question": "Tên đường Hải Thượng Lãn Ông được đặt theo ai?"
+      "deployed_matched_question": null
     },
     {
       "id": "d116",
@@ -1613,7 +1613,7 @@
         "phodongy_kien_thuc_nen_2"
       ],
       "rank_lexical": 1,
-      "rank_semantic": 1,
+      "rank_semantic": 2,
       "rank_hybrid": 1,
       "deployed_source": "fast_lexical_qa",
       "deployed_correct": true,
@@ -1625,7 +1625,7 @@
       "gold": [
         "phodongy_mo_ta_1"
       ],
-      "rank_lexical": 3,
+      "rank_lexical": 4,
       "rank_semantic": 1,
       "rank_hybrid": 2,
       "deployed_source": "fast_lexical_qa",
@@ -1638,7 +1638,7 @@
       "gold": [
         "phodongy_mo_ta_2"
       ],
-      "rank_lexical": 1,
+      "rank_lexical": 2,
       "rank_semantic": 1,
       "rank_hybrid": 1,
       "deployed_source": "fast_lexical_qa",
@@ -1693,9 +1693,9 @@
       "rank_lexical": 1,
       "rank_semantic": 1,
       "rank_hybrid": 1,
-      "deployed_source": "semantic_rag_local",
-      "deployed_correct": true,
-      "deployed_matched_question": "Phố lồng đèn nằm ở khu vực nào?"
+      "deployed_source": "needs_external",
+      "deployed_correct": false,
+      "deployed_matched_question": null
     },
     {
       "id": "d123",
@@ -1704,8 +1704,8 @@
         "suoitien_kien_thuc_nen_2"
       ],
       "rank_lexical": 1,
-      "rank_semantic": 6,
-      "rank_hybrid": 3,
+      "rank_semantic": 10,
+      "rank_hybrid": 4,
       "deployed_source": "needs_external",
       "deployed_correct": false,
       "deployed_matched_question": null
@@ -1716,7 +1716,7 @@
       "gold": [
         "suoitien_mo_ta_1"
       ],
-      "rank_lexical": 1,
+      "rank_lexical": 3,
       "rank_semantic": 1,
       "rank_hybrid": 1,
       "deployed_source": "needs_external",
@@ -1729,9 +1729,9 @@
       "gold": [
         "suoitien_nhan_dien_1"
       ],
-      "rank_lexical": 5,
-      "rank_semantic": 2,
-      "rank_hybrid": 4,
+      "rank_lexical": 8,
+      "rank_semantic": 3,
+      "rank_hybrid": 6,
       "deployed_source": "fast_intent_qa",
       "deployed_correct": true,
       "deployed_matched_question": "Đây là địa điểm nào?"
@@ -1794,9 +1794,9 @@
       "gold": [
         "trusoubndtphcm_kien_thuc_nen_1"
       ],
-      "rank_lexical": 4,
+      "rank_lexical": 5,
       "rank_semantic": 1,
-      "rank_hybrid": 2,
+      "rank_hybrid": 1,
       "deployed_source": "fast_intent_qa",
       "deployed_correct": true,
       "deployed_matched_question": "Toà nhà được xây dựng khi nào?"
@@ -1808,9 +1808,9 @@
         "trusoubndtphcm_kien_thuc_nen_2"
       ],
       "rank_lexical": 1,
-      "rank_semantic": 3,
+      "rank_semantic": 4,
       "rank_hybrid": 1,
-      "deployed_source": "fast_lexical_qa",
+      "deployed_source": "fast_intent_qa",
       "deployed_correct": true,
       "deployed_matched_question": "Thời Pháp thuộc toà nhà có tên gọi là gì?"
     },
@@ -1820,7 +1820,7 @@
       "gold": [
         "trusoubndtphcm_mo_ta_2"
       ],
-      "rank_lexical": 1,
+      "rank_lexical": 2,
       "rank_semantic": 1,
       "rank_hybrid": 1,
       "deployed_source": "semantic_rag_local",
@@ -1855,25 +1855,25 @@
     }
   ],
   "deployed_sources": {
-    "fast_intent_qa": 64,
-    "fast_lexical_qa": 30,
-    "semantic_rag_local": 27,
+    "fast_intent_qa": 66,
+    "fast_lexical_qa": 27,
+    "semantic_rag_local": 18,
+    "needs_external": 13,
     "fast_exact_qa": 5,
     "fast_direct_fact": 4,
-    "needs_external": 3,
     "local_date_match": 1
   },
   "out_of_kb": {
     "test_set": "vqa_dataset\\data\\metadata\\qa_eval_out_of_kb.json",
     "num_questions": 14,
-    "num_landmarks": 62,
-    "n": 868,
-    "false_answers": 3,
-    "false_answer_rate": 0.0035,
+    "num_landmarks": 68,
+    "n": 952,
+    "false_answers": 1,
+    "false_answer_rate": 0.0011,
     "by_source": {
-      "needs_external": 709,
-      "verified_practical_kb": 156,
-      "semantic_rag_local": 3
+      "needs_external": 844,
+      "verified_practical_kb": 107,
+      "semantic_rag_local": 1
     },
     "by_question": {
       "o01": {
@@ -1930,7 +1930,7 @@
       },
       "o14": {
         "question": "Mùa nào trong năm đến đây là đẹp nhất?",
-        "false_answers": 3
+        "false_answers": 1
       }
     }
   }

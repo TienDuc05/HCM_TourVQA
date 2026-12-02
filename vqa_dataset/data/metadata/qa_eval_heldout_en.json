@@ -1,0 +1,807 @@
+{
+ "description": "Bộ giữ riêng tiếng Anh (dịch từ qa_eval_heldout_v516.json) — chỉ đo sau khi chốt ngưỡng.",
+ "translator": "Bản dịch tiếng Anh do AI (Claude) dịch câu hỏi của bộ tiếng Việt cùng mã, ngày 26/11/2026, trước khi viết nhánh tiếng Anh và hiệu chỉnh; chưa có người soát.",
+ "created": "2026-11-26",
+ "items": [
+  {
+   "id": "h001",
+   "landmark_id": "dinhdoclap",
+   "gold_qa_id": "dinhdoclap_kien_thuc_nen_2",
+   "category": "kien_thuc_nen",
+   "question": "Before 1975, who used the palace as their workplace?",
+   "question_vi": "Hồi trước năm 75 dinh là chỗ làm việc của ai?"
+  },
+  {
+   "id": "h002",
+   "landmark_id": "dinhdoclap",
+   "gold_qa_id": "dinhdoclap_nhan_dien_2",
+   "category": "nhan_dien",
+   "question": "Which district is the palace in?",
+   "question_vi": "Dinh thuộc quận mấy vậy?"
+  },
+  {
+   "id": "h003",
+   "landmark_id": "nhatho",
+   "gold_qa_id": "nhatho_kien_thuc_nen_1",
+   "category": "kien_thuc_nen",
+   "question": "From what year to what year was Notre-Dame Cathedral built?",
+   "question_vi": "Nhà thờ Đức Bà xây từ năm nào tới năm nào?"
+  },
+  {
+   "id": "h004",
+   "landmark_id": "nhatho",
+   "gold_qa_id": "nhatho_kien_thuc_nen_2",
+   "category": "kien_thuc_nen",
+   "question": "Which country did the red bricks on the outside of the cathedral come from?",
+   "question_vi": "Gạch đỏ ở mặt ngoài nhà thờ mang về từ nước nào?"
+  },
+  {
+   "id": "h005",
+   "landmark_id": "buudien",
+   "gold_qa_id": "buudien_kien_thuc_nen_3",
+   "category": "kien_thuc_nen",
+   "question": "Which architect drew up the plans for the post office?",
+   "question_vi": "Bản vẽ bưu điện là của kiến trúc sư nào?"
+  },
+  {
+   "id": "h006",
+   "landmark_id": "buudien",
+   "gold_qa_id": "buudien_kien_thuc_nen_2",
+   "category": "kien_thuc_nen",
+   "question": "Can you still send letters at the post office now, or is it only for sightseeing?",
+   "question_vi": "Bây giờ bưu điện còn gửi thư được hay chỉ để tham quan?"
+  },
+  {
+   "id": "h007",
+   "landmark_id": "chobenthanh",
+   "gold_qa_id": "chobenthanh_kien_thuc_nen_1",
+   "category": "kien_thuc_nen",
+   "question": "What year was Ben Thanh Market completed?",
+   "question_vi": "Chợ Bến Thành xây xong năm nào?"
+  },
+  {
+   "id": "h008",
+   "landmark_id": "chobenthanh",
+   "gold_qa_id": "chobenthanh_nhan_dien_1",
+   "category": "nhan_dien",
+   "question": "Can I ask what market this is?",
+   "question_vi": "Cho mình hỏi đây là chợ gì vậy?"
+  },
+  {
+   "id": "h009",
+   "landmark_id": "nguyenhue",
+   "gold_qa_id": "nguyenhue_nhan_dien_2",
+   "category": "nhan_dien",
+   "question": "Where does this street run from and to?",
+   "question_vi": "Con phố này chạy từ đâu tới đâu?"
+  },
+  {
+   "id": "h010",
+   "landmark_id": "nguyenhue",
+   "gold_qa_id": "nguyenhue_mo_ta_1",
+   "category": "mo_ta",
+   "question": "Are motorbikes allowed to ride in here?",
+   "question_vi": "Ở đây xe máy có được chạy vào không?"
+  },
+  {
+   "id": "h011",
+   "landmark_id": "nhahat",
+   "gold_qa_id": "nhahat_nhan_dien_1",
+   "category": "nhan_dien",
+   "question": "What is this building called?",
+   "question_vi": "Công trình này tên gì thế?"
+  },
+  {
+   "id": "h012",
+   "landmark_id": "nhahat",
+   "gold_qa_id": "nhahat_mo_ta_1",
+   "category": "mo_ta",
+   "question": "Which architectural school was the Opera House built in?",
+   "question_vi": "Nhà hát được xây theo trường phái kiến trúc nào?"
+  },
+  {
+   "id": "h013",
+   "landmark_id": "bennharong",
+   "gold_qa_id": "bennharong_nhan_dien_1",
+   "category": "nhan_dien",
+   "question": "What wharf is this?",
+   "question_vi": "Chỗ này là bến gì vậy?"
+  },
+  {
+   "id": "h014",
+   "landmark_id": "bennharong",
+   "gold_qa_id": "bennharong_nhan_dien_2",
+   "category": "nhan_dien",
+   "question": "What is this place used for now?",
+   "question_vi": "Hiện tại nơi này được dùng làm gì?"
+  },
+  {
+   "id": "h015",
+   "landmark_id": "baotangchungtich",
+   "gold_qa_id": "baotangchungtich_kien_thuc_nen_1",
+   "category": "kien_thuc_nen",
+   "question": "What year was the museum founded?",
+   "question_vi": "Bảo tàng ra đời năm nào?"
+  },
+  {
+   "id": "h016",
+   "landmark_id": "baotangchungtich",
+   "gold_qa_id": "baotangchungtich_kien_thuc_nen_2",
+   "category": "kien_thuc_nen",
+   "question": "Who are most of the visitors here?",
+   "question_vi": "Khách tham quan ở đây phần lớn là ai?"
+  },
+  {
+   "id": "h017",
+   "landmark_id": "landmark81",
+   "gold_qa_id": "landmark81_mo_ta_1",
+   "category": "mo_ta",
+   "question": "How many floors does the tower have?",
+   "question_vi": "Tòa tháp cao mấy tầng?"
+  },
+  {
+   "id": "h018",
+   "landmark_id": "landmark81",
+   "gold_qa_id": "landmark81_kien_thuc_nen_2",
+   "category": "kien_thuc_nen",
+   "question": "How many meters tall is Landmark 81?",
+   "question_vi": "Landmark 81 cao bao nhiêu mét?"
+  },
+  {
+   "id": "h019",
+   "landmark_id": "bitexco",
+   "gold_qa_id": "bitexco_kien_thuc_nen_2",
+   "category": "kien_thuc_nen",
+   "question": "What is the name of Bitexco's observation deck?",
+   "question_vi": "Tầng ngắm cảnh của Bitexco tên gì?"
+  },
+  {
+   "id": "h020",
+   "landmark_id": "bitexco",
+   "gold_qa_id": "bitexco_mo_ta_1",
+   "category": "mo_ta",
+   "question": "Which flower does the shape of the building imitate?",
+   "question_vi": "Hình dáng tòa nhà mô phỏng loài hoa nào?"
+  },
+  {
+   "id": "h021",
+   "landmark_id": "chuangochoang",
+   "gold_qa_id": "chuangochoang_mo_ta_2",
+   "category": "mo_ta",
+   "question": "Who is the main deity at this pagoda?",
+   "question_vi": "Vị thần chính ở chùa này là ai?"
+  },
+  {
+   "id": "h022",
+   "landmark_id": "chuangochoang",
+   "gold_qa_id": "chuangochoang_nhan_dien_2",
+   "category": "nhan_dien",
+   "question": "What other name is the Jade Emperor Pagoda known by?",
+   "question_vi": "Chùa Ngọc Hoàng còn được gọi bằng tên gì?"
+  },
+  {
+   "id": "h023",
+   "landmark_id": "chuabathienhau",
+   "gold_qa_id": "chuabathienhau_mo_ta_2",
+   "category": "mo_ta",
+   "question": "Who do people worship at this pagoda?",
+   "question_vi": "Ở chùa này người ta thờ ai?"
+  },
+  {
+   "id": "h024",
+   "landmark_id": "chuabathienhau",
+   "gold_qa_id": "chuabathienhau_nhan_dien_2",
+   "category": "nhan_dien",
+   "question": "Which district is Thien Hau Temple in?",
+   "question_vi": "Chùa Bà Thiên Hậu ở quận nào?"
+  },
+  {
+   "id": "h025",
+   "landmark_id": "thaocamvien",
+   "gold_qa_id": "thaocamvien_kien_thuc_nen_1",
+   "category": "kien_thuc_nen",
+   "question": "Since what year has this zoo existed?",
+   "question_vi": "Vườn thú này có từ năm nào?"
+  },
+  {
+   "id": "h026",
+   "landmark_id": "thaocamvien",
+   "gold_qa_id": "thaocamvien_nhan_dien_1",
+   "category": "nhan_dien",
+   "question": "Which park is this?",
+   "question_vi": "Đây là công viên nào vậy?"
+  },
+  {
+   "id": "h027",
+   "landmark_id": "diadaocuchi",
+   "gold_qa_id": "diadaocuchi_mo_ta_2",
+   "category": "mo_ta",
+   "question": "What did people use these tunnels for in the past?",
+   "question_vi": "Ngày xưa người ta dùng mấy đường hầm này làm gì?"
+  },
+  {
+   "id": "h028",
+   "landmark_id": "diadaocuchi",
+   "gold_qa_id": "diadaocuchi_kien_thuc_nen_1",
+   "category": "kien_thuc_nen",
+   "question": "Around when did they start digging the tunnels?",
+   "question_vi": "Địa đạo bắt đầu được đào vào khoảng thời gian nào?"
+  },
+  {
+   "id": "h029",
+   "landmark_id": "baotanglichsu",
+   "gold_qa_id": "baotanglichsu_nhan_dien_1",
+   "category": "nhan_dien",
+   "question": "What museum is this building?",
+   "question_vi": "Tòa nhà này là bảo tàng gì?"
+  },
+  {
+   "id": "h030",
+   "landmark_id": "baotanglichsu",
+   "gold_qa_id": "baotanglichsu_mo_ta_2",
+   "category": "mo_ta",
+   "question": "What can you see inside the museum?",
+   "question_vi": "Vào bảo tàng thì xem được những gì?"
+  },
+  {
+   "id": "h031",
+   "landmark_id": "nhathotandinh",
+   "gold_qa_id": "nhathotandinh_mo_ta_1",
+   "category": "mo_ta",
+   "question": "What color is Tan Dinh Church painted?",
+   "question_vi": "Nhà thờ Tân Định sơn màu gì?"
+  },
+  {
+   "id": "h032",
+   "landmark_id": "nhathotandinh",
+   "gold_qa_id": "nhathotandinh_nhan_dien_1",
+   "category": "nhan_dien",
+   "question": "What is the name of this church?",
+   "question_vi": "Nhà thờ này tên là gì?"
+  },
+  {
+   "id": "h033",
+   "landmark_id": "baotangmythuat",
+   "gold_qa_id": "baotangmythuat_nhan_dien_2",
+   "category": "nhan_dien",
+   "question": "Before it became a museum, whose house was the building?",
+   "question_vi": "Trước khi làm bảo tàng, tòa nhà là nhà của ai?"
+  },
+  {
+   "id": "h034",
+   "landmark_id": "baotangmythuat",
+   "gold_qa_id": "baotangmythuat_mo_ta_2",
+   "category": "mo_ta",
+   "question": "What famous works does the museum have?",
+   "question_vi": "Bảo tàng có tác phẩm nổi tiếng nào?"
+  },
+  {
+   "id": "h035",
+   "landmark_id": "chobinhtay",
+   "gold_qa_id": "chobinhtay_nhan_dien_1",
+   "category": "nhan_dien",
+   "question": "Which market is this?",
+   "question_vi": "Chợ này là chợ nào?"
+  },
+  {
+   "id": "h036",
+   "landmark_id": "chobinhtay",
+   "gold_qa_id": "chobinhtay_mo_ta_2",
+   "category": "mo_ta",
+   "question": "What style is the architecture of Binh Tay Market?",
+   "question_vi": "Kiến trúc của chợ Bình Tây theo kiểu gì?"
+  },
+  {
+   "id": "h037",
+   "landmark_id": "chuavinhnghiem",
+   "gold_qa_id": "chuavinhnghiem_mo_ta_2",
+   "category": "mo_ta",
+   "question": "Vinh Nghiem Pagoda was built in the pagoda style of which region?",
+   "question_vi": "Chùa Vĩnh Nghiêm được xây theo kiểu chùa miền nào?"
+  },
+  {
+   "id": "h038",
+   "landmark_id": "chuavinhnghiem",
+   "gold_qa_id": "chuavinhnghiem_nhan_dien_1",
+   "category": "nhan_dien",
+   "question": "What pagoda is this?",
+   "question_vi": "Ngôi chùa này là chùa gì vậy?"
+  },
+  {
+   "id": "h039",
+   "landmark_id": "chuagiaclam",
+   "gold_qa_id": "chuagiaclam_mo_ta_1",
+   "category": "mo_ta",
+   "question": "How are the buildings laid out in Giac Lam Pagoda?",
+   "question_vi": "Bố cục các dãy nhà trong chùa Giác Lâm như thế nào?"
+  },
+  {
+   "id": "h040",
+   "landmark_id": "chuagiaclam",
+   "gold_qa_id": "chuagiaclam_mo_ta_2",
+   "category": "mo_ta",
+   "question": "What was Giac Lam Pagoda's former name?",
+   "question_vi": "Trước đây chùa Giác Lâm có tên gì?"
+  },
+  {
+   "id": "h041",
+   "landmark_id": "chuaxaloi",
+   "gold_qa_id": "chuaxaloi_mo_ta_2",
+   "category": "mo_ta",
+   "question": "What does the name Xa Loi mean?",
+   "question_vi": "Tên Xá Lợi có ý nghĩa gì?"
+  },
+  {
+   "id": "h042",
+   "landmark_id": "chuaxaloi",
+   "gold_qa_id": "chuaxaloi_mo_ta_1",
+   "category": "mo_ta",
+   "question": "How many meters tall is the bell tower of Xa Loi Pagoda?",
+   "question_vi": "Tháp chuông chùa Xá Lợi cao mấy mét?"
+  },
+  {
+   "id": "h043",
+   "landmark_id": "baotangtphcm",
+   "gold_qa_id": "baotangtphcm_mo_ta_1",
+   "category": "mo_ta",
+   "question": "Who designed the museum building?",
+   "question_vi": "Người thiết kế tòa nhà bảo tàng là ai?"
+  },
+  {
+   "id": "h044",
+   "landmark_id": "baotangtphcm",
+   "gold_qa_id": "baotangtphcm_mo_ta_2",
+   "category": "mo_ta",
+   "question": "When it was first built, what was the building meant to be used for?",
+   "question_vi": "Lúc mới xây, tòa nhà định dùng vào việc gì?"
+  },
+  {
+   "id": "h045",
+   "landmark_id": "baotangtonducthang",
+   "gold_qa_id": "baotangtonducthang_mo_ta_2",
+   "category": "mo_ta",
+   "question": "About how many artifacts does the museum have?",
+   "question_vi": "Bảo tàng có khoảng bao nhiêu hiện vật?"
+  },
+  {
+   "id": "h046",
+   "landmark_id": "baotangtonducthang",
+   "gold_qa_id": "baotangtonducthang_mo_ta_1",
+   "category": "mo_ta",
+   "question": "Who is this museum about?",
+   "question_vi": "Bảo tàng này giới thiệu về ai?"
+  },
+  {
+   "id": "h047",
+   "landmark_id": "benbachdang",
+   "gold_qa_id": "benbachdang_nhan_dien_1",
+   "category": "nhan_dien",
+   "question": "What is the name of this riverside wharf?",
+   "question_vi": "Bến sông này tên gì?"
+  },
+  {
+   "id": "h048",
+   "landmark_id": "benbachdang",
+   "gold_qa_id": "benbachdang_mo_ta_2",
+   "category": "mo_ta",
+   "question": "On what occasions do people usually come here?",
+   "question_vi": "Người ta hay ra đây vào những dịp nào?"
+  },
+  {
+   "id": "h049",
+   "landmark_id": "cotcothungu",
+   "gold_qa_id": "cotcothungu_mo_ta_2",
+   "category": "mo_ta",
+   "question": "About how tall is the Thu Ngu Flagpole?",
+   "question_vi": "Cột cờ Thủ Ngữ cao khoảng bao nhiêu?"
+  },
+  {
+   "id": "h050",
+   "landmark_id": "cotcothungu",
+   "gold_qa_id": "cotcothungu_mo_ta_1",
+   "category": "mo_ta",
+   "question": "What was this flagpole used for in the past?",
+   "question_vi": "Ngày xưa cột cờ này dùng để làm gì?"
+  },
+  {
+   "id": "h051",
+   "landmark_id": "vietnamquoctu",
+   "gold_qa_id": "vietnamquoctu_nhan_dien_2",
+   "category": "nhan_dien",
+   "question": "What is the street address of Vietnam Quoc Tu Pagoda?",
+   "question_vi": "Việt Nam Quốc Tự ở số mấy đường nào?"
+  },
+  {
+   "id": "h052",
+   "landmark_id": "vietnamquoctu",
+   "gold_qa_id": "vietnamquoctu_nhan_dien_1",
+   "category": "nhan_dien",
+   "question": "What is the name of this pagoda?",
+   "question_vi": "Tên ngôi chùa này là gì?"
+  },
+  {
+   "id": "h053",
+   "landmark_id": "hoiquannghiaan",
+   "gold_qa_id": "hoiquannghiaan_mo_ta_2",
+   "category": "mo_ta",
+   "question": "What style is the architecture of Nghia An Assembly Hall?",
+   "question_vi": "Kiến trúc hội quán Nghĩa An theo phong cách gì?"
+  },
+  {
+   "id": "h054",
+   "landmark_id": "hoiquannghiaan",
+   "gold_qa_id": "hoiquannghiaan_kien_thuc_nen_1",
+   "category": "kien_thuc_nen",
+   "question": "Who founded this assembly hall?",
+   "question_vi": "Ai đã lập ra hội quán này?"
+  },
+  {
+   "id": "h055",
+   "landmark_id": "hoiquanonlang",
+   "gold_qa_id": "hoiquanonlang_mo_ta_2",
+   "category": "mo_ta",
+   "question": "What is special on the roof of On Lang Assembly Hall?",
+   "question_vi": "Trên mái hội quán Ôn Lăng có gì đặc biệt?"
+  },
+  {
+   "id": "h056",
+   "landmark_id": "hoiquanonlang",
+   "gold_qa_id": "hoiquanonlang_nhan_dien_1",
+   "category": "nhan_dien",
+   "question": "Which assembly hall is this building?",
+   "question_vi": "Công trình này là hội quán nào?"
+  },
+  {
+   "id": "h057",
+   "landmark_id": "phodongy",
+   "gold_qa_id": "phodongy_nhan_dien_1",
+   "category": "nhan_dien",
+   "question": "What is the name of this street that sells traditional herbal medicine?",
+   "question_vi": "Khu phố bán thuốc bắc này tên gì?"
+  },
+  {
+   "id": "h058",
+   "landmark_id": "phodongy",
+   "gold_qa_id": "phodongy_kien_thuc_nen_2",
+   "category": "kien_thuc_nen",
+   "question": "What was this street recognized as in 2010?",
+   "question_vi": "Năm 2010 khu phố này được công nhận là gì?"
+  },
+  {
+   "id": "h059",
+   "landmark_id": "pholongden",
+   "gold_qa_id": "pholongden_mo_ta_1",
+   "category": "mo_ta",
+   "question": "Why is it called Lantern Street?",
+   "question_vi": "Tại sao gọi là phố lồng đèn?"
+  },
+  {
+   "id": "h060",
+   "landmark_id": "pholongden",
+   "gold_qa_id": "pholongden_mo_ta_2",
+   "category": "mo_ta",
+   "question": "When is Lantern Street at its busiest?",
+   "question_vi": "Khi nào phố lồng đèn nhộn nhịp nhất?"
+  },
+  {
+   "id": "h061",
+   "landmark_id": "nhathochatam",
+   "gold_qa_id": "nhathochatam_kien_thuc_nen_1",
+   "category": "kien_thuc_nen",
+   "question": "When was Cha Tam Church consecrated?",
+   "question_vi": "Nhà thờ Cha Tam được cung hiến khi nào?"
+  },
+  {
+   "id": "h062",
+   "landmark_id": "nhathochatam",
+   "gold_qa_id": "nhathochatam_kien_thuc_nen_2",
+   "category": "kien_thuc_nen",
+   "question": "Which parishioners was this church built for?",
+   "question_vi": "Nhà thờ này xây cho giáo dân nào?"
+  },
+  {
+   "id": "h063",
+   "landmark_id": "caumong",
+   "gold_qa_id": "caumong_kien_thuc_nen_2",
+   "category": "kien_thuc_nen",
+   "question": "Why was Mong Bridge once taken apart?",
+   "question_vi": "Tại sao cầu Mống từng bị tháo ra?"
+  },
+  {
+   "id": "h064",
+   "landmark_id": "caumong",
+   "gold_qa_id": "caumong_nhan_dien_1",
+   "category": "nhan_dien",
+   "question": "What is this iron bridge?",
+   "question_vi": "Cây cầu sắt này là cầu gì?"
+  },
+  {
+   "id": "h065",
+   "landmark_id": "caubason",
+   "gold_qa_id": "caubason_mo_ta_1",
+   "category": "mo_ta",
+   "question": "Is Ba Son Bridge a cable-stayed bridge or a suspension bridge?",
+   "question_vi": "Cầu Ba Son là cầu dây văng hay cầu treo?"
+  },
+  {
+   "id": "h066",
+   "landmark_id": "caubason",
+   "gold_qa_id": "caubason_mo_ta_2",
+   "category": "mo_ta",
+   "question": "What is the length of Ba Son Bridge?",
+   "question_vi": "Chiều dài cầu Ba Son là bao nhiêu?"
+  },
+  {
+   "id": "h067",
+   "landmark_id": "suoitien",
+   "gold_qa_id": "suoitien_nhan_dien_2",
+   "category": "nhan_dien",
+   "question": "What is the address of Suoi Tien?",
+   "question_vi": "Suối Tiên ở địa chỉ nào?"
+  },
+  {
+   "id": "h068",
+   "landmark_id": "suoitien",
+   "gold_qa_id": "suoitien_kien_thuc_nen_2",
+   "category": "kien_thuc_nen",
+   "question": "About how many hectares is Suoi Tien?",
+   "question_vi": "Diện tích Suối Tiên khoảng bao nhiêu héc-ta?"
+  },
+  {
+   "id": "h069",
+   "landmark_id": "chuabuulong",
+   "gold_qa_id": "chuabuulong_kien_thuc_nen_1",
+   "category": "kien_thuc_nen",
+   "question": "Who founded Buu Long Pagoda, and in what year?",
+   "question_vi": "Ai lập ra chùa Bửu Long, vào năm nào?"
+  },
+  {
+   "id": "h070",
+   "landmark_id": "chuabuulong",
+   "gold_qa_id": "chuabuulong_nhan_dien_1",
+   "category": "nhan_dien",
+   "question": "Which Zen monastery is this?",
+   "question_vi": "Đây là thiền viện nào?"
+  },
+  {
+   "id": "h071",
+   "landmark_id": "causanhsao",
+   "gold_qa_id": "causanhsao_mo_ta_1",
+   "category": "mo_ta",
+   "question": "Where does the name Starlight (Anh Sao) come from?",
+   "question_vi": "Cái tên Ánh Sao bắt nguồn từ đâu?"
+  },
+  {
+   "id": "h072",
+   "landmark_id": "causanhsao",
+   "gold_qa_id": "causanhsao_kien_thuc_nen_1",
+   "category": "kien_thuc_nen",
+   "question": "Which two areas does the Starlight Bridge connect?",
+   "question_vi": "Cầu Ánh Sao bắc qua nối hai khu nào?"
+  },
+  {
+   "id": "h073",
+   "landmark_id": "hobannguyet",
+   "gold_qa_id": "hobannguyet_mo_ta_2",
+   "category": "mo_ta",
+   "question": "How are the buildings around the lake arranged?",
+   "question_vi": "Nhà cửa quanh hồ được sắp xếp như thế nào?"
+  },
+  {
+   "id": "h074",
+   "landmark_id": "hobannguyet",
+   "gold_qa_id": "hobannguyet_nhan_dien_1",
+   "category": "nhan_dien",
+   "question": "What is this lake called?",
+   "question_vi": "Hồ này tên là gì?"
+  },
+  {
+   "id": "h075",
+   "landmark_id": "damsen",
+   "gold_qa_id": "damsen_mo_ta_1",
+   "category": "mo_ta",
+   "question": "How many hectares is Dam Sen?",
+   "question_vi": "Đầm Sen rộng bao nhiêu héc-ta?"
+  },
+  {
+   "id": "h076",
+   "landmark_id": "damsen",
+   "gold_qa_id": "damsen_mo_ta_2",
+   "category": "mo_ta",
+   "question": "What is interesting about the miniature mountain at Dam Sen?",
+   "question_vi": "Hòn non bộ ở Đầm Sen có gì hay?"
+  },
+  {
+   "id": "h077",
+   "landmark_id": "congviengiadinh",
+   "gold_qa_id": "congviengiadinh_mo_ta_2",
+   "category": "mo_ta",
+   "question": "Which streets border Gia Dinh Park?",
+   "question_vi": "Công viên Gia Định giáp những con đường nào?"
+  },
+  {
+   "id": "h078",
+   "landmark_id": "congviengiadinh",
+   "gold_qa_id": "congviengiadinh_kien_thuc_nen_1",
+   "category": "kien_thuc_nen",
+   "question": "What was the park's land in the old days?",
+   "question_vi": "Khu đất công viên ngày xưa là gì?"
+  },
+  {
+   "id": "h079",
+   "landmark_id": "trusoubndtphcm",
+   "gold_qa_id": "trusoubndtphcm_nhan_dien_1",
+   "category": "nhan_dien",
+   "question": "What agency is in the building at the end of the walking street?",
+   "question_vi": "Tòa nhà ở đầu phố đi bộ là cơ quan gì?"
+  },
+  {
+   "id": "h080",
+   "landmark_id": "trusoubndtphcm",
+   "gold_qa_id": "trusoubndtphcm_mo_ta_1",
+   "category": "mo_ta",
+   "question": "Which building in France was this building modeled on?",
+   "question_vi": "Tòa nhà được thiết kế theo mẫu công trình nào ở Pháp?"
+  },
+  {
+   "id": "h081",
+   "landmark_id": "hoconrua",
+   "gold_qa_id": "hoconrua_nhan_dien_2",
+   "category": "nhan_dien",
+   "question": "At the intersection of which streets is Turtle Lake?",
+   "question_vi": "Hồ Con Rùa nằm ở giao của những đường nào?"
+  },
+  {
+   "id": "h082",
+   "landmark_id": "hoconrua",
+   "gold_qa_id": "hoconrua_kien_thuc_nen_1",
+   "category": "kien_thuc_nen",
+   "question": "What was this place back in 1790?",
+   "question_vi": "Hồi năm 1790 chỗ này là gì?"
+  },
+  {
+   "id": "h083",
+   "landmark_id": "langongbachieu",
+   "gold_qa_id": "langongbachieu_nhan_dien_1",
+   "category": "nhan_dien",
+   "question": "Which tomb is this?",
+   "question_vi": "Đây là lăng nào vậy?"
+  },
+  {
+   "id": "h084",
+   "landmark_id": "langongbachieu",
+   "gold_qa_id": "langongbachieu_kien_thuc_nen_2",
+   "category": "kien_thuc_nen",
+   "question": "What year was the tomb recognized as a national monument?",
+   "question_vi": "Lăng được công nhận di tích quốc gia vào năm nào?"
+  },
+  {
+   "id": "h085",
+   "landmark_id": "nhathohuyensi",
+   "gold_qa_id": "nhathohuyensi_nhan_dien_1",
+   "category": "nhan_dien",
+   "question": "What church is this?",
+   "question_vi": "Đây là nhà thờ gì vậy?"
+  },
+  {
+   "id": "h086",
+   "landmark_id": "nhathohuyensi",
+   "gold_qa_id": "nhathohuyensi_mo_ta_2",
+   "category": "mo_ta",
+   "question": "Where does the name Huyen Sy come from?",
+   "question_vi": "Cái tên Huyện Sỹ từ đâu mà có?"
+  },
+  {
+   "id": "h087",
+   "landmark_id": "denmariamman",
+   "gold_qa_id": "denmariamman_nhan_dien_2",
+   "category": "nhan_dien",
+   "question": "Which street is the Mariamman Temple on?",
+   "question_vi": "Đền Mariamman ở đường nào?"
+  },
+  {
+   "id": "h088",
+   "landmark_id": "denmariamman",
+   "gold_qa_id": "denmariamman_kien_thuc_nen_1",
+   "category": "kien_thuc_nen",
+   "question": "Who built the temple?",
+   "question_vi": "Ngôi đền do ai xây?"
+  },
+  {
+   "id": "h089",
+   "landmark_id": "chotandinh",
+   "gold_qa_id": "chotandinh_nhan_dien_1",
+   "category": "nhan_dien",
+   "question": "What market is this?",
+   "question_vi": "Đây là chợ gì?"
+  },
+  {
+   "id": "h090",
+   "landmark_id": "chotandinh",
+   "gold_qa_id": "chotandinh_mo_ta_2",
+   "category": "mo_ta",
+   "question": "What is Tan Dinh Market famous for selling?",
+   "question_vi": "Chợ Tân Định nổi tiếng bán gì?"
+  },
+  {
+   "id": "h091",
+   "landmark_id": "baotangphununambo",
+   "gold_qa_id": "baotangphununambo_mo_ta_1",
+   "category": "mo_ta",
+   "question": "What does the Southern Women's Museum exhibit?",
+   "question_vi": "Bảo tàng Phụ nữ Nam Bộ trưng bày về gì?"
+  },
+  {
+   "id": "h092",
+   "landmark_id": "baotangphununambo",
+   "gold_qa_id": "baotangphununambo_nhan_dien_2",
+   "category": "nhan_dien",
+   "question": "Where is this museum, at what street number?",
+   "question_vi": "Bảo tàng này ở đâu, số mấy?"
+  },
+  {
+   "id": "h093",
+   "landmark_id": "namthiennhattru",
+   "gold_qa_id": "namthiennhattru_kien_thuc_nen_1",
+   "category": "kien_thuc_nen",
+   "question": "Which venerable monk built the pagoda?",
+   "question_vi": "Chùa do vị hòa thượng nào dựng?"
+  },
+  {
+   "id": "h094",
+   "landmark_id": "namthiennhattru",
+   "gold_qa_id": "namthiennhattru_mo_ta_2",
+   "category": "mo_ta",
+   "question": "What are the pagoda's pillars made of?",
+   "question_vi": "Cây trụ của chùa làm bằng gì?"
+  },
+  {
+   "id": "h095",
+   "landmark_id": "nhathothuduc",
+   "gold_qa_id": "nhathothuduc_mo_ta_2",
+   "category": "mo_ta",
+   "question": "Seen from above, what shape is the church?",
+   "question_vi": "Nhìn từ trên xuống nhà thờ có hình gì?"
+  },
+  {
+   "id": "h096",
+   "landmark_id": "nhathothuduc",
+   "gold_qa_id": "nhathothuduc_mo_ta_1",
+   "category": "mo_ta",
+   "question": "What style is the architecture of Thu Duc Church?",
+   "question_vi": "Kiến trúc nhà thờ Thủ Đức theo phong cách nào?"
+  },
+  {
+   "id": "h097",
+   "landmark_id": "baotangaodai",
+   "gold_qa_id": "baotangaodai_nhan_dien_1",
+   "category": "nhan_dien",
+   "question": "What museum is this?",
+   "question_vi": "Bảo tàng này là bảo tàng gì?"
+  },
+  {
+   "id": "h098",
+   "landmark_id": "baotangaodai",
+   "gold_qa_id": "baotangaodai_mo_ta_2",
+   "category": "mo_ta",
+   "question": "What inspired the architecture of the Ao Dai Museum?",
+   "question_vi": "Kiến trúc Bảo tàng Áo dài lấy cảm hứng từ đâu?"
+  },
+  {
+   "id": "h099",
+   "landmark_id": "congvienthuthiem",
+   "gold_qa_id": "congvienthuthiem_kien_thuc_nen_1",
+   "category": "kien_thuc_nen",
+   "question": "When did Thu Thiem Riverside Park open?",
+   "question_vi": "Công viên bờ sông Thủ Thiêm đi vào hoạt động từ khi nào?"
+  },
+  {
+   "id": "h100",
+   "landmark_id": "congvienthuthiem",
+   "gold_qa_id": "congvienthuthiem_nhan_dien_1",
+   "category": "nhan_dien",
+   "question": "What is the name of this riverside park?",
+   "question_vi": "Công viên ven sông này tên gì?"
+  }
+ ]
+}

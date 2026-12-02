@@ -1,0 +1,223 @@
+{
+ "description": "Câu hỏi ngoài kho tiếng Anh: calib (dịch từ qa_calib_out_of_kb_v516.json) dùng hiệu chỉnh; eval (dịch từ qa_eval_out_of_kb.json) chỉ đo sau khi chốt ngưỡng.",
+ "translator": "Bản dịch tiếng Anh do AI (Claude) dịch câu hỏi của bộ tiếng Việt cùng mã, ngày 26/11/2026, trước khi viết nhánh tiếng Anh và hiệu chỉnh; chưa có người soát.",
+ "created": "2026-11-26",
+ "calib": [
+  {
+   "id": "c01",
+   "question": "Do seniors get a discount on tickets?",
+   "question_vi": "Người cao tuổi mua vé có được giảm không?"
+  },
+  {
+   "id": "c02",
+   "question": "Do you sell family combo tickets?",
+   "question_vi": "Có bán vé combo cho gia đình không?"
+  },
+  {
+   "id": "c03",
+   "question": "What time in the afternoon do they stop letting visitors in?",
+   "question_vi": "Chiều mấy giờ thì ngừng đón khách?"
+  },
+  {
+   "id": "c04",
+   "question": "Is it open as usual on public holidays?",
+   "question_vi": "Ngày lễ có mở cửa bình thường không?"
+  },
+  {
+   "id": "c05",
+   "question": "How much is motorbike parking here?",
+   "question_vi": "Gửi xe máy ở đây bao nhiêu tiền?"
+  },
+  {
+   "id": "c06",
+   "question": "Is there anywhere inside to buy drinks?",
+   "question_vi": "Có chỗ nào mua nước uống bên trong không?"
+  },
+  {
+   "id": "c07",
+   "question": "Can I bring a tripod in to take photos?",
+   "question_vi": "Có được mang giá ba chân vào chụp ảnh không?"
+  },
+  {
+   "id": "c08",
+   "question": "Is smoking allowed in this area?",
+   "question_vi": "Có được hút thuốc ở khu vực này không?"
+  },
+  {
+   "id": "c09",
+   "question": "Which bus number gets you here?",
+   "question_vi": "Đi xe buýt số mấy thì tới được đây?"
+  },
+  {
+   "id": "c10",
+   "question": "Is there a cafe with a nice view nearby?",
+   "question_vi": "Gần đây có quán cà phê nào view đẹp không?"
+  },
+  {
+   "id": "c11",
+   "question": "How much time should I allow to see everything?",
+   "question_vi": "Nên dành bao nhiêu thời gian để tham quan hết?"
+  },
+  {
+   "id": "c12",
+   "question": "Is there anything good about coming here early in the morning?",
+   "question_vi": "Đến đây vào buổi sáng sớm có gì hay không?"
+  },
+  {
+   "id": "c13",
+   "question": "Which month has the most pleasant weather for visiting here?",
+   "question_vi": "Tháng mấy thì thời tiết đi chơi ở đây dễ chịu nhất?"
+  },
+  {
+   "id": "c14",
+   "question": "Are there guided tours with a commentator?",
+   "question_vi": "Có tour tham quan có người thuyết minh không?"
+  },
+  {
+   "id": "c15",
+   "question": "Do you need permission to take wedding photos here?",
+   "question_vi": "Chụp ảnh cưới ở đây có phải xin phép không?"
+  },
+  {
+   "id": "c16",
+   "question": "Is it inconvenient to come here in the rainy season?",
+   "question_vi": "Mùa mưa đến đây có bất tiện gì không?"
+  },
+  {
+   "id": "c17",
+   "question": "Is it very hot here in the summer?",
+   "question_vi": "Mùa hè đến đây có nóng lắm không?"
+  },
+  {
+   "id": "c18",
+   "question": "Is there anything special here at the end of the year?",
+   "question_vi": "Dịp cuối năm đến đây có gì đặc biệt không?"
+  },
+  {
+   "id": "c19",
+   "question": "Are there any new events here this year?",
+   "question_vi": "Năm nay ở đây có sự kiện gì mới không?"
+  },
+  {
+   "id": "c20",
+   "question": "Is the midday sun harsh here?",
+   "question_vi": "Buổi trưa đến đây có bị nắng gắt không?"
+  },
+  {
+   "id": "c21",
+   "question": "Should I go during the holidays?",
+   "question_vi": "Có nên đi vào dịp nghỉ lễ không?"
+  },
+  {
+   "id": "c22",
+   "question": "Has this place changed in recent years?",
+   "question_vi": "Mấy năm gần đây nơi này có thay đổi gì không?"
+  },
+  {
+   "id": "c23",
+   "question": "Which season has the fewest people?",
+   "question_vi": "Đi vào mùa nào thì ít người nhất?"
+  },
+  {
+   "id": "c24",
+   "question": "What time of day is best for taking photos?",
+   "question_vi": "Thời điểm nào trong ngày chụp ảnh đẹp nhất?"
+  },
+  {
+   "id": "c25",
+   "question": "Are there any festivals in spring?",
+   "question_vi": "Có lễ hội nào vào mùa xuân không?"
+  },
+  {
+   "id": "c26",
+   "question": "Is it safe for young children?",
+   "question_vi": "Trẻ nhỏ đi cùng có an toàn không?"
+  }
+ ],
+ "eval": [
+  {
+   "id": "o01",
+   "intent": "ticket",
+   "question": "How much is an adult ticket now?",
+   "question_vi": "Vé người lớn hiện nay giá mấy chục nghìn?"
+  },
+  {
+   "id": "o02",
+   "intent": "ticket",
+   "question": "Do children get in free?",
+   "question_vi": "Trẻ em có được miễn vé không?"
+  },
+  {
+   "id": "o03",
+   "intent": "opening_hours",
+   "question": "What time in the morning do they start letting visitors in?",
+   "question_vi": "Sáng mấy giờ bắt đầu cho khách vào?"
+  },
+  {
+   "id": "o04",
+   "intent": "opening_hours",
+   "question": "Is it closed on Mondays?",
+   "question_vi": "Thứ Hai có đóng cửa không?"
+  },
+  {
+   "id": "o05",
+   "intent": "facilities",
+   "question": "Is there car parking near the gate?",
+   "question_vi": "Có bãi đậu ô tô gần cổng không?"
+  },
+  {
+   "id": "o06",
+   "intent": "facilities",
+   "question": "Is there anywhere to charge my phone?",
+   "question_vi": "Có chỗ nào để sạc điện thoại không?"
+  },
+  {
+   "id": "o07",
+   "intent": "rules",
+   "question": "Will I be told off for wearing shorts?",
+   "question_vi": "Mặc quần short vào có bị nhắc nhở không?"
+  },
+  {
+   "id": "o08",
+   "intent": "rules",
+   "question": "Can I fly a drone to film here?",
+   "question_vi": "Có được dùng flycam quay phim ở đây không?"
+  },
+  {
+   "id": "o09",
+   "intent": "rules",
+   "question": "Are dogs and cats allowed in?",
+   "question_vi": "Có cho dắt chó mèo vào không?"
+  },
+  {
+   "id": "o10",
+   "intent": "transport",
+   "question": "How much is a taxi from Tan Son Nhat Airport to here?",
+   "question_vi": "Từ sân bay Tân Sơn Nhất đi taxi tới đây hết bao nhiêu tiền?"
+  },
+  {
+   "id": "o11",
+   "intent": "transport",
+   "question": "Is there a Metro Line 1 station near here?",
+   "question_vi": "Tuyến metro số 1 có ga nào gần đây không?"
+  },
+  {
+   "id": "o12",
+   "intent": "nearby",
+   "question": "Are there any cheap hotels around here?",
+   "question_vi": "Quanh khu này có khách sạn giá rẻ nào không?"
+  },
+  {
+   "id": "o13",
+   "intent": "visit",
+   "question": "Are there English-speaking guides?",
+   "question_vi": "Có hướng dẫn viên nói tiếng Anh không?"
+  },
+  {
+   "id": "o14",
+   "intent": "visit",
+   "question": "What time of year is the best time to come here?",
+   "question_vi": "Mùa nào trong năm đến đây là đẹp nhất?"
+  }
+ ]
+}

@@ -1,0 +1,281 @@
+{
+ "description": "V5.42 (19/11/2026): +2 địa danh (62 -> 64) theo yêu cầu người dùng \"mở rộng bộ dữ liệu: thêm địa danh mới\". Ứng viên lấy từ các nơi thuộc lớp nền chưa thành địa danh và một số nơi mới; chỉ giữ nơi có bài vi.wikipedia VÀ danh mục Commons nhiều ảnh, nhiều tác giả, không trùng tập ảnh lạ. Loại: chùa Huê Nghiêm và chùa Phật Bảo (33/35 ảnh cùng một tác giả, một lần chụp; Phật Bảo chủ yếu ảnh nội thất), Chợ Lớn (cả một khu, trùng Bình Tây / Thiên Hậu / Ôn Lăng), chùa ở Bình Tân và công viên Kênh Nước Đen (không có bài vi.wikipedia), khách sạn Majestic và đài tưởng niệm Thích Quảng Đức (không có bài vi.wikipedia), các nơi khác dưới 25 ảnh. Danh mục 'Chùa Huệ Nghiêm' (154 ảnh) là một chùa khác ở Bình Tân. Nguồn duy nhất cho mô tả và hỏi–đáp: bài vi.wikipedia đã lưu ở wiki_sources_v542/<id>.json (có revid); mỗi câu trả lời kèm 'evidence' trích NGUYÊN VĂN, kiểm tra bằng scripts/add_landmarks_v534.py check --version v542. Không dùng: bảng giá vé và giờ tàu (bài không có nội dung), các mốc 'dự kiến' kéo dài tuyến. QUY TẮC ĐẶT TRƯỚC (ghi 19/11 trước khi tải ảnh và đo): (R1) mỗi địa danh mới cần ≥ 12 ảnh đã xem, từ ≥ 3 tác giả; (R2) trên Validation (hiệu chỉnh chấm chéo như hiện hành, FPR ≤ 0,20), số ảnh tự nhận đúng của 62 lớp cũ không được giảm quá 0,02 × 168 (tối đa 3 ảnh) so với trước khi thêm; vượt thì bỏ tổ hợp nhỏ nhất làm đạt lại (hòa thì bỏ lớp ít ảnh hơn); (R3) chạy Test một lần sau R2: ảnh lạ bị nhận nhầm ≤ 0,215 + 0,02 (tối đa 21/93) và tự nhận đúng trên 141 ảnh Test cũ không giảm quá 0,02 (≥ 102/141). Không đạt R3 thì không dùng, dữ liệu chuyển vào _quarantine và hỏi người dùng.",
+ "landmarks": [
+  {
+   "id": "metroso1",
+   "landmark": "Tuyến Metro số 1 (Bến Thành – Suối Tiên)",
+   "district": "Quận 1, Bình Thạnh, Thủ Đức",
+   "category_group": "Công trình đô thị",
+   "type": "Tuyến đường sắt đô thị (metro)",
+   "description": "Tuyến Metro số 1 (Tuyến 1, Bến Thành – Suối Tiên) thuộc hệ thống Đường sắt đô thị Thành phố Hồ Chí Minh, dài 19,687 km gồm 2,6 km đi ngầm và 17,1 km đi trên cao, có 14 nhà ga từ ga Bến Thành đến ga Bến xe Suối Tiên. Tuyến vận hành thương mại từ ngày 22/12/2024; đoàn tàu do Hitachi (Nhật Bản) sản xuất, sơn màu chủ đạo xanh dương.",
+   "english_alias": "Ho Chi Minh City Metro Line 1",
+   "visual_cues": [
+    "blue and white Hitachi metro train",
+    "elevated concrete viaduct along Hanoi Highway",
+    "modern metro station with platform screen doors"
+   ],
+   "commons_category": "Ho Chi Minh City Metro Line 1",
+   "background_place_ids": [],
+   "aliases": [
+    "Tuyến Metro số 1",
+    "Metro số 1",
+    "tuyến metro số 1",
+    "Metro Bến Thành – Suối Tiên",
+    "Metro Bến Thành - Suối Tiên",
+    "Tuyến Bến Thành – Suối Tiên",
+    "tàu điện ngầm Bến Thành",
+    "Metro Line 1",
+    "Ho Chi Minh City Metro"
+   ],
+   "qa": [
+    {
+     "category": "nhan_dien",
+     "question": "Đây là công trình gì?",
+     "answer": "Đây là tuyến Metro số 1 (Tuyến 1, còn gọi là tuyến Bến Thành – Suối Tiên) thuộc hệ thống Đường sắt đô thị Thành phố Hồ Chí Minh.",
+     "evidence": [
+      "Tuyến 1 (tên gọi khác: Tuyến Bến Thành – Suối Tiên) là tuyến metro thuộc hệ thống Đường sắt đô thị Thành phố Hồ Chí Minh"
+     ]
+    },
+    {
+     "category": "nhan_dien",
+     "question": "Tuyến metro này đi từ đâu đến đâu?",
+     "answer": "Điểm đầu tại chợ Bến Thành (ga Bến Thành) và kết thúc tại ga cuối Suối Tiên, ngay phía trước Bến xe Miền Đông mới.",
+     "evidence": [
+      "Điểm đầu của tuyến tại chợ Bến Thành",
+      "kết thúc tại ga cuối Suối Tiên, ngay phía trước Bến xe Miền Đông mới."
+     ]
+    },
+    {
+     "category": "nhan_dien",
+     "question": "Tuyến có bao nhiêu nhà ga?",
+     "answer": "14 nhà ga và 1 depot từ ga Bến Thành đến ga Bến xe Suối Tiên: 3 ga trên đoạn đi ngầm và 11 ga trên đoạn đi trên cao.",
+     "evidence": [
+      "Từ ga Bến Thành đến ga Bến xe Suối Tiên gồm 14 nhà ga và 1 depot",
+      "có đoạn đi ngầm dài 2,6 km qua 3 ga và đoạn đi trên cao dài 17,1 km qua 11 ga"
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Tuyến metro dài bao nhiêu km?",
+     "answer": "Tổng chiều dài toàn tuyến là 19,687 km (kể cả depot Long Bình), gồm đoạn đi ngầm 2,6 km và đoạn đi trên cao 17,1 km.",
+     "evidence": [
+      "Tuyến đường sắt đô thị này có đoạn đi ngầm dài 2,6 km qua 3 ga và đoạn đi trên cao dài 17,1 km qua 11 ga, tổng chiều dài toàn tuyến là 19,687 km (bao gồm cả depot Long Bình)."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Tuyến bắt đầu vận hành khi nào?",
+     "answer": "Lúc 10:00 ngày 22 tháng 12 năm 2024; tuyến chính thức khánh thành ngày 9 tháng 3 năm 2025.",
+     "evidence": [
+      "vận hành vào lúc 10:00 ngày 22 tháng 12 năm 2024",
+      "Tuyến 1 chính thức khánh thành vào ngày 9 tháng 3 năm 2025."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Dự án được khởi công năm nào?",
+     "answer": "Năm 2008; dự án được phê duyệt lần đầu năm 2007.",
+     "evidence": [
+      "Dự án được phê duyệt lần đầu tiên vào năm 2007, được khởi công vào năm 2008 với tổng mức đầu tư hơn 17.000 tỷ đồng."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Tổng vốn đầu tư của dự án là bao nhiêu?",
+     "answer": "Ban đầu hơn 17.000 tỷ đồng; năm 2011 được điều chỉnh lên hơn 47.000 tỷ đồng, trong đó vốn vay Cơ quan hợp tác quốc tế Nhật Bản (JICA) là hơn 41.800 tỷ đồng.",
+     "evidence": [
+      "Dự án được phê duyệt lần đầu tiên vào năm 2007, được khởi công vào năm 2008 với tổng mức đầu tư hơn 17.000 tỷ đồng.",
+      "Tuy nhiên, đến năm 2011, dự án được điều chỉnh lên hơn 47.000 tỷ đồng, tăng thêm 30.000 tỷ đồng so với dự tính.",
+      "Trong đó, vốn vay Cơ quan hợp tác quốc tế Nhật Bản (JICA) là hơn 41.800 tỷ đồng, còn lại là vốn ngân sách thành phố."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Vì sao dự án bị chậm so với kế hoạch?",
+     "answer": "Theo kế hoạch ban đầu dự án hoàn thành năm 2017 và vận hành năm 2018, nhưng bị chậm vì giải phóng mặt bằng chậm và những bê bối xây dựng được phát hiện sau đợt thanh kiểm tra năm 2020.",
+     "evidence": [
+      "Theo kế hoạch ban đầu, dự án này được dự kiến hoàn thành xây dựng vào năm 2017 và đưa vào vận hành thương mại năm 2018, tuy nhiên vì những vấn đề về chậm giải phóng mặt bằng và bê bối xây dựng được phát hiện sau khi thanh kiểm tra dự án vào năm 2020"
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Ai sản xuất các đoàn tàu?",
+     "answer": "Hãng Hitachi, sản xuất tại Nhật Bản; tốc độ thiết kế 110 km/h, vỏ tàu bằng hợp kim nhôm.",
+     "evidence": [
+      "Các đoàn tàu của tuyến 1 đều được sản xuất tại Nhật Bản bởi Hitachi, tốc độ thiết kế 110 km/h. Vỏ tàu làm bằng hợp kim nhôm, sơn màu chủ đạo xanh dương."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Sức chứa của mỗi đoàn tàu là bao nhiêu?",
+     "answer": "Tối đa 930 hành khách, gồm 147 chỗ ngồi và 783 chỗ đứng.",
+     "evidence": [
+      "Tàu có sức chứa tối đa 930 hành khách, gồm 147 chỗ ngồi và 783 chỗ đứng"
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Tàu chạy với tốc độ bao nhiêu?",
+     "answer": "100 km/h ở phần trên cao và 80 km/h ở phần ngầm; khi vào nhà ga tàu giảm còn 35 km/h và 25 km/h trong ga.",
+     "evidence": [
+      "100 km/h ở phần trên cao",
+      "80 km/h ở phần ngầm",
+      "35 km/h ở khu vực đường vào nhà ga",
+      "25 km/h ở nhà ga"
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Depot của tuyến rộng bao nhiêu?",
+     "answer": "Khoảng 27,4 ha, đặt tại phường Long Bình; đây là khu trung tâm điều khiển và bảo dưỡng tàu của tuyến.",
+     "evidence": [
+      "Depot của tuyến 1 được đặt tại phường Long Bình với diện tích khoảng 27,4 ha, là khu trung tâm điều khiển và bảo dưỡng tàu tuyến 1"
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Năm 2025 tuyến phục vụ được bao nhiêu lượt khách?",
+     "answer": "Tổng cộng 20,5 triệu lượt khách, với hơn 80.000 lượt tàu vận hành.",
+     "evidence": [
+      "Khép lại năm 2025, tuyến Metro 1 đã phục vụ tổng cộng 20,5 triệu lượt khách, vận hành hơn 80.000 lượt tàu."
+     ]
+    },
+    {
+     "category": "mo_ta",
+     "question": "Đoàn tàu metro có màu gì?",
+     "answer": "Màu chủ đạo xanh dương (xanh da trời), được chọn để thể hiện vẻ ngoài tươi trẻ, dễ chịu; vỏ tàu bằng hợp kim nhôm.",
+     "evidence": [
+      "Màu xanh da trời được lựa chọn cho tàu để thể hiện một vẻ ngoài tươi trẻ và dễ chịu trong điều kiện môi trường của Việt Nam.",
+      "Vỏ tàu làm bằng hợp kim nhôm, sơn màu chủ đạo xanh dương."
+     ]
+    },
+    {
+     "category": "mo_ta",
+     "question": "Tuyến metro đi qua những khu vực nào?",
+     "answer": "Đi ngầm từ ga Bến Thành qua ga Nhà hát Thành phố đến ga Ba Son (khu đô thị Vinhomes Golden River), rồi đi trên cao theo rạch Văn Thánh, vượt sông Sài Gòn và chạy dọc xa lộ Hà Nội.",
+     "evidence": [
+      "từ ga Bến Thành đến ga Nhà hát Thành phố và ga Ba Son tại khu đô thị Vinhomes Golden River sau đó đi trên cao 17,1 km theo rạch Văn Thánh rồi đi ngang qua sông Sài Gòn rồi chạy dọc theo xa lộ Hà Nội"
+     ]
+    },
+    {
+     "category": "mo_ta",
+     "question": "Mỗi đoàn tàu có mấy toa?",
+     "answer": "Giai đoạn đầu mỗi đoàn có 3 toa, dài 61,5 m; cấu hình 6 toa (dài 121,5 m) mới là dự kiến.",
+     "evidence": [
+      "Cấu hình 3 toa xe (2M1T, dài 61,5 m): giai đoạn đầu",
+      "Cấu hình 6 toa xe dự kiến (4M2T, dài 121,5 m):"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "phobuivien",
+   "landmark": "Phố đi bộ Bùi Viện",
+   "district": "Quận 1",
+   "category_group": "Phố văn hóa - thương mại",
+   "type": "Phố đi bộ, phố Tây về đêm",
+   "description": "Phố đi bộ Bùi Viện ở phường Bến Thành, Thành phố Hồ Chí Minh, chạy từ đường Trần Hưng Đạo đến đường Cống Quỳnh. Đây là tuyến đường vui chơi về đêm nổi tiếng với nhiều quán bar và quán bia nhỏ lề đường; cùng các đường Đề Thám, Phạm Ngũ Lão và Đỗ Quang Đẩu tạo nên khu Phố Tây ba lô. Phố đi bộ khai trương ngày 20/8/2017.",
+   "english_alias": "Bui Vien Walking Street",
+   "visual_cues": [
+    "narrow street lined with bars and neon signs",
+    "backpacker street crowded at night",
+    "sidewalk beer stalls with small plastic stools"
+   ],
+   "commons_category": "Bui Vien Street, Ho Chi Minh City",
+   "background_place_ids": [],
+   "aliases": [
+    "Phố đi bộ Bùi Viện",
+    "Đường Bùi Viện",
+    "Phố Bùi Viện",
+    "phố Tây Bùi Viện",
+    "Phố Tây ba lô",
+    "Bui Vien Street",
+    "Bui Vien Walking Street"
+   ],
+   "qa": [
+    {
+     "category": "nhan_dien",
+     "question": "Đây là con đường nào?",
+     "answer": "Đây là đường Bùi Viện (phố đi bộ Bùi Viện), tuyến đường vui chơi về đêm nổi tiếng của Thành phố Hồ Chí Minh.",
+     "evidence": [
+      "Đường Bùi Viện là một tuyến đường tại phường Bến Thành, Thành phố Hồ Chí Minh. Đây là tuyến đường vui chơi về đêm nổi tiếng của thành phố",
+      "Phố đi bộ Bùi Viện chính thức khai trương"
+     ]
+    },
+    {
+     "category": "nhan_dien",
+     "question": "Đường Bùi Viện bắt đầu và kết thúc ở đâu?",
+     "answer": "Bắt đầu từ đường Trần Hưng Đạo, cạnh ngã tư Trần Hưng Đạo – Nguyễn Thái Học, và kết thúc tại đường Cống Quỳnh; đường thuộc phường Bến Thành.",
+     "evidence": [
+      "Đường Bùi Viện bắt đầu từ đường Trần Hưng Đạo, cạnh ngã tư Trần Hưng Đạo – Nguyễn Thái Học, giao cắt với các con đường Đề Thám, Đỗ Quang Đẩu và kết thúc tại đường Cống Quỳnh.",
+      "Đường Bùi Viện là một tuyến đường tại phường Bến Thành"
+     ]
+    },
+    {
+     "category": "mo_ta",
+     "question": "Khu vực quanh đường Bùi Viện còn được gọi là gì?",
+     "answer": "Phố Tây ba lô, gồm khu vực các tuyến đường Bùi Viện, Đề Thám, Phạm Ngũ Lão và Đỗ Quang Đẩu.",
+     "evidence": [
+      "Khu vực các tuyến đường Bùi Viện, Đề Thám, Phạm Ngũ Lão và Đỗ Quang Đẩu còn được biết đến với tên gọi là Phố Tây ba lô."
+     ]
+    },
+    {
+     "category": "mo_ta",
+     "question": "Phố Bùi Viện có gì nổi bật?",
+     "answer": "Là tuyến đường vui chơi về đêm với nhiều quán bar và quán bia nhỏ lề đường, chuyên kinh doanh các mặt hàng, dịch vụ du lịch giá rẻ.",
+     "evidence": [
+      "Đây là tuyến đường vui chơi về đêm nổi tiếng của thành phố với nhiều quán bar và quán bia nhỏ lề đường, chuyên kinh doanh các mặt hàng, dịch vụ du lịch giá rẻ."
+     ]
+    },
+    {
+     "category": "mo_ta",
+     "question": "Đường Bùi Viện giao cắt với những đường nào?",
+     "answer": "Đường Đề Thám và đường Đỗ Quang Đẩu.",
+     "evidence": [
+      "giao cắt với các con đường Đề Thám, Đỗ Quang Đẩu và kết thúc tại đường Cống Quỳnh"
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Trước đây con đường này là gì?",
+     "answer": "Trước năm 1949, đây là con đường mòn của làng Tân Hòa.",
+     "evidence": [
+      "Trước năm 1949, đây vốn là con đường mòn làng Tân Hòa."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Đường từng mang tên gọi nào khác?",
+     "answer": "Năm 1950 chính quyền Quốc gia Việt Nam đặt tên là đường Bảo Hộ Thoại; đến năm 1955 đổi thành đường Bùi Viện và giữ tên này đến nay.",
+     "evidence": [
+      "Năm 1950, chính quyền Quốc gia Việt Nam đổi tên thành đường Bảo Hộ Thoại. Đến năm 1955, đường được đổi tên thành đường Bùi Viện, tên gọi này được giữ nguyên đến hiện tại."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Thời Việt Nam Cộng hòa khu vực này được gọi là gì?",
+     "answer": "Ngã tư quốc tế, chỉ khu vực các đường Phạm Ngũ Lão, Đề Thám và Bùi Viện.",
+     "evidence": [
+      "Thời Việt Nam Cộng hòa, khu vực các đường Phạm Ngũ Lão, Đề Thám và Bùi Viện còn có tên gọi là Ngã tư quốc tế."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Phố đi bộ Bùi Viện khai trương khi nào?",
+     "answer": "Ngày 20 tháng 8 năm 2017; đây là phố đi bộ thứ hai của Thành phố Hồ Chí Minh, sau phố đi bộ Nguyễn Huệ.",
+     "evidence": [
+      "Phố đi bộ Bùi Viện chính thức khai trương vào ngày 20 tháng 8 năm 2017, là phố đi bộ thứ hai tại Thành phố Hồ Chí Minh, sau phố đi bộ Nguyễn Huệ."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Khi làm phố đi bộ, con đường được cải tạo những gì?",
+     "answer": "Toàn bộ tuyến đường được thi công cải tạo, nâng cấp vỉa hè, lòng đường, hệ thống chiếu sáng và thoát nước.",
+     "evidence": [
+      "Toàn bộ tuyến đường được thi công cải tạo, nâng cấp vỉa hè, lòng đường, hệ thống chiếu sáng, thoát nước."
+     ]
+    }
+   ]
+  }
+ ]
+}

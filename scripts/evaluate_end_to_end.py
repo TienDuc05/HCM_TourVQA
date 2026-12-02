@@ -72,6 +72,7 @@ def main():
     ap.add_argument("--tag", default="", help="ghi ra file *_<tag> và KHÔNG so với BLIP (bảng so sánh giữ ở V5.17)")
     args = ap.parse_args()
     sfx = f"_{args.tag}" if args.tag else ""
+    E.require_semantic_rag()
     kb = load_kb()
     grader = Grader(kb)
     feats = load_features()

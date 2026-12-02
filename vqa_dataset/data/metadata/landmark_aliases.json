@@ -286,6 +286,53 @@
    "Rừng ngập mặn Cần Giờ",
    "Khu dự trữ sinh quyển Cần Giờ",
    "Can Gio mangrove"
+  ],
+  "metroso1": [
+   "Tuyến Metro số 1",
+   "Metro số 1",
+   "tuyến metro số 1",
+   "Metro Bến Thành – Suối Tiên",
+   "Metro Bến Thành - Suối Tiên",
+   "Tuyến Bến Thành – Suối Tiên",
+   "tàu điện ngầm Bến Thành",
+   "Metro Line 1",
+   "Ho Chi Minh City Metro"
+  ],
+  "phobuivien": [
+   "Phố đi bộ Bùi Viện",
+   "Đường Bùi Viện",
+   "Phố Bùi Viện",
+   "phố Tây Bùi Viện",
+   "Phố Tây ba lô",
+   "Bui Vien Street",
+   "Bui Vien Walking Street"
+  ],
+  "baotangchiendich": [
+   "Bảo tàng Chiến dịch Hồ Chí Minh",
+   "Bảo tàng Chiến dịch HCM",
+   "Bảo tàng Chiến dịch",
+   "Museum of Ho Chi Minh Campaign",
+   "Ho Chi Minh Campaign Museum"
+  ],
+  "saigontimessquare": [
+   "Tòa nhà Saigon Times Square",
+   "Saigon Times Square",
+   "Tòa nhà Quảng trường Thời đại",
+   "Times Square Sài Gòn",
+   "khách sạn Saigon Reverie",
+   "Saigon Reverie"
+  ],
+  "truonglequydon": [
+   "Trường Lê Quý Đôn",
+   "Trường THPT Lê Quý Đôn",
+   "Collège Chasseloup-Laubat",
+   "Le Quy Don High School"
+  ],
+  "khachsangrand": [
+   "Khách sạn Grand",
+   "Khách sạn Grand Sài Gòn",
+   "Grand Hotel Saigon",
+   "Saigon Palace"
   ]
  }
 }

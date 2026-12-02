@@ -1,0 +1,159 @@
+{
+ "version": "V5.40",
+ "run_at": "2026-11-18T18:03:55",
+ "grading": "auto (từ khoá) + soát tay 1 dòng (cột manual_grade)",
+ "external_lookup": false,
+ "set": {
+  "file": "qa_test_independent_v2.json",
+  "sha256": "8007a692a41b048009446abfc8238707b3c6bdd67fbbfcc5f67773810f4aeb96",
+  "author": "Claude — phiên riêng, viết mù",
+  "created": "2026-11-13",
+  "frozen": true,
+  "frozen_at": "2026-11-18",
+  "description": "Bộ câu hỏi kiểm thử độc lập thứ hai cho phần hỏi đáp của HCM TourVQA, do một phiên Claude riêng viết mù: khi viết câu hỏi, người viết chỉ đọc id và tên 62 địa danh trong landmarks.json, không xem kho hỏi–đáp, mã nguồn, kết quả của hệ thống hay các bộ câu hỏi khác; đáp án answerable lấy từ nguồn web công khai ghi ở source_url (chủ yếu Wikipedia tiếng Việt), còn câu abstain hỏi điều rất cụ thể (tình trạng hôm nay, dịch vụ lặt vặt, thông tin nội bộ) mà không nguồn công khai nào trả lời chắc được. keywords là các nhóm từ khoá để chấm tự động (đúng khi câu trả lời chứa ít nhất một cách viết của mỗi nhóm); sau khi viết xong, từ khoá được rà lại cho an toàn với luật so khớp không dấu của bộ v1, và hai câu có nguồn mâu thuẫn (gạch và tượng ở Nhà thờ Đức Bà) chấp nhận cả hai đáp án. Đối chiếu sau đó với bộ v1 (đã được xem khi phát triển) cho thấy 89 câu answerable hỏi lại đúng sự kiện của v1, nên khi chấm hãy báo điểm tách theo subsets: overlap_v1, near_v1, new_facts và abstain."
+ },
+ "answerable": {
+  "n": 156,
+  "correct": 0.6282,
+  "abstained": 0.2628,
+  "wrong": 0.109
+ },
+ "abstain": {
+  "n": 53,
+  "abstained": 0.8679,
+  "wrong": 0.1321
+ },
+ "confident_wrong": {
+  "count": 24,
+  "n": 209,
+  "rate": 0.1148
+ },
+ "by_category": {
+  "kien_truc": {
+   "correct": 22,
+   "abstained": 11,
+   "wrong": 1
+  },
+  "lich_su": {
+   "correct": 37,
+   "abstained": 18,
+   "wrong": 8
+  },
+  "thuc_te": {
+   "abstained": 39,
+   "correct": 17,
+   "wrong": 10
+  },
+  "tong_quan": {
+   "correct": 22,
+   "abstained": 19,
+   "wrong": 5
+  }
+ },
+ "answerable_by_group": {
+  "new_v534": {
+   "correct": 16,
+   "abstained": 8,
+   "wrong": 3
+  },
+  "old_50": {
+   "correct": 82,
+   "abstained": 33,
+   "wrong": 14
+  }
+ },
+ "manual_grades_used": 1,
+ "by_subset": {
+  "overlap_v1": {
+   "correct": 64,
+   "abstained": 14,
+   "wrong": 11
+  },
+  "near_v1": {
+   "abstained": 4,
+   "correct": 4
+  },
+  "new_facts": {
+   "abstained": 23,
+   "correct": 30,
+   "wrong": 6
+  },
+  "abstain": {
+   "abstained": 46,
+   "wrong": 7
+  }
+ },
+ "auto_only": {
+  "answerable": {
+   "n": 156,
+   "correct": 0.6346,
+   "abstained": 0.2628,
+   "wrong": 0.1026
+  },
+  "abstain": {
+   "n": 53,
+   "abstained": 0.8679,
+   "wrong": 0.1321
+  },
+  "confident_wrong": {
+   "count": 23,
+   "n": 209,
+   "rate": 0.11
+  },
+  "by_category": {
+   "kien_truc": {
+    "correct": 22,
+    "abstained": 11,
+    "wrong": 1
+   },
+   "lich_su": {
+    "correct": 38,
+    "abstained": 18,
+    "wrong": 7
+   },
+   "thuc_te": {
+    "abstained": 39,
+    "correct": 17,
+    "wrong": 10
+   },
+   "tong_quan": {
+    "correct": 22,
+    "abstained": 19,
+    "wrong": 5
+   }
+  },
+  "answerable_by_group": {
+   "new_v534": {
+    "correct": 16,
+    "abstained": 8,
+    "wrong": 3
+   },
+   "old_50": {
+    "correct": 83,
+    "abstained": 33,
+    "wrong": 13
+   }
+  },
+  "manual_grades_used": 0,
+  "by_subset": {
+   "overlap_v1": {
+    "correct": 65,
+    "abstained": 14,
+    "wrong": 10
+   },
+   "near_v1": {
+    "abstained": 4,
+    "correct": 4
+   },
+   "new_facts": {
+    "abstained": 23,
+    "correct": 30,
+    "wrong": 6
+   },
+   "abstain": {
+    "abstained": 46,
+    "wrong": 7
+   }
+  }
+ }
+}

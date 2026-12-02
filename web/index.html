@@ -37,29 +37,21 @@
   </div>
 
   <div class="layout">
+  <aside class="panel sample-rail rail-left" aria-labelledby="samplesTitle">
+    <h2 class="panel-title" id="samplesTitle">Ảnh mẫu</h2>
+    <div class="sample-list" id="samplesLeft">
+      <button type="button" class="sample" data-src="samples/chobenthanh.jpg" title="Ảnh: Riza, CC BY 2.0"><img src="samples/chobenthanh.jpg" alt="" loading="lazy"><span>Chợ Bến Thành</span></button>
+      <button type="button" class="sample" data-src="samples/nhatho.jpg" title="Ảnh: Diego Delso, CC BY-SA 3.0"><img src="samples/nhatho.jpg" alt="" loading="lazy"><span>Nhà thờ Đức Bà</span></button>
+      <button type="button" class="sample" data-src="samples/buudien.jpg" title="Ảnh: Balon Greyjoy, CC0"><img src="samples/buudien.jpg" alt="" loading="lazy"><span>Bưu điện Thành phố</span></button>
+      <button type="button" class="sample" data-src="samples/dinhdoclap.jpg" title="Ảnh: KenWalker, CC BY-SA 3.0"><img src="samples/dinhdoclap.jpg" alt="" loading="lazy"><span>Dinh Độc Lập</span></button>
+    </div>
+  </aside>
+
   <main id="workspace">
-    <section class="panel featured" aria-labelledby="introTitle">
-      <div class="featured-grid">
-        <figure class="featured-photo">
-          <img id="featuredImg" src="featured/trusoubndtphcm.jpg" alt="Trụ sở UBND Thành phố Hồ Chí Minh">
-          <figcaption id="featuredCredit">Ảnh: Diego Delso / CC BY-SA 3.0</figcaption>
-        </figure>
-        <div class="featured-text">
-          <div class="featured-label">Địa danh hôm nay</div>
-          <h2 class="featured-name" id="featuredName">Trụ sở UBND Thành phố Hồ Chí Minh</h2>
-          <div class="featured-district" id="featuredDistrict">Quận 1</div>
-          <p class="featured-fact" id="featuredFact"></p>
-          <div class="featured-actions">
-            <a class="btn-primary" id="featuredMap" href="https://www.google.com/maps/" target="_blank" rel="noopener">Xem trên bản đồ</a>
-            <button type="button" class="link-btn" id="featuredNext">Đổi địa danh khác</button>
-          </div>
-        </div>
-      </div>
+    <section class="panel intro" aria-labelledby="introTitle">
       <div class="intro-text" id="introText">
         <h1 id="introTitle">Hỏi đáp địa danh TP. Hồ Chí Minh</h1>
-        <p>Gửi ảnh một địa danh, hệ thống cho biết tên nơi đó và trả lời về lịch sử, kiến trúc, giờ mở cửa, giá vé.
-          Hiện nhận ra <b id="landmarkCount">62</b> địa danh nổi tiếng trong thành phố.
-          <button type="button" class="link-btn" id="showAllPlaces">Xem danh sách</button></p>
+        <p>Gửi ảnh một địa danh, hệ thống cho biết tên nơi đó và trả lời về lịch sử, kiến trúc, giờ mở cửa, giá vé.</p>
       </div>
     </section>
 
@@ -116,8 +108,7 @@
       <h2 class="panel-title" id="resultTitle">Kết quả</h2>
       <div class="result-panel" id="resultPanel" aria-labelledby="resultTitle" aria-live="polite" aria-busy="false" tabindex="-1">
         <div class="empty-state" id="emptyState">
-          <p class="empty-text">Kết quả sẽ hiện ở đây sau khi bạn gửi câu hỏi.
-            <button type="button" class="link-btn" id="trySample" data-src="samples/landmark81.jpg" data-question="Toà nhà có bao nhiêu tầng?">Thử ngay với ảnh Landmark 81</button></p>
+          <p class="empty-text">Kết quả sẽ hiện ở đây sau khi bạn gửi câu hỏi.</p>
         </div>
 
         <div class="loading-state" id="loadingState" hidden>
@@ -149,30 +140,15 @@
     </section>
   </main>
 
-  <section class="panel sample-section" aria-labelledby="samplesTitle">
-    <div class="panel-title samples-heading">
-      <h2 id="samplesTitle">Ảnh mẫu</h2>
-      <details class="sample-credits"><summary>Nguồn ảnh</summary>
-        <p>Ảnh mẫu từ Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Ben_Thanh_market_2.jpg" target="_blank" rel="noopener">Chợ Bến Thành</a> – Riza, <a href="https://creativecommons.org/licenses/by/2.0" target="_blank" rel="noopener">CC BY 2.0</a>; <a href="https://commons.wikimedia.org/wiki/File:Bas%C3%ADlica_de_Nuestra_Se%C3%B1ora,_Ciudad_Ho_Chi_Minh,_Vietnam,_2013-08-14,_DD_01.JPG" target="_blank" rel="noopener">Nhà thờ Đức Bà</a> – Diego Delso, <a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="noopener">CC BY-SA 3.0</a>; <a href="https://commons.wikimedia.org/wiki/File:20190923_Saigon_Central_Post_Office_entrance-1.jpg" target="_blank" rel="noopener">Bưu điện Thành phố</a> – Balon Greyjoy, <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener">CC0</a>; <a href="https://commons.wikimedia.org/wiki/File:Reunification_Palace_04.jpg" target="_blank" rel="noopener">Dinh Độc Lập</a> – KenWalker, <a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="noopener">CC BY-SA 3.0</a>; <a href="https://commons.wikimedia.org/wiki/File:VIETNAM_2016-140_(34750719733).jpg" target="_blank" rel="noopener">Nhà hát Thành phố</a> – tomscoffin, <a href="https://creativecommons.org/licenses/by/2.0" target="_blank" rel="noopener">CC BY 2.0</a>; <a href="https://commons.wikimedia.org/wiki/File:Bitexco_Financial_Tower,_Ciudad_Ho_Chi_Minh,_Vietnam,_2013-08-14,_DD_01.JPG" target="_blank" rel="noopener">Tháp Bitexco</a> – Diego Delso, <a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="noopener">CC BY-SA 3.0</a>; <a href="https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City_panorama_2019.jpg" target="_blank" rel="noopener">Landmark 81</a> – Lê Minh Phát, <a href="https://creativecommons.org/licenses/by/2.0" target="_blank" rel="noopener">CC BY 2.0</a>; <a href="https://commons.wikimedia.org/wiki/File:Ph%C6%B0%E1%BB%9Bc_H%E1%BA%A3i_T%E1%BB%B1.jpg" target="_blank" rel="noopener">Chùa Ngọc Hoàng</a> – Bùi Thụy Đào Nguyên, <a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="noopener">CC BY-SA 3.0</a>. Ảnh "Địa danh hôm nay": <a href="https://commons.wikimedia.org/wiki/File:Ayuntamiento,_Ciudad_Ho_Chi_Minh,_Vietnam,_2013-08-14,_DD_01.JPG" target="_blank" rel="noopener">Trụ sở UBND Thành phố</a> – Diego Delso, <a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="noopener">CC BY-SA 3.0</a>; <a href="https://commons.wikimedia.org/wiki/File:Tan_Dinh_Catholic_Church.jpg" target="_blank" rel="noopener">Nhà thờ Tân Định</a> – Tungwuqing, <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY-SA 4.0</a>; <a href="https://commons.wikimedia.org/wiki/File:Ben_Nha_Rong_ve_dem.JPG" target="_blank" rel="noopener">Bến Nhà Rồng</a> – Eternal Dragon, <a href="https://creativecommons.org/licenses/by/3.0" target="_blank" rel="noopener">CC BY 3.0</a>; <a href="https://commons.wikimedia.org/wiki/File:HCMC_Binh_Tay.jpg" target="_blank" rel="noopener">Chợ Bình Tây</a> – Lerdsuwa, <a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="noopener">CC BY-SA 3.0</a>; <a href="https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City,_Nguyen_Hue_Street,_2020-01_CN-04.jpg" target="_blank" rel="noopener">Phố đi bộ Nguyễn Huệ</a> – Steffen Schmitz, <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY-SA 4.0</a>; <a href="https://commons.wikimedia.org/wiki/File:C%E1%BA%A7u_Ba_Son,_TP.HCM,_042022.jpg" target="_blank" rel="noopener">Cầu Ba Son</a> – Prenn, <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY-SA 4.0</a>.</p>
-      </details>
-    </div>
-    <div class="panel-body">
-    <div class="samples-deck">
-    <div class="sample-list" id="samplesLeft">
-      <button type="button" class="sample" data-src="samples/chobenthanh.jpg" title="Ảnh: Riza, CC BY 2.0"><img src="samples/chobenthanh.jpg" alt="" loading="lazy"><span>Chợ Bến Thành</span></button>
-      <button type="button" class="sample" data-src="samples/nhatho.jpg" title="Ảnh: Diego Delso, CC BY-SA 3.0"><img src="samples/nhatho.jpg" alt="" loading="lazy"><span>Nhà thờ Đức Bà</span></button>
-      <button type="button" class="sample" data-src="samples/buudien.jpg" title="Ảnh: Balon Greyjoy, CC0"><img src="samples/buudien.jpg" alt="" loading="lazy"><span>Bưu điện Thành phố</span></button>
-      <button type="button" class="sample" data-src="samples/dinhdoclap.jpg" title="Ảnh: KenWalker, CC BY-SA 3.0"><img src="samples/dinhdoclap.jpg" alt="" loading="lazy"><span>Dinh Độc Lập</span></button>
-    </div>
+  <aside class="panel sample-rail rail-right" aria-labelledby="samplesTitleRight">
+    <h2 class="panel-title" id="samplesTitleRight">Bấm ảnh để thử</h2>
     <div class="sample-list" id="samplesRight">
       <button type="button" class="sample" data-src="samples/nhahat.jpg" title="Ảnh: tomscoffin, CC BY 2.0"><img src="samples/nhahat.jpg" alt="" loading="lazy"><span>Nhà hát Thành phố</span></button>
       <button type="button" class="sample" data-src="samples/bitexco.jpg" title="Ảnh: Diego Delso, CC BY-SA 3.0"><img src="samples/bitexco.jpg" alt="" loading="lazy"><span>Tháp Bitexco</span></button>
       <button type="button" class="sample" data-src="samples/landmark81.jpg" title="Ảnh: Lê Minh Phát, CC BY 2.0"><img src="samples/landmark81.jpg" alt="" loading="lazy"><span>Landmark 81</span></button>
       <button type="button" class="sample" data-src="samples/chuangochoang.jpg" title="Ảnh: Bùi Thụy Đào Nguyên, CC BY-SA 3.0"><img src="samples/chuangochoang.jpg" alt="" loading="lazy"><span>Chùa Ngọc Hoàng</span></button>
     </div>
-    </div>
-    </div>
-  </section>
+  </aside>
   </div>
 
   <div class="fb-dock">

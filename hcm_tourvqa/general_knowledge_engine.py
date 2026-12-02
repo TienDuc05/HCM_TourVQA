@@ -27,7 +27,7 @@ PRACTICAL_INFO_PATH = ROOT / "vqa_dataset" / "data" / "metadata" / "practical_in
 def _load_practical_info() -> dict[str, Any]:
     try:
         return json.loads(PRACTICAL_INFO_PATH.read_text(encoding="utf-8"))
-    except Exception:
+    except (OSError, ValueError):
         return {}
 
 
@@ -184,7 +184,7 @@ _wiki_dirty = False
 _wiki_cache: dict[str, list[Any]]
 try:
     _wiki_cache = json.loads(WIKI_CACHE_PATH.read_text(encoding="utf-8"))
-except Exception:
+except (OSError, ValueError):
     _wiki_cache = {}
 
 
@@ -201,7 +201,7 @@ def _save_wiki_cache() -> None:
             WIKI_CACHE_PATH.parent.mkdir(parents=True, exist_ok=True)
             tmp.write_text(json.dumps(live, ensure_ascii=False), encoding="utf-8")
             tmp.replace(WIKI_CACHE_PATH)
-        except Exception:
+        except (OSError, TypeError, ValueError):
             try:
                 tmp.unlink()
             except OSError:
@@ -392,6 +392,40 @@ def _tokens(text: str | None) -> list[str]:
     return re.findall(r"\w+", unicodedata.normalize("NFC", (text or "").lower()))
 
 
+_QUESTION_WORDS = frozenset("""
+co khong ko k la gi nao nay day do kia noi cho o dau bao nhieu may the sao duoc cua va voi ve toi minh ban
+em anh chi ai khi luc hay hoac thi ma roi chua da dang se cac nhung mot cai con chiec nha toa cong trinh dia
+diem di den vao ra lam nhu nhat rat nhieu it bi hoi biet muon can nen phai a nhi vay nhe ha oi xin vui long
+khoang tam chung tren trong ngoai tai du khach chua bao tang cau pho duong vien ho lang tho quan mieu tich cot
+thap khu lich vui choi vuon thu bach san ga kenh rung dinh ben danh tru so song rach
+""".split())
+_LOCATION_WORDS = frozenset("""
+nam dia chi so nha phuong huyen thanh tphcm hcm sai gon lac vi tri vuc thuoc gan trung tam cach xa km chinh
+xac cu tinh
+""".split())
+_PRACTICAL_WORDS = frozenset("""
+gio mo dong tham hoat viec ngay le tet cuoi tuan hai ba tu sau bay chu sang chieu dem buoi hom mai ve gia tien
+nguoi lon tre sinh hoc nuoc mien phi mat mua dat ticket giam uu dai ton hien khung truoc khi tieng kem phut
+bat ket thuc len
+""".split())
+
+
+def unaddressed_words(place: Place, question: str, topic: frozenset[str], evidence: str = "") -> list[str]:
+    name = set(norm(f"{place.get('landmark', '')} {place.get('english_alias', '')}").split())
+    allowed = _QUESTION_WORDS | topic | name
+    tokens = norm(question).split()
+    text = f" {norm(evidence)} "
+    out: list[str] = []
+    for i, t in enumerate(tokens):
+        if t.isdigit() or t in allowed:
+            continue
+        pairs = [" ".join(tokens[j:j + 2]) for j in (i - 1, i) if j >= 0 and j + 1 < len(tokens)]
+        if evidence and any(f" {p} " in text for p in pairs):
+            continue
+        out.append(t)
+    return out
+
+
 _ADDRESS_CUE = re.compile(r"(?i:\b(?:(?<!thánh )(?<!giáo )đường|(?<!thành )phố|đại lộ|công trường|quảng trường|xa lộ"
                           r"|quốc lộ|phường|quận))\s+[A-ZĐ0-9]"
                           r"|(?i:\bsố)\s+\d+\w?,?\s+(?:(?i:đường|phố|đại lộ|công trường)|[A-ZĐ])")
@@ -528,6 +562,9 @@ def answer_practical_local(place: Place, question: str, intent: str | None = Non
                      and fact_matches_question(question, "", candidate.get("answer", ""), place)), None)
     if not fact:
         return None
+    if (lookup_intent in {"opening_hours", "ticket"}
+            and len(unaddressed_words(place, question, _PRACTICAL_WORDS, str(fact.get("answer", "")))) > 1):
+        return None
 
     return {
         "answer": fact.get("answer", ""),
@@ -553,7 +590,7 @@ def answer_external_landmark(place: Place, question: str, intent: str | None = N
     if allow_external is None:
         allow_external = os.getenv("ALLOW_EXTERNAL_LOOKUP", "1") == "1"
     if not allow_external:
-        return _location_fallback(place, intent)
+        return _location_fallback(place, intent, question)
 
     queries = _candidate_queries(place, question, intent)
 
@@ -566,7 +603,7 @@ def answer_external_landmark(place: Place, question: str, intent: str | None = N
                 break
             try:
                 hits = _search(api, query, limit=3)
-            except Exception:
+            except (requests.RequestException, ValueError):
                 continue
             for title in hits[:2]:
                 if (source, title) in seen_pages or not is_about_place(place, title):
@@ -574,7 +611,7 @@ def answer_external_landmark(place: Place, question: str, intent: str | None = N
                 seen_pages.add((source, title))
                 try:
                     text = _extract(api, title)
-                except Exception:
+                except (requests.RequestException, ValueError):
                     continue
                 if text:
                     docs.append((source, title, text))
@@ -585,19 +622,24 @@ def answer_external_landmark(place: Place, question: str, intent: str | None = N
             break
 
     _save_wiki_cache()
-    return _compose_answer(place, question, intent, docs) or _location_fallback(place, intent)
+    return _compose_answer(place, question, intent, docs) or _location_fallback(place, intent, question)
 
 
-def _location_fallback(place: Place, intent: str | None) -> dict[str, Any] | None:
+def _location_fallback(place: Place, intent: str | None, question: str | None = None) -> dict[str, Any] | None:
     district = str(place.get("district") or "")
     if intent not in _INTENT_CUE or not district:
+        return None
+    if question is not None and len(unaddressed_words(place, question, _LOCATION_WORDS)) > 1:
         return None
     if intent in {"directions", "transport"}:
         tail = "Bấm nút “Chỉ đường” trên thẻ địa điểm để Google Maps chỉ đường từ vị trí hiện tại của bạn."
     else:
         tail = "Bấm nút “Chỉ đường” trên thẻ địa điểm để xem vị trí chính xác trên Google Maps."
+    head = f"{place['landmark']} nằm ở {district}, Thành phố Hồ Chí Minh."
+    if intent == "street":
+        head = f"Dữ liệu trên máy chưa có số nhà, tên đường của {place['landmark']}; công trình nằm ở {district}, Thành phố Hồ Chí Minh."
     return {
-        "answer": f"{place['landmark']} nằm ở {district}, Thành phố Hồ Chí Minh. {tail}",
+        "answer": f"{head} {tail}",
         "answer_source": "local_location",
         "intent": intent,
         "external_sources": [],

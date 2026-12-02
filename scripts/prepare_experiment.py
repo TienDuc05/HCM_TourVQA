@@ -41,8 +41,8 @@ def main():
     ap.add_argument("--download-unknown", action="store_true",
                     help="Tải bù ảnh ngoài phạm vi (chỉ vào Validation trừ khi collect_unknown_test.py "
                          "được gọi với --allow-test-change); ảnh mới phải được XEM trước khi hiệu chỉnh")
-    ap.add_argument("--max-fpr", type=float, default=0.20,
-                    help="Giới hạn tỉ lệ nhận nhầm ảnh lạ trên Validation khi hiệu chỉnh (V5.39: 0.20)")
+    ap.add_argument("--max-fpr", type=float, default=0.10,
+                    help="Giới hạn tỉ lệ nhận nhầm ảnh lạ trên Validation khi hiệu chỉnh (V5.39: 0.20; V5.50: 0.10)")
     ap.add_argument("--balanced", action="store_true",
                     help="Hiệu chỉnh theo điểm cân bằng như V5.7–V5.19 (bỏ qua --max-fpr)")
     ap.add_argument("--rebuild-index", action="store_true", help="Build lại index dù còn mới")

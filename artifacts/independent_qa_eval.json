@@ -1,7 +1,8 @@
 {
- "version": "V5.39",
- "run_at": "2026-10-12T21:41:32",
+ "version": "V5.40",
+ "run_at": "2026-11-13T11:44:08",
  "grading": "auto (từ khoá)",
+ "external_lookup": false,
  "set": {
   "author": "AI agent viết mù (Claude, phiên con riêng; không xem kho/metadata/code)",
   "created": "2026-10-11",
@@ -10,52 +11,52 @@
  },
  "answerable": {
   "n": 186,
-  "correct": 0.5914,
-  "abstained": 0.2151,
-  "wrong": 0.1935
+  "correct": 0.586,
+  "abstained": 0.2366,
+  "wrong": 0.1774
  },
  "abstain": {
   "n": 10,
-  "abstained": 0.4,
-  "wrong": 0.6
+  "abstained": 0.8,
+  "wrong": 0.2
  },
  "confident_wrong": {
-  "count": 42,
+  "count": 35,
   "n": 196,
-  "rate": 0.2143
+  "rate": 0.1786
  },
  "by_category": {
   "kien_truc": {
-   "correct": 20,
+   "correct": 22,
    "abstained": 7,
-   "wrong": 6
+   "wrong": 4
   },
   "lich_su": {
-   "correct": 48,
-   "wrong": 10,
-   "abstained": 13
+   "correct": 45,
+   "wrong": 8,
+   "abstained": 18
   },
   "thuc_te": {
-   "wrong": 9,
+   "abstained": 11,
    "correct": 17,
-   "abstained": 16
+   "wrong": 14
   },
   "tong_quan": {
-   "abstained": 8,
+   "abstained": 16,
    "correct": 25,
-   "wrong": 17
+   "wrong": 9
   }
  },
  "answerable_by_group": {
   "new_v534": {
-   "correct": 22,
+   "correct": 21,
    "abstained": 9,
-   "wrong": 5
+   "wrong": 6
   },
   "old_50": {
    "correct": 88,
-   "abstained": 31,
-   "wrong": 31
+   "abstained": 35,
+   "wrong": 27
   }
  },
  "manual_grades_used": 0

@@ -5,6 +5,7 @@ from unittest.mock import Mock, patch
 import numpy as np
 
 from hcm_tourvqa import ai_engine as engine
+from hcm_tourvqa import local_qa
 
 
 class SemanticSafetyIntegrationTests(unittest.TestCase):
@@ -31,7 +32,7 @@ class SemanticSafetyIntegrationTests(unittest.TestCase):
             embed_text="Nhà thờ khởi công năm nào?", alt=True,
         )
         pack = self.fake_rag([doc])
-        with patch.object(engine, "_get_rag", return_value=pack):
+        with patch.object(local_qa, "_get_rag", return_value=pack):
             result = engine.answer_via_semantic_rag(self.place, "Nhà thờ khởi công năm nào?")
         self.assertIsNone(result)
         pack[0].encode.assert_not_called()
@@ -41,7 +42,7 @@ class SemanticSafetyIntegrationTests(unittest.TestCase):
                           embed_text="Nhà thờ khởi công năm nào?", alt=True)
         good = self.qa_doc("Nhà thờ được khởi công khi nào?", "Khởi công năm 1877.")
         pack = self.fake_rag([bad, good], [0.99, 0.8])
-        with patch.object(engine, "_get_rag", return_value=pack):
+        with patch.object(local_qa, "_get_rag", return_value=pack):
             result = engine.answer_via_semantic_rag(self.place, "Nhà thờ khởi công năm nào?")
         assert result is not None
         self.assertEqual(result["matched_question"], good["question"])
@@ -50,7 +51,7 @@ class SemanticSafetyIntegrationTests(unittest.TestCase):
 
     def test_build_date_does_not_return_for_restoration(self):
         doc = self.qa_doc("Nhà thờ xây dựng thời gian nào?", "Khởi công năm 1877, hoàn thành năm 1880.")
-        with patch.object(engine, "_get_rag", return_value=self.fake_rag([doc])):
+        with patch.object(local_qa, "_get_rag", return_value=self.fake_rag([doc])):
             result = engine.answer_via_semantic_rag(self.place, "Nhà thờ bắt đầu trùng tu năm nào?")
         self.assertIsNone(result)
 
@@ -60,7 +61,7 @@ class SemanticSafetyIntegrationTests(unittest.TestCase):
             "answer": "Nhà thờ do kiến trúc sư J. Bourard thiết kế, là biểu tượng kiến trúc Sài Gòn.",
         }
         pack = self.fake_rag([doc])
-        with patch.object(engine, "_get_rag", return_value=pack):
+        with patch.object(local_qa, "_get_rag", return_value=pack):
             answer, external_intent = engine.answer_known_local(self.place, "Tượng Đức Mẹ do ai thiết kế?")
         self.assertEqual(answer["answer_source"], "fast_no_matching_fact")
         self.assertEqual(external_intent, "architect")
@@ -72,18 +73,18 @@ class SemanticSafetyIntegrationTests(unittest.TestCase):
             "Vì sao gọi là Nhà thờ Đức Bà?",
             "Tên này dùng từ năm 1959, khi Tượng Đức Bà Hòa Bình được đặt trước khuôn viên.",
         )
-        with patch.object(engine, "_get_rag", return_value=self.fake_rag([doc])):
+        with patch.object(local_qa, "_get_rag", return_value=self.fake_rag([doc])):
             result = engine.answer_via_semantic_rag(self.place, "Tượng Đức Mẹ do ai thiết kế?")
         self.assertIsNone(result)
 
     def test_statue_naming_fact_is_not_builder_evidence(self):
         doc = self.qa_doc("Vì sao gọi là Nhà thờ Đức Bà?", "Tên này gắn với tượng Đức Bà đặt trước khuôn viên.")
-        with patch.object(engine, "_get_rag", return_value=self.fake_rag([doc])):
+        with patch.object(local_qa, "_get_rag", return_value=self.fake_rag([doc])):
             result = engine.answer_via_semantic_rag(self.place, "Ai xây dựng tượng Đức Mẹ?")
         self.assertIsNone(result)
 
     def test_verified_practical_fact_precedes_model_loading(self):
-        with patch.object(engine, "_get_rag", side_effect=AssertionError("Must not load RAG")) as rag:
+        with patch.object(local_qa, "_get_rag", side_effect=AssertionError("Must not load RAG")) as rag:
             answer, external_intent = engine.answer_known_local(self.place, "Nhà thờ Đức Bà bắt đầu trùng tu năm nào?")
         rag.assert_not_called()
         self.assertIsNone(external_intent)

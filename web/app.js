@@ -96,7 +96,8 @@ function setOffline(offline) {
 function checkServer() {
   fetch(api("/api/health")).then((r) => r.json()).then((d) => {
     if (d.status !== "ok") throw new Error();
-    if (Number.isInteger(d.landmarks)) $("landmarkCount").textContent = String(d.landmarks);
+    const count = $("landmarkCount");
+    if (count && Number.isInteger(d.landmarks)) count.textContent = String(d.landmarks);
     setOffline(false);
   }).catch(() => {
     $("statusText").textContent = OPENED_FROM_FILE ? "Chưa kết nối máy chủ AI" : "Mất kết nối, đang thử lại…";
@@ -169,44 +170,8 @@ for (const list of sampleLists) {
     return card ? useSample(card.dataset.src) : undefined;
   });
 }
-const FEATURED = [
-  { src: "featured/trusoubndtphcm.jpg", name: "Trụ sở UBND Thành phố Hồ Chí Minh", district: "Quận 1",
-    fact: "Xây dựng từ năm 1898 đến 1908, thời Pháp gọi là Hôtel de ville. Công trình mô phỏng Tòa thị chính Paris, pha trộn phong cách Baroque và Rococo.",
-    credit: "Diego Delso / CC BY-SA 3.0" },
-  { src: "featured/nhathotandinh.jpg", name: "Nhà thờ Tân Định", district: "Quận 3",
-    fact: "Khởi công năm 1870, khánh thành năm 1876, là một trong những nhà thờ Công giáo lâu đời nhất Sài Gòn. Nổi tiếng với sắc hồng phủ toàn bộ mặt tiền và tháp chuông.",
-    credit: "Tungwuqing / CC BY-SA 4.0" },
-  { src: "featured/bennharong.jpg", name: "Bến Nhà Rồng", district: "Quận 4",
-    fact: "Xây dựng năm 1863, có hai con rồng trên mái. Ngày 5/6/1911, Nguyễn Tất Thành xuống tàu tại đây ra đi tìm đường cứu nước.",
-    credit: "Eternal Dragon / CC BY 3.0" },
-  { src: "featured/chobinhtay.jpg", name: "Chợ Bình Tây", district: "Quận 6",
-    fact: "Còn gọi là Chợ Lớn Mới, khánh thành năm 1928 do thương nhân người Hoa Quách Đàm bỏ tiền xây dựng. Nổi bật với tháp đồng hồ ở cổng chính giữa khu Chợ Lớn.",
-    credit: "Lerdsuwa / CC BY-SA 3.0" },
-  { src: "featured/nguyenhue.jpg", name: "Phố đi bộ Nguyễn Huệ", district: "Quận 1",
-    fact: "Khánh thành năm 2015, dài khoảng 670 m, nối trụ sở UBND Thành phố với sông Sài Gòn. Nơi tổ chức đường hoa Tết và đếm ngược năm mới.",
-    credit: "Steffen Schmitz / CC BY-SA 4.0" },
-  { src: "featured/caubason.jpg", name: "Cầu Ba Son", district: "Quận 1 - Thủ Thiêm",
-    fact: "Cầu dây văng bắc qua sông Sài Gòn, hoàn thành tháng 4 năm 2022, trụ tháp hình vòm cao 113 m. Tên cầu đặt theo xưởng đóng tàu Ba Son xưa.",
-    credit: "Prenn / CC BY-SA 4.0" },
-];
-let featuredIndex = Math.floor(Math.random() * FEATURED.length);
-function showFeatured() {
-  const f = FEATURED[featuredIndex];
-  $("featuredImg").src = f.src;
-  $("featuredImg").alt = f.name;
-  $("featuredCredit").textContent = `Ảnh: ${f.credit}`;
-  $("featuredName").textContent = f.name;
-  $("featuredDistrict").textContent = f.district;
-  $("featuredFact").textContent = f.fact;
-  $("featuredMap").href = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${f.name}, Thành phố Hồ Chí Minh`)}`;
-}
-showFeatured();
-$("featuredNext").addEventListener("click", () => {
-  featuredIndex = (featuredIndex + 1) % FEATURED.length;
-  showFeatured();
-});
 const trySample = $("trySample");
-trySample.addEventListener("click", async () => {
+if (trySample) trySample.addEventListener("click", async () => {
   if (!(await useSample(trySample.dataset.src))) return;
   questionInput.value = trySample.dataset.question;
   updateAskButton();
@@ -865,7 +830,7 @@ async function describe(answerEl, first) {
 }
 
 const showAllPlaces = $("showAllPlaces");
-showAllPlaces.addEventListener("click", () => showPlaceList($("introText"), showAllPlaces));
+if (showAllPlaces) showAllPlaces.addEventListener("click", () => showPlaceList($("introText"), showAllPlaces));
 async function showPlaceList(tip, btn) {
   btn.disabled = true;
   const ul = document.createElement("ul");

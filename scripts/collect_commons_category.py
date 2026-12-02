@@ -131,13 +131,13 @@ def creator_tokens(s):
     return frozenset(t for t in re.findall(r"[a-z0-9]{2,}", s) if t not in {"user", "talk", "own", "work"})
 
 
-def test_creators():
+def test_creators(splits=("test",)):
     split_path = DATA / "metadata" / "split_manifest.json"
     if not split_path.exists():
         return {}
     by_file = {r.get("local_file", "").replace("\\", "/"): r.get("creator", "") for r in load_jsonl(SOURCE_LOG)}
     split = json.loads(split_path.read_text(encoding="utf-8"))["classes"]
-    return {lid: [t for t in (creator_tokens(by_file.get(f, "")) for f in c.get("test", [])) if t]
+    return {lid: [t for t in (creator_tokens(by_file.get(f, "")) for s in splits for f in c.get(s, [])) if t]
             for lid, c in split.items()}
 
 
@@ -185,7 +185,7 @@ def cmd_collect(args):
     print(f"  {len(owners)} file JPEG, {len(shared)} file thuộc từ 2 địa danh trở lên -> bỏ")
 
     rejected, reviewed = load_json(REJECT_PATH), load_json(REVIEWED_PATH)
-    tcre = test_creators()
+    tcre = test_creators(("test", "validation") if args.skip_validation_creators else ("test",))
     STAGING.mkdir(parents=True, exist_ok=True)
     with MANIFEST.open("a", encoding="utf-8") as mf:
         for r in cats:
@@ -365,6 +365,8 @@ def main():
     c.add_argument("--target", type=int, default=50, help="Tổng số ảnh sạch mong muốn mỗi địa danh")
     c.add_argument("--overfetch", type=float, default=1.4, help="Tải dư để bù ảnh bị loại khi xem")
     c.add_argument("--only", default="", help="Chỉ các id này, cách nhau dấu phẩy")
+    c.add_argument("--skip-validation-creators", action="store_true",
+                   help="(V5.43) Bỏ cả ảnh cùng tác giả với ảnh Validation của địa danh, không chỉ ảnh Test")
     s = sub.add_parser("sheets")
     s.add_argument("--new-only", action="store_true", help="Chỉ vẽ ảnh chưa xem")
     v = sub.add_parser("review")

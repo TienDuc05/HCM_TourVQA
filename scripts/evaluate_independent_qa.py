@@ -1,7 +1,9 @@
 import argparse
 import csv
+import hashlib
 import json
 import io
+import os
 import sys
 from collections import Counter, defaultdict
 from datetime import datetime
@@ -16,13 +18,26 @@ for _s in (sys.stdout, sys.stderr):
     except Exception:
         pass
 
-TEST = ROOT / "vqa_dataset" / "data" / "metadata" / "qa_test_independent.json"
-CSV_OUT = ROOT / "artifacts" / "independent_qa_results.csv"
-JSON_OUT = ROOT / "artifacts" / "independent_qa_eval.json"
+META = ROOT / "vqa_dataset" / "data" / "metadata"
+SETS = {
+    "v1": (META / "qa_test_independent.json", ROOT / "artifacts" / "independent_qa_results.csv",
+           ROOT / "artifacts" / "independent_qa_eval.json"),
+    "v2": (META / "qa_test_independent_v2.json", ROOT / "artifacts" / "independent_qa_v2_results.csv",
+           ROOT / "artifacts" / "independent_qa_v2_eval.json"),
+}
 ABSTAIN = {"practical_info_unavailable", "general_question_unresolved", "visual_qa_required",
            "realtime_unavailable"}
-FIELDS = ["id", "landmark_id", "category", "type", "question", "expected", "system_answer",
+FIELDS = ["id", "landmark_id", "category", "type", "subset", "question", "expected", "system_answer",
           "answer_source", "auto_grade", "manual_grade"]
+SUBSETS = ("overlap_v1", "near_v1", "new_facts", "abstain")
+
+
+def subset_of(data):
+    out = {}
+    for name in SUBSETS:
+        for i in data.get("subsets", {}).get(name, []) or []:
+            out[i] = name
+    return out
 
 
 def answer(E, place, question):
@@ -75,18 +90,35 @@ def summarize(rows):
             by_group["new_v534" if r["landmark_id"] in new_ids else "old_50"][r["manual_grade"].strip() or r["auto_grade"]] += 1
     print("Câu trả lời được, theo nhóm địa danh (đúng/từ chối/sai): " + " · ".join(
         f"{g} {c['correct']}/{c['abstained']}/{c['wrong']}" for g, c in sorted(by_group.items())))
-    return {"answerable": {"n": na, **{k: round(a[k] / max(na, 1), 4) for k in ("correct", "abstained", "wrong")}},
-            "abstain": {"n": nb, **{k: round(b[k] / max(nb, 1), 4) for k in ("abstained", "wrong")}},
-            "confident_wrong": {"count": wrong, "n": na + nb, "rate": round(wrong / max(na + nb, 1), 4)},
-            "by_category": {c: dict(v) for c, v in sorted(by_cat.items())},
-            "answerable_by_group": {g: dict(v) for g, v in sorted(by_group.items())},
-            "manual_grades_used": sum(bool(r["manual_grade"].strip()) for r in rows)}
+    by_subset = defaultdict(Counter)
+    for r in rows:
+        if r.get("subset"):
+            by_subset[r["subset"]][r["manual_grade"].strip() or r["auto_grade"]] += 1
+    if by_subset:
+        print("Theo subset (đúng/từ chối/sai): " + " · ".join(
+            f"{s} {by_subset[s]['correct']}/{by_subset[s]['abstained']}/{by_subset[s]['wrong']}"
+            for s in SUBSETS if s in by_subset))
+    res = {"answerable": {"n": na, **{k: round(a[k] / max(na, 1), 4) for k in ("correct", "abstained", "wrong")}},
+           "abstain": {"n": nb, **{k: round(b[k] / max(nb, 1), 4) for k in ("abstained", "wrong")}},
+           "confident_wrong": {"count": wrong, "n": na + nb, "rate": round(wrong / max(na + nb, 1), 4)},
+           "by_category": {c: dict(v) for c, v in sorted(by_cat.items())},
+           "answerable_by_group": {g: dict(v) for g, v in sorted(by_group.items())},
+           "manual_grades_used": sum(bool(r["manual_grade"].strip()) for r in rows)}
+    if by_subset:
+        res["by_subset"] = {s: dict(by_subset[s]) for s in SUBSETS if s in by_subset}
+    return res
 
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--summary", action="store_true", help="chỉ tính lại từ CSV đã chấm tay")
+    ap.add_argument("--set", choices=sorted(SETS), default="v1", help="v1: bộ độc lập gốc; v2: bộ thứ hai")
+    ap.add_argument("--tag", default="", help="ghi ra tệp kết quả riêng *_<tag> thay vì tệp chính")
     args = ap.parse_args()
+    TEST, CSV_OUT, JSON_OUT = SETS[args.set]
+    if args.tag:
+        CSV_OUT = CSV_OUT.with_name(f"{CSV_OUT.stem}_{args.tag}{CSV_OUT.suffix}")
+        JSON_OUT = JSON_OUT.with_name(f"{JSON_OUT.stem}_{args.tag}{JSON_OUT.suffix}")
     if args.summary:
         with CSV_OUT.open(encoding="utf-8-sig") as f:
             res = summarize(list(csv.DictReader(f)))
@@ -97,7 +129,9 @@ def main():
             JSON_OUT.write_text(json.dumps(d, ensure_ascii=False, indent=1), encoding="utf-8")
         return
 
-    data = json.loads(TEST.read_text(encoding="utf-8"))
+    raw = TEST.read_bytes()
+    data = json.loads(raw.decode("utf-8"))
+    subsets = subset_of(data)
     items = [x for x in data["items"] if not x.get("example")]
     if not items:
         raise SystemExit(f"{TEST.name} chưa có câu hỏi thật (chỉ có mục example).")
@@ -108,12 +142,14 @@ def main():
 
     from hcm_tourvqa import ai_engine as E
     from hcm_tourvqa.general_knowledge_engine import norm
+    E.require_semantic_rag()
     places = {p["id"]: p for p in E.LANDMARKS}
     rows = []
     for it in items:
         text, source = answer(E, places[it["landmark_id"]], it["question"])
         rows.append({"id": it["id"], "landmark_id": it["landmark_id"], "category": it.get("category", ""),
-                     "type": it["type"], "question": it["question"], "expected": it.get("expected", ""),
+                     "type": it["type"], "subset": subsets.get(it["id"], ""),
+                     "question": it["question"], "expected": it.get("expected", ""),
                      "system_answer": text, "answer_source": source,
                      "auto_grade": auto_grade(it, text, source, norm), "manual_grade": ""})
     CSV_OUT.parent.mkdir(exist_ok=True)
@@ -127,7 +163,9 @@ def main():
     JSON_OUT.write_text(json.dumps({
         "version": vf.read_text(encoding="utf-8").strip() if vf.exists() else "?",
         "run_at": datetime.now().isoformat(timespec="seconds"), "grading": "auto (từ khoá)",
-        "set": {k: data.get(k) for k in ("author", "created", "frozen", "frozen_at", "description") if k in data},
+        "external_lookup": os.getenv("ALLOW_EXTERNAL_LOOKUP", "1") == "1",
+        "set": {"file": TEST.name, "sha256": hashlib.sha256(raw).hexdigest(),
+                **{k: data.get(k) for k in ("author", "created", "frozen", "frozen_at", "description") if k in data}},
         **res}, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"-> {JSON_OUT}")
     print("\nChấm tay: mở CSV, điền manual_grade những dòng auto_grade chưa đúng, rồi chạy --summary.")
