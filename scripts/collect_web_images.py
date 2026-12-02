@@ -120,14 +120,17 @@ def cmd_review(args):
     print(f"{args.landmark_id}: đã xem {len(e['reviewed'])}, loại {len(e['rejected'])}, giữ {len(e['reviewed']) - len(e['rejected'])}")
 
 
-def cmd_promote(_args):
+def cmd_promote(args):
     rev = load_review()
+    only = {x.strip() for x in (args.only or "").split(",") if x.strip()}
     n_total = 0
     with SOURCE_LOG.open("a", encoding="utf-8") as log:
         for r in load_jsonl(MANIFEST):
             e = rev.get(r["landmark_id"], {})
             src = ROOT / r["staged_file"]
             if not src.exists() or r["code"] not in e.get("reviewed", []) or r["code"] in e.get("rejected", []):
+                continue
+            if only and r["landmark_id"] not in only:
                 continue
             folder = IMAGES / r["landmark_id"]
             folder.mkdir(parents=True, exist_ok=True)
@@ -152,7 +155,7 @@ def main():
     a = sub.add_parser("add"); a.add_argument("candidates")
     sub.add_parser("sheets")
     v = sub.add_parser("review"); v.add_argument("landmark_id"); v.add_argument("codes", nargs="*")
-    sub.add_parser("promote")
+    pr = sub.add_parser("promote"); pr.add_argument("--only", default="", help="Chỉ các id này, cách nhau dấu phẩy")
     args = ap.parse_args()
     {"add": cmd_add, "sheets": cmd_sheets, "review": cmd_review, "promote": cmd_promote}[args.cmd](args)
 

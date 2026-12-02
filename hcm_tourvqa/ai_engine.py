@@ -1,479 +1,98 @@
-import hashlib
 import importlib
 import json
 import os
-import re
-import time
-import threading
-import unicodedata
-from collections import OrderedDict
-from difflib import SequenceMatcher
-from collections.abc import Callable, Mapping
-from pathlib import Path
-from typing import IO, Any, Literal, cast
-
 import sys
+import time
+from collections.abc import Callable
+from difflib import SequenceMatcher
+from typing import Any, cast
+
 
 for _stream in (sys.stdout, sys.stderr):
     try:
         cast(Any, _stream).reconfigure(encoding="utf-8", errors="replace")
-    except Exception:
+    except (AttributeError, ValueError, OSError):
         pass
 
+
 import numpy as np
-import numpy.typing as npt
 import requests
 from PIL import ExifTags, Image, ImageOps
 
-from .recognition_core import (
-    decide_batch,
-    load_thresholds,
-    retrieval_class_scores,
+from .project_data import (
+    BACKGROUND_ID, CALIBRATION_PATH, DATA_ROOT, INDEX_INFO_PATH, INDEX_META_PATH, INDEX_PATH, LANDMARK_BY_ID,
+    LANDMARK_BY_NAME, LANDMARK_INDEX, LANDMARKS, LANDMARKS_PATH, META_ROOT, QA_DATA, QA_PATH, ROOT,
+    UNKNOWN_LOG_PATH, ImageIndex, JsonDict, ModelPack, RagPack, Vector, normalize_text,
 )
-
+from .image_recognition import (
+    CLIP_MODEL, INDEX_VIEWS, RECOG_THRESHOLD_INFO, RECOG_THRESHOLDS, RECOGNITION_CACHE_SIZE,
+    RECOGNITION_CACHE_TTL, RETRIEVAL_DINO_MODEL, RETRIEVAL_MODEL_ID, cached_recognition_features,
+    clear_recognition_cache, clip_image_embedding, clip_landmark_prototypes, get_clip, get_dino, index_view,
+    landmark_prompts, load_image_index, open_upload, prepare_image, recognition_cache_info,
+    recognition_features, recognize_from_features, recognize_open_set, reload_thresholds, retrieval_embedding,
+    torch_load_help,
+)
+from .local_qa import (
+    INTENT_RERANK_MARGIN, LOCAL_KB_ABSENT_INTENTS, PRACTICAL_ANCHOR_QUESTIONS, RAG_ALT_MIN, RAG_KEY_TYPE_CHECK,
+    RAG_MODEL, RAG_SEMANTIC_MIN, RAG_STRICT_INTENTS, RAG_STRICT_MIN, TIME_SENSITIVE_INTENTS, _build_rag_corpus,
+    _get_rag, answer_known, answer_known_local, answer_via_semantic_rag, is_identity_question,
+    is_overview_question, local_date_answer, local_measure_answer, require_semantic_rag, rerank_intent_answer,
+)
 from .fast_qa_engine import (
-    answer_known_fast, route_question, expected_answer_type, answer_matches_type, ALT_QUESTIONS, detect_intent,
-    is_descriptive_identity, intent_candidates, expand_focused_answer, fact_matches_question,
-    asked_date, mentions_asked_date,
+    ALT_QUESTIONS, answer_known_fast, answer_matches_type, asked_date, detect_intent, expand_focused_answer,
+    expected_answer_type, fact_matches_question, intent_candidates, is_descriptive_identity,
+    mentions_asked_date, route_question,
 )
-from .visual_qa import answer_visual
-from .open_world_engine import run_open_world, vlm_can_answer_questions
 from .general_knowledge_engine import (
-    answer_external_landmark,
-    answer_practical_local,
-    detect_practical_intent,
-    should_external_fallback,
-    is_obviously_off_domain,
-    is_realtime_question,
+    answer_external_landmark, answer_practical_local, detect_practical_intent, is_obviously_off_domain,
+    is_realtime_question, should_external_fallback,
+)
+from .open_world_engine import (
+    run_open_world, vlm_can_answer_questions,
+)
+from .recognition_core import (
+    decide_batch, load_thresholds, retrieval_class_scores,
+)
+from .visual_qa import (
+    answer_visual,
+)
+from .english_qa import (
+    answer_english, display_name, is_english_question, mention_note, prepare as prepare_english, unknown_message,
 )
 
 
-JsonDict = dict[str, Any]
-Vector = npt.NDArray[Any]
-ImageIndex = tuple[npt.NDArray[np.float32], list[JsonDict], npt.NDArray[np.int64]]
-ModelPack = tuple[Any, Any, str, Any]
-RagPack = tuple[Any, list[JsonDict], npt.NDArray[np.float32]]
+__all__ = [
+    "ALLOW_EXTERNAL_LOOKUP", "ALT_QUESTIONS", "analyze", "answer_external_landmark", "answer_known",
+    "answer_known_fast", "answer_known_local", "answer_matches_type", "answer_practical_local",
+    "answer_via_semantic_rag", "answer_visual", "apply_question_mention", "asked_date", "BACKGROUND_ID",
+    "_build_rag_corpus", "cached_recognition_features", "CALIBRATION_PATH", "clear_recognition_cache",
+    "clip_image_embedding", "clip_landmark_prototypes", "CLIP_MODEL", "DATA_ROOT", "decide_batch",
+    "describe_unknown", "detect_intent", "detect_practical_intent", "ENABLE_OCR", "ENABLE_VLM",
+    "expand_focused_answer", "expected_answer_type", "extract_gps", "extract_ocr_text",
+    "fact_matches_question", "get_clip", "get_dino", "_get_rag", "ImageIndex", "INDEX_INFO_PATH",
+    "INDEX_META_PATH", "INDEX_PATH", "index_view", "INDEX_VIEWS", "intent_candidates", "INTENT_RERANK_MARGIN",
+    "is_descriptive_identity", "is_identity_question", "is_obviously_off_domain", "is_overview_question",
+    "is_realtime_question", "JsonDict", "LANDMARK_ALIASES", "LANDMARK_BY_ID", "LANDMARK_BY_NAME",
+    "LANDMARK_INDEX", "landmark_prompts", "LANDMARKS", "LANDMARKS_PATH", "load_image_index", "load_thresholds",
+    "local_date_answer", "LOCAL_KB_ABSENT_INTENTS", "local_measure_answer", "_log_unknown",
+    "match_known_from_text", "MENTION_TOPK", "mentions_asked_date", "META_ROOT", "ModelPack", "normalize_text",
+    "open_upload", "PRACTICAL_ANCHOR_QUESTIONS", "prepare_image", "QA_DATA", "QA_PATH", "question_mentions",
+    "RAG_ALT_MIN", "RAG_KEY_TYPE_CHECK", "RAG_MODEL", "RAG_SEMANTIC_MIN", "RAG_STRICT_INTENTS",
+    "RAG_STRICT_MIN", "RagPack", "RECOG_THRESHOLD_INFO", "RECOG_THRESHOLDS", "recognition_cache_info",
+    "RECOGNITION_CACHE_SIZE", "RECOGNITION_CACHE_TTL", "recognition_features", "recognize_from_features",
+    "recognize_open_set", "reload_thresholds", "requests", "require_semantic_rag", "rerank_intent_answer", "retrieval_class_scores",
+    "RETRIEVAL_DINO_MODEL", "retrieval_embedding", "RETRIEVAL_MODEL_ID", "reverse_geocode", "ROOT",
+    "route_question", "run_open_world", "should_external_fallback", "SUGGESTION_COUNT", "time",
+    "TIME_SENSITIVE_INTENTS", "torch_load_help", "UNKNOWN_LOG_PATH", "Vector", "vlm_can_answer_questions",
+    "warmup",
+]
 
-ROOT = Path(__file__).resolve().parents[1]
-DATA_ROOT = ROOT / "vqa_dataset" / "data"
-META_ROOT = DATA_ROOT / "metadata"
-LANDMARKS_PATH = META_ROOT / "landmarks.json"
-QA_PATH = META_ROOT / "vqa_dataset.json"
-INDEX_PATH = ROOT / "artifacts" / "image_index.npz"
-INDEX_META_PATH = ROOT / "artifacts" / "image_index_meta.json"
-INDEX_INFO_PATH = ROOT / "artifacts" / "image_index_info.json"
-BACKGROUND_ID = "__background__"
-UNKNOWN_LOG_PATH = ROOT / "artifacts" / "unknown_candidates.jsonl"
-CALIBRATION_PATH = ROOT / "artifacts" / "threshold_calibration.json"
-
-CLIP_MODEL = os.getenv("CLIP_MODEL", "openai/clip-vit-base-patch32")
-_DINO_FT = "artifacts/dinov2_ft"
-RETRIEVAL_DINO_MODEL = os.getenv(
-    "RETRIEVAL_DINO_MODEL",
-    _DINO_FT if (ROOT / _DINO_FT / "config.json").exists() else "facebook/dinov2-small",
-).strip()
-RETRIEVAL_MODEL_ID = CLIP_MODEL + (f"+{RETRIEVAL_DINO_MODEL}" if RETRIEVAL_DINO_MODEL else "")
-RAG_MODEL = os.getenv(
-    "RAG_MODEL",
-    "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
-)
-
-RAG_SEMANTIC_MIN = float(os.getenv("RAG_SEMANTIC_MIN", "0.45"))
-RAG_STRICT_MIN = float(os.getenv("RAG_STRICT_MIN", "0.70"))
-RAG_ALT_MIN = float(os.getenv("RAG_ALT_MIN", "0.50"))
-RAG_KEY_TYPE_CHECK = os.getenv("RAG_KEY_TYPE_CHECK", "time")
-RAG_STRICT_INTENTS = {"architect", "builders", "height", "length", "floor_count", "deity", "protector",
-                      "river", "street", "observation_deck"}
-TIME_SENSITIVE_INTENTS = {"ticket", "opening_hours"}
-LOCAL_KB_ABSENT_INTENTS = TIME_SENSITIVE_INTENTS | {"facilities", "rules", "services"}
-
-RECOG_THRESHOLDS, RECOG_THRESHOLD_INFO = load_thresholds(CALIBRATION_PATH, INDEX_META_PATH, model_id=RETRIEVAL_MODEL_ID)
-
-
-def reload_thresholds() -> tuple[dict[str, Any], dict[str, Any]]:
-    global RECOG_THRESHOLDS, RECOG_THRESHOLD_INFO
-    RECOG_THRESHOLDS, RECOG_THRESHOLD_INFO = load_thresholds(CALIBRATION_PATH, INDEX_META_PATH, model_id=RETRIEVAL_MODEL_ID)
-    return RECOG_THRESHOLDS, RECOG_THRESHOLD_INFO
-
-
-for _w in RECOG_THRESHOLD_INFO["warnings"]:
-    print(f"[nhận diện] CẢNH BÁO: {_w}", file=sys.stderr)
 
 ENABLE_OCR = os.getenv("ENABLE_OCR", "1") == "1"
 ENABLE_VLM = os.getenv("ENABLE_VLM", "1") == "1"
 ALLOW_EXTERNAL_LOOKUP = os.getenv("ALLOW_EXTERNAL_LOOKUP", "1") == "1"
 
-with open(LANDMARKS_PATH, "r", encoding="utf-8") as f:
-    LANDMARKS: list[JsonDict] = json.load(f)
-
-with open(QA_PATH, "r", encoding="utf-8") as f:
-    QA_DATA: list[JsonDict] = json.load(f)
-
-LANDMARK_BY_ID: dict[str, JsonDict] = {x["id"]: x for x in LANDMARKS}
-LANDMARK_BY_NAME: dict[str, JsonDict] = {x["landmark"]: x for x in LANDMARKS}
-LANDMARK_INDEX: dict[str, int] = {x["id"]: i for i, x in enumerate(LANDMARKS)}
-
-_clip_cache: ModelPack | None = None
-_dino_cache: ModelPack | None = None
-_clip_prototypes_cache: Vector | None = None
-_rag_cache: RagPack | Literal[False] | None = None
-_rag_corpus_cache: list[JsonDict] | None = None
 _ocr_cache: Any = None
-_image_index_cache: ImageIndex | None = None
-
-RECOGNITION_CACHE_SIZE = max(0, min(256, int(os.getenv("RECOGNITION_CACHE_SIZE", "64"))))
-RECOGNITION_CACHE_TTL = max(0.0, float(os.getenv("RECOGNITION_CACHE_TTL", "300")))
-_recognition_cache: OrderedDict[tuple[tuple[int, int], bytes], tuple[float, JsonDict]] = OrderedDict()
-_recognition_cache_lock = threading.RLock()
-_recognition_cache_index: ImageIndex | None = None
-_recognition_cache_model: str | None = None
-_recognition_cache_hits = 0
-_recognition_cache_misses = 0
-
-
-def normalize_text(s: str) -> str:
-    s = (s or "").lower().strip().replace("đ", "d")
-    s = unicodedata.normalize("NFD", s)
-    s = "".join(c for c in s if unicodedata.category(c) != "Mn")
-    s = re.sub(r"[^a-z0-9\s]", " ", s)
-    return re.sub(r"\s+", " ", s).strip()
-
-
-def torch_load_help(exc: BaseException) -> str:
-    msg = str(exc)
-    if "DLL load failed" in msg or "_C" in msg or isinstance(exc, OSError):
-        return (
-            "Không nạp được PyTorch (DLL bị chặn). Trên Windows 11, nguyên nhân thường "
-            "là Smart App Control chặn file _C.cp312-win_amd64.pyd. Cách xử lý: "
-            "(1) cài lại: python -m pip install --force-reinstall torch "
-            "--index-url https://download.pytorch.org/whl/cpu ; "
-            "(2) nếu vẫn bị chặn: Windows Security > App & browser control > "
-            "Smart App Control > Off (lưu ý: tắt rồi không bật lại được); "
-            "(3) hoặc chạy bước nặng trên Colab. Lỗi gốc: " + msg
-        )
-    return (
-        "Thiếu thư viện cho CLIP. Chạy: python -m pip install -r requirements.txt. "
-        "Lỗi gốc: " + msg
-    )
-
-
-def get_clip() -> ModelPack:
-    global _clip_cache
-    if _clip_cache is not None:
-        return _clip_cache
-
-    try:
-        import torch
-        from transformers import CLIPModel, CLIPProcessor
-    except (ImportError, OSError) as exc:
-        raise RuntimeError(torch_load_help(exc)) from exc
-
-    device = "cuda" if torch.cuda.is_available() else "cpu"
-    processor: Any = cast(Any, CLIPProcessor).from_pretrained(CLIP_MODEL)
-    model: Any = cast(Any, CLIPModel).from_pretrained(CLIP_MODEL)
-    model.to(device)
-    model.eval()
-    _clip_cache = (model, processor, device, torch)
-    return _clip_cache
-
-
-def prepare_image(image: Image.Image) -> Image.Image:
-    try:
-        img = ImageOps.exif_transpose(image)
-    except Exception:
-        img = image.copy()
-    if img.mode != "RGB":
-        img = img.convert("RGB")
-    img.thumbnail((768, 768), Image.Resampling.LANCZOS)
-    return img
-
-
-INDEX_VIEWS = ()
-
-
-def index_view(image: Image.Image, kind: str) -> Image.Image:
-    img = prepare_image(image)
-    if kind == "flip":
-        return ImageOps.mirror(img)
-    if kind == "crop75":
-        w, h = img.size
-        return img.crop((int(w * .125), int(h * .125), int(w * .875), int(h * .875)))
-    raise ValueError(f"góc nhìn không hỗ trợ: {kind}")
-
-
-def open_upload(fp: str | os.PathLike[str] | IO[bytes]) -> Image.Image:
-    image = Image.open(fp)
-    if image.format == "JPEG":
-        w, h = image.size
-        f = 768 / max(w, h)
-        if f < 1:
-            image.draft(None, (max(1, int(2 * w * f)), max(1, int(2 * h * f))))
-    image.load()
-    return image
-
-
-def clip_image_embedding(image: Image.Image) -> Vector:
-    model, processor, device, torch = get_clip()
-    img = prepare_image(image)
-    inputs = processor(images=img, return_tensors="pt")
-    pixel_values = inputs["pixel_values"].to(device)
-    with torch.inference_mode():
-        feat = model.get_image_features(pixel_values=pixel_values)
-        if hasattr(feat, "pooler_output"):
-            feat = feat.pooler_output
-        feat = feat / feat.norm(dim=-1, keepdim=True)
-    return feat[0].detach().cpu().float().numpy()
-
-
-def get_dino() -> ModelPack | None:
-    global _dino_cache
-    if not RETRIEVAL_DINO_MODEL:
-        return None
-    if _dino_cache is not None:
-        return _dino_cache
-    import torch
-    from transformers import AutoImageProcessor, AutoModel
-    device = "cuda" if torch.cuda.is_available() else "cpu"
-    local = ROOT / RETRIEVAL_DINO_MODEL
-    source = str(local) if local.is_dir() else RETRIEVAL_DINO_MODEL
-    processor: Any = cast(Any, AutoImageProcessor).from_pretrained(source)
-    model: Any = cast(Any, AutoModel).from_pretrained(source).to(device).eval()
-    _dino_cache = (model, processor, device, torch)
-    return _dino_cache
-
-
-def retrieval_embedding(image: Image.Image, clip_emb: Vector | None = None) -> Vector:
-    img = prepare_image(image)
-    if clip_emb is None:
-        clip_emb = clip_image_embedding(img)
-    pack = get_dino()
-    if pack is None:
-        return clip_emb
-    model, processor, device, torch = pack
-    pixel_values = processor(images=img, return_tensors="pt")["pixel_values"].to(device)
-    with torch.inference_mode():
-        cls = model(pixel_values=pixel_values).last_hidden_state[:, 0]
-        cls = cls / cls.norm(dim=-1, keepdim=True)
-    dino = cls[0].detach().cpu().float().numpy()
-    return np.concatenate([clip_emb, dino]) / np.sqrt(2.0)
-
-
-def landmark_prompts(item: JsonDict) -> list[str]:
-    alias = item.get("english_alias") or item["landmark"]
-    cues = ", ".join(item.get("visual_cues", [])[:3])
-    prompts = [
-        f"a tourist photograph of {alias}, Ho Chi Minh City, Vietnam",
-        f"a clear exterior photo of {alias} in Saigon, Vietnam",
-        f"front facade of {alias}, Ho Chi Minh City",
-        f"architecture and exterior of {alias}, Vietnam",
-        f"{alias}, famous landmark in Ho Chi Minh City",
-    ]
-    if cues:
-        prompts.extend([
-            f"{alias}, Ho Chi Minh City, with {cues}",
-            f"tourist landmark showing {cues}, {alias}, Saigon",
-        ])
-    return prompts
-
-
-def clip_landmark_prototypes() -> Vector:
-    global _clip_prototypes_cache
-    if _clip_prototypes_cache is not None:
-        return _clip_prototypes_cache
-
-    model, processor, device, torch = get_clip()
-    prototypes: list[Vector] = []
-    for item in LANDMARKS:
-        prompts = landmark_prompts(item)
-        inputs = processor(text=prompts, return_tensors="pt", padding=True)
-        kwargs = {k: v.to(device) for k, v in inputs.items()}
-        with torch.inference_mode():
-            feat = model.get_text_features(**kwargs)
-            if hasattr(feat, "pooler_output"):
-                feat = feat.pooler_output
-            feat = feat / feat.norm(dim=-1, keepdim=True)
-            proto = feat.mean(dim=0)
-            proto = proto / proto.norm()
-        prototypes.append(proto.detach().cpu().float().numpy())
-
-    _clip_prototypes_cache = np.stack(prototypes)
-    return _clip_prototypes_cache
-
-
-def load_image_index() -> ImageIndex | None:
-    global _image_index_cache
-    if _image_index_cache is not None:
-        return _image_index_cache
-
-    if not INDEX_PATH.exists() or not INDEX_META_PATH.exists():
-        return None
-
-    info: JsonDict
-    try:
-        info = json.loads(INDEX_INFO_PATH.read_text(encoding="utf-8"))
-    except Exception:
-        info = {}
-    built_with = info.get("retrieval_model") or info.get("clip_model") or "openai/clip-vit-base-patch32"
-    if built_with != RETRIEVAL_MODEL_ID:
-        print(f"[nhận diện] CẢNH BÁO: image index build bằng {built_with}, web đang dùng "
-              f"{RETRIEVAL_MODEL_ID} — bỏ qua index (chỉ còn zero-shot). Chạy "
-              "python scripts/prepare_experiment.py.", file=sys.stderr)
-        return None
-
-    data = np.load(INDEX_PATH)
-    embeddings = data["embeddings"].astype(np.float32)
-    with open(INDEX_META_PATH, "r", encoding="utf-8") as f:
-        meta: list[JsonDict] = json.load(f)
-
-    if len(meta) != len(embeddings):
-        print("[nhận diện] CẢNH BÁO: image_index.npz và image_index_meta.json lệch "
-              "số dòng — chạy lại scripts/build_image_index.py.", file=sys.stderr)
-        return None
-
-    label_of: dict[str, int] = {**LANDMARK_INDEX, BACKGROUND_ID: len(LANDMARKS)}
-    labels = np.array([label_of.get(cast(str, m.get("landmark_id")), -1) for m in meta], dtype=np.int64)
-    keep = labels >= 0
-    if not keep.all():
-        embeddings = embeddings[keep]
-        meta = [m for m, k in zip(meta, keep) if k]
-        labels = labels[keep]
-    if len(embeddings) == 0:
-        return None
-
-    _image_index_cache = (embeddings, meta, labels)
-    return _image_index_cache
-
-
-def recognition_features(image: Image.Image) -> JsonDict:
-    img = prepare_image(image)
-    emb = clip_image_embedding(img)
-    z = clip_landmark_prototypes() @ emb
-    idx = load_image_index()
-    sims = None if idx is None else idx[0] @ retrieval_embedding(img, clip_emb=emb)
-    return {"z": np.asarray(z, dtype=np.float64),
-            "sims": None if sims is None else np.asarray(sims, dtype=np.float64)}
-
-
-def recognize_from_features(feat: JsonDict, thresholds: Mapping[str, Any] | None = None) -> JsonDict:
-    th = thresholds or RECOG_THRESHOLDS
-    n = len(LANDMARKS)
-    z = feat["z"]
-    idx = load_image_index()
-    sims = feat.get("sims")
-
-    if sims is None or idx is None:
-        r = support = None
-        R = None
-    else:
-        labels = idx[2]
-        has_bg = bool((labels == n).any())
-        r, support, _ = retrieval_class_scores(sims, labels, n + 1 if has_bg else n)
-        R = r[None, :]
-
-    d = decide_batch(R, z[None, :], th)
-    fused = d["fused"][0]
-    pred = int(d["pred"][0])
-    ref_counts = (np.bincount(idx[2], minlength=n + 1)[:n] if idx is not None
-                  else np.zeros(n, dtype=int))
-
-    topk: list[JsonDict] = []
-    for c in d["order"][0][:5]:
-        c = int(c)
-        topk.append({
-            "id": LANDMARKS[c]["id"],
-            "landmark": LANDMARKS[c]["landmark"],
-            "score": float(fused[c]),
-            "retrieval_score": None if r is None or np.isnan(r[c]) else float(r[c]),
-            "zero_shot_score": float(z[c]),
-            "support": 0 if support is None else int(support[c]),
-            "reference_count": int(ref_counts[c]),
-        })
-
-    nearest_images: list[JsonDict] = []
-    if sims is not None and idx is not None:
-        for i in np.argsort(-sims)[:10]:
-            m = idx[1][int(i)]
-            nearest_images.append({
-                "landmark_id": m["landmark_id"],
-                "landmark": LANDMARK_BY_ID.get(m["landmark_id"], {}).get("landmark", m["landmark_id"]),
-                "score": float(sims[int(i)]),
-                "file": m.get("file", ""),
-            })
-
-    if r is None:
-        display = float(z[pred])
-        method = "clip_zero_shot_only"
-    else:
-        display = float(r[pred]) if not np.isnan(r[pred]) else float(z[pred])
-        method = ("calibrated_retrieval_zero_shot_fusion"
-                  if RECOG_THRESHOLD_INFO.get("source") == "calibrated" and thresholds is None
-                  else "retrieval_zero_shot_fusion")
-
-    return {
-        "known": bool(d["known"][0]),
-        "method": method,
-        "score": display,
-        "fused_score": float(d["score"][0]),
-        "margin": float(d["margin"][0]),
-        "agreement": bool(d["agree"][0]),
-        "decision_reason": str(d["reason"][0]),
-        "thresholds_source": RECOG_THRESHOLD_INFO.get("source", "default") if thresholds is None else "custom",
-        "topk": topk,
-        "nearest_images": nearest_images,
-        "indexed_class_count": int((ref_counts > 0).sum()),
-        "background_gap": None if not np.isfinite(d["bg_gap"][0]) else float(d["bg_gap"][0]),
-    }
-
-
-def recognize_open_set(image: Image.Image) -> JsonDict:
-    return recognize_from_features(cached_recognition_features(image))
-
-
-def clear_recognition_cache() -> None:
-    global _recognition_cache_hits, _recognition_cache_misses
-    with _recognition_cache_lock:
-        _recognition_cache.clear()
-        _recognition_cache_hits = _recognition_cache_misses = 0
-
-
-def recognition_cache_info() -> dict[str, int]:
-    with _recognition_cache_lock:
-        return {"size": len(_recognition_cache), "limit": RECOGNITION_CACHE_SIZE,
-                "hits": _recognition_cache_hits, "misses": _recognition_cache_misses}
-
-
-def cached_recognition_features(image: Image.Image) -> JsonDict:
-    global _recognition_cache_index, _recognition_cache_model
-    global _recognition_cache_hits, _recognition_cache_misses
-    if not RECOGNITION_CACHE_SIZE or not RECOGNITION_CACHE_TTL:
-        return recognition_features(image)
-    img = prepare_image(image)
-    idx = load_image_index()
-    key = (img.size, hashlib.sha256(img.tobytes()).digest())
-    now = time.monotonic()
-    with _recognition_cache_lock:
-        if idx is not _recognition_cache_index or RETRIEVAL_MODEL_ID != _recognition_cache_model:
-            _recognition_cache.clear()
-            _recognition_cache_index = idx
-            _recognition_cache_model = RETRIEVAL_MODEL_ID
-        hit = _recognition_cache.get(key)
-        if hit is not None and now - hit[0] < RECOGNITION_CACHE_TTL:
-            _recognition_cache.move_to_end(key)
-            _recognition_cache_hits += 1
-            return {k: v.copy() if isinstance(v, np.ndarray) else v for k, v in hit[1].items()}
-        _recognition_cache.pop(key, None)
-        _recognition_cache_misses += 1
-
-    features = recognition_features(img)
-    with _recognition_cache_lock:
-        if idx is _recognition_cache_index and RETRIEVAL_MODEL_ID == _recognition_cache_model:
-            _recognition_cache[key] = (time.monotonic(), {
-                k: v.copy() if isinstance(v, np.ndarray) else v for k, v in features.items()
-            })
-            _recognition_cache.move_to_end(key)
-            while len(_recognition_cache) > RECOGNITION_CACHE_SIZE:
-                _recognition_cache.popitem(last=False)
-    return features
 
 
 def warmup(log: Callable[..., object] = print) -> None:
@@ -488,380 +107,10 @@ def warmup(log: Callable[..., object] = print) -> None:
     rag = _get_rag()
     log(f"[khởi động] RAG ngữ nghĩa: {time.perf_counter() - t:.1f}s"
         + ("" if rag else " (không dùng được — thiếu sentence-transformers?)"))
+    t = time.perf_counter()
+    english = prepare_english()
+    log(f"[khởi động] hỏi đáp tiếng Anh: {time.perf_counter() - t:.1f}s" + ("" if english else " (không dùng được)"))
 
-
-PRACTICAL_ANCHOR_QUESTIONS = {
-    "ticket": ["Giá vé vào cửa là bao nhiêu?", "Mua vé ở đâu?", "Vào cổng có mất phí không?"],
-    "opening_hours": ["Mấy giờ thì mở cửa?", "Buổi tối đóng cửa lúc mấy giờ?", "Cuối tuần có mở cửa không?"],
-    "transport": ["Đi đến đây bằng phương tiện gì?", "Có tuyến xe buýt nào đi qua đây không?"],
-    "directions": ["Đường đi đến đây như thế nào?", "Chỉ đường giúp tôi tới chỗ này."],
-    "facilities": ["Có chỗ gửi xe máy không?", "Nhà vệ sinh nằm ở đâu?", "Có thang máy không?", "Có wifi không?"],
-    "rules": ["Có được phép chụp ảnh không?", "Có quy định gì về trang phục không?", "Có được mang đồ ăn vào không?"],
-    "nearby": ["Gần đây có quán ăn nào ngon không?", "Xung quanh đây còn chỗ nào để đi chơi?"],
-    "visit": ["Nên đi tham quan vào lúc nào trong ngày?", "Tham quan hết khoảng bao lâu?"],
-    "access": ["Làm thế nào để lên đài quan sát?"],
-}
-
-
-def _build_rag_corpus() -> list[JsonDict]:
-    global _rag_corpus_cache
-    if _rag_corpus_cache is not None:
-        return _rag_corpus_cache
-
-    docs: list[JsonDict] = []
-    for item in LANDMARKS:
-        text = (
-            f"{item['landmark']}. "
-            f"Vị trí: {item.get('district','')}. "
-            f"Loại: {item.get('category_group','')} {item.get('type','')}. "
-            f"{item.get('description','')}"
-        )
-        docs.append({
-            "landmark_id": item["id"],
-            "kind": "description",
-            "text": text,
-            "embed_text": text,
-            "answer": item.get("description", ""),
-            "source": "landmarks.json",
-        })
-
-    for qa in QA_DATA:
-        item = LANDMARK_BY_NAME.get(qa.get("landmark", ""))
-        if not item:
-            continue
-        docs.append({
-            "landmark_id": item["id"],
-            "kind": "qa",
-            "text": f"Câu hỏi: {qa.get('question','')} Trả lời: {qa.get('answer','')}",
-            "embed_text": qa.get("question", ""),
-            "answer": qa.get("answer", ""),
-            "source": "vqa_dataset.json",
-            "question": qa.get("question", ""),
-            "identity": is_identity_question(qa.get("question", "")),
-            "intents": {detect_intent(k) for k in [qa.get("question", "")] + ALT_QUESTIONS.get(qa.get("id", ""), [])},
-            "key_type": expected_answer_type(qa.get("question", "")),
-        })
-        base = docs[-1]
-        for alt in ALT_QUESTIONS.get(qa.get("id", ""), []):
-            docs.append({**base, "embed_text": alt, "alt": True, "key_type": expected_answer_type(alt),
-                         "identity": base["identity"] or is_identity_question(alt)})
-
-    for intent, questions in PRACTICAL_ANCHOR_QUESTIONS.items():
-        for q in questions:
-            docs.append({
-                "landmark_id": None,
-                "kind": "practical_anchor",
-                "text": q,
-                "embed_text": q,
-                "answer": "",
-                "intent": intent,
-            })
-
-    _rag_corpus_cache = docs
-    return docs
-
-
-def _get_rag() -> RagPack | Literal[False]:
-    global _rag_cache
-    if _rag_cache is not None:
-        return _rag_cache
-
-    try:
-        st: Any = importlib.import_module("sentence_transformers")
-        model = st.SentenceTransformer(RAG_MODEL)
-        docs = _build_rag_corpus()
-        texts = [d["embed_text"] for d in docs]
-        embeddings: npt.NDArray[np.float32] = model.encode(
-            texts,
-            convert_to_numpy=True,
-            normalize_embeddings=True,
-            show_progress_bar=False,
-        ).astype(np.float32)
-        _rag_cache = (model, docs, embeddings)
-    except Exception:
-        _rag_cache = False
-    return _rag_cache
-
-
-_IDENTITY_Q_RE = re.compile(
-    r"^(day|cho nay|noi nay|dia diem nay|cong trinh nay|toa nha nay|ngoi nha nay"
-    r"|dia diem trong anh|cong trinh trong anh|toa nha trong anh)"
-    r" (la|ten la|ten goi la)( \w+){0,4} (nao|dau|gi)( vay| a| the)?$"
-    r"|\bten (cua )?(cong trinh|dia danh|dia diem|noi|cho|toa nha)( nay| trong (anh|hinh))\b"
-)
-
-
-def is_identity_question(question: str) -> bool:
-    q = normalize_text(question)
-    return bool(_IDENTITY_Q_RE.search(q)) or is_descriptive_identity(q)
-
-
-def answer_via_semantic_rag(place: JsonDict, question: str) -> JsonDict | None:
-    rag = _get_rag()
-    if not rag:
-        return None
-    model, docs, embeddings = rag
-
-    allow_identity = is_identity_question(question)
-    atype = expected_answer_type(question)
-    idxs = [
-        i for i, d in enumerate(docs)
-        if (d["kind"] == "practical_anchor"
-            or (d["landmark_id"] == place["id"]
-                and answer_matches_type(d.get("answer", ""), atype)
-                and fact_matches_question(question, d.get("question", ""), d.get("answer", ""), place)))
-        and (allow_identity or not d.get("identity"))
-    ]
-    if not any(docs[i]["landmark_id"] == place["id"] for i in idxs):
-        return None
-
-    q_emb = model.encode(
-        [question], convert_to_numpy=True, normalize_embeddings=True, show_progress_bar=False
-    )[0].astype(np.float32)
-    sims = embeddings[idxs] @ q_emb
-    alt_mask = np.array([bool(docs[i].get("alt")) for i in idxs])
-    sims = np.where(alt_mask & (sims < RAG_ALT_MIN), -1.0, sims)
-    if RAG_KEY_TYPE_CHECK != "off":
-        kt = [docs[i].get("key_type") for i in idxs]
-        bad = np.array([t is not None and t != atype and (RAG_KEY_TYPE_CHECK == "all" or t == "time") for t in kt])
-        sims = np.where(bad, -1.0, sims)
-    best_local = int(np.argmax(sims))
-    best_idx = idxs[best_local]
-    best_score = float(sims[best_local])
-
-    if best_score < RAG_SEMANTIC_MIN or docs[best_idx]["kind"] == "practical_anchor":
-        return None
-
-    doc = docs[best_idx]
-    return {
-        "answer": doc["answer"],
-        "answer_source": "semantic_rag_local",
-        "matched_question": doc.get("question"),
-        "rag_score": round(best_score, 4),
-        "intents": doc.get("intents") or set(),
-    }
-
-
-def answer_known(place: JsonDict, question: str, route_info: JsonDict | None = None) -> JsonDict:
-    return rerank_intent_answer(place, question, answer_known_fast(place, question, route_info=route_info))
-
-
-INTENT_RERANK_MARGIN = float(os.getenv("INTENT_RERANK_MARGIN", "0.05"))
-
-
-def rerank_intent_answer(place: JsonDict, question: str, ans: JsonDict) -> JsonDict:
-    if ans.get("answer_source") != "fast_intent_qa" or not ans.get("matched_question"):
-        return ans
-    atype = expected_answer_type(question)
-    cands = [x for x in intent_candidates(place, cast(str, ans.get("intent")))
-             if answer_matches_type(x.get("answer", ""), atype)
-             and fact_matches_question(question, x.get("question", ""), x.get("answer", ""), place)]
-    if len(cands) < 2:
-        return ans
-    rag = _get_rag()
-    if not rag:
-        return ans
-    model, docs, embeddings = rag
-    by_q = {x.get("question"): x for x in cands}
-    idx = [i for i, d in enumerate(docs)
-           if d["kind"] == "qa" and d["landmark_id"] == place["id"] and d.get("question") in by_q]
-    if not idx:
-        return ans
-    q_emb = model.encode([question], convert_to_numpy=True, normalize_embeddings=True,
-                         show_progress_bar=False)[0].astype(np.float32)
-    best: dict[str, float] = {}
-    for i, s in zip(idx, embeddings[idx] @ q_emb):
-        s = float(s)
-        if docs[i].get("alt") and s < RAG_ALT_MIN:
-            continue
-        best[docs[i]["question"]] = max(best.get(docs[i]["question"], -1.0), s)
-    if not best:
-        return ans
-    top_q = max(best, key=lambda q: best[q])
-    cur_q = ans["matched_question"]
-    if top_q == cur_q or best[top_q] < best.get(cur_q, -1.0) + INTENT_RERANK_MARGIN:
-        return ans
-    row = by_q[top_q]
-    new: JsonDict = {**ans, "answer": row.get("answer", ""), "matched_question": top_q,
-           "focus_reason": f"intent_semantic_rerank:{ans.get('intent')}", "rerank_score": round(best[top_q], 4)}
-    new["answer"] = expand_focused_answer(place, question, new)
-    return new
-
-
-_OVERVIEW_RE = re.compile(
-    r"\bke (so|qua|so qua|cho \w+ nghe|ve)\b"
-    r"|\bgioi thieu\b"
-    r"|\bcho \w+ biet (ve|them|so|chut|mot chut|thong tin)\b"
-    r"|\btong quan\b"
-    r"|\bthong tin (ve|chung|co ban|tong quat)\b"
-    r"|\bco gi (dac biet|noi bat|hay|thu vi|dang chu y)\b"
-    r"|\b(noi|cho|dia diem|cong trinh) (nay|nay la) (la )?(gi|nao|noi nao|cho nao)\b"
-    r"|\bday la (dau|gi|noi nao|cho nao)\b"
-)
-
-
-_OVERVIEW_QUALIFIER_RE = re.compile(
-    r"\b(dip|mua|buoi|sang som|ban dem|cuoi tuan|cuoi nam|dau nam|ngay le|le hoi|tet|giang sinh"
-    r"|trung thu|nam nay|gan day|hom nay)\b"
-)
-
-
-def is_overview_question(question: str) -> bool:
-    q = normalize_text(question)
-    return bool(_OVERVIEW_RE.search(q)) and not _OVERVIEW_QUALIFIER_RE.search(q)
-
-
-def local_date_answer(place: JsonDict, asked: tuple[str, tuple[int, int] | None]) -> JsonDict | None:
-    cands: list[tuple[int, int, str, str | None]] = []
-    for qa in QA_DATA:
-        if qa.get("landmark") != place.get("landmark"):
-            continue
-        answer = str(qa.get("answer") or "")
-        if mentions_asked_date(answer, asked):
-            cands.append((3, len(answer), answer, qa.get("question")))
-        elif mentions_asked_date(qa.get("question"), asked):
-            cands.append((1, len(answer), answer, qa.get("question")))
-    described = [s.strip() for s in re.split(r"(?<=[.!?])\s+", str(place.get("description") or ""))
-                 if mentions_asked_date(s, asked)]
-    cands += [(2, len(s), s, None) for s in described]
-    if not cands:
-        return None
-    _, _, text, matched = max(cands, key=lambda c: (c[0], c[1]))
-    extra = next((s for s in described if s != text and s not in text), None)
-    if matched is not None and extra:
-        text = f"{text.rstrip()} {extra}"
-    return {"answer": text, "answer_source": "local_date_match", "matched_question": matched,
-            "focus_reason": "asked_date_local"}
-
-
-_MEASURE_IN_DESCRIPTION = {
-    "floor_count": re.compile(r"\b\d+\s*tầng\b"),
-    "height": re.compile(r"\bcao\b[^.;]{0,30}?\d+(?:[,.]\d+)?\s*(?:m|mét)\b"),
-    "length": re.compile(r"\bdài\b[^.;]{0,30}?\d+(?:[,.]\d+)?\s*(?:m|mét|km)\b"),
-}
-_MEASURE_IN_ANSWER = {
-    "floor_count": re.compile(r"\b\d+\s*tầng\b"),
-    "height": re.compile(r"\b\d+(?:[,.]\d+)?\s*(?:m|mét)\b"),
-    "length": re.compile(r"\b\d+(?:[,.]\d+)?\s*(?:m|mét|km)\b"),
-}
-
-
-def local_measure_answer(place: JsonDict, intent: str | None) -> JsonDict | None:
-    pattern = _MEASURE_IN_DESCRIPTION.get(intent or "")
-    if pattern is None:
-        return None
-    for sentence in re.split(r"(?<=[.!?])\s+", str(place.get("description") or "")):
-        if pattern.search(sentence):
-            return {"answer": sentence.strip(), "answer_source": "local_description", "matched_question": None,
-                    "focus_reason": "measure_from_description"}
-    return None
-
-
-def answer_known_local(place: JsonDict, question: str,
-                       route_info: JsonDict | None = None) -> tuple[JsonDict, str | None]:
-    route_info = route_info or route_question(question)
-    ans = answer_known(place, question, route_info=route_info)
-
-    use_external, external_intent = should_external_fallback(question, ans)
-
-    if is_obviously_off_domain(question):
-        return {
-            "answer": (
-                "Mình đã nhận diện được địa điểm, nhưng câu hỏi này không liên quan "
-                "đến địa điểm hoặc trải nghiệm du lịch. Hãy hỏi về lịch sử, kiến trúc, "
-                "cách tham quan, đường đi, vé, thời gian mở cửa hoặc những điều có thể "
-                "làm tại địa điểm này."
-            ),
-            "answer_source": "out_of_domain",
-            "matched_question": None,
-            "retrieval_score": None,
-            "rerank_score": None,
-            "route": route_info,
-            "intent": "out_of_domain",
-            "evidence": [],
-            "focus_reason": "outside_project_scope",
-        }, None
-
-    if is_realtime_question(question):
-        return {
-            **ans,
-            "answer": (
-                f"Mình đã nhận diện đây là {place['landmark']}, nhưng hệ thống không có dữ liệu "
-                "thời gian thực (lượng khách, thời tiết) nên không trả lời chắc được. Bạn có thể "
-                "xem dự báo thời tiết hoặc bản đồ (mức độ đông đúc) trước khi đi."
-            ),
-            "answer_source": "realtime_unavailable",
-            "matched_question": None,
-            "intent": "realtime",
-            "focus_reason": "no_realtime_data",
-        }, None
-
-    asked = None if detect_practical_intent(question) else asked_date(question)
-    consistent = asked is not None and any(mentions_asked_date(ans.get(k), asked) for k in ("answer", "matched_question"))
-    if asked and ans.get("answer_source") != "fast_exact_qa" and (
-            not consistent or ans.get("answer_source") in {"fast_focus_summary", "fast_no_matching_fact"}):
-        dated = local_date_answer(place, asked)
-        if dated:
-            return {**ans, **dated, "route": route_info}, None
-    if asked and ans.get("answer_source") != "fast_exact_qa" and not consistent:
-        return {**ans, "answer": "", "answer_source": "fast_no_matching_fact", "matched_question": None,
-                "focus_reason": "asked_date_not_in_kb"}, detect_intent(question) or "general"
-
-    if not use_external:
-        return ans, None
-
-    practical = answer_practical_local(place, question, intent=external_intent)
-    if practical:
-        return {
-            **ans, **practical, "route": route_info,
-            "matched_question": None, "focus_reason": "verified_practical_local",
-        }, None
-
-    if external_intent in LOCAL_KB_ABSENT_INTENTS:
-        return ans, external_intent
-
-    if (ans.get("answer_source") == "fast_focus_summary" and place.get("description")
-            and is_overview_question(question)):
-        return {
-            **ans,
-            "answer": place["description"],
-            "answer_source": "local_description",
-            "focus_reason": "local_description",
-        }, None
-
-    semantic = answer_via_semantic_rag(place, question)
-    if semantic and asked and not any(mentions_asked_date(semantic.get(k), asked) for k in ("answer", "matched_question")):
-        semantic = None
-    unit = _MEASURE_IN_ANSWER.get(str(ans.get("intent")))
-    unit_mismatch = bool(semantic and unit and not unit.search(str(semantic.get("answer") or "")))
-    if unit_mismatch:
-        semantic = None
-        if unit and unit.search(str(ans.get("answer") or "")):
-            return ans, None
-    no_fact = ans.get("answer_source") == "fast_no_matching_fact"
-    if no_fact and semantic:
-        sem_intents: set[str] = semantic.get("intents") or set()
-        if (semantic.get("rag_score", 0) < RAG_STRICT_MIN
-                or (ans.get("intent") in RAG_STRICT_INTENTS and ans.get("intent") not in sem_intents
-                    and sem_intents - {"general", "description"})):
-            semantic = None
-    if not semantic and (no_fact or unit_mismatch):
-        measured = local_measure_answer(place, ans.get("intent"))
-        if measured:
-            return {**ans, **measured, "route": route_info}, None
-        return ans, external_intent
-    if semantic:
-        return {
-            **ans,
-            "answer": semantic["answer"],
-            "answer_source": semantic["answer_source"],
-            "matched_question": semantic.get("matched_question"),
-            "rag_score": semantic.get("rag_score"),
-            "intent": external_intent,
-            "focus_reason": "semantic_rag_local",
-        }, None
-
-    return ans, external_intent
 
 def extract_ocr_text(image: Image.Image) -> JsonDict:
     if not ENABLE_OCR:
@@ -965,7 +214,7 @@ def extract_gps(image: Image.Image) -> dict[str, float] | None:
         def rat(x: Any) -> float:
             try:
                 return float(x)
-            except Exception:
+            except (TypeError, ValueError):
                 return float(x.numerator) / float(x.denominator)
 
         def dms(value: Any) -> float:
@@ -1013,7 +262,7 @@ def reverse_geocode(gps: dict[str, float] | None) -> JsonDict | None:
             "name": data.get("name", ""),
             "type": data.get("type", ""),
         }
-    except Exception:
+    except (requests.RequestException, ValueError):
         return None
 
 
@@ -1024,7 +273,7 @@ def _log_unknown(record: dict[str, Any]) -> None:
         UNKNOWN_LOG_PATH.parent.mkdir(parents=True, exist_ok=True)
         with open(UNKNOWN_LOG_PATH, "a", encoding="utf-8") as f:
             f.write(json.dumps(record, ensure_ascii=False) + "\n")
-    except Exception:
+    except (OSError, TypeError, ValueError):
         pass
 
 
@@ -1116,6 +365,7 @@ def analyze(image: Image.Image, question: str, defer_open_world: bool = False) -
     qa_seconds = 0.0
     ans: JsonDict
     payload: JsonDict
+    english = is_english_question(question)
 
     if not recognition["known"]:
         ocr = extract_ocr_text(image)
@@ -1143,9 +393,12 @@ def analyze(image: Image.Image, question: str, defer_open_world: bool = False) -
         lid = recognition["topk"][0]["id"]
         place = LANDMARK_BY_ID[lid]
         t_qa = time.perf_counter()
-        route_info = route_question(question)
+        route_info = {"route": "english", "intent": None} if english else route_question(question)
         visual_result = answer_visual(view, question) if route_info.get("route") == "visual" else None
-        if route_info.get("route") == "visual":
+        if english:
+            ans = answer_english(place, question)
+            route_info = ans["route"]
+        elif route_info.get("route") == "visual":
             if visual_result:
                 ans = {
                     "answer": visual_result["answer"],
@@ -1240,7 +493,10 @@ def analyze(image: Image.Image, question: str, defer_open_world: bool = False) -
                         }
         if recognition.get("method") == "question_mention":
             img: JsonDict = recognition.get("image_decision") or {}
-            if img.get("known"):
+            if english:
+                top: JsonDict | None = LANDMARK_BY_ID.get(cast(str, img.get("top1"))) if img.get("known") else None
+                note = mention_note(place, display_name(top) if top else None)
+            elif img.get("known"):
                 other = LANDMARK_BY_ID.get(cast(str, img.get("top1")), {}).get("landmark", "")
                 note = (f"(Ảnh giống {other} nhất, nhưng câu hỏi nêu tên {place['landmark']} và ảnh cũng "
                         f"khá giống nơi này, nên mình trả lời về {place['landmark']}.) ")
@@ -1293,6 +549,9 @@ def analyze(image: Image.Image, question: str, defer_open_world: bool = False) -
                                + ". Nếu đúng là một trong các địa danh này, bấm vào tên bên dưới (hoặc gõ "
                                  "tên vào câu hỏi) để hỏi lại, hoặc thử ảnh chụp rõ mặt tiền / toàn cảnh hơn.")
         answer = fields.pop("answer") + (f"\n\n{suggestion_text}" if suggestion_text else "")
+        if english:
+            en_answer, suggestion_text = unknown_message(len(LANDMARKS), suggestions)
+            answer = en_answer + (f"\n\n{suggestion_text}" if suggestion_text else "")
 
         payload = {
             "known": False,
@@ -1334,6 +593,7 @@ def analyze(image: Image.Image, question: str, defer_open_world: bool = False) -
             "external_candidate": fields["external_candidate"],
         })
 
+    payload["answer_language"] = "en" if english else "vi"
     payload["elapsed_seconds"] = round(time.perf_counter() - started, 3)
     payload["timing"] = {
         "cv_seconds": round(cv_seconds, 3),
@@ -1345,4 +605,3 @@ def analyze(image: Image.Image, question: str, defer_open_world: bool = False) -
     payload["vlm_enabled"] = ENABLE_VLM
     payload["external_lookup_enabled"] = ALLOW_EXTERNAL_LOOKUP
     return payload
-

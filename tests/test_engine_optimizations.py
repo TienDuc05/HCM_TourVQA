@@ -7,6 +7,7 @@ import numpy as np
 from PIL import Image
 
 from hcm_tourvqa import ai_engine as engine
+from hcm_tourvqa import image_recognition as recog
 from hcm_tourvqa import open_world_engine as ow
 from hcm_tourvqa import web_app as web
 from hcm_tourvqa import visual_qa as visual
@@ -18,12 +19,12 @@ class RecognitionCacheTests(unittest.TestCase):
         self.addCleanup(engine.clear_recognition_cache)
         self.stack = ExitStack()
         self.addCleanup(self.stack.close)
-        self.stack.enter_context(patch.object(engine, "RECOGNITION_CACHE_SIZE", 64))
-        self.stack.enter_context(patch.object(engine, "RECOGNITION_CACHE_TTL", 300.0))
-        self.index = self.stack.enter_context(patch.object(engine, "load_image_index", return_value=None))
+        self.stack.enter_context(patch.object(recog, "RECOGNITION_CACHE_SIZE", 64))
+        self.stack.enter_context(patch.object(recog, "RECOGNITION_CACHE_TTL", 300.0))
+        self.index = self.stack.enter_context(patch.object(recog, "load_image_index", return_value=None))
         self.clock = self.stack.enter_context(patch.object(engine.time, "monotonic", return_value=100.0))
         self.extract = self.stack.enter_context(patch.object(
-            engine, "recognition_features", side_effect=lambda image: {
+            recog, "recognition_features", side_effect=lambda image: {
                 "z": np.array([0.3, 0.1]), "sims": np.array([0.6, 0.2])}))
 
     def image(self, value=0):
@@ -49,7 +50,7 @@ class RecognitionCacheTests(unittest.TestCase):
         self.assertEqual(self.extract.call_count, 3)
 
     def test_cache_respects_limit_and_evicts_least_recently_used_image(self):
-        with patch.object(engine, "RECOGNITION_CACHE_SIZE", 2):
+        with patch.object(recog, "RECOGNITION_CACHE_SIZE", 2):
             engine.cached_recognition_features(self.image(1))
             engine.cached_recognition_features(self.image(2))
             engine.cached_recognition_features(self.image(1))
@@ -74,13 +75,13 @@ class RecognitionCacheTests(unittest.TestCase):
         self.index.return_value = object()
         engine.cached_recognition_features(self.image())
         self.assertEqual(self.extract.call_count, 2)
-        with patch.object(engine, "RETRIEVAL_MODEL_ID", "changed/model"):
+        with patch.object(recog, "RETRIEVAL_MODEL_ID", "changed/model"):
             engine.cached_recognition_features(self.image())
         self.assertEqual(self.extract.call_count, 3)
 
     def test_disabled_cache_never_retains_features(self):
         for attribute in ("RECOGNITION_CACHE_SIZE", "RECOGNITION_CACHE_TTL"):
-            with patch.object(engine, attribute, 0):
+            with patch.object(recog, attribute, 0):
                 engine.cached_recognition_features(self.image())
                 engine.cached_recognition_features(self.image())
                 self.assertEqual(engine.recognition_cache_info()["size"], 0)
@@ -92,7 +93,7 @@ class RecognitionCacheTests(unittest.TestCase):
         self.extract.side_effect = lambda image: {"z": z.copy(), "sims": None}
         thresholds = {**engine.RECOG_THRESHOLDS, "zero_shot_score": 0.245,
                       "zero_shot_margin": 0.01}
-        with patch.object(engine, "RECOG_THRESHOLDS", thresholds):
+        with patch.object(recog, "RECOG_THRESHOLDS", thresholds):
             first = engine.recognize_open_set(self.image())
             self.assertTrue(first["known"])
             thresholds["zero_shot_score"] = 0.31
@@ -106,7 +107,7 @@ class RecognitionCacheTests(unittest.TestCase):
         self.extract.side_effect = lambda image: {"z": z.copy(), "sims": None}
         thresholds = {**engine.RECOG_THRESHOLDS, "zero_shot_score": 0.2,
                       "zero_shot_margin": 0.005}
-        with patch.object(engine, "RECOG_THRESHOLDS", thresholds):
+        with patch.object(recog, "RECOG_THRESHOLDS", thresholds):
             baseline = engine.recognize_open_set(self.image())
             mentioned = engine.apply_question_mention(baseline, engine.LANDMARKS[1]["landmark"])
             next_question = engine.recognize_open_set(self.image())

@@ -1,6 +1,6 @@
 {
-  "version": "V5.39",
-  "measured_at": "2026-11-03T23:01:20",
+  "version": "V5.49",
+  "measured_at": "2026-11-28T14:35:48",
   "folder": "D:\\DACNTT\\project_WEB_50_LANDMARKS_V5_6_FIXED\\vqa_dataset\\data\\new_test",
   "thresholds_source": "calibrated",
   "images": 79,
@@ -9,48 +9,48 @@
   "known_classes": 33,
   "unknown_images": 0,
   "auto_correct": {
-    "k": 50,
+    "k": 49,
     "n": 79,
-    "rate": 0.6329,
+    "rate": 0.6203,
     "ci95": [
-      0.5228,
-      0.7307
+      0.51,
+      0.7193
     ]
   },
   "wrong_landmark": {
-    "k": 8,
+    "k": 3,
     "n": 79,
-    "rate": 0.1013,
+    "rate": 0.038,
     "ci95": [
-      0.0522,
-      0.1873
+      0.013,
+      0.1058
     ]
   },
   "rejected": {
-    "k": 21,
+    "k": 27,
     "n": 79,
-    "rate": 0.2658,
+    "rate": 0.3418,
     "ci95": [
-      0.1809,
-      0.3724
+      0.2467,
+      0.4515
     ]
   },
   "auto_or_in_5_suggestions": {
-    "k": 68,
+    "k": 71,
     "n": 79,
-    "rate": 0.8608,
+    "rate": 0.8987,
     "ci95": [
-      0.7676,
-      0.9204
+      0.8127,
+      0.9478
     ]
   },
   "top5": {
-    "k": 75,
+    "k": 73,
     "n": 79,
-    "rate": 0.9494,
+    "rate": 0.9241,
     "ci95": [
-      0.8769,
-      0.9801
+      0.844,
+      0.9647
     ]
   },
   "unknown_false_accept": {
@@ -65,41 +65,41 @@
   "by_source": {
     "official_site": {
       "auto_correct": {
-        "k": 5,
+        "k": 6,
         "n": 12,
-        "rate": 0.4167,
+        "rate": 0.5,
         "ci95": [
-          0.1933,
-          0.6805
+          0.2538,
+          0.7462
         ]
       },
       "wrong_landmark": {
-        "k": 1,
+        "k": 0,
         "n": 12,
-        "rate": 0.0833,
+        "rate": 0.0,
         "ci95": [
-          0.0149,
-          0.3539
+          0.0,
+          0.2425
         ]
       }
     },
     "openverse_flickr": {
       "auto_correct": {
-        "k": 45,
+        "k": 43,
         "n": 67,
-        "rate": 0.6716,
+        "rate": 0.6418,
         "ci95": [
-          0.5526,
-          0.7721
+          0.5222,
+          0.746
         ]
       },
       "wrong_landmark": {
-        "k": 7,
+        "k": 3,
         "n": 67,
-        "rate": 0.1045,
+        "rate": 0.0448,
         "ci95": [
-          0.0515,
-          0.2003
+          0.0153,
+          0.1236
         ]
       }
     }
@@ -133,12 +133,12 @@
     "buudien": {
       "landmark": "Bưu điện trung tâm Sài Gòn",
       "n": 3,
-      "auto_correct": 2
+      "auto_correct": 3
     },
     "caubason": {
       "landmark": "Cầu Ba Son",
       "n": 1,
-      "auto_correct": 1
+      "auto_correct": 0
     },
     "causanhsao": {
       "landmark": "Cầu Ánh Sao",
@@ -148,7 +148,7 @@
     "chobenthanh": {
       "landmark": "Chợ Bến Thành",
       "n": 2,
-      "auto_correct": 2
+      "auto_correct": 1
     },
     "chobinhtay": {
       "landmark": "Chợ Bình Tây",
@@ -158,7 +158,7 @@
     "chuagiaclam": {
       "landmark": "Chùa Giác Lâm",
       "n": 2,
-      "auto_correct": 1
+      "auto_correct": 0
     },
     "chuangochoang": {
       "landmark": "Chùa Ngọc Hoàng",
@@ -183,7 +183,7 @@
     "diadaocuchi": {
       "landmark": "Địa đạo Củ Chi",
       "n": 2,
-      "auto_correct": 2
+      "auto_correct": 1
     },
     "dinhdoclap": {
       "landmark": "Dinh Độc Lập",
@@ -218,7 +218,7 @@
     "khachsancontinental": {
       "landmark": "Khách sạn Continental",
       "n": 3,
-      "auto_correct": 1
+      "auto_correct": 2
     },
     "khachsanrex": {
       "landmark": "Khách sạn Rex",
@@ -253,7 +253,7 @@
     "rungsaccangio": {
       "landmark": "Rừng Sác Cần Giờ",
       "n": 2,
-      "auto_correct": 1
+      "auto_correct": 2
     },
     "suoitien": {
       "landmark": "Khu du lịch Suối Tiên",
@@ -300,7 +300,13 @@
     "chuagiacvien",
     "congvienlethirieng",
     "chuaphungson",
-    "hoiquannhiphu"
+    "hoiquannhiphu",
+    "metroso1",
+    "phobuivien",
+    "baotangchiendich",
+    "saigontimessquare",
+    "truonglequydon",
+    "khachsangrand"
   ],
   "rows": [
     {
@@ -310,13 +316,13 @@
       "pred": "baotanglichsu",
       "top5": [
         "baotanglichsu",
-        "buudien",
         "chobenthanh",
-        "dinhdoclap",
-        "langongbachieu"
+        "buudien",
+        "baotangtphcm",
+        "chobinhtay"
       ],
-      "score": 0.9411,
-      "margin": 0.1576,
+      "score": 0.9973,
+      "margin": 0.1778,
       "duplicate_of": null
     },
     {
@@ -327,12 +333,12 @@
       "top5": [
         "baotanglichsu",
         "chuagiacvien",
+        "chuagiaclam",
         "langongbachieu",
-        "chobinhtay",
-        "chuaxaloi"
+        "chobinhtay"
       ],
-      "score": 1.1242,
-      "margin": 0.2949,
+      "score": 1.1381,
+      "margin": 0.2984,
       "duplicate_of": null
     },
     {
@@ -342,13 +348,13 @@
       "pred": "baotangmythuat",
       "top5": [
         "baotangmythuat",
+        "baotanglichsu",
         "baotangtphcm",
-        "khachsanrex",
-        "khachsancontinental",
-        "baotanglichsu"
+        "nhahat",
+        "khachsanrex"
       ],
-      "score": 0.9728,
-      "margin": 0.1541,
+      "score": 0.9566,
+      "margin": 0.1605,
       "duplicate_of": null
     },
     {
@@ -359,28 +365,28 @@
       "top5": [
         "baotangmythuat",
         "baotanglichsu",
-        "baotangphununambo",
+        "buudien",
         "baotangtphcm",
-        "bennharong"
+        "baotangphununambo"
       ],
-      "score": 1.1844,
-      "margin": 0.3188,
+      "score": 1.2418,
+      "margin": 0.3985,
       "duplicate_of": null
     },
     {
       "file": "vqa_dataset/data/new_test/baotangmythuat/ov_b707d79a-523.jpg",
       "label": "baotangmythuat",
       "known": false,
-      "pred": "baotangtphcm",
+      "pred": "baotangmythuat",
       "top5": [
-        "baotangtphcm",
-        "baotangphununambo",
         "baotangmythuat",
+        "baotangtphcm",
+        "baotanglichsu",
         "dinhdoclap",
-        "baotangaodai"
+        "baotangphununambo"
       ],
-      "score": 0.7,
-      "margin": 0.0158,
+      "score": 0.7154,
+      "margin": 0.0148,
       "duplicate_of": null
     },
     {
@@ -392,11 +398,11 @@
         "baotangtonducthang",
         "baotangchungtich",
         "dinhdoclap",
-        "gasaigon",
-        "khachsanrex"
+        "baotangchiendich",
+        "bennharong"
       ],
-      "score": 1.1869,
-      "margin": 0.298,
+      "score": 1.1569,
+      "margin": 0.2451,
       "duplicate_of": null
     },
     {
@@ -407,12 +413,12 @@
       "top5": [
         "baotangtonducthang",
         "baotangchungtich",
-        "bitexco",
-        "khachsanrex",
-        "gasaigon"
+        "hobannguyet",
+        "dinhdoclap",
+        "metroso1"
       ],
-      "score": 1.1084,
-      "margin": 0.2757,
+      "score": 1.0797,
+      "margin": 0.239,
       "duplicate_of": null
     },
     {
@@ -423,12 +429,12 @@
       "top5": [
         "baotangtonducthang",
         "baotangchungtich",
-        "khachsanrex",
-        "bitexco",
-        "dinhdoclap"
+        "hobannguyet",
+        "dinhdoclap",
+        "metroso1"
       ],
-      "score": 1.1137,
-      "margin": 0.2383,
+      "score": 1.1023,
+      "margin": 0.2104,
       "duplicate_of": null
     },
     {
@@ -439,12 +445,12 @@
       "top5": [
         "baotangtphcm",
         "nhahat",
+        "baotangmythuat",
         "baotanglichsu",
-        "bennharong",
-        "baotangmythuat"
+        "truonglequydon"
       ],
-      "score": 1.0712,
-      "margin": 0.1823,
+      "score": 1.2224,
+      "margin": 0.3941,
       "duplicate_of": null
     },
     {
@@ -454,13 +460,13 @@
       "pred": "baotangtphcm",
       "top5": [
         "baotangtphcm",
+        "baotangchiendich",
         "dinhdoclap",
         "baotangchungtich",
-        "khachsanrex",
-        "baotanglichsu"
+        "baotangmythuat"
       ],
-      "score": 0.9309,
-      "margin": 0.0801,
+      "score": 1.0522,
+      "margin": 0.2505,
       "duplicate_of": null
     },
     {
@@ -471,12 +477,12 @@
       "top5": [
         "baotangtphcm",
         "baotangmythuat",
-        "nhahat",
-        "baotangphununambo",
-        "dinhdoclap"
+        "trusoubndtphcm",
+        "dinhdoclap",
+        "nhahat"
       ],
-      "score": 0.9862,
-      "margin": 0.2412,
+      "score": 1.0324,
+      "margin": 0.1607,
       "duplicate_of": null
     },
     {
@@ -487,12 +493,12 @@
       "top5": [
         "bitexco",
         "landmark81",
-        "khachsancaravelle",
-        "caubason",
-        "congvienthuthiem"
+        "benbachdang",
+        "saigontimessquare",
+        "caubason"
       ],
-      "score": 1.1435,
-      "margin": 0.3576,
+      "score": 1.1634,
+      "margin": 0.3761,
       "duplicate_of": null
     },
     {
@@ -503,12 +509,12 @@
       "top5": [
         "bitexco",
         "landmark81",
-        "khachsancaravelle",
         "benbachdang",
-        "caubason"
+        "saigontimessquare",
+        "congvienthuthiem"
       ],
-      "score": 1.1299,
-      "margin": 0.244,
+      "score": 1.1587,
+      "margin": 0.2999,
       "duplicate_of": null
     },
     {
@@ -518,29 +524,29 @@
       "pred": "bitexco",
       "top5": [
         "bitexco",
-        "baotangtonducthang",
-        "khachsanrex",
-        "khachsancaravelle",
-        "khachsancontinental"
+        "landmark81",
+        "benbachdang",
+        "saigontimessquare",
+        "baotangtonducthang"
       ],
-      "score": 1.0347,
-      "margin": 0.2642,
+      "score": 1.0527,
+      "margin": 0.2837,
       "duplicate_of": null
     },
     {
       "file": "vqa_dataset/data/new_test/buudien/ov_4bb06af1-848.jpg",
       "label": "buudien",
-      "known": false,
+      "known": true,
       "pred": "buudien",
       "top5": [
         "buudien",
         "nhahat",
-        "baotangtphcm",
         "baotangmythuat",
-        "nhatho"
+        "baotangtphcm",
+        "khachsancontinental"
       ],
-      "score": 0.7548,
-      "margin": 0.0096,
+      "score": 0.9146,
+      "margin": 0.1354,
       "duplicate_of": null
     },
     {
@@ -550,13 +556,13 @@
       "pred": "buudien",
       "top5": [
         "buudien",
-        "chobinhtay",
         "chobenthanh",
-        "baotangmythuat",
-        "nhatho"
+        "nhahat",
+        "chobinhtay",
+        "thaocamvien"
       ],
-      "score": 1.1732,
-      "margin": 0.4481,
+      "score": 1.2061,
+      "margin": 0.383,
       "duplicate_of": null
     },
     {
@@ -567,28 +573,28 @@
       "top5": [
         "buudien",
         "trusoubndtphcm",
-        "bennharong",
+        "nhahat",
         "baotangmythuat",
-        "nhahat"
+        "nhatho"
       ],
-      "score": 1.0698,
-      "margin": 0.1833,
+      "score": 1.0945,
+      "margin": 0.2317,
       "duplicate_of": null
     },
     {
       "file": "vqa_dataset/data/new_test/caubason/ov_b5a9dc7f-371.jpg",
       "label": "caubason",
-      "known": true,
+      "known": false,
       "pred": "caubason",
       "top5": [
         "caubason",
-        "caumong",
+        "metroso1",
         "causanhsao",
         "hoconrua",
-        "diadaocuchi"
+        "hobannguyet"
       ],
-      "score": 0.8633,
-      "margin": 0.1393,
+      "score": 0.8666,
+      "margin": 0.0017,
       "duplicate_of": null
     },
     {
@@ -599,12 +605,12 @@
       "top5": [
         "hobannguyet",
         "congvienthuthiem",
+        "landmark81",
         "kenhnhieuloc",
-        "caumong",
-        "landmark81"
+        "caumong"
       ],
-      "score": 0.9988,
-      "margin": 0.0913,
+      "score": 1.03,
+      "margin": 0.1659,
       "duplicate_of": null
     },
     {
@@ -614,45 +620,45 @@
       "pred": "causanhsao",
       "top5": [
         "causanhsao",
+        "kenhnhieuloc",
         "caumong",
         "caubason",
-        "kenhnhieuloc",
-        "damsen"
+        "benbachdang"
       ],
-      "score": 0.7321,
-      "margin": 0.04,
+      "score": 0.6793,
+      "margin": 0.0329,
       "duplicate_of": null
     },
     {
       "file": "vqa_dataset/data/new_test/causanhsao/ov_ab48aec4-e64.jpg",
       "label": "causanhsao",
       "known": false,
-      "pred": "kenhnhieuloc",
+      "pred": "hobannguyet",
       "top5": [
-        "kenhnhieuloc",
+        "hobannguyet",
         "causanhsao",
-        "benbachdang",
-        "caubason",
-        "hobannguyet"
+        "nguyenhue",
+        "kenhnhieuloc",
+        "caumong"
       ],
-      "score": 0.7642,
-      "margin": 0.0257,
+      "score": 0.6796,
+      "margin": 0.0051,
       "duplicate_of": null
     },
     {
       "file": "vqa_dataset/data/new_test/chobenthanh/ov_883d2162-276.jpg",
       "label": "chobenthanh",
-      "known": true,
+      "known": false,
       "pred": "chobenthanh",
       "top5": [
         "chobenthanh",
         "chobinhtay",
-        "thaocamvien",
         "buudien",
-        "pholongden"
+        "phodongy",
+        "phobuivien"
       ],
-      "score": 0.9982,
-      "margin": 0.1033,
+      "score": 1.0118,
+      "margin": 0.0619,
       "duplicate_of": null
     },
     {
@@ -663,12 +669,12 @@
       "top5": [
         "chobenthanh",
         "chobinhtay",
-        "khachsancontinental",
         "buudien",
-        "gasaigon"
+        "baotanglichsu",
+        "chotandinh"
       ],
-      "score": 0.9882,
-      "margin": 0.1912,
+      "score": 1.0358,
+      "margin": 0.1953,
       "duplicate_of": null
     },
     {
@@ -678,45 +684,45 @@
       "pred": "chobinhtay",
       "top5": [
         "chobinhtay",
-        "chotandinh",
         "chobenthanh",
-        "dentranhungdao",
-        "suoitien"
+        "suoitien",
+        "chuagiaclam",
+        "dentranhungdao"
       ],
-      "score": 1.1439,
-      "margin": 0.3343,
+      "score": 1.1704,
+      "margin": 0.3366,
       "duplicate_of": null
     },
     {
       "file": "vqa_dataset/data/new_test/chuagiaclam/ov_433670ae-0b8.jpg",
       "label": "chuagiaclam",
-      "known": true,
+      "known": false,
       "pred": "chuagiaclam",
       "top5": [
         "chuagiaclam",
         "chuaphungson",
         "chuagiacvien",
         "chuaxaloi",
-        "chuangochoang"
+        "denmariamman"
       ],
-      "score": 1.0926,
-      "margin": 0.1011,
+      "score": 1.0619,
+      "margin": 0.0737,
       "duplicate_of": null
     },
     {
       "file": "vqa_dataset/data/new_test/chuagiaclam/ov_481ac835-653.jpg",
       "label": "chuagiaclam",
       "known": false,
-      "pred": "chuabathienhau",
+      "pred": "chuagiaclam",
       "top5": [
+        "chuagiaclam",
         "chuabathienhau",
-        "hoiquannhiphu",
         "chuangochoang",
-        "hoiquanonlang",
-        "chuagiaclam"
+        "chobenthanh",
+        "vietnamquoctu"
       ],
-      "score": 0.9242,
-      "margin": 0.0298,
+      "score": 0.9641,
+      "margin": 0.0216,
       "duplicate_of": null
     },
     {
@@ -728,27 +734,27 @@
         "chuangochoang",
         "hoiquannhiphu",
         "hoiquanonlang",
-        "hoiquannghiaan",
-        "dentranhungdao"
+        "chuabathienhau",
+        "hoiquannghiaan"
       ],
-      "score": 1.2147,
-      "margin": 0.245,
+      "score": 1.2354,
+      "margin": 0.3185,
       "duplicate_of": null
     },
     {
       "file": "vqa_dataset/data/new_test/chuavinhnghiem/ov_9cbdbc66-fd5.jpg",
       "label": "chuavinhnghiem",
       "known": false,
-      "pred": "phodongy",
+      "pred": "chobinhtay",
       "top5": [
+        "chobinhtay",
+        "metroso1",
         "phodongy",
-        "baotangtonducthang",
-        "chotandinh",
-        "suoitien",
-        "chobinhtay"
+        "chobenthanh",
+        "suoitien"
       ],
-      "score": 0.7104,
-      "margin": 0.0296,
+      "score": 0.7175,
+      "margin": 0.0068,
       "duplicate_of": null
     },
     {
@@ -760,27 +766,27 @@
         "chuavinhnghiem",
         "vietnamquoctu",
         "chuagiaclam",
-        "kenhnhieuloc",
-        "chuaxaloi"
+        "hoiquanonlang",
+        "namthiennhattru"
       ],
-      "score": 1.0895,
-      "margin": 0.1363,
+      "score": 1.0944,
+      "margin": 0.1024,
       "duplicate_of": null
     },
     {
       "file": "vqa_dataset/data/new_test/congvientaodan/ov_94b74331-662.jpg",
       "label": "congvientaodan",
-      "known": true,
+      "known": false,
       "pred": "thaocamvien",
       "top5": [
         "thaocamvien",
         "congvientaodan",
         "congvienlethirieng",
-        "chuagiacvien",
-        "hoconrua"
+        "damsen",
+        "chuagiacvien"
       ],
-      "score": 0.9419,
-      "margin": 0.0849,
+      "score": 0.9159,
+      "margin": 0.0798,
       "duplicate_of": null
     },
     {
@@ -793,10 +799,10 @@
         "damsen",
         "thaocamvien",
         "congvienlethirieng",
-        "congvientaodan"
+        "hoconrua"
       ],
-      "score": 0.6939,
-      "margin": 0.0285,
+      "score": 0.6978,
+      "margin": 0.0006,
       "duplicate_of": null
     },
     {
@@ -807,28 +813,28 @@
       "top5": [
         "suoitien",
         "damsen",
-        "congvienlethirieng",
         "thaocamvien",
-        "hoconrua"
+        "congvienlethirieng",
+        "dentranhungdao"
       ],
-      "score": 0.8149,
-      "margin": 0.0129,
+      "score": 0.8629,
+      "margin": 0.0026,
       "duplicate_of": null
     },
     {
       "file": "vqa_dataset/data/new_test/damsen/ov_082efd50-830.jpg",
       "label": "damsen",
       "known": false,
-      "pred": "congvientaodan",
+      "pred": "damsen",
       "top5": [
-        "congvientaodan",
-        "congvienlethirieng",
+        "damsen",
         "suoitien",
-        "thaocamvien",
-        "damsen"
+        "congvienlethirieng",
+        "congvientaodan",
+        "thaocamvien"
       ],
-      "score": 0.9031,
-      "margin": 0.0219,
+      "score": 0.8589,
+      "margin": 0.0009,
       "duplicate_of": null
     },
     {
@@ -839,28 +845,28 @@
       "top5": [
         "diadaocuchi",
         "rungsaccangio",
+        "congvienlethirieng",
         "thaocamvien",
-        "suoitien",
-        "congvienlethirieng"
+        "congvientaodan"
       ],
-      "score": 1.0775,
-      "margin": 0.2338,
+      "score": 1.1068,
+      "margin": 0.3666,
       "duplicate_of": null
     },
     {
       "file": "vqa_dataset/data/new_test/diadaocuchi/ov_a9aaf206-5c6.jpg",
       "label": "diadaocuchi",
-      "known": true,
+      "known": false,
       "pred": "diadaocuchi",
       "top5": [
         "diadaocuchi",
+        "baotangchiendich",
         "baotangchungtich",
         "rungsaccangio",
-        "suoitien",
         "congvienlethirieng"
       ],
-      "score": 1.0631,
-      "margin": 0.1608,
+      "score": 1.0355,
+      "margin": 0.079,
       "duplicate_of": null
     },
     {
@@ -870,13 +876,13 @@
       "pred": "dinhdoclap",
       "top5": [
         "dinhdoclap",
-        "khachsanrex",
-        "khachsancontinental",
+        "baotangmythuat",
+        "baotanglichsu",
         "baotangaodai",
-        "dentranhungdao"
+        "khachsanrex"
       ],
-      "score": 0.932,
-      "margin": 0.2467,
+      "score": 1.0103,
+      "margin": 0.3208,
       "duplicate_of": null
     },
     {
@@ -888,11 +894,11 @@
         "dinhdoclap",
         "khachsanrex",
         "hobannguyet",
-        "khachsancontinental",
-        "baotangtonducthang"
+        "baotangtonducthang",
+        "bennharong"
       ],
-      "score": 1.2097,
-      "margin": 0.3535,
+      "score": 1.2368,
+      "margin": 0.4185,
       "duplicate_of": null
     },
     {
@@ -903,12 +909,12 @@
       "top5": [
         "gasaigon",
         "chobenthanh",
+        "metroso1",
         "baotangchungtich",
-        "baotangtonducthang",
-        "chotandinh"
+        "benbachdang"
       ],
-      "score": 1.0934,
-      "margin": 0.2947,
+      "score": 1.1279,
+      "margin": 0.3181,
       "duplicate_of": null
     },
     {
@@ -918,13 +924,13 @@
       "pred": "gasaigon",
       "top5": [
         "gasaigon",
+        "metroso1",
         "baotangchungtich",
-        "khachsanrex",
-        "dinhdoclap",
-        "baotangtonducthang"
+        "damsen",
+        "dinhdoclap"
       ],
-      "score": 1.0821,
-      "margin": 0.2337,
+      "score": 1.1297,
+      "margin": 0.3151,
       "duplicate_of": null
     },
     {
@@ -934,29 +940,29 @@
       "pred": "gasaigon",
       "top5": [
         "gasaigon",
-        "khachsancontinental",
-        "kenhnhieuloc",
+        "metroso1",
+        "baotangchungtich",
         "caumong",
-        "baotangchungtich"
+        "baotangchiendich"
       ],
-      "score": 0.9254,
-      "margin": 0.3383,
+      "score": 0.9273,
+      "margin": 0.2319,
       "duplicate_of": null
     },
     {
       "file": "vqa_dataset/data/new_test/hoconrua/ov_5d756f21-c99.jpg",
       "label": "hoconrua",
       "known": false,
-      "pred": "congvientaodan",
+      "pred": "hoconrua",
       "top5": [
-        "congvientaodan",
         "hoconrua",
-        "thaocamvien",
+        "congvientaodan",
         "congvienlethirieng",
+        "thaocamvien",
         "congviengiadinh"
       ],
-      "score": 0.9844,
-      "margin": 0.0204,
+      "score": 0.9695,
+      "margin": 0.0063,
       "duplicate_of": null
     },
     {
@@ -966,13 +972,13 @@
       "pred": "nguyenhue",
       "top5": [
         "nguyenhue",
+        "kenhnhieuloc",
         "congvientaodan",
         "hoconrua",
-        "benbachdang",
-        "kenhnhieuloc"
+        "hobannguyet"
       ],
-      "score": 0.893,
-      "margin": 0.0783,
+      "score": 0.8787,
+      "margin": 0.105,
       "duplicate_of": null
     },
     {
@@ -983,12 +989,12 @@
       "top5": [
         "hoiquanonlang",
         "chuangochoang",
+        "dentranhungdao",
         "hoiquannhiphu",
-        "hoiquannghiaan",
-        "dentranhungdao"
+        "chuagiaclam"
       ],
-      "score": 1.0976,
-      "margin": 0.0895,
+      "score": 1.1003,
+      "margin": 0.1703,
       "duplicate_of": null
     },
     {
@@ -999,12 +1005,12 @@
       "top5": [
         "kenhnhieuloc",
         "damsen",
-        "thaocamvien",
         "baotangaodai",
-        "rungsaccangio"
+        "rungsaccangio",
+        "diadaocuchi"
       ],
-      "score": 0.8924,
-      "margin": 0.0326,
+      "score": 0.8829,
+      "margin": 0.0325,
       "duplicate_of": null
     },
     {
@@ -1015,44 +1021,44 @@
       "top5": [
         "kenhnhieuloc",
         "caumong",
-        "causanhsao",
+        "landmark81",
         "benbachdang",
-        "congvienthuthiem"
+        "damsen"
       ],
-      "score": 0.952,
-      "margin": 0.1139,
+      "score": 1.0575,
+      "margin": 0.2294,
       "duplicate_of": null
     },
     {
       "file": "vqa_dataset/data/new_test/khachsancaravelle/os_dec2ea00dba3.jpg",
       "label": "khachsancaravelle",
-      "known": true,
+      "known": false,
       "pred": "landmark81",
       "top5": [
         "landmark81",
         "bitexco",
-        "khachsancaravelle",
-        "khachsanrex",
-        "nguyenhue"
+        "nguyenhue",
+        "saigontimessquare",
+        "benbachdang"
       ],
-      "score": 1.0418,
-      "margin": 0.1592,
+      "score": 0.9701,
+      "margin": 0.0522,
       "duplicate_of": null
     },
     {
       "file": "vqa_dataset/data/new_test/khachsancaravelle/ov_3dc7d769-509.jpg",
       "label": "khachsancaravelle",
       "known": false,
-      "pred": "khachsancontinental",
+      "pred": "nguyenhue",
       "top5": [
+        "nguyenhue",
         "khachsancontinental",
         "khachsanrex",
-        "benbachdang",
-        "nguyenhue",
-        "khachsancaravelle"
+        "khachsangrand",
+        "benbachdang"
       ],
-      "score": 0.8906,
-      "margin": 0.0382,
+      "score": 0.8732,
+      "margin": 0.0218,
       "duplicate_of": null
     },
     {
@@ -1062,29 +1068,29 @@
       "pred": "khachsancaravelle",
       "top5": [
         "khachsancaravelle",
-        "khachsanrex",
-        "khachsancontinental",
         "nguyenhue",
-        "landmark81"
+        "saigontimessquare",
+        "landmark81",
+        "khachsangrand"
       ],
-      "score": 1.093,
-      "margin": 0.2185,
+      "score": 1.0662,
+      "margin": 0.2827,
       "duplicate_of": null
     },
     {
       "file": "vqa_dataset/data/new_test/khachsancontinental/ov_21b3be5f-6f8.jpg",
       "label": "khachsancontinental",
-      "known": false,
+      "known": true,
       "pred": "khachsancontinental",
       "top5": [
         "khachsancontinental",
         "khachsanrex",
-        "nguyenhue",
-        "baotangtphcm",
-        "buudien"
+        "khachsangrand",
+        "phodongy",
+        "nguyenhue"
       ],
-      "score": 1.0067,
-      "margin": 0.0541,
+      "score": 1.0856,
+      "margin": 0.2109,
       "duplicate_of": null
     },
     {
@@ -1094,13 +1100,13 @@
       "pred": "khachsancontinental",
       "top5": [
         "khachsancontinental",
+        "khachsangrand",
         "khachsanrex",
-        "nguyenhue",
-        "khachsancaravelle",
-        "nhahat"
+        "baotangmythuat",
+        "phodongy"
       ],
-      "score": 1.1698,
-      "margin": 0.1699,
+      "score": 1.2166,
+      "margin": 0.3279,
       "duplicate_of": null
     },
     {
@@ -1110,45 +1116,45 @@
       "pred": "khachsancontinental",
       "top5": [
         "khachsancontinental",
-        "nguyenhue",
+        "phobuivien",
         "khachsanrex",
-        "phodongy",
-        "khachsancaravelle"
+        "nguyenhue",
+        "phodongy"
       ],
-      "score": 0.8027,
-      "margin": 0.0248,
+      "score": 0.7894,
+      "margin": 0.062,
       "duplicate_of": null
     },
     {
       "file": "vqa_dataset/data/new_test/khachsanrex/ov_0f7fa1e0-6ea.jpg",
       "label": "khachsanrex",
       "known": false,
-      "pred": "khachsanrex",
+      "pred": "dinhdoclap",
       "top5": [
-        "khachsanrex",
-        "khachsancaravelle",
-        "khachsancontinental",
         "dinhdoclap",
-        "gasaigon"
+        "khachsanrex",
+        "khachsancontinental",
+        "khachsancaravelle",
+        "nguyenhue"
       ],
-      "score": 0.883,
-      "margin": 0.0299,
+      "score": 0.8155,
+      "margin": 0.0221,
       "duplicate_of": null
     },
     {
       "file": "vqa_dataset/data/new_test/khachsanrex/ov_c9c34ac0-188.jpg",
       "label": "khachsanrex",
       "known": false,
-      "pred": "gasaigon",
+      "pred": "benbachdang",
       "top5": [
-        "gasaigon",
-        "chobenthanh",
         "benbachdang",
-        "khachsanrex",
-        "baotangtonducthang"
+        "baotangchiendich",
+        "gasaigon",
+        "baotangchungtich",
+        "chobenthanh"
       ],
-      "score": 0.7747,
-      "margin": 0.0276,
+      "score": 0.7324,
+      "margin": 0.0142,
       "duplicate_of": null
     },
     {
@@ -1158,13 +1164,13 @@
       "pred": "khachsanrex",
       "top5": [
         "khachsanrex",
-        "khachsancontinental",
+        "nguyenhue",
+        "khachsangrand",
         "dinhdoclap",
-        "phodongy",
         "chobenthanh"
       ],
-      "score": 0.9513,
-      "margin": 0.0887,
+      "score": 0.9591,
+      "margin": 0.14,
       "duplicate_of": null
     },
     {
@@ -1176,11 +1182,11 @@
         "landmark81",
         "bitexco",
         "caubason",
-        "nguyenhue",
-        "cotcothungu"
+        "saigontimessquare",
+        "congvienthuthiem"
       ],
-      "score": 1.1183,
-      "margin": 0.2384,
+      "score": 1.2103,
+      "margin": 0.402,
       "duplicate_of": null
     },
     {
@@ -1191,12 +1197,12 @@
       "top5": [
         "landmark81",
         "kenhnhieuloc",
-        "benbachdang",
+        "bitexco",
         "hobannguyet",
-        "bitexco"
+        "benbachdang"
       ],
-      "score": 1.0191,
-      "margin": 0.2189,
+      "score": 1.016,
+      "margin": 0.2298,
       "duplicate_of": null
     },
     {
@@ -1208,27 +1214,27 @@
         "landmark81",
         "bitexco",
         "benbachdang",
-        "kenhnhieuloc",
-        "nguyenhue"
+        "caubason",
+        "saigontimessquare"
       ],
-      "score": 1.1822,
-      "margin": 0.322,
+      "score": 1.1521,
+      "margin": 0.3018,
       "duplicate_of": null
     },
     {
       "file": "vqa_dataset/data/new_test/nguyenhue/ov_5e1833cb-19e.jpg",
       "label": "nguyenhue",
-      "known": true,
+      "known": false,
       "pred": "trusoubndtphcm",
       "top5": [
         "trusoubndtphcm",
         "nguyenhue",
         "nhahat",
         "buudien",
-        "khachsancontinental"
+        "benbachdang"
       ],
-      "score": 1.0165,
-      "margin": 0.0849,
+      "score": 1.0123,
+      "margin": 0.0352,
       "duplicate_of": null
     },
     {
@@ -1239,12 +1245,12 @@
       "top5": [
         "trusoubndtphcm",
         "nguyenhue",
-        "chuabuulong",
-        "khachsancontinental",
-        "chobenthanh"
+        "buudien",
+        "benbachdang",
+        "chuabuulong"
       ],
-      "score": 1.0193,
-      "margin": 0.1211,
+      "score": 1.0611,
+      "margin": 0.1332,
       "duplicate_of": null
     },
     {
@@ -1254,13 +1260,13 @@
       "pred": "nhahat",
       "top5": [
         "nhahat",
-        "trusoubndtphcm",
         "buudien",
+        "trusoubndtphcm",
         "baotangtphcm",
-        "khachsancontinental"
+        "baotangmythuat"
       ],
-      "score": 1.1375,
-      "margin": 0.2215,
+      "score": 1.1806,
+      "margin": 0.2421,
       "duplicate_of": null
     },
     {
@@ -1273,10 +1279,10 @@
         "trusoubndtphcm",
         "baotangtphcm",
         "buudien",
-        "bennharong"
+        "baotangmythuat"
       ],
-      "score": 1.0792,
-      "margin": 0.2456,
+      "score": 1.1101,
+      "margin": 0.228,
       "duplicate_of": null
     },
     {
@@ -1291,8 +1297,8 @@
         "baotangmythuat",
         "baotangtphcm"
       ],
-      "score": 1.1356,
-      "margin": 0.3502,
+      "score": 1.1667,
+      "margin": 0.3496,
       "duplicate_of": null
     },
     {
@@ -1305,10 +1311,10 @@
         "nhathotandinh",
         "nhathochatam",
         "nhathohuyensi",
-        "baotangmythuat"
+        "nhathothuduc"
       ],
-      "score": 1.0419,
-      "margin": 0.1499,
+      "score": 1.0365,
+      "margin": 0.1331,
       "duplicate_of": null
     },
     {
@@ -1319,12 +1325,12 @@
       "top5": [
         "nhatho",
         "nhathotandinh",
-        "nhathochatam",
         "nhathohuyensi",
+        "nhathochatam",
         "nhathothuduc"
       ],
-      "score": 1.262,
-      "margin": 0.2228,
+      "score": 1.2793,
+      "margin": 0.329,
       "duplicate_of": null
     },
     {
@@ -1335,12 +1341,12 @@
       "top5": [
         "nhatho",
         "nhathotandinh",
-        "nhathohuyensi",
         "nhathochatam",
-        "baotangmythuat"
+        "nhathohuyensi",
+        "nhathothuduc"
       ],
-      "score": 1.1759,
-      "margin": 0.1781,
+      "score": 1.2071,
+      "margin": 0.2454,
       "duplicate_of": null
     },
     {
@@ -1351,60 +1357,60 @@
       "top5": [
         "nhathotandinh",
         "nhatho",
-        "buudien",
-        "nhahat",
-        "denmariamman"
+        "chotandinh",
+        "congvientaodan",
+        "buudien"
       ],
-      "score": 0.8605,
-      "margin": 0.0403,
+      "score": 0.8788,
+      "margin": 0.056,
       "duplicate_of": null
     },
     {
       "file": "vqa_dataset/data/new_test/nhathotandinh/ov_6b7c5c81-bca.jpg",
       "label": "nhathotandinh",
-      "known": true,
+      "known": false,
       "pred": "nhathochatam",
       "top5": [
         "nhathochatam",
         "nhatho",
-        "nhathohuyensi",
         "nhathotandinh",
-        "nhathothuduc"
+        "baotangmythuat",
+        "nhathohuyensi"
       ],
-      "score": 0.8987,
-      "margin": 0.0839,
+      "score": 0.8364,
+      "margin": 0.029,
       "duplicate_of": null
     },
     {
       "file": "vqa_dataset/data/new_test/nhathotandinh/ov_ebd8032f-c84.jpg",
       "label": "nhathotandinh",
-      "known": true,
+      "known": false,
       "pred": "nhatho",
       "top5": [
         "nhatho",
         "nhathotandinh",
         "nhathohuyensi",
-        "baotangmythuat",
-        "nhahat"
+        "nhathothuduc",
+        "baotangmythuat"
       ],
-      "score": 0.9727,
-      "margin": 0.0809,
+      "score": 0.9231,
+      "margin": 0.0534,
       "duplicate_of": null
     },
     {
       "file": "vqa_dataset/data/new_test/rungsaccangio/os_81144b85c14f.jpg",
       "label": "rungsaccangio",
-      "known": false,
+      "known": true,
       "pred": "rungsaccangio",
       "top5": [
         "rungsaccangio",
         "diadaocuchi",
         "congvienlethirieng",
         "baotangchungtich",
-        "thaocamvien"
+        "baotangchiendich"
       ],
-      "score": 0.9921,
-      "margin": 0.0268,
+      "score": 1.0426,
+      "margin": 0.1019,
       "duplicate_of": null
     },
     {
@@ -1417,10 +1423,10 @@
         "diadaocuchi",
         "thaocamvien",
         "congvienlethirieng",
-        "hoconrua"
+        "kenhnhieuloc"
       ],
-      "score": 1.1454,
-      "margin": 0.2523,
+      "score": 1.2029,
+      "margin": 0.3591,
       "duplicate_of": null
     },
     {
@@ -1430,13 +1436,13 @@
       "pred": "suoitien",
       "top5": [
         "suoitien",
-        "hoiquannghiaan",
         "damsen",
-        "hoiquanonlang",
-        "congvienlethirieng"
+        "congvienlethirieng",
+        "dentranhungdao",
+        "congvienthuthiem"
       ],
-      "score": 1.0534,
-      "margin": 0.2206,
+      "score": 1.0959,
+      "margin": 0.2307,
       "duplicate_of": null
     },
     {
@@ -1446,13 +1452,13 @@
       "pred": "suoitien",
       "top5": [
         "suoitien",
-        "chuaphungson",
         "dentranhungdao",
-        "hoiquannhiphu",
-        "hoiquannghiaan"
+        "damsen",
+        "chuaphungson",
+        "congvienlethirieng"
       ],
-      "score": 1.0878,
-      "margin": 0.1791,
+      "score": 1.1124,
+      "margin": 0.2091,
       "duplicate_of": null
     },
     {
@@ -1462,13 +1468,13 @@
       "pred": "suoitien",
       "top5": [
         "suoitien",
-        "congvienlethirieng",
         "damsen",
+        "congvienlethirieng",
         "chuabuulong",
-        "congvienthuthiem"
+        "congviengiadinh"
       ],
-      "score": 0.9363,
-      "margin": 0.1471,
+      "score": 1.1187,
+      "margin": 0.2911,
       "duplicate_of": null
     },
     {
@@ -1478,45 +1484,45 @@
       "pred": "baotanglichsu",
       "top5": [
         "baotanglichsu",
-        "namthiennhattru",
         "langongbachieu",
-        "chuagiacvien",
-        "vietnamquoctu"
+        "namthiennhattru",
+        "chuavinhnghiem",
+        "chuagiaclam"
       ],
-      "score": 0.9352,
-      "margin": 0.0036,
+      "score": 0.9223,
+      "margin": 0.0045,
       "duplicate_of": null
     },
     {
       "file": "vqa_dataset/data/new_test/thaocamvien/os_cfd09c13e940.jpg",
       "label": "thaocamvien",
       "known": false,
-      "pred": "congvientaodan",
+      "pred": "damsen",
       "top5": [
-        "congvientaodan",
-        "congvienlethirieng",
+        "damsen",
         "congviengiadinh",
+        "congvienlethirieng",
         "thaocamvien",
-        "damsen"
+        "congvientaodan"
       ],
-      "score": 0.8167,
-      "margin": 0.0195,
+      "score": 0.8465,
+      "margin": 0.0157,
       "duplicate_of": null
     },
     {
       "file": "vqa_dataset/data/new_test/thaocamvien/os_dcf7cb7249f8.jpg",
       "label": "thaocamvien",
       "known": false,
-      "pred": "langongbachieu",
+      "pred": "congvientaodan",
       "top5": [
-        "langongbachieu",
-        "dentranhungdao",
-        "chuaphungson",
         "congvientaodan",
-        "chuagiacvien"
+        "damsen",
+        "chuaphungson",
+        "thaocamvien",
+        "congvienlethirieng"
       ],
-      "score": 0.8522,
-      "margin": 0.0139,
+      "score": 0.8228,
+      "margin": 0.0086,
       "duplicate_of": null
     },
     {
@@ -1528,11 +1534,11 @@
         "trusoubndtphcm",
         "nhahat",
         "buudien",
-        "bennharong",
-        "khachsancontinental"
+        "baotangtphcm",
+        "nguyenhue"
       ],
-      "score": 1.206,
-      "margin": 0.2557,
+      "score": 1.2999,
+      "margin": 0.3529,
       "duplicate_of": null
     },
     {
@@ -1545,10 +1551,10 @@
         "buudien",
         "nhahat",
         "baotangtphcm",
-        "khachsancontinental"
+        "nguyenhue"
       ],
-      "score": 0.9924,
-      "margin": 0.175,
+      "score": 1.0482,
+      "margin": 0.2437,
       "duplicate_of": null
     },
     {
@@ -1559,12 +1565,12 @@
       "top5": [
         "trusoubndtphcm",
         "buudien",
-        "nhahat",
         "nguyenhue",
+        "nhahat",
         "bennharong"
       ],
-      "score": 1.2481,
-      "margin": 0.3381,
+      "score": 1.2627,
+      "margin": 0.3626,
       "duplicate_of": null
     }
   ]

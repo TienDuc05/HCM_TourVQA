@@ -1,0 +1,766 @@
+{
+ "description": "V5.44 (20/11/2026): người dùng yêu cầu tăng lên 70 địa danh (64 -> 70). Ứng viên còn lại sau lần quét V5.42 (78 nơi) chỉ có các nơi thuộc lớp nền với 11–53 ảnh Commons; đếm tác giả (20/11): Bảo tàng Chiến dịch Hồ Chí Minh 53 ảnh / 26 tác giả, cầu Calmette 23 / 5, Saigon Times Square 19 / 6, cầu Khánh Hội 13 / 10, cầu Chà Và 13 / 6, Nhà thờ Hồi giáo Musulman 11 / 9. Loại: cầu Nguyễn Văn Cừ (2 tác giả), Tịnh xá Trung Tâm (2), cầu Kênh Tẻ (1), Hầm Thủ Thiêm (10 ảnh, khó nhận từ ảnh), nhà thờ Hạnh Thông Tây và Viện Pasteur (dưới 10 ảnh); các nơi nổi tiếng khác (cầu Phú Mỹ, cầu Thủ Thiêm, cầu Sài Gòn, chùa Ấn Quang, Pháp Hoa...) thuộc tập ảnh lạ nên không dùng. Ảnh: danh mục Commons + ảnh lớp nền đã xem của chính nơi đó + ảnh Flickr giấy phép CC qua Openverse; mọi ảnh xem từng lưới. Nguồn duy nhất cho mô tả và hỏi–đáp: bài vi.wikipedia đã lưu ở wiki_sources_v544/<id>.json (có revid); kiểm tra bằng scripts/add_landmarks_v534.py check --version v544. QUY TẮC ĐẶT TRƯỚC (ghi 20/11 trước khi tải ảnh và đo): (R1) mỗi địa danh mới cần ≥ 12 ảnh đã xem, từ ≥ 3 tác giả; nơi không đạt thì thay bằng dự phòng theo thứ tự trường THPT Lê Quý Đôn, khách sạn Grand (dữ liệu V5.35 trong _quarantine/v535_dropped, bổ sung ảnh cùng cách). (R2) Validation (hiệu chỉnh chấm chéo như hiện hành, FPR ≤ 0,20): số ảnh tự nhận đúng của 64 lớp cũ không giảm quá 3 so với V5.43 (131/176 -> ≥ 128); vượt thì bỏ tổ hợp lớp mới nhỏ nhất làm đạt lại (hòa thì bỏ lớp ít ảnh hơn). (R3) Chạy Test một lần sau R2: ảnh lạ bị nhận nhầm ≤ 0,20 (mức người dùng chọn từ V5.39, ≤ 18/93) và 149 ảnh Test cũ tự nhận đúng ≥ 110 (V5.43: 113). Không đạt R3 thì không dùng địa danh mới, chuyển dữ liệu vào _quarantine và hỏi người dùng. (Q) Câu hỏi–đáp mới trích nguyên văn; sau khi thêm, tập giữ riêng / phát triển / 212 câu / ngoài kho không được kém đi. KẾT QUẢ R1 (20/11, sau khi xem từng lưới): Bảo tàng Chiến dịch 21 ảnh (19 Commons + 2 Flickr), Saigon Times Square 12, cầu Calmette 8, Nhà thờ Hồi giáo Musulman 6, cầu Khánh Hội 3, cầu Chà Và 1. Ảnh cầu trên Commons phần lớn chụp từ mặt cầu (chỉ thấy đường phố) hoặc là ảnh tư liệu cũ; Flickr 'Calmette' toàn ảnh không liên quan, ảnh Flickr 'mosque' phần lớn là thánh đường Chợ Lớn. 4 nơi không đạt R1 chuyển sang 'dropped_r1' (giữ hỏi–đáp). Dự phòng: trường Lê Quý Đôn 12 ảnh (4 tác giả, ảnh V5.35), khách sạn Grand 10 ảnh V5.35 + 4 ảnh Flickr = 14, 1 ảnh Flickr trùng ảnh Commons bị cách ly -> 13, đạt. Mục tiêu 70 không đạt được theo R1; còn 68 địa danh đi tiếp R2/R3. KẾT QUẢ R2/R3: Validation 64 lớp cũ 131 -> 128/176 (đạt ở mức biên), lớp mới 6/9; Test một lần: ảnh lạ 13/93, 149 ảnh cũ 112, lớp mới 7/9 -> đạt, dùng 4 địa danh mới (V5.44, 68 địa danh).",
+ "landmarks": [
+  {
+   "id": "baotangchiendich",
+   "landmark": "Bảo tàng Chiến dịch Hồ Chí Minh",
+   "district": "Quận 1",
+   "category_group": "Bảo tàng",
+   "type": "Bảo tàng lịch sử quân sự",
+   "description": "Bảo tàng Chiến dịch Hồ Chí Minh là bảo tàng lịch sử quân sự ở số 2 đường Lê Duẩn, phường Sài Gòn, Thành phố Hồ Chí Minh, thuộc Bảo tàng Quân khu 7. Bảo tàng thành lập ngày 27/7/1987, trưng bày hiện vật, hình ảnh, sa bàn về cuộc Tổng tiến công và nổi dậy mùa xuân năm 1975; ngoài trời có xe tăng T54 số hiệu 848, máy bay F5E, máy bay A37, xe thiết giáp M113 và nhiều loại pháo.",
+   "english_alias": "Museum of Ho Chi Minh Campaign",
+   "visual_cues": [
+    "colonial yellow building with tanks and fighter jets displayed in the yard",
+    "T-54 tank and F-5 fighter jet on outdoor display at a military museum",
+    "military museum courtyard with artillery guns and armored vehicles"
+   ],
+   "commons_category": "Museum of Ho Chi Minh Campaign",
+   "background_place_ids": [
+    "baotangchiendich"
+   ],
+   "aliases": [
+    "Bảo tàng Chiến dịch Hồ Chí Minh",
+    "Bảo tàng Chiến dịch HCM",
+    "Bảo tàng Chiến dịch",
+    "Museum of Ho Chi Minh Campaign",
+    "Ho Chi Minh Campaign Museum"
+   ],
+   "qa": [
+    {
+     "category": "nhan_dien",
+     "question": "Đây là bảo tàng nào?",
+     "answer": "Đây là Bảo tàng Chiến dịch Hồ Chí Minh, một bảo tàng lịch sử quân sự thuộc Bảo tàng Quân khu 7.",
+     "evidence": [
+      "Bảo tàng Chiến dịch Hồ Chí Minh (cùng với Bảo tàng LLVT miền Đông Nam bộ thuộc Bảo tàng Quân khu 7), là loại hình Bảo tàng Lịch sử Quân sự"
+     ]
+    },
+    {
+     "category": "nhan_dien",
+     "question": "Bảo tàng nằm ở đâu?",
+     "answer": "Số 2 đường Lê Duẩn, phường Sài Gòn, Thành phố Hồ Chí Minh, gần Bảo tàng Lịch sử Thành phố Hồ Chí Minh và Thảo Cầm Viên Sài Gòn.",
+     "evidence": [
+      "tọa lạc ở số 2, đường Lê Duẩn, phường Sài Gòn, Thành phố Hồ Chí Minh.",
+      "Bảo tàng Chiến dịch Hồ Chí Minh nằm gần Bảo tàng Lịch sử Thành phố Hồ Chí Minh, Thảo Cầm Viên Sài Gòn."
+     ]
+    },
+    {
+     "category": "mo_ta",
+     "question": "Bảo tàng trưng bày những gì?",
+     "answer": "Các hiện vật, hình ảnh, sa bàn liên quan đến cuộc Tổng tiến công và nổi dậy mùa xuân năm 1975, kết thúc bằng Chiến dịch Hồ Chí Minh toàn thắng.",
+     "evidence": [
+      "Bên trong toà nhà, Bảo tàng trưng bày các hiện vật, hình ảnh, sa bàn liên quan đến cuộc Tổng tiến công và nổi dậy mùa xuân năm 1975, kết thúc bằng Chiến dịch Hồ Chí Minh toàn thắng"
+     ]
+    },
+    {
+     "category": "mo_ta",
+     "question": "Ngoài sân bảo tàng có những hiện vật gì?",
+     "answer": "Các hiện vật lớn như xe tăng T54 mang số hiệu 848, máy bay F5E, máy bay A37, xe thiết giáp M113 và nhiều loại pháo.",
+     "evidence": [
+      "Ngoài trời, nơi đây lưu giữ các hiện vật lớn như: xe tăng T54 mang số hiệu 848, máy bay F5E, pháo các loại A37,57,76,105,130mm, máy bay A37, xe thiết giáp M113..."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Bảo tàng được thành lập khi nào?",
+     "answer": "Bảo tàng được thành lập ngày 27/7/1987, trong tòa nhà xây đầu thế kỷ 20 theo thiết kế của một kiến trúc sư người Pháp.",
+     "evidence": [
+      "Bảo tàng được thành lập vào ngày 27/7/1987, trong tòa nhà được xây đầu thế kỷ 20 theo thiết kế của một kiến trúc sư người Pháp."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Thời Việt Nam Cộng hòa tòa nhà này được dùng làm gì?",
+     "answer": "Từ năm 1967 đây là Trường Cao đẳng Quốc phòng, nơi đào tạo các sĩ quan cao cấp cho chính quyền Sài Gòn.",
+     "evidence": [
+      "Trong thời kỳ Việt Nam Cộng hòa, đây là Trường cao đẳng Quốc phòng - nơi đào tạo các sĩ quan cao cấp cho chính quyền Sài Gòn.",
+      "Năm 1967, chính quyền Việt Nam Cộng hòa sử dụng nơi này làm trường Cao đẳng Quốc phòng."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Thời Pháp tòa nhà này là gì?",
+     "answer": "Là Foyer du soldat et du marin, nơi sinh hoạt của binh lính Pháp, do tướng Théophile Pennequin thành lập năm 1890.",
+     "evidence": [
+      "Trước đây, tòa nhà đã từng là Foyer du soldat et du marin - Thành lập vào năm 1890 bởi tướng Théophile Pennequin (1849-1916), là nơi sinh hoạt của binh lính Pháp."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Khi được xây lại trong thập niên 1930, nơi này có những gì?",
+     "answer": "Năm 1936 - 1937 nơi này được xây lại, gồm một quầy bar, một thư viện, một sân khấu nhỏ và thiết bị thể thao ngoài trời, có cả hồ bơi.",
+     "evidence": [
+      "Vào năm 1936 - 1937 nơi này được xây dựng lại bao gồm một quầy bar, một thư viện, một sân khấu nhỏ và thiết bị thể thao ngoài trời, bao gồm một hồ bơi."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "saigontimessquare",
+   "landmark": "Tòa nhà Saigon Times Square",
+   "district": "Quận 1",
+   "category_group": "Kiến trúc hiện đại",
+   "type": "Toà nhà cao tầng (khách sạn - căn hộ)",
+   "description": "Tòa nhà Saigon Times Square (Tòa nhà Quảng trường Thời đại) là cao ốc gồm hai tòa tháp đôi cao khoảng 165 m ở số 22-36 đường Nguyễn Huệ và 57-69F đường Đồng Khởi, Quận 1, Thành phố Hồ Chí Minh. Tháp mặt đường Nguyễn Huệ là khách sạn Saigon Reverie tiêu chuẩn 6 sao, có bãi đổ trực thăng trên nóc; tháp mặt đường Đồng Khởi là khu căn hộ cao cấp. Công trình hoàn thành năm 2012.",
+   "english_alias": "Saigon Times Square",
+   "visual_cues": [
+    "twin glass skyscrapers between Nguyen Hue and Dong Khoi streets",
+    "slim tower with a helipad on the roof in downtown Saigon",
+    "luxury hotel tower with a gold-toned facade on Nguyen Hue boulevard"
+   ],
+   "commons_category": "Saigon Times Square",
+   "background_place_ids": [
+    "saigontimessquare"
+   ],
+   "aliases": [
+    "Tòa nhà Saigon Times Square",
+    "Saigon Times Square",
+    "Tòa nhà Quảng trường Thời đại",
+    "Times Square Sài Gòn",
+    "khách sạn Saigon Reverie",
+    "Saigon Reverie"
+   ],
+   "qa": [
+    {
+     "category": "nhan_dien",
+     "question": "Đây là tòa nhà nào?",
+     "answer": "Đây là tòa nhà Saigon Times Square (Tòa nhà Quảng trường Thời đại), một cao ốc ở Thành phố Hồ Chí Minh.",
+     "evidence": [
+      "Tòa nhà Quảng trường Thời đại, hay Tòa nhà Saigon Times Square, là một cao ốc tại Thành phố Hồ Chí Minh"
+     ]
+    },
+    {
+     "category": "nhan_dien",
+     "question": "Tòa nhà nằm ở đâu?",
+     "answer": "Số 22-36 đường Nguyễn Huệ và số 57-69F đường Đồng Khởi, phường Bến Nghé, Quận 1.",
+     "evidence": [
+      "tọa lạc tại số 22-36 đường Nguyễn Huệ và số 57-69F đường Đồng Khởi, phường Bến Nghé, Quận 1"
+     ]
+    },
+    {
+     "category": "mo_ta",
+     "question": "Tòa nhà cao bao nhiêu?",
+     "answer": "Công trình gồm hai tòa tháp đôi cao khoảng 165 m, cách nhau 21,25 m.",
+     "evidence": [
+      "Đây là một công trình liên hợp gồm hai tòa tháp đôi cao khoảng 165m và cách nhau 21,25m"
+     ]
+    },
+    {
+     "category": "mo_ta",
+     "question": "Hai tòa tháp dùng để làm gì?",
+     "answer": "Tháp mặt đường Nguyễn Huệ là khách sạn, tháp mặt đường Đồng Khởi là khu căn hộ cao cấp; xen giữa là các khu mua sắm, giải trí và mảng cây xanh.",
+     "evidence": [
+      "Tháp mặt đường Nguyễn Huệ là khách sạn",
+      "còn tháp mặt đường Đồng Khởi là khu căn hộ cao cấp. Xen lẫn hai chức năng chính này là các khu mua sắp, giải trí và các mảng cây xanh."
+     ]
+    },
+    {
+     "category": "mo_ta",
+     "question": "Trên nóc khách sạn có gì?",
+     "answer": "Có bãi đổ trực thăng, phục vụ các chuyến đi từ khách sạn đến sân bay Tân Sơn Nhất và Vũng Tàu.",
+     "evidence": [
+      "trên nóc khách sạn có bãi đổ trực thăng và hiện có các chuyến đi từ khách sạn đến sân bay Tân Sơn Nhất và Vũng Tàu"
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Khách sạn trong tòa nhà tên là gì?",
+     "answer": "Khách sạn Saigon Reverie, theo tiêu chuẩn 6 sao.",
+     "evidence": [
+      "bên trong tòa nhà có khách sạn Saigon Reverie theo tiêu chuẩn 6 sao"
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Ai là chủ đầu tư tòa nhà?",
+     "answer": "Công ty Vạn Thịnh Phát.",
+     "evidence": [
+      "do chủ đầu tư là công ty Vạn Thịnh Phát"
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Tòa nhà hoàn thành khi nào?",
+     "answer": "Dự kiến hoàn thành cuối năm 2011 nhưng do khủng hoảng tài chính nên kéo dài sang năm 2012.",
+     "evidence": [
+      "Tuy dự kiến sẽ hoàn thành vào cuối năm 2011, nhưng do khủng hoảng tài chính nên tiến độ hoàn thành bị kéo dài sang năm 2012."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "truonglequydon",
+   "landmark": "Trường THPT Lê Quý Đôn",
+   "district": "Quận 3",
+   "category_group": "Kiến trúc thời Pháp",
+   "type": "Trường học lịch sử",
+   "description": "Trường THPT Lê Quý Đôn thành lập năm 1874 với tên Collège Chasseloup-Laubat, là trường trung học đầu tiên của Sài Gòn và được xem là lâu đời nhất Việt Nam. Kiến trúc ban đầu gồm bốn dãy nhà hai tầng ghép thành hình chữ \"khẩu\" kiểu Tây Âu, còn gần như nguyên vẹn; trường là di tích cấp Thành phố từ năm 2020.",
+   "english_alias": "Le Quy Don High School Saigon",
+   "visual_cues": [
+    "yellow French colonial school building",
+    "two-storey buildings around a courtyard",
+    "green window shutters"
+   ],
+   "commons_category": "Le Quy Don High School, Saigon",
+   "background_place_ids": [
+    "truonglequydon"
+   ],
+   "aliases": [
+    "Trường Lê Quý Đôn",
+    "Trường THPT Lê Quý Đôn",
+    "Collège Chasseloup-Laubat",
+    "Le Quy Don High School"
+   ],
+   "qa": [
+    {
+     "category": "nhan_dien",
+     "question": "Đây là trường nào?",
+     "answer": "Đây là Trường Trung học Phổ thông Lê Quý Đôn, trường trung học đầu tiên của Sài Gòn (thành lập năm 1874, tên ban đầu Collège Chasseloup-Laubat).",
+     "evidence": [
+      "Trường Trung học Phổ thông Lê Quý Đôn là một trường trung học phổ thông công lập của Thành phố Hồ Chí Minh.",
+      "Đây là trường trung học đầu tiên của Sài Gòn, được thành lập năm 1874, với tên gọi ban đầu Collège Chasseloup-Laubat."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Trường được thành lập khi nào?",
+     "answer": "Ngày 14 tháng 11 năm 1874 Thống đốc Nam Kỳ ký nghị định thành lập; trường xây ngay năm 1874 và hoàn tất năm 1877.",
+     "evidence": [
+      "ngày 14 tháng 11 năm 1874, Thống đốc Nam Kỳ, Chuẩn Đô đốc (Contre-amiral) Pháp Jules François Emile Krantz (1821-1914) đã ký nghị định thành lập một ngôi trường trung học tại Sài Gòn",
+      "Trường được khởi công xây dựng ngay vào năm 1874 và hoàn tất vào năm 1877."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Vì sao trường từng tên là Chasseloup-Laubat?",
+     "answer": "Theo tên Hầu tước Prosper de Chasseloup-Laubat (1805–1873), Bộ trưởng Hải quân Pháp; lúc đầu trường tên là Collège Indigène.",
+     "evidence": [
+      "Lúc đầu trường có tên Collège Indigène (Trung học bản xứ), không lâu sau được đổi tên thành Collège Chasseloup-Laubat, theo tên của Hầu tước Prosper de Chasseloup-Laubat (1805–1873), Bộ trưởng Hải quân Pháp."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Ban đầu trường dạy cho ai?",
+     "answer": "Chỉ nhận học sinh người Pháp; đầu thế kỷ 20 nhận thêm học sinh người Việt có quốc tịch Pháp, chia thành khu Quartier Européen và khu bản xứ Quartier indigène.",
+     "evidence": [
+      "Ban đầu, trường chỉ nhận các học sinh người Pháp, đến đầu thế kỷ 20 thì mở rộng để nhận thêm học sinh người Việt, tuy nhiên phải có quốc tịch Pháp.",
+      "Khu dành riêng học trò người Pháp, gọi là Quartier Européen",
+      "Khu dành cho học trò Việt có học thêm giờ tiếng Việt, gọi là Quartier indigène (khu bản xứ)"
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Sau năm 1954 trường mang tên gì?",
+     "answer": "Trường Jean Jacques Rousseau; năm 1967 trở thành Trung tâm giáo dục Lê Quý Đôn.",
+     "evidence": [
+      "Sau năm 1954, với dụng ý tránh gợi nhớ thời thuộc địa, trường được đổi tên là trường Jean Jacques Rousseau",
+      "Đến 1967, trường được trả lại cho Bộ Quốc gia Giáo dục Việt Nam Cộng hòa và trở thành Trung tâm giáo dục Lê Quý Đôn."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Trường được công nhận di tích khi nào?",
+     "answer": "Ngày 19 tháng 11 năm 2020, là di tích lịch sử - văn hóa, danh lam thắng cảnh cấp Thành phố.",
+     "evidence": [
+      "Trường được công nhận là di tích lịch sử - văn hóa, danh lam thắng cảnh cấp Thành phố vào ngày 19 tháng 11 năm 2020."
+     ]
+    },
+    {
+     "category": "mo_ta",
+     "question": "Kiến trúc trường như thế nào?",
+     "answer": "Bốn dãy nhà cao hai tầng ghép thành hình chữ \"khẩu\", lối kiến trúc đậm chất Tây Âu, còn gần như nguyên vẹn sau hơn một thế kỷ.",
+     "evidence": [
+      "kiến trúc ban đầu của ngôi trường vẫn còn gần như nguyên vẹn, gồm bốn dãy nhà cao hai tầng ghép lại có hình chữ \"khẩu\".",
+      "Với lối kiến trúc mang đậm chất Tây Âu"
+     ]
+    },
+    {
+     "category": "mo_ta",
+     "question": "Trường có xây thêm công trình mới không?",
+     "answer": "Có, trường xây thêm nhà luyện tập thể thao và 10 phòng học kiểu mới.",
+     "evidence": [
+      "hiện tại trường đã xây thêm một số công trình phụ gồm nhà luyện tập thể thao và 10 phòng học kiểu mới."
+     ]
+    },
+    {
+     "category": "mo_ta",
+     "question": "Tượng Lê Quý Đôn trong trường dựng khi nào?",
+     "answer": "Ngày 20 tháng 11 năm 1998, đặt phía sau cổng trường.",
+     "evidence": [
+      "Ngày 20 tháng 11 năm 1998, nhà trường dựng tượng đài nhà bác học Lê Quý Đôn phía sau cổng trường."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Bốn chữ A.B.L.F năm 1926 ở trường có nghĩa gì?",
+     "answer": "Học sinh người Việt viết 4 chữ A.B.L.F, viết tắt \"A bas les Français\" (Đả đảo thực dân Pháp), trong lần bãi khóa để tang chí sĩ Phan Chu Trinh.",
+     "evidence": [
+      "những học sinh người Việt đã viết lên bảng 4 chữ A.B.L.F, viết tắt câu \"A bas les Français\" (nghĩa là \"Đả đảo thực dân Pháp\") trong một lần bãi khóa để tang nhà chí sĩ Phan Chu Trinh."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Trường Lê Quý Đôn liên quan gì đến trường Lê Hồng Phong?",
+     "answer": "Từ năm học 1928-1929, phân hiệu với trên 200 học sinh bản xứ của Collège Chasseloup Laubat được chuyển sang trường mới ở Chợ Quán — về sau là trường Petrus Ký, nay là THPT chuyên Lê Hồng Phong.",
+     "evidence": [
+      "thành lập tại Chợ Quán kể từ đầu năm học 1928-1929 một trường Cao đẳng Tiểu học Pháp bản xứ, chuyển giao phân hiệu tạm thời với trên 200 học sinh của Collège Chasseloup Laubat nói trên vào trường này",
+      "về sau có tên là Lycée Petrus Trương Vĩnh Ký hay trường Petrus Ký (nay là Trường THPT chuyên Lê Hồng Phong)"
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Sau năm 1975 trường được tổ chức thế nào?",
+     "answer": "Vẫn giữ tên Lê Quý Đôn nhưng tách thành hai khu: trường THCS Lê Quý Đôn và trường THPT Lê Quý Đôn.",
+     "evidence": [
+      "Từ 1975, chính quyền Việt Nam vẫn giữ tên gọi Lê Quý Đôn cho ngôi trường này, tuy nhiên phân tách thành hai khu dành cho học sinh cấp II (trường THCS Lê Quý Đôn) và khu dành cho học sinh cấp III (trường THPT Lê Quý Đôn)."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Lễ khai giảng năm 2009 của trường có gì đặc biệt?",
+     "answer": "Chủ tịch nước Nguyễn Minh Triết đến dự ngày 31 tháng 8 năm 2009; cùng năm 2009 trường trở thành trường công lập tự chủ tài chính.",
+     "evidence": [
+      "Năm 2009, nhà trường đã hoàn tất lứa đầu tiên của mô hình mới với tỉ lệ tốt nghiệp 100% và chính thức trở thành trường Công lập tự chủ tài chính.",
+      "Ngày 31 tháng 8 năm 2009, Chủ tịch nước đương thời Nguyễn Minh Triết đến dự lễ khai giảng cùng nhà trường."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "khachsangrand",
+   "landmark": "Khách sạn Grand Sài Gòn",
+   "district": "Quận 1",
+   "category_group": "Kiến trúc thời Pháp",
+   "type": "Khách sạn lịch sử",
+   "description": "Khách sạn Grand Sài Gòn ở số 8 Đồng Khởi, Quận 1, khởi công năm 1929 và khánh thành năm 1930, vẫn giữ dáng dấp kiến trúc Pháp gần một thế kỷ. Khách sạn từng mang tên Saigon Palace, Sài Gòn Đại Lữ Quán và khách sạn Đồng Khởi; nay là khách sạn năm sao 233 phòng.",
+   "english_alias": "Grand Hotel Saigon",
+   "visual_cues": [
+    "white French colonial hotel",
+    "corner tower with a dome",
+    "Dong Khoi street corner"
+   ],
+   "commons_category": "Grand Hotel, Saigon",
+   "background_place_ids": [
+    "khachsangrand"
+   ],
+   "aliases": [
+    "Khách sạn Grand",
+    "Khách sạn Grand Sài Gòn",
+    "Grand Hotel Saigon",
+    "Saigon Palace"
+   ],
+   "qa": [
+    {
+     "category": "nhan_dien",
+     "question": "Đây là khách sạn nào?",
+     "answer": "Đây là Khách sạn Grand Sài Gòn (Grand Hotel Saigon), khách sạn sang trọng ở số 8 Đồng Khởi, Quận 1.",
+     "evidence": [
+      "Grand Hotel Saigon là một khách sạn sang trọng có địa chỉ tại số 8 Đồng Khởi, Quận 1, Thành phố Hồ Chí Minh, Việt Nam."
+     ]
+    },
+    {
+     "category": "nhan_dien",
+     "question": "Khách sạn nằm ở địa chỉ nào?",
+     "answer": "Số 8 Đồng Khởi, Quận 1, Thành phố Hồ Chí Minh.",
+     "evidence": [
+      "có địa chỉ tại số 8 Đồng Khởi, Quận 1, Thành phố Hồ Chí Minh"
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Khách sạn được xây khi nào?",
+     "answer": "Khởi công năm 1929 với 68 phòng tại số 8 rue Catinat (nay là Đồng Khởi), khánh thành năm 1930.",
+     "evidence": [
+      "Năm 1929, khách sạn Grand-Hôtel Sài Gòn được khởi công xây dựng với 68 phòng tại số 8 rue Catinat (nay là đường Đồng Khởi)",
+      "Grand Hôtel Saigon được khánh thành và đi vào hoạt động vào năm 1930, với de Lachevrotière làm giám đốc đầu tiên."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Ai sáng lập khách sạn?",
+     "answer": "Henry Chavigny de Lachevrotière, chính khách và nhà báo người Pháp lai Việt; ông lập Thương hội Grand Hôtel Sài Gòn ngày 24 tháng 10 năm 1924 và là giám đốc đầu tiên của khách sạn.",
+     "evidence": [
+      "Ngày 24 tháng 10 năm 1924, Henry Chavigny de Lachevrotière, một chính khách và là một nhà báo người Pháp lai Việt tại Đông Dương, thành lập Thương hội Grand Hôtel Sài Gòn",
+      "với de Lachevrotière làm giám đốc đầu tiên"
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Khách sạn từng có tên Saigon Palace phải không?",
+     "answer": "Đúng. Năm 1932 Patrice Luciani mua lại khách sạn và đổi tên Grand-Hôtel thành Saigon Palace.",
+     "evidence": [
+      "vào năm 1932, khách sạn được bán lại cho Patrice Luciani",
+      "Luciani cho đóng cửa khách sạn Saigon Palace và đổi tên khách sạn Grand-Hôtel thành Saigon Palace."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Khách sạn liên quan gì đến tiểu thuyết Người Mỹ trầm lặng?",
+     "answer": "Có thuyết cho rằng đầu thập niên 1950 Graham Greene lấy các căn hộ cho thuê của khách sạn làm hình mẫu cho \"căn hộ trên đường Catinat\" của nhân vật Thomas Fowler.",
+     "evidence": [
+      "Có thuyết cho vào đầu thập niên 1950, Graham Greene đã sử dụng những căn hộ cho thuê này làm hình mẫu cho \"căn hộ trên đường Catinat\" của Thomas Fowler"
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Tên tiếng Việt cũ của khách sạn là gì?",
+     "answer": "Năm 1958 khách sạn có thêm tên Sài Gòn Đại Lữ Quán; sau năm 1975 đổi tên thành khách sạn Đồng Khởi.",
+     "evidence": [
+      "Đến năm 1958, khách sạn có thêm tên tiếng Việt là Sài Gòn Đại Lữ Quán và tồn tại đến năm 1975.",
+      "Sau năm 1975, khách sạn bị chính quyền Việt Nam quốc hữu hóa và đổi tên thành khách sạn Đồng Khởi."
+     ]
+    },
+    {
+     "category": "mo_ta",
+     "question": "Khách sạn có bao nhiêu phòng?",
+     "answer": "Từ cuối năm 2011 là khách sạn năm sao gồm 233 phòng, kết hợp phong cách mới và cổ.",
+     "evidence": [
+      "Đến cuối năm 2011, Grand Hotel Saigon trở thành khách sạn năm sao bao gồm 233 phòng khách kết hợp giữa phong cách mới và cổ."
+     ]
+    },
+    {
+     "category": "mo_ta",
+     "question": "Kiến trúc khách sạn có gì đặc biệt?",
+     "answer": "Dù trải qua nhiều biến động, khách sạn vẫn giữ dáng dấp kiến trúc Pháp từ gần một thế kỷ trước.",
+     "evidence": [
+      "trải qua nhiều biến động thời cuộc, khách sạn vẫn giữ được dáng dấp kiến trúc Pháp cách đây gần một thế kỷ."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Thập niên 1930 khách sạn nổi tiếng vì điều gì?",
+     "answer": "Là một trong những khách sạn thành công nhất Sài Gòn; nhà hàng cà phê sân thượng nổi tiếng với các buổi hòa nhạc đêm, sảnh lớn đáp ứng các buổi tiệc và hội họp.",
+     "evidence": [
+      "khách sạn đã phát triển trở thành một trong những khách sạn thành công nhất tại Sài Gòn trong thập niên 1930",
+      "Nhà hàng quán cà phê sân thượng của nó đã trở nên nổi tiếng với các buổi hòa nhạc đêm của nó và \"salle de réunion\" (sảnh lớn) rộng rãi luôn đáp ứng được yêu cầu của các buổi tiệc, hội họp lớn của các tổ chức địa phương."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Khách sạn được tân trang khi nào?",
+     "answer": "Đổi mới, tân trang giai đoạn 1995 - 1998, rồi mở cửa trở lại với thiết bị hiện đại giai đoạn 1998 - 2003.",
+     "evidence": [
+      "1995 - 1998: Grand Hotel đổi mới tân trang lại.",
+      "1998 - 2003: khách sạn Grand Sài Gòn được mở cửa trở lại với các thiết bị tinh vi và hiện đại"
+     ]
+    }
+   ]
+  }
+ ],
+ "extra_qa": [],
+ "dropped_r1": [
+  {
+   "id": "caucalmette",
+   "landmark": "Cầu Calmette",
+   "district": "Quận 1 - Quận 4",
+   "category_group": "Công trình đô thị",
+   "type": "Cầu đường bộ",
+   "description": "Cầu Calmette bắc qua kênh Bến Nghé, nối đường Calmette (phường Bến Thành) với đường Đoàn Văn Bơ (phường Xóm Chiếu), Thành phố Hồ Chí Minh. Cầu cũ được tháo dỡ năm 2006; cầu mới dài 300 mét, rộng 22 mét, 6 làn xe, thông xe ngày 20/1/2009, có các nhánh lên xuống Đại lộ Mai Chí Thọ – Võ Văn Kiệt.",
+   "english_alias": "Calmette Bridge",
+   "visual_cues": [
+    "modern concrete road bridge over Ben Nghe canal in Saigon",
+    "bridge with several ramps connecting to Vo Van Kiet boulevard",
+    "wide six-lane bridge over a city canal with high-rise buildings behind"
+   ],
+   "commons_category": "Calmette Bridge",
+   "background_place_ids": [
+    "caucalmette"
+   ],
+   "aliases": [
+    "Cầu Calmette",
+    "Calmette Bridge",
+    "cầu Calmette mới"
+   ],
+   "qa": [
+    {
+     "category": "nhan_dien",
+     "question": "Đây là cây cầu nào?",
+     "answer": "Đây là cầu Calmette, cây cầu bắc qua kênh Bến Nghé ở Thành phố Hồ Chí Minh.",
+     "evidence": [
+      "Cầu Calmette bắc qua kênh Bến Nghé"
+     ]
+    },
+    {
+     "category": "nhan_dien",
+     "question": "Cầu nối những con đường nào?",
+     "answer": "Cầu đi từ đường Calmette thuộc phường Bến Thành sang đường Đoàn Văn Bơ thuộc phường Xóm Chiếu.",
+     "evidence": [
+      "hướng đi từ đường Calmette thuộc phường Bến Thành sang đường Đoàn Văn Bơ thuộc địa phận phường Xóm Chiếu"
+     ]
+    },
+    {
+     "category": "mo_ta",
+     "question": "Cầu dài và rộng bao nhiêu?",
+     "answer": "Cầu Calmette mới dài 300 mét, rộng 22 mét, thiết kế với 6 làn xe.",
+     "evidence": [
+      "Cầu Calmette mới có chiều dài 300 mét, rộng 22 mét, thiết kế với 6 làn xe"
+     ]
+    },
+    {
+     "category": "mo_ta",
+     "question": "Ở giữa cầu có gì đặc biệt?",
+     "answer": "Ở giữa là nút giao thông lớn cho các làn xe lên xuống sáu nhánh cầu, cùng bốn nhánh cầu phụ để xe lên xuống Đại lộ Mai Chí Thọ – Võ Văn Kiệt.",
+     "evidence": [
+      "ở giữa là nút giao thông lớn cho các làn xe lên xuống sáu nhánh cầu, bốn nhánh cầu phụ để xe lên xuống Đại lộ Mai Chí Thọ – Võ Văn Kiệt"
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Cầu mới được thông xe khi nào?",
+     "answer": "Cầu cũ được tháo dỡ năm 2006 để xây cầu mới; ngày 20 tháng 1 năm 2009 cầu thông xe trở lại.",
+     "evidence": [
+      "Cầu Calmette cũ được tháo dỡ vào năm 2006 để xây dựng cầu mới, đến ngày 20 tháng 1 năm 2009 thì thông xe trở lại."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Cầu Calmette có vai trò gì với giao thông?",
+     "answer": "Giúp hướng lưu thông từ Quận 1 sang Quận 4 thông thoáng hơn và giảm áp lực giao thông trên đường Hàm Nghi, Nam Kỳ Khởi Nghĩa về Quận 4 và Quận 7.",
+     "evidence": [
+      "Cầu Calmette góp phần cho hướng lưu thông từ Quận 1 sang Quận 4 được thông thoáng hơn, đồng thời giải tỏa bớt áp lực giao thông trên đường Hàm Nghi và Nam Kỳ Khởi Nghĩa về Quận 4 và Quận 7."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "caukhanhhoi",
+   "landmark": "Cầu Khánh Hội",
+   "district": "Quận 1 - Quận 4",
+   "category_group": "Công trình đô thị",
+   "type": "Cầu đường bộ",
+   "description": "Cầu Khánh Hội bắc qua kênh Bến Nghé, nối đường Tôn Đức Thắng (phường Sài Gòn) với đường Nguyễn Tất Thành (phường Xóm Chiếu), nằm trước Bến Nhà Rồng. Cầu được người Pháp xây lần đầu năm 1904 với nhịp giữa quay được (cầu quay); cầu hiện nay dài 167 m, 4 nhịp, rộng 22 m, sử dụng từ ngày 24/1/2009.",
+   "english_alias": "Khanh Hoi Bridge",
+   "visual_cues": [
+    "curved concrete bridge at the mouth of Ben Nghe canal near Nha Rong wharf",
+    "low road bridge over a canal with the Saigon river behind",
+    "four-lane concrete bridge with lamp posts over Ben Nghe canal"
+   ],
+   "commons_category": "Khanh Hoi Bridge",
+   "background_place_ids": [
+    "caukhanhhoi"
+   ],
+   "aliases": [
+    "Cầu Khánh Hội",
+    "Khanh Hoi Bridge",
+    "cầu quay Khánh Hội",
+    "cầu Bắc Bình Vương"
+   ],
+   "qa": [
+    {
+     "category": "nhan_dien",
+     "question": "Đây là cây cầu nào?",
+     "answer": "Đây là cầu Khánh Hội, cây cầu bắc qua kênh Bến Nghé tại Thành phố Hồ Chí Minh.",
+     "evidence": [
+      "Cầu Khánh Hội là một cây cầu bắc qua kênh Bến Nghé tại Thành phố Hồ Chí Minh, Việt Nam."
+     ]
+    },
+    {
+     "category": "nhan_dien",
+     "question": "Cầu nối những con đường nào?",
+     "answer": "Cầu nối đường Tôn Đức Thắng thuộc phường Sài Gòn với đường Nguyễn Tất Thành thuộc phường Xóm Chiếu, nằm trước Bến Nhà Rồng.",
+     "evidence": [
+      "Cầu kết nối đường Tôn Đức Thắng thuộc phường Sài Gòn với đường Nguyễn Tất Thành thuộc phường Xóm Chiếu, nằm trước Bến Nhà Rồng."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Vì sao cầu cũ được gọi là cầu quay?",
+     "answer": "Cầu do người Pháp xây năm 1904, gọi là pont tournant (cầu quay) vì nhịp giữa có thể quay ngang để tàu thuyền qua lại dễ dàng.",
+     "evidence": [
+      "Cầu Khánh Hội được người Pháp xây dựng lần đầu vào năm 1904, gọi là pont tournant, nghĩa là \"cầu quay\". Cầu có tên gọi này do có thiết kế độc đáo với nhịp giữa có thể quay ngang để tàu thuyền qua lại dễ dàng."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Vì sao về sau cầu không quay được nữa?",
+     "answer": "Đến những năm 1940, cầu được cố định do trên cầu lắp đặt tuyến đường sắt dẫn đến khu cảng.",
+     "evidence": [
+      "Tuy nhiên, đến những năm 1940, cầu được cố định do trên cầu được lắp đặt tuyến đường sắt dẫn đến khu cảng."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Sau năm 1954 cầu mang tên gì?",
+     "answer": "Cầu quay bị dỡ bỏ để xây mới bằng bê tông và được đặt tên là cầu Bắc Bình Vương.",
+     "evidence": [
+      "Sau năm 1954, cầu quay Khánh Hội bị dỡ bỏ để xây mới bằng bê tông và được đặt tên là cầu Bắc Bình Vương."
+     ]
+    },
+    {
+     "category": "mo_ta",
+     "question": "Cầu dài bao nhiêu?",
+     "answer": "Cầu mới dài 167 m với 4 nhịp, rộng 22 m, đủ cho bốn làn xe.",
+     "evidence": [
+      "Cầu mới có chiều dài 167 m với 4 nhịp, rộng 22 m, đáp ứng bốn làn xe lưu thông"
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Vì sao cầu được xây lại vào năm 2006?",
+     "answer": "Để xây dựng đường hầm sông Sài Gòn, cầu bị phá dỡ để xây mới cao hơn; cầu mới được đưa vào sử dụng từ ngày 24 tháng 1 năm 2009.",
+     "evidence": [
+      "Năm 2006, để xây dựng đường hầm sông Sài Gòn, cầu Khánh Hội lại bị phá dỡ để xây mới cao hơn.",
+      "được đưa vào sử dụng từ ngày 24 tháng 1 năm 2009"
+     ]
+    },
+    {
+     "category": "mo_ta",
+     "question": "Vì sao cầu mới có hình uốn cong?",
+     "answer": "Cầu mới không còn nối thẳng với đường Hồ Tùng Mậu mà uốn cong để nối trực tiếp đường Nguyễn Tất Thành sang đường Tôn Đức Thắng dọc Bến Bạch Đằng.",
+     "evidence": [
+      "cầu mới không còn nối thẳng với đường Hồ Tùng Mậu mà uốn cong để kết nối trực tiếp đường Nguyễn Tất Thành sang đường Tôn Đức Thắng dọc Bến Bạch Đằng như hiện nay."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cauchava",
+   "landmark": "Cầu Chà Và",
+   "district": "Quận 5 - Quận 8",
+   "category_group": "Công trình đô thị",
+   "type": "Cầu đường bộ",
+   "description": "Cầu Chà Và bắc qua kênh Tàu Hủ, nối phường Chợ Lớn và phường Phú Định (vùng Chợ Lớn giữa Quận 5 và Quận 8), có lịch sử hơn 100 năm. Cầu mới rộng khoảng 30 mét, dài 190 mét, có hai nhánh lên xuống đại lộ Đông – Tây, hoàn thành năm 2009. Tên cầu bắt nguồn từ cách gọi người Chà Và, những người gốc Ấn Độ bán vải ở khu vực này.",
+   "english_alias": "Cha Va Bridge",
+   "visual_cues": [
+    "concrete road bridge over Tau Hu canal in Cho Lon",
+    "bridge with ramps down to the East-West boulevard along a canal",
+    "wide bridge over a canal in District 5 and District 8 of Saigon"
+   ],
+   "commons_category": "Cha Va Bridge",
+   "background_place_ids": [
+    "cauchava"
+   ],
+   "aliases": [
+    "Cầu Chà Và",
+    "Cha Va Bridge",
+    "cầu Chà Và Chợ Lớn"
+   ],
+   "qa": [
+    {
+     "category": "nhan_dien",
+     "question": "Đây là cây cầu nào?",
+     "answer": "Đây là cầu Chà Và, cây cầu bắc qua kênh Tàu Hủ, nối phường Chợ Lớn và phường Phú Định, Thành phố Hồ Chí Minh.",
+     "evidence": [
+      "Cầu Chà Và là một cây cầu bắc qua kênh Tàu Hủ, nối 2 phường Chợ Lớn và Phú Định, Thành phố Hồ Chí Minh."
+     ]
+    },
+    {
+     "category": "nhan_dien",
+     "question": "Cầu nối những khu vực nào?",
+     "answer": "Cầu làm thông thương vùng Chợ Lớn giữa Quận 5 và Quận 8.",
+     "evidence": [
+      "làm thông thương vùng Chợ Lớn giữa Quận 5 và Quận 8."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Vì sao cầu có tên Chà Và?",
+     "answer": "Vùng này xưa là phố chợ của người gốc Ấn Độ chuyên bán vải; người Việt nhầm họ là người đến từ đảo Java nên gọi trại là người Chà Và, vì vậy cây cầu được gọi là cầu Chà Và.",
+     "evidence": [
+      "Từ thời xưa, vùng này là phố chợ của người gốc Ấn Độ chuyên bán vải, nhưng người dân Việt Nam nhầm họ là người đến từ đảo Java của Indonesia, nên gọi trại là người Chà Và.",
+      "Vì vậy, cây cầu ở đây được gọi là cầu Chà Và."
+     ]
+    },
+    {
+     "category": "mo_ta",
+     "question": "Cầu dài và rộng bao nhiêu?",
+     "answer": "Cầu rộng khoảng 30 mét, dài 190 mét, có thêm hai nhánh phụ lên xuống đại lộ Đông – Tây.",
+     "evidence": [
+      "Cầu Chà Và có chiều rộng khoảng 30 mét, chiều dài 190 mét, có thêm hai nhánh phụ lên xuống đại lộ Đông – Tây"
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Trước cầu Chà Và ở đây có cây cầu nào?",
+     "answer": "Cầu Malabars, ở vị trí đường Mạc Cửu và đường Bến Cần Giuộc hiện nay; chính quyền thực dân phá cầu này rồi dựng cầu Chà Và ở vị trí hiện tại.",
+     "evidence": [
+      "Trước khi xây dựng cầu Chà Và, tại khu vực này có cây cầu Malabars nằm ở vị trí đường Mạc Cửu và đường Bến Cần Giuộc hiện nay. Sau đó, chính quyền thực dân cho phá cây cầu này và dựng nên cầu Chà Và tại vị trí hiện tại."
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Cầu được làm mới khi nào?",
+     "answer": "Ngày 28 tháng 10 năm 2006 cầu ngưng hoạt động để tháo dỡ làm mới cho dự án đại lộ Đông – Tây; ngày 19 tháng 5 năm 2009 cầu mới hoàn thành và thông xe trở lại.",
+     "evidence": [
+      "Ngày 28 tháng 10 năm 2006, cầu Chà Và đã ngưng hoạt động 2 năm để tháo dỡ làm mới, triển khai dự án đại lộ Đông – Tây. Đến ngày 19 tháng 5 năm 2009, cầu Chà Và mới được hoàn thành và thông xe trở lại"
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Cây cầu có lịch sử bao lâu?",
+     "answer": "Cầu có bề dài lịch sử hơn 100 năm.",
+     "evidence": [
+      "Cầu có bề dài lịch sử hơn 100 năm"
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Đầu cầu phía quận 8 xưa có gì nổi tiếng?",
+     "answer": "Rạp hát Phi Long thường xuyên chiếu phim Ấn Độ; ẩm thực Ấn Độ ảnh hưởng sâu sắc ở đây, nổi tiếng có món Cà Ri Ông Chà Và.",
+     "evidence": [
+      "Đầu cầu Chà Và phía quận 8 lúc đó có rạp hát Phi Long thường xuyên chiếu phim Ấn Độ phục vụ cư dân quanh vùng. Đặc biệt là nền văn hóa ẩm thực Ấn Độ ảnh hưởng sâu sắc, trong đó không thể thiếu món Cà Ri Ông Chà Và."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "thanhduongsaigon",
+   "landmark": "Nhà thờ Hồi giáo Musulman (Thánh đường Đông Du)",
+   "district": "Quận 1",
+   "category_group": "Kiến trúc tôn giáo",
+   "type": "Nhà thờ Hồi giáo",
+   "description": "Nhà thờ Hồi giáo Musulman, còn gọi là Thánh đường Đông Du, ở số 66 đường Đông Du, phường Bến Nghé, Quận 1, Thành phố Hồ Chí Minh, được thành lập năm 1935 với tên Nhà thờ Hồi giáo Jamia Ấn Độ. Công trình xây theo phong cách kiến trúc La Mã cổ đại, có bốn ngọn tháp.",
+   "english_alias": "Saigon Central Mosque",
+   "visual_cues": [
+    "white and green mosque with four small minarets",
+    "small Indian-style mosque on Dong Du street in downtown Saigon",
+    "mosque facade with arches and a courtyard pool"
+   ],
+   "commons_category": "Saigon Central Mosque",
+   "background_place_ids": [
+    "thanhduongsaigon"
+   ],
+   "aliases": [
+    "Nhà thờ Hồi giáo Musulman",
+    "Thánh đường Đông Du",
+    "Thánh đường Hồi giáo Đông Du",
+    "Nhà thờ Hồi giáo Jamia",
+    "Saigon Central Mosque",
+    "Jamia Mosque"
+   ],
+   "qa": [
+    {
+     "category": "nhan_dien",
+     "question": "Đây là công trình gì?",
+     "answer": "Đây là Nhà thờ Hồi giáo Musulman, còn gọi là Thánh đường Đông Du, một nhà thờ Hồi giáo ở Quận 1, Thành phố Hồ Chí Minh.",
+     "evidence": [
+      "Nhà thờ Hồi giáo Musulman còn gọi là Thánh đường Đông Du là một nhà thờ Hồi giáo tọa lạc tại số 66 đường Đông Du, phường Bến Nghé, Quận 1, Thành phố Hồ Chí Minh"
+     ]
+    },
+    {
+     "category": "nhan_dien",
+     "question": "Thánh đường nằm ở đâu?",
+     "answer": "Số 66 đường Đông Du, phường Bến Nghé, Quận 1, Thành phố Hồ Chí Minh.",
+     "evidence": [
+      "tọa lạc tại số 66 đường Đông Du, phường Bến Nghé, Quận 1, Thành phố Hồ Chí Minh"
+     ]
+    },
+    {
+     "category": "kien_thuc_nen",
+     "question": "Thánh đường được thành lập khi nào?",
+     "answer": "Năm 1935, với tên gọi Nhà thờ Hồi giáo Jamia Ấn Độ.",
+     "evidence": [
+      "Nhà thờ Hồi giáo được thành lập vào năm 1935 với tên gọi Nhà thờ Hồi giáo Jamia Ấn Độ."
+     ]
+    },
+    {
+     "category": "mo_ta",
+     "question": "Kiến trúc thánh đường có gì đặc biệt?",
+     "answer": "Thánh đường được xây theo phong cách kiến trúc La Mã cổ đại và có bốn ngọn tháp.",
+     "evidence": [
+      "Nhà thờ Hồi giáo được xây dựng theo phong cách kiến trúc La Mã cổ đại. Cấu trúc của công trình cũng bao gồm bốn ngọn tháp."
+     ]
+    }
+   ]
+  }
+ ]
+}

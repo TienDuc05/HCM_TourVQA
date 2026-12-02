@@ -161,8 +161,7 @@ def main():
     engine = None
     try:
         from hcm_tourvqa import ai_engine as engine
-        if not engine._get_rag():
-            print("[CẢNH BÁO] ai_engine không nạp được RAG — cấu hình D chạy thiếu tầng ngữ nghĩa.\n")
+        engine.require_semantic_rag()
     except Exception as exc:
         print(f"[CẢNH BÁO] Không import được ai_engine ({type(exc).__name__}: {exc}) — bỏ cấu hình D.\n")
         engine = None

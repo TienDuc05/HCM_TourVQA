@@ -75,14 +75,48 @@ PARAPHRASES_V536 = [
     ("khachsancaravelle", "Đại sứ quán nước nào từng ở trong Caravelle?", "Nước nào từng đặt đại sứ quán trong khách sạn Caravelle?"),
 ]
 
+PARAPHRASES_V542 = [
+    ("metroso1", "Tuyến metro này dài mấy cây số?", "Tuyến metro dài bao nhiêu km?"),
+    ("metroso1", "Tàu metro do hãng nào chế tạo?", "Ai sản xuất các đoàn tàu?"),
+    ("metroso1", "Metro số 1 có tất cả mấy ga?", "Tuyến có bao nhiêu nhà ga?"),
+    ("metroso1", "Khi nào tuyến metro chạy thương mại?", "Tuyến bắt đầu vận hành khi nào?"),
+    ("phobuivien", "Phố đi bộ này có từ khi nào?", "Phố đi bộ Bùi Viện khai trương khi nào?"),
+    ("phobuivien", "Tên cũ của đường Bùi Viện là gì?", "Đường từng mang tên gọi nào khác?"),
+    ("phobuivien", "Ở đây có nhiều quán bar không?", "Phố Bùi Viện có gì nổi bật?"),
+]
+
+PARAPHRASES_V544 = [
+    ("baotangchiendich", "Bảo tàng này ra đời năm nào?", "Bảo tàng được thành lập khi nào?"),
+    ("baotangchiendich", "Ngoài sân có trưng bày xe tăng, máy bay gì?", "Ngoài sân bảo tàng có những hiện vật gì?"),
+    ("saigontimessquare", "Tòa nhà này cao mấy mét?", "Tòa nhà cao bao nhiêu?"),
+    ("saigontimessquare", "Chủ đầu tư của tòa nhà là ai?", "Ai là chủ đầu tư tòa nhà?"),
+]
+
+PARAPHRASES_V545 = [
+    ("caumong", "Cây cầu này xây từ năm mấy?", "Cầu Mống được xây dựng trong những năm nào?"),
+    ("causanhsao", "Xây cầu này tốn bao nhiêu tiền?", "Tổng vốn đầu tư xây cầu là bao nhiêu?"),
+    ("causanhsao", "Xe máy có được chạy lên cầu không?", "Xe có chạy qua cầu được không?"),
+    ("chotandinh", "Ai là người thiết kế chợ?", "Ai thiết kế và thi công chợ mới?"),
+    ("cotcothungu", "Ban đêm cột cờ báo hiệu cho tàu thuyền thế nào?", "Cột cờ báo hiệu cho tàu bè bằng cách nào?"),
+    ("hoconrua", "Tại sao lại gọi là hồ con rùa?", "Vì sao nơi này được gọi là Hồ Con Rùa?"),
+    ("congviengiadinh", "Ở đây có chỗ cho trẻ con chơi không?", "Công viên có khu vui chơi cho trẻ em không?"),
+    ("damsen", "Sân khấu nhạc nước chứa được bao nhiêu chỗ?", "Sân khấu Laser Nhạc Nước có gì đặc biệt?"),
+    ("suoitien", "Tên Suối Tiên có nguồn gốc từ đâu?", "Vì sao nơi này có tên là Suối Tiên?"),
+    ("langongbachieu", "Tượng đồng Tả quân cao bao nhiêu?", "Tượng Lê Văn Duyệt trong chính điện được làm như thế nào?"),
+    ("chuaxaloi", "Chuông lớn ở chùa nặng mấy tấn?", "Đại hồng chung của chùa nặng bao nhiêu?"),
+    ("trusoubndtphcm", "Kiến trúc sư nào thiết kế tòa nhà này?", "Ai là kiến trúc sư thiết kế tòa nhà?"),
+]
+
 def main():
     import argparse
     from hcm_tourvqa import ai_engine as E
     ap = argparse.ArgumentParser()
-    ap.add_argument("--version", default="v534", help="v534 (mặc định), v535 hoặc v536")
+    ap.add_argument("--version", default="v534", help="v534 (mặc định), v535, v536, v542, v543, v544 hoặc v545")
     version = ap.parse_args().version
     doc = json.loads((META / f"new_landmarks_{version}.json").read_text(encoding="utf-8"))
-    paraphrases = {"v534": PARAPHRASES, "v535": PARAPHRASES_V535, "v536": PARAPHRASES_V536}[version]
+    paraphrases = {"v534": PARAPHRASES, "v535": PARAPHRASES_V535, "v536": PARAPHRASES_V536,
+                   "v542": PARAPHRASES_V542, "v543": [], "v544": PARAPHRASES_V544,
+                   "v545": PARAPHRASES_V545}[version]
     name_of = {x["id"]: x["landmark"] for x in E.LANDMARKS}
     spec = doc["landmarks"] + [{"id": x["id"], "qa": x["qa"]} for x in doc.get("extra_qa", [])]
     kb = json.loads((META / "vqa_dataset.json").read_text(encoding="utf-8"))

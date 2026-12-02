@@ -1,69 +1,70 @@
 {
   "version": "5.7",
-  "known_test_images": 141,
-  "closed_set_top1": 0.8581560283687943,
-  "top1_known_accuracy": 0.7446808510638298,
+  "known_test_images": 161,
+  "closed_set_top1": 0.9130434782608695,
+  "top1_known_accuracy": 0.7639751552795031,
   "top1_known_accuracy_ci95": [
-    0.6668825936842737,
-    0.8094998820685486
+    0.6927072214484049,
+    0.8229393143775032
   ],
-  "top5_recall": 0.9716312056737588,
-  "known_rejected_rate": 0.22695035460992907,
-  "known_misidentified_rate": 0.028368794326241134,
+  "top5_recall": 0.9875776397515528,
+  "known_rejected_rate": 0.2236024844720497,
+  "known_misidentified_rate": 0.012422360248447204,
   "unknown_test_images": 93,
-  "unknown_detection_recall": 0.7849462365591398,
-  "unknown_false_positive_rate": 0.21505376344086022,
+  "unknown_detection_recall": 0.8817204301075269,
+  "unknown_false_positive_rate": 0.11827956989247312,
   "unknown_false_positive_rate_ci95": [
-    0.14374913397362912,
-    0.30896540192829725
+    0.06734368519538154,
+    0.19950031572984073
   ],
-  "balanced": 0.7648135438114847,
-  "auto_or_suggest_top3": 0.9219858156028369,
-  "auto_or_suggest_top5": 0.950354609929078,
-  "auroc_score": 0.8028673835125448,
-  "auroc_margin": 0.8376420346221307,
+  "balanced": 0.8228477926935149,
+  "auto_or_suggest_top3": 0.9627329192546584,
+  "auto_or_suggest_top5": 0.9751552795031055,
+  "auroc_score": 0.8772457089427637,
+  "auroc_margin": 0.8930074133440192,
   "reject_reasons_unknown": {
-    "margin_too_small": 70,
-    "accepted": 20,
+    "margin_too_small": 68,
+    "score_below_threshold": 11,
+    "accepted": 11,
     "closer_to_background": 3
   },
   "reject_reasons_known": {
-    "accepted": 109,
-    "margin_too_small": 31,
+    "accepted": 125,
+    "margin_too_small": 35,
     "closer_to_background": 1
   },
   "thresholds": {
     "fusion_weight": 1.0,
-    "accept_score": 0.518515,
-    "accept_margin": 0.060428,
+    "accept_score": 0.763741,
+    "accept_margin": 0.086459,
     "require_agreement": false,
     "zero_shot_score": 0.245,
     "zero_shot_margin": 0.01,
-    "background_margin": -0.015005
+    "background_margin": -0.018795
   },
   "thresholds_source": "calibrated",
   "thresholds_warnings": [],
   "legacy_v56": {
-    "known_test_images": 141,
-    "closed_set_top1": 0.8439716312056738,
-    "top1_known_accuracy": 0.5602836879432624,
+    "known_test_images": 161,
+    "closed_set_top1": 0.9130434782608695,
+    "top1_known_accuracy": 0.6521739130434783,
     "top1_known_accuracy_ci95": [
-      0.4778339400634833,
-      0.6395356554118499
+      0.5758325503709207,
+      0.7214225114581321
     ],
-    "top5_recall": 0.9645390070921985,
-    "known_rejected_rate": 0.40425531914893614,
-    "known_misidentified_rate": 0.03546099290780142,
+    "top5_recall": 0.9875776397515528,
+    "known_rejected_rate": 0.32298136645962733,
+    "known_misidentified_rate": 0.024844720496894408,
     "unknown_test_images": 93,
-    "unknown_detection_recall": 0.7634408602150538,
-    "unknown_false_positive_rate": 0.23655913978494625,
+    "unknown_detection_recall": 0.8494623655913979,
+    "unknown_false_positive_rate": 0.15053763440860216,
     "unknown_false_positive_rate_ci95": [
-      0.16172548448287755,
-      0.3322936147472054
+      0.09184093232479834,
+      0.2369599135926586
     ],
-    "balanced": 0.6618622740791581,
-    "auto_or_suggest_top3": 0.9078014184397163,
-    "auto_or_suggest_top5": 0.9290780141843972
+    "balanced": 0.750818139317438,
+    "auto_or_suggest_top3": 0.9503105590062112,
+    "auto_or_suggest_top5": 0.9627329192546584
   },
   "unknown_sets": {
     "validation_images": 170,
@@ -88,9 +89,9 @@
     },
     "buudien": {
       "landmark": "Bưu điện trung tâm Sài Gòn",
-      "correct": 3,
+      "correct": 4,
       "total": 4,
-      "accuracy": 0.75
+      "accuracy": 1.0
     },
     "chobenthanh": {
       "landmark": "Chợ Bến Thành",
@@ -142,9 +143,9 @@
     },
     "chuabathienhau": {
       "landmark": "Chùa Bà Thiên Hậu",
-      "correct": 0,
+      "correct": 1,
       "total": 2,
-      "accuracy": 0.0
+      "accuracy": 0.5
     },
     "thaocamvien": {
       "landmark": "Thảo Cầm Viên Sài Gòn",
@@ -196,9 +197,9 @@
     },
     "nhathotandinh": {
       "landmark": "Nhà thờ Tân Định",
-      "correct": 1,
-      "total": 2,
-      "accuracy": 0.5
+      "correct": 0,
+      "total": 1,
+      "accuracy": 0.0
     },
     "chuavinhnghiem": {
       "landmark": "Chùa Vĩnh Nghiêm",
@@ -220,9 +221,9 @@
     },
     "chobinhtay": {
       "landmark": "Chợ Bình Tây",
-      "correct": 0,
+      "correct": 1,
       "total": 2,
-      "accuracy": 0.0
+      "accuracy": 0.5
     },
     "hoiquannghiaan": {
       "landmark": "Hội quán Nghĩa An",
@@ -251,8 +252,8 @@
     "nhathochatam": {
       "landmark": "Nhà thờ Cha Tam",
       "correct": 1,
-      "total": 2,
-      "accuracy": 0.5
+      "total": 1,
+      "accuracy": 1.0
     },
     "caumong": {
       "landmark": "Cầu Mống",
@@ -268,9 +269,9 @@
     },
     "suoitien": {
       "landmark": "Khu du lịch Suối Tiên",
-      "correct": 1,
+      "correct": 0,
       "total": 2,
-      "accuracy": 0.5
+      "accuracy": 0.0
     },
     "chuabuulong": {
       "landmark": "Chùa Bửu Long",
@@ -316,14 +317,14 @@
     },
     "chuaxaloi": {
       "landmark": "Chùa Xá Lợi",
-      "correct": 2,
+      "correct": 3,
       "total": 3,
-      "accuracy": 0.6666666666666666
+      "accuracy": 1.0
     },
     "nhathohuyensi": {
       "landmark": "Nhà thờ Huyện Sỹ",
-      "correct": 2,
-      "total": 2,
+      "correct": 3,
+      "total": 3,
       "accuracy": 1.0
     },
     "denmariamman": {
@@ -344,6 +345,18 @@
       "total": 1,
       "accuracy": 0.0
     },
+    "namthiennhattru": {
+      "landmark": "Chùa Nam Thiên Nhất Trụ",
+      "correct": 1,
+      "total": 1,
+      "accuracy": 1.0
+    },
+    "dentranhungdao": {
+      "landmark": "Đền thờ Trần Hưng Đạo",
+      "correct": 0,
+      "total": 2,
+      "accuracy": 0.0
+    },
     "congvientaodan": {
       "landmark": "Công viên Tao Đàn",
       "correct": 1,
@@ -356,11 +369,17 @@
       "total": 9,
       "accuracy": 0.3333333333333333
     },
-    "chuaphungson": {
-      "landmark": "Chùa Phụng Sơn",
+    "congvienlethirieng": {
+      "landmark": "Công viên Văn hóa Lê Thị Riêng",
       "correct": 1,
       "total": 1,
       "accuracy": 1.0
+    },
+    "chuaphungson": {
+      "landmark": "Chùa Phụng Sơn",
+      "correct": 0,
+      "total": 1,
+      "accuracy": 0.0
     },
     "khachsancontinental": {
       "landmark": "Khách sạn Continental",
@@ -403,37 +422,135 @@
       "correct": 2,
       "total": 3,
       "accuracy": 0.6666666666666666
+    },
+    "metroso1": {
+      "landmark": "Tuyến Metro số 1 (Bến Thành – Suối Tiên)",
+      "correct": 4,
+      "total": 4,
+      "accuracy": 1.0
+    },
+    "phobuivien": {
+      "landmark": "Phố đi bộ Bùi Viện",
+      "correct": 3,
+      "total": 4,
+      "accuracy": 0.75
+    },
+    "baotangchiendich": {
+      "landmark": "Bảo tàng Chiến dịch Hồ Chí Minh",
+      "correct": 1,
+      "total": 3,
+      "accuracy": 0.3333333333333333
+    },
+    "saigontimessquare": {
+      "landmark": "Tòa nhà Saigon Times Square",
+      "correct": 2,
+      "total": 2,
+      "accuracy": 1.0
+    },
+    "truonglequydon": {
+      "landmark": "Trường THPT Lê Quý Đôn",
+      "correct": 2,
+      "total": 2,
+      "accuracy": 1.0
+    },
+    "khachsangrand": {
+      "landmark": "Khách sạn Grand Sài Gòn",
+      "correct": 2,
+      "total": 2,
+      "accuracy": 1.0
     }
   },
   "by_group": {
     "old_50": {
-      "known_test_images": 107,
-      "closed_set_top1": 0.8411214953271028,
-      "top1_known_accuracy": 0.7757009345794392,
+      "known_test_images": 124,
+      "closed_set_top1": 0.9193548387096774,
+      "top1_known_accuracy": 0.8145161290322581,
       "top1_known_accuracy_ci95": [
-        0.6879055661077256,
-        0.8443855592459322
+        0.7370266592737948,
+        0.8731033766456555
       ],
-      "top5_recall": 0.9813084112149533,
-      "known_rejected_rate": 0.18691588785046728,
-      "known_misidentified_rate": 0.037383177570093455,
-      "auto_or_suggest_top3": 0.9252336448598131,
-      "auto_or_suggest_top5": 0.9532710280373832
+      "top5_recall": 0.9838709677419355,
+      "known_rejected_rate": 0.1693548387096774,
+      "known_misidentified_rate": 0.016129032258064516,
+      "auto_or_suggest_top3": 0.967741935483871,
+      "auto_or_suggest_top5": 0.967741935483871
     },
     "new_v534": {
-      "known_test_images": 34,
-      "closed_set_top1": 0.9117647058823529,
-      "top1_known_accuracy": 0.6470588235294118,
+      "known_test_images": 37,
+      "closed_set_top1": 0.8918918918918919,
+      "top1_known_accuracy": 0.5945945945945946,
       "top1_known_accuracy_ci95": [
-        0.4791365883001342,
-        0.7851228510470394
+        0.4348568313132931,
+        0.7365370416005986
       ],
-      "top5_recall": 0.9411764705882353,
-      "known_rejected_rate": 0.35294117647058826,
+      "top5_recall": 1.0,
+      "known_rejected_rate": 0.40540540540540543,
       "known_misidentified_rate": 0.0,
-      "auto_or_suggest_top3": 0.9117647058823529,
-      "auto_or_suggest_top5": 0.9411764705882353
+      "auto_or_suggest_top3": 0.9459459459459459,
+      "auto_or_suggest_top5": 1.0
     }
+  },
+  "creator_disjoint": {
+    "images": 161,
+    "images_without_creator": 0,
+    "drop_same_creator": {
+      "known_test_images": 161,
+      "closed_set_top1": 0.8881987577639752,
+      "top1_known_accuracy": 0.7080745341614907,
+      "top1_known_accuracy_ci95": [
+        0.6336500311723374,
+        0.7728007676551429
+      ],
+      "top5_recall": 0.9751552795031055,
+      "known_rejected_rate": 0.2795031055900621,
+      "known_misidentified_rate": 0.012422360248447204,
+      "auto_or_suggest_top3": 0.9440993788819876,
+      "auto_or_suggest_top5": 0.9627329192546584,
+      "images_affected": 142,
+      "index_entries_dropped_median": 15.0
+    },
+    "drop_same_creator_same_landmark": {
+      "known_test_images": 161,
+      "closed_set_top1": 0.8757763975155279,
+      "top1_known_accuracy": 0.6832298136645962,
+      "top1_known_accuracy_ci95": [
+        0.6078118236704374,
+        0.7501075364910751
+      ],
+      "top5_recall": 0.9751552795031055,
+      "known_rejected_rate": 0.30434782608695654,
+      "known_misidentified_rate": 0.012422360248447204,
+      "auto_or_suggest_top3": 0.9440993788819876,
+      "auto_or_suggest_top5": 0.9627329192546584,
+      "images_affected": 74,
+      "index_entries_dropped_median": 0.0
+    },
+    "creator_not_in_index": {
+      "known_test_images": 19,
+      "closed_set_top1": 0.8421052631578947,
+      "top1_known_accuracy": 0.5789473684210527,
+      "top1_known_accuracy_ci95": [
+        0.36275551465160105,
+        0.7685837960796962
+      ],
+      "top5_recall": 1.0,
+      "known_rejected_rate": 0.42105263157894735,
+      "known_misidentified_rate": 0.0,
+      "auto_or_suggest_top3": 1.0,
+      "auto_or_suggest_top5": 1.0
+    }
+  },
+  "test_coverage": {
+    "landmarks_with_test": 64,
+    "landmarks_without_test": [
+      "baotangaodai",
+      "causanhsao",
+      "congvienthuthiem",
+      "nhathothuduc"
+    ],
+    "test_per_landmark_min": 1,
+    "test_per_landmark_max": 9,
+    "test_per_landmark_median": 2.0
   },
   "top_confusions": [
     {
@@ -442,39 +559,21 @@
       "count": 1
     },
     {
-      "true": "cotcothungu",
-      "pred": "landmark81",
-      "count": 1
-    },
-    {
-      "true": "nhathochatam",
-      "pred": "nhathohuyensi",
-      "count": 1
-    },
-    {
-      "true": "baotangphununambo",
-      "pred": "baotangmythuat",
+      "true": "chuangochoang",
+      "pred": "chuabathienhau",
       "count": 1
     }
   ],
   "unknown_mapped_to": {
-    "buudien": 2,
-    "baotangchungtich": 2,
-    "dinhdoclap": 1,
+    "nhahat": 2,
+    "nhatho": 1,
     "chobenthanh": 1,
-    "landmark81": 1,
     "bitexco": 1,
     "chuangochoang": 1,
-    "chuabathienhau": 1,
-    "diadaocuchi": 1,
-    "baotangtphcm": 1,
-    "benbachdang": 1,
-    "chuavinhnghiem": 1,
-    "vietnamquoctu": 1,
-    "chuagiaclam": 1,
-    "phodongy": 1,
-    "chuabuulong": 1,
-    "congviengiadinh": 1,
-    "trusoubndtphcm": 1
+    "thaocamvien": 1,
+    "nhathochatam": 1,
+    "suoitien": 1,
+    "hobannguyet": 1,
+    "damsen": 1
   }
 }

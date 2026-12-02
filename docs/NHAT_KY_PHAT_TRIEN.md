@@ -1,4 +1,4 @@
-> **Nhật ký phát triển đầy đủ (V5.7 → V5.39)** — trước đây là README.md. Bản tóm tắt hiện hành: `README.md` ở thư mục gốc. Các đường dẫn tới file đã chuyển vào `archive/` đã được cập nhật. Lưu ý: `archive/` và `artifacts/archive/` chỉ có trong thư mục dự án, bản ZIP nộp KHÔNG kèm — các đường dẫn đó trong nhật ký là để tra lịch sử.
+> **Nhật ký phát triển đầy đủ (V5.7 → V5.45)** — trước đây là README.md. Bản tóm tắt hiện hành: `README.md` ở thư mục gốc. Các đường dẫn tới file đã chuyển vào `archive/` đã được cập nhật. Lưu ý: `archive/` và `artifacts/archive/` chỉ có trong thư mục dự án, bản ZIP nộp KHÔNG kèm — các đường dẫn đó trong nhật ký là để tra lịch sử.
 
 # HCM TourVQA — Hệ thống hỏi đáp trực quan cho du lịch TP.HCM
 
@@ -1750,6 +1750,581 @@ cùng dữ liệu.
   trước: chỉ dùng nếu hơn bản hiện tại ≥ 0,02 trên Validation. Kết quả: không biến thể nào hơn (DBA k=2 hoà 0,744,
   các biến thể khác 0,589–0,738) → giữ nguyên. Vài biến thể cao hơn trên Test mới (prototype b=0,25: 0,658) nhưng
   không chọn theo tập Test. Số: `artifacts/rerank_comparison.json`.
+- ✅ **V5.40 (11/11) — tách `ai_engine.py`, thu hẹp bắt lỗi, chặn đo thiếu tầng ngữ nghĩa.** `ai_engine.py` (1.348
+  dòng) tách nguyên văn theo khoảng dòng thành `project_data.py` (đường dẫn, kiểu dữ liệu, địa danh, kho hỏi–đáp),
+  `image_recognition.py` (nạp CLIP / DINOv2, đặc trưng, image index, bộ đệm) và `local_qa.py` (hỏi đáp trên kho);
+  `ai_engine.py` còn OCR, GPS, tên địa danh trong câu hỏi và `analyze()`, đồng thời xuất lại các tên cũ nên script
+  vẫn gọi `ai_engine.<tên>`. Kiểm thử phải patch ở module chứa hàm (ba file test đổi đích patch).
+  `reload_thresholds()` sửa hai dict ngưỡng tại chỗ để nơi nào đã import cũng thấy ngưỡng mới. 23 chỗ
+  `except Exception` thu về đúng loại lỗi (đọc JSON: `OSError, ValueError`; Wikipedia:
+  `requests.RequestException, ValueError`…); 17 chỗ giữ nguyên có chủ đích (ranh giới yêu cầu web, lời gọi mô
+  hình, EXIF hỏng).
+  - Lỗi thật lộ ra khi làm: ngày 11/11 Smart App Control lại chặn `torch_python.dll`; `_get_rag` nuốt lỗi nên tầng
+    tìm kiếm ngữ nghĩa lặng lẽ biến mất và script đánh giá vẫn ghi số (tập giữ riêng 0,64 thay vì 0,89). Giờ
+    `_get_rag` in cảnh báo kèm lý do; `evaluate_qa_retrieval`, `evaluate_independent_qa`, `evaluate_end_to_end`
+    dừng ngay qua `require_semantic_rag()`.
+  - Kiểm chứng: tắt kiểm chứng chéo (mục dưới) thì mã sau khi tách cho đúng từng câu như kết quả đã lưu ngày 03/11
+    (446/446 câu của ba bộ: nguồn trả lời, đúng/sai, câu khớp; ngoài kho 3/868). Chạy lại pipeline: mọi số nhận
+    diện trùng V5.39 (0,745 / 0,215 / 0,950, cùng ngưỡng).
+- ✅ **V5.40 (11–13/11) — kiểm chứng chéo cho hỏi đáp: bớt trả lời bịa khi kho không có dữ kiện.**
+  - Chẩn đoán trên bộ độc lập (12/10): trong 42 câu sai, 24 câu từ tầng tìm kiếm ngữ nghĩa (tầng này đúng 11, sai
+    24), 13 câu từ tầng luật theo ý định. Ví dụ "trong chợ có chỗ sạc xe đạp điện không" khớp vào "Chợ thường
+    bán những mặt hàng gì?".
+  - Đo bằng chính kho (`scripts/calibrate_qa_abstention.py`, leave-one-out): bỏ hẳn một cặp hỏi–đáp rồi hỏi các câu
+    hỏi của nó (958 câu kho không còn đáp án) → trả lời bịa 70,6%, trong đó 79% từ tầng ngữ nghĩa; bỏ riêng một
+    cách hỏi phụ rồi hỏi đúng câu đó (598 câu) → đúng 75,6%, sai 21,1%. Điểm cosine không tách được hai loại:
+    câu bịa vẫn có cosine 0,75–0,90 với một câu hỏi lân cận của cùng địa danh, nên nâng ngưỡng cosine không giải
+    quyết được; không vùng "cosine cao + cách biệt lớn" nào đủ tin để cho qua khi thiếu từ khoá (các đề xuất bị
+    bác chỉ đúng khoảng 8%).
+  - Luật mới trong `local_qa.py`: tầng ngữ nghĩa bị bác khi lạc đề (dòng kho nhắc < 20% từ khoá của câu hỏi và có
+    ≥ 2 từ không được nhắc) hoặc không nổi trội (hơn dòng đứng nhì < 0,10 cosine và không cách hỏi nào có ≥ 50%
+    từ khoá nằm trong câu hỏi); câu hỏi nhận diện được miễn; tầng khớp từ khoá cần cosine ≥ 0,65 (bỏ qua với câu
+    gõ không dấu, vì mô hình câu cho cosine 0,07–0,5 giữa câu không dấu và khoá có dấu dù cùng nội dung).
+  - Chọn ngưỡng: lưới 6.912 cấu hình, lấy độ phủ cao nhất dưới mỗi mức giới hạn bịa; script tính lại được chính
+    xác quyết định của hệ thống từ bốn lượt chạy (tự kiểm: 0 câu lệch) và ước lượng chéo 5 phần theo địa danh.
+    Quy tắc đặt trước là mức 0,20 (bịa 0,197 / phủ 0,664); sau khi so trên ba bộ phát triển chuyển sang mức 0,25
+    (bịa 0,245 / phủ 0,681) vì giữ thêm 6 câu đúng trên tập giữ riêng và 17 câu trên tập paraphrase. Quyết định có
+    nhìn ba bộ phát triển, không dựa vào bộ độc lập (hai mức gần như bằng nhau trên bộ đó).
+  - Số V5.40 (pipeline 13/11, Python hệ thống bản CPU đúng `requirements-lock.txt`): giữ riêng 0,890 → 0,860, phát
+    triển 0,881 → 0,851, paraphrase 0,962 → 0,910, ngoài kho 3/868 → 1/868, đầu-cuối đúng / sai / không trả lời
+    0,724 / 0,107 / 0,168 → 0,701 / 0,093 / 0,206. Bộ độc lập (offline, cùng ngày): đúng / từ chối / sai 0,597 /
+    0,156 / 0,247 → 0,586 / 0,237 / 0,177; 10 câu kho không có: bịa 6 → 2. Nhận diện trùng từng số với V5.39.
+  - Còn lại: hai tầng luật (khớp từ khoá 0,077, theo ý định 0,038 trên câu thử) chưa có bước kiểm chứng; luật từ
+    khoá không nhận ra từ đồng nghĩa nên từ chối oan một số câu diễn đạt lại; bộ độc lập đã dùng trong phát triển
+    nên vẫn chỉ là số chẩn đoán. 88 kiểm thử Python (thêm `tests/test_qa_abstention.py`), 27 kiểm thử giao diện.
+  - Công cụ: khi PyTorch bị chặn, bộ mã hoá câu MiniLM viết lại bằng numpy từ `model.safetensors` + `tokenizer.json`
+    cho vector trùng sentence-transformers (lệch tối đa 2e-7 trên 1.287 khoá) — đủ để phân tích tầng hỏi đáp mà
+    không cần PyTorch; chưa đưa vào repo.
+- ✅ **V5.40 (11–13/11) — báo cáo đồ án theo số mới.** `docs/BAO_CAO_DO_AN_HCM_TourVQA.docx`: thêm mục 4.4.8 (tập
+  Test mới, 11/11) và 4.4.9 (kiểm chứng chéo, 13/11); mô tả bước kiểm chứng chéo ở 3.9; thêm dòng ở bảng 4.1.3 và
+  4.2, độ đo ở 4.3; số hỏi đáp và đầu–cuối ở 1.5, 4.4.6, 4.4.7, 4.5 và Chương 6 đổi sang V5.40. Các số trong báo
+  cáo được đối chiếu tự động với `artifacts/pipeline_summary.json`, `qa_abstention_calibration.json` và
+  `independent_qa_eval.json`. Sửa trực tiếp `word/document.xml`; đã mở bằng Word (31 trang) và xem ảnh các trang
+  có thay đổi (12, 21, 23, 24).
+- ✅ **V5.40 (18/11) — chấm bộ độc lập thứ hai.** `qa_test_independent_v2.json` (209 câu, 62 địa danh, phiên Claude
+  riêng viết mù 13/11) khoá ngày 18/11 (`frozen_at`, SHA-256 `8007a692a41b0480…`), chấm một lần bằng
+  `scripts/evaluate_independent_qa.py --set v2` (thêm tuỳ chọn `--set`, cột `subset`, SHA-256 trong kết quả; bộ gốc
+  không chạy lại), offline (`ALLOW_EXTERNAL_LOOKUP=0`), Python hệ thống bản CPU. 156 câu trả lời được: đúng / từ chối
+  / sai 0,628 / 0,263 / 0,109 (tự động: 0,635 / 0,263 / 0,103); 53 câu không có nguồn: từ chối đúng 46, bịa 7; sai
+  mà tự tin 24/209. Theo nhóm định nghĩa trước: overlap_v1 64/14/11, near_v1 4/4/0, new_facts 30/23/6. Soát tay 23
+  câu bị chấm sai (không đổi câu nào sang đúng) và các câu chấm đúng có từ khoá ngắn: j018 đổi sang sai. Lỗi chính:
+  câu hỏi địa chỉ trả lời ở mức quận, định tuyến nhầm sang vị trí, câu hỏi tên cũ / tên gọi khác nhận "Đây là …".
+  Chưa sửa hệ thống theo bộ này.
+- ✅ **V5.45 chốt làm bản nộp (25/11).** Không thêm dữ liệu sau V5.45.
+  - Đo lại trên V5.45 (offline, Python hệ thống bản CPU). Tập Test ảnh web trùng V5.44: 49/79 = 0,620, nhận sai 8/79,
+    từ chối 22, đúng hoặc trong 5 gợi ý 67/79, top-5 73/79; 35/68 địa danh chưa có ảnh. Bộ độc lập thứ hai ghi ra tệp
+    riêng `artifacts/independent_qa_v2_*_V545.*` (thêm `--tag` cho `evaluate_independent_qa.py`; kết quả V5.40 giữ
+    nguyên): 156 câu trả lời được 0,712 / 0,224 / 0,064 (áp cùng soát tay j018), 53 câu không nguồn từ chối 47 / bịa 6,
+    new_facts 34 / 21 / 4 — chỉ là chẩn đoán, lạc quan (V5.41 thiết kế sau khi xem lỗi bộ này; kho V5.43–V5.45 thêm
+    dữ kiện từ cùng nguồn Wikipedia, ví dụ "chùa Gò" của chùa Phụng Sơn). Leave-one-out trên kho 829 cặp với ngưỡng
+    đang dùng: bịa 0,259, phủ 0,674 (không kiểm chứng 0,736 / 0,758); lưới chọn ra bộ ngưỡng khác nhưng không đổi để
+    giữ bản chốt.
+  - Báo cáo `docs/BAO_CAO_DO_AN_HCM_TourVQA.docx` theo V5.45 (bản cũ:
+    `artifacts/archive/before_v545/BAO_CAO_DO_AN_HCM_TourVQA_V5.40.docx`): bìa và bìa lót theo mẫu báo cáo giữa kỳ,
+    mục lục, số trang (bìa không đánh số), khổ A4, Times New Roman 13; bỏ dòng "Oct 15, 2026 · @Vit"; số liệu chương 1,
+    2.1.8, 3.5–3.6, 4.1–4.2, 4.4.4, 4.4.6–4.4.9, 4.5, 5.2, 5.4 và 6 theo V5.45; thêm mục 4.4.10 (bộ độc lập thứ hai:
+    V5.39 tắt kiểm chứng / V5.40 lần đầu / V5.45 chẩn đoán). PDF `docs/BAO_CAO_DO_AN_HCM_TourVQA.pdf` (46 trang) xuất bằng
+    Word. Chưa có: logo trường (giữ ô "[ Chèn logo … ]" như mẫu), lời cảm ơn.
+  - Xoá 17 docstring + 34 comment thêm ở V5.40 (`local_qa.py`, `fast_qa_engine.py`, `ai_engine.py`,
+    `image_recognition.py`, `project_data.py`, `calibrate_qa_abstention.py`, `tests/test_qa_abstention.py`); 93 kiểm
+    thử đạt, pyright 0 lỗi (viết lại `Traces(*passes, …)` cho đúng kiểu). ZIP nộp và GitHub chưa cập nhật.
+- ✅ **Sau khi chốt V5.45 (25/11, theo yêu cầu "tăng độ chính xác" và "thêm bộ dữ liệu tiếng Anh").** Hệ thống và số
+  liệu giữ nguyên V5.45.
+  - Thử fine-tune lại DINOv2-small trên cả 68 địa danh (`finetune_dino.py --baseline artifacts/dinov2_ft --max-fpr 0.20`,
+    cấu hình V5.19 không đổi; 1.295 ảnh Reference + 241 ảnh nền; CPU 32,7 phút). Quy tắc đặt trước trong script: đổi
+    khi nhận đúng Validation (FPR ≤ 0,20) hơn mốc ≥ 0,02. Validation: 0,708 → 0,730 (+0,022, tức 4/185 ảnh), FPR
+    0,194 → 0,182, AUROC điểm/độ chênh 0,817/0,810 → 0,848/0,838 → đạt. Dựng lại index và hiệu chỉnh lại trên
+    Validation (w = 0; T = 0,6357; M = 0,0257; B = −0,0334; nhận đúng 0,751, FPR 0,194), đo Test một lần: tự nhận đúng
+    0,753 → 0,741, ảnh lạ bị nhận nhầm 0,140 → 0,237, nhận sai địa danh 0,032 → 0,044, đúng hoặc trong 5 gợi ý 0,943
+    → 0,924 (AUROC điểm 0,817 → 0,850). **Không dùng**: khôi phục index, ngưỡng và cache V5.45 từ
+    `artifacts/archive/before_v546/` (đo lại Test trùng từng số). Quyết định này có nhìn Test; tập Test ảnh web không
+    chạy với mô hình thử. Mô hình và báo cáo: `artifacts/archive/dinov2_ft_v2_khong_dung/`,
+    `artifacts/archive/dino_finetune_v546_68diadanh.json`.
+  - Thử kiểm chứng hình học (người dùng đặt mục tiêu tự nhận đúng 80–82%): SIFT 1.000 điểm ở cạnh 768, RootSIFT,
+    tỉ lệ Lowe 0,8, homography USAC_MAGSAC 8 px; với 5 lớp đầu, đếm inlier với 3 ảnh mẫu Reference gần nhất của mỗi lớp;
+    luật nhận thêm / đổi lớp / bác theo số inlier, lưới chọn trên Validation (FPR ≤ 0,20). Quy tắc đặt trước: Validation
+    tăng ≥ 0,03, rồi Test không giảm và FPR Test không tăng quá 0,02. Mốc Validation tái lập đúng 0,724 / 0,188; không
+    bộ tham số nào hơn mốc (tăng 0,000), inlier của lớp đúng trung vị 7, của ảnh lạ cũng trung vị 7 (ảnh Commons cùng
+    địa danh khác góc chụp quá xa), thêm 0,67 giây/ảnh → dừng ở Validation, không đo Test. OpenCV chỉ cài vào thư mục
+    tạm, không thêm vào requirements.
+  - Thêm ảnh Reference (người dùng chọn hướng "thêm dữ liệu"). Quy tắc ghi TRƯỚC khi tải ảnh:
+    - (C1) Chỉ Reference tăng; Validation/Test giữ nguyên (`split_dataset.py --keep-existing`, so manifest).
+    - (C2) Chọn địa danh theo Validation, không theo Test: 15 địa danh nhiều ảnh Validation chưa tự nhận đúng nhất
+      (bằng nhau thì ít ảnh Reference hơn) — chùa Phụng Sơn 6/7, Tao Đàn 4/4, Lê Thị Riêng 4/4, Ôn Lăng 3/3, Nghĩa An
+      2/2, Lê Quý Đôn 2/2, Việt Nam Quốc Tự 2/3, Rex 2/4, Chứng tích 2/3, Giác Lâm 2/3, Phụ nữ Nam Bộ, Caravelle, Áo
+      dài, Hải Thượng Lãn Ông, Hồ Con Rùa. Nguồn chỉ Wikimedia Commons (không dùng Flickr vì tập Test ảnh web lấy từ
+      Flickr); Phụ nữ Nam Bộ và Áo dài không có danh mục, Nghĩa An / Lê Quý Đôn / Hải Thượng Lãn Ông đã hết ảnh. Thêm
+      danh mục con "Interior of Chùa Phụng Sơn"; không dùng "Hùng Kings Temple (Tao Dan Park)" và "Château d'eau de
+      Saigon" (công trình khác với địa danh). Mục tiêu 60 ảnh sạch mỗi địa danh.
+    - (C3) `collect --skip-validation-creators`; xem từng lưới, loại như V5.43; bỏ ảnh cùng tác giả với ảnh tập Test
+      ảnh web của cùng địa danh; `audit_duplicates` 0 trùng; dHash ≤ 4 với tập Test ảnh web: 0 ảnh (kiểm bằng script
+      riêng, không chạy mô hình trên tập này).
+    - (C4) Validation (hiệu chỉnh lại, FPR ≤ 0,20): tự nhận đúng ≥ 138/185 (mốc 134); không đạt thì không dùng, không
+      bỏ bớt từng địa danh để đo lại.
+    - (C5) Test một lần: tự nhận đúng ≥ 119/158 và ảnh lạ bị nhận nhầm ≤ 14/93; không đạt thì khôi phục V5.45.
+    - (C6) Đạt thì mới đo tập Test ảnh web (lần thứ ba trên tập này) và đầu–cuối; VERSION → V5.46.
+    - Kết quả: `collect --target 60 --skip-validation-creators` chỉ tải được 97 ảnh cho 4 địa danh (quy tắc khác tác giả
+      loại 250 ảnh Giác Lâm, 59 Việt Nam Quốc Tự, 17 nội thất Phụng Sơn…); 0 ảnh trùng hoặc cùng tác giả với tập Test
+      ảnh web. Xem 6 lưới, loại 42 (Chứng tích 29/37: cận hiện vật — vũ khí cũng trưng bày ở Bảo tàng Chiến dịch, bảng
+      chữ, đông người, ảnh hỏng, 1 ảnh Dinh Độc Lập; Tao Đàn 7: cổng Đền Hùng, ảnh chỉ có tán cây; Lê Thị Riêng 6),
+      nhận 51 ảnh vào Reference (Chứng tích 8, Tao Đàn 26, Lê Thị Riêng 14, Giác Lâm 3); Validation/Test giữ nguyên;
+      `audit_duplicates` 0. Index 1.772 vectơ, hiệu chỉnh lại: Validation 133/185 = 0,719, FPR 0,194 (mốc 134/185)
+      → C4 không đạt, không đo Test. Ảnh chuyển sang `vqa_dataset/data/_quarantine/v546_khong_dung/`; metadata,
+      index, ngưỡng, cache khôi phục từ `artifacts/archive/before_v546/` (index báo "còn mới", 1.638 ảnh, báo cáo trùng
+      lặp giống hệt V5.45). Kết luận: với ảnh Commons và quy tắc chống rò rỉ hiện có, nhận diện dừng quanh 0,72–0,75;
+      muốn tăng cần ảnh tự chụp tại các địa danh hay lẫn (tác giả mới, gần ảnh người dùng thật).
+  - Thử lấy ảnh Reference từ trang chính thức của địa danh trong danh sách C2 (người dùng yêu cầu), bỏ 7 trang đã
+    dùng cho tập Test ảnh web. Chùa Phụng Sơn, Việt Nam Quốc Tự, hai hội quán, hai công viên, Hồ Con Rùa không có
+    trang riêng; Bảo tàng Áo dài không truy cập được; trang Bảo tàng Chứng tích chỉ hiển thị bằng JavaScript (không
+    dò API); robots.txt của chùa Giác Lâm chặn mục ảnh. Tải về thư mục tạm (robots.txt được tôn trọng, cạnh ngắn
+    ≥ 400 px, dHash > 4 với toàn bộ dữ liệu, tập Test ảnh web và ảnh cách ly): Rex 9, Lê Quý Đôn 25, Phụ nữ Nam Bộ 54.
+    Sau khi xem, chỉ 4 ảnh đạt (Phụ nữ Nam Bộ 2 ảnh mặt tiền, sân thượng Rex 1, tượng Lê Quý Đôn 1); phần còn lại là
+    phòng, món ăn, poster, sự kiện đông người, hiện vật cận cảnh, ảnh dựng 3D, ảnh bảo tàng khác. Ba địa danh này chỉ
+    có 7 ảnh Validation nên 4 ảnh không thể đạt C4 (+4) → không đưa vào dữ liệu, không chạy lại.
+  - Thử ảnh Reference từ bài báo / trang du lịch (người dùng chọn). Quy tắc ghi TRƯỚC khi tải ảnh (đây là lần thứ ba
+    hôm nay Validation được dùng để quyết định; Test chỉ đo nếu qua Validation):
+    - (D1) Chỉ Reference tăng; Validation/Test giữ nguyên (`split_dataset.py --keep-existing`, so manifest).
+    - (D2) Cùng 15 địa danh của C2. Với mỗi địa danh, tìm web "<tên địa danh> TP.HCM", lấy tối đa 4 bài đầu tiên
+      theo thứ tự kết quả, bỏ: Wikipedia/Commons, Flickr, mạng xã hội, trang đặt phòng/đánh giá (ảnh người dùng
+      tải lên), 7 trang chính thức đã dùng cho tập Test ảnh web, và tên miền đã có ảnh Validation/Test của chính
+      địa danh đó (vnexpress.net với Bảo tàng Áo dài). Lấy ảnh trong trang như `collect_new_test_web.py`, tôn trọng
+      robots.txt, cạnh ngắn ≥ 400 px, tỉ lệ ≤ 2,2, tối đa 60 ứng viên mỗi địa danh.
+    - (D3) Chống rò rỉ: loại nếu dHash ≤ 4 với bất kỳ ảnh nào trong dữ liệu, tập Test ảnh web, ảnh cách ly; loại nếu
+      cosin đặc trưng nhận diện (CLIP + DINOv2, `retrieval_embedding`) > 0,92 (= `CROSSFIT_DUP`) với bất kỳ ảnh
+      Validation, Test, Test ảnh web, ảnh lạ hay Reference nào; 0,85–0,92 thì đặt cạnh ảnh gần nhất và loại nếu là
+      cùng một tấm ảnh.
+    - (D4) Xem từng lưới, loại như C3 (không phải địa danh, cận hiện vật / bảng chữ, đông người, ảnh dựng, poster).
+    - (D5) = C4: Validation ≥ 138/185 (FPR ≤ 0,20 sau khi hiệu chỉnh lại); không đạt thì không dùng, không bỏ bớt
+      từng địa danh để đo lại.
+    - (D6) = C5: Test một lần ≥ 119/158 và ảnh lạ bị nhận nhầm ≤ 14/93; không đạt thì khôi phục V5.45.
+    - (D7) = C6. Ảnh nhận vào ghi giấy phép research-only (ảnh báo / trang du lịch, không phân phối lại), thêm vào
+      `research_only_excluded.json`, không có trong ZIP và GitHub.
+    - Kết quả: 51 bài dùng được (khi kiểm, tên địa danh xuất hiện ≥ 2 lần trong bài; chỉ lấy ảnh trong thân bài, bỏ
+      mục "bài liên quan"), 260 ảnh ứng viên; dHash loại 101 ảnh trùng (nhiều trang đăng lại ảnh Commons đã có trong
+      dữ liệu); D3 loại 3 ảnh (cosin > 0,92 với ảnh Reference Áo dài), 11 cặp 0,85–0,92 đều là ảnh khác cùng góc chụp.
+      Xem lưới (có hàng ảnh Reference để so): giữ 61/257. Loại: ảnh địa danh khác chèn trong bài (Nhà thờ Đức Bà,
+      Dinh Độc Lập, Bưu điện, chợ Bến Thành… trong bài Tao Đàn / Việt Nam Quốc Tự), quảng cáo, bản đồ, phòng / nhà
+      hàng khách sạn, sự kiện đông người, cận hiện vật, ảnh ghép hoặc có khung đồ hoạ, giàn giáo khi cải tạo Hồ Con
+      Rùa, cảnh công viên chung chung (chỉ lối đi, cây — blog hay dùng ảnh minh hoạ không rõ nơi chụp), ảnh không
+      chắc đúng địa danh (Giác Lâm giữ 0). Giữ: Việt Nam Quốc Tự 13, Hồ Con Rùa 12, Áo dài 7, Lê Thị Riêng 6, Ôn Lăng
+      4, Nghĩa An 4, Phố Đông y 4, Rex 3, Tao Đàn 2, Caravelle 2, Phụng Sơn 1, Lê Quý Đôn 1, Phụ nữ Nam Bộ 1, Chứng
+      tích 1. `split_dataset --keep-existing`: Validation/Test giữ nguyên, Reference 1.295 → 1.356; `audit_duplicates`
+      0 nhóm rò rỉ. Index 1.782 vectơ; hiệu chỉnh `--max-fpr 0.2` (lần chạy đầu quên tham số này, ra điểm cân bằng
+      0,654 / FPR 0,053 — không dùng): Validation 135/185 = 0,730, FPR 0,194, AUROC điểm 0,837 (V5.45: 134/185,
+      0,817) → D5 không đạt (cần ≥ 138), không đo Test. 61 ảnh chuyển sang
+      `vqa_dataset/data/_quarantine/v546_bao_khong_dung/`; index, ngưỡng, cache Validation, `duplicate_audit.json`,
+      `split_manifest.json`, `image_sources.jsonl` khôi phục từ `artifacts/archive/before_v546/` (index báo còn mới,
+      1.638 ảnh, 96 kiểm thử đạt).
+  - Tăng bộ dữ liệu lên 1.800–2.000 ảnh (người dùng yêu cầu; mục tiêu là kích thước, không phải độ chính xác).
+    Quy tắc ghi TRƯỚC khi tải:
+    - (E1) Chỉ Reference tăng; Validation/Test giữ nguyên (`split_dataset.py --keep-existing`, so manifest).
+    - (E2) Nguồn chỉ Wikimedia Commons (giấy phép mở, được phân phối trong ZIP): `collect --target 45 --overfetch 1.2
+      --skip-validation-creators` cho cả 68 địa danh (địa danh lớn đang 40 ảnh chỉ thêm tối đa 5; địa danh nhỏ lấp
+      đến hết ứng viên); cộng 55 ảnh đã duyệt đạt còn trong `_staging` và 51 ảnh Commons đã duyệt của lần thử trước
+      (`_quarantine/v546_khong_dung/`, trả lại `_staging`). Không dùng ảnh bài báo (research-only).
+    - (E3) Chống rò rỉ: như C3 (khác tác giả ảnh Validation/Test; xem từng lưới) + D3 (cosin đặc trưng > 0,92 với
+      ảnh Validation, Test, Test ảnh web, ảnh lạ thì loại) + bỏ ảnh cùng tác giả hoặc dHash ≤ 4 với tập Test ảnh web;
+      `audit_duplicates` 0 nhóm rò rỉ.
+    - (E4) Không kém đi trên Validation (`--max-fpr 0.2`): tự nhận đúng ≥ 132/185 (mốc 134 − 2) và FPR ≤ 0,20.
+    - (E5) Test một lần: tự nhận đúng ≥ 116/158 (mốc 119 − 3) và ảnh lạ bị nhận nhầm ≤ 15/93 (mốc 13 + 2); không
+      đạt thì khôi phục V5.45 và hỏi người dùng (đánh đổi kích thước / độ chính xác).
+    - (E6) Đạt thì đo lại tập Test ảnh web (lần thứ ba) và đầu–cuối, VERSION → V5.46, cập nhật README / báo cáo.
+    - Sửa E2 (sau lượt tải đầu, TRƯỚC mọi lần đo): `--target 45` chỉ tải được 103 ảnh mới (đa số địa danh nhỏ hết
+      ứng viên hoặc chỉ còn ảnh cùng tác giả với ảnh Validation/Test) → không đủ 1.800. Chạy thêm lượt `--target 55`
+      cùng tham số; promote `--target 55`.
+    - Thu thập: lượt 45 tải 103 ảnh, giữ 56; lượt 55 tải 202 ảnh, giữ 107 (Commons giới hạn tốc độ 429, lần chạy
+      đầu của lượt 55 dừng ở bước liệt kê, chạy lại hôm sau). Loại khi xem: cận thú / hoa (Thảo Cầm Viên), cận bàn
+      thờ, lư hương, phù điêu (Đền Trần Hưng Đạo), xe tăng / vũ khí (Chứng tích, Bảo tàng TP.HCM — trùng Bảo tàng
+      Chiến dịch), xe hoa lễ hội và trò chơi (Đầm Sen), bảng chữ, đám đông, ảnh có địa danh khác chiếm phần lớn
+      (Nhà hát + Caravelle, Majestic + Bitexco), ảnh xoay sai chiều. E3 loại 2 ảnh Nhà thờ (cosin 0,950 với một ảnh
+      Validation; 0,920 với một ảnh Test ảnh web); không ảnh nào trùng tác giả / dHash với tập Test ảnh web. Promote
+      nhận 259 ảnh, trong đó 14 ảnh thuộc 4 lớp NỀN (cầu Calmette, cầu Chà Và, cầu Khánh Hội, Thánh đường Sài Gòn —
+      có danh mục trong `commons_categories.json` để lấy ảnh nền) bị đưa nhầm vào `images/`, và 1 ảnh Bitexco trùng
+      một ảnh nền cầu Khánh Hội → trả 15 ảnh về `_staging` (ảnh Bitexco ghi vào `staging_reject.json`), xoá 15 dòng
+      nguồn. Kết quả: 1.882 ảnh (Reference 1.295 → 1.539; Validation 185, Test 158 giữ nguyên), `audit_duplicates`
+      0 nhóm rò rỉ, 0 nhóm trùng giữa các bộ.
+    - Đo: index 1.965 vectơ; `calibrate --max-fpr 0.2`: w 0,5, T 0,6065, M 0,0573, B −0,0111; Validation 134/185 =
+      0,724, FPR 31/170 = 0,182 (mốc 134 / 0,188) → E4 đạt. Test một lần (`evaluate_landmark_50.py`): tự nhận đúng
+      119/158 = 0,753 [0,68–0,81], ảnh lạ bị nhận nhầm 15/93 = 0,161 (mốc 13/93), nhận sai 0,038, từ chối oan 0,209,
+      đúng hoặc trong 5 gợi ý 0,943, top-5 0,981, AUROC 0,822 → E5 đạt (ảnh lạ ở đúng mức biên). E6: tập Test ảnh web
+      (lần đo thứ ba) 0,620 → 0,633 (50/79), nhận sai 0,101 → 0,063, từ chối 0,278 → 0,304; đầu-cuối (`--tag
+      current`) đúng 0,720 → 0,729, sai 0,089 → 0,093, không trả lời 0,192 → 0,178, ảnh lạ bị trả lời 0,111 → 0,129;
+      `evaluate_question_mention`: nêu đúng tên 0,975 → 0,981, ảnh lạ + tên ngẫu nhiên 0,215 → 0,237. Bộ (ảnh, câu
+      hỏi, đáp án) song ngữ không đổi (`build_image_qa_dataset --check`), 96 kiểm thử đạt. **VERSION → V5.46**;
+      README cập nhật. Chưa làm: báo cáo docx/pdf, ZIP nộp khoa, GitHub, khởi động lại web (index đã đổi), Azure.
+- ✅ **V5.47 — hỏi đáp bằng tiếng Anh (26/11, người dùng hỏi vì sao dữ liệu tiếng Anh chưa dùng được trên web).**
+  Bộ tiếng Anh 25/11 chỉ là tệp dữ liệu; web từ chối mọi câu tiếng Anh (luật ý định viết cho tiếng Việt, kiểm chứng
+  chéo V5.40 đòi từ khoá tiếng Việt, đáp án tiếng Việt). Quy tắc ghi TRƯỚC khi viết mã và hiệu chỉnh:
+  - (F1) Nhánh tiếng Việt không đổi: 0 câu trong mọi bộ đánh giá tiếng Việt (kể cả câu không dấu) bị nhận là tiếng
+    Anh; hỏi đáp giữ riêng / phát triển / 212 câu / ngoài kho và đầu-cuối trùng từng số với V5.46.
+  - (F2) Kho tiếng Anh đủ 829 cặp: dịch nốt 460 cặp (AI — Claude), mọi số trong đáp án tiếng Việt phải có trong bản
+    tiếng Anh (`build_image_qa_dataset --check`).
+  - (F3) Bộ đánh giá tiếng Anh = bản dịch các bộ tiếng Việt đã có, dịch TRƯỚC khi hiệu chỉnh và không sửa sau đó:
+    phát triển `qa_dev_v521` (134 câu) và ngoài kho `qa_calib_out_of_kb_v516` (26) để hiệu chỉnh; giữ riêng
+    `qa_eval_heldout_v516` (100) và ngoài kho `qa_eval_out_of_kb` (14) chỉ đo một lần sau khi chốt ngưỡng.
+  - (F4) Ngưỡng tiếng Anh (điểm tối thiểu, độ hỗ trợ từ khoá, margin, khớp câu khoá) chọn theo đúng luật V5.40:
+    độ phủ câu diễn đạt lại (bộ phát triển) cao nhất với tỉ lệ trả lời bịa ≤ 0,25 trên các câu không có đáp án
+    (leave-one-out trên kho tiếng Anh + 26 câu ngoài kho).
+  - (F5) Giao diện giữ tiếng Việt; chỉ câu trả lời (và thông báo không trả lời được) bằng tiếng Anh khi câu hỏi tiếng
+    Anh. Câu hỏi về giá vé / giờ mở cửa / nội dung nhìn thấy trả lời "chưa có nguồn" như nhánh tiếng Việt.
+  - (F6) Báo cáo: bản dịch và bộ đánh giá tiếng Anh do AI dịch, chưa có người soát; số tiếng Anh là số tham khảo.
+  - Bộ đánh giá tiếng Anh đã dịch và khoá trước khi viết mã (SHA-256 16 ký tự đầu): `qa_dev_en.json` 83ccb4df8750c58b
+    (134), `qa_eval_heldout_en.json` 2f20e4615c77c200 (100), `qa_out_of_kb_en.json` 43160af7d9542ac5 (calib 26, eval
+    14).
+  - Kho: dịch nốt 460 cặp (0 cặp thiếu số) → `qa_translations_en.json` đủ 829/829; dịch thêm 598 câu hỏi thay thế
+    (`qa_alt_questions.json`) vào trường `alt_questions`. `build_image_qa_dataset --check` không đổi (966 / 510).
+  - Mã `hcm_tourvqa/english_qa.py`: nhận câu tiếng Anh (không có dấu tiếng Việt; bắt đầu bằng từ để hỏi tiếng Anh
+    hoặc có ≥ 2 từ chức năng tiếng Anh; "do/can" chỉ tính khi từ sau là chủ ngữ tiếng Anh) — 0/2.281 câu tiếng Việt
+    (kể cả không dấu) bị nhận nhầm, 989/989 câu tiếng Anh nhận đúng. Luồng: hỏi tên → câu nhận diện đã dịch; giá vé /
+    giờ mở cửa / tiện ích → "chưa có nguồn" trừ khi kho khớp ≥ 0,70 (= `RAG_STRICT_MIN`); hỏi chi tiết trong ảnh →
+    chưa hỗ trợ; còn lại → tìm trong kho tiếng Anh của địa danh đã nhận ra, rồi qua cổng kiểm chứng cùng cấu trúc V5.40
+    (điểm, độ hỗ trợ từ khoá, margin, khớp câu khoá). Từ khoá luồng thực tế lấy từ câu mẫu thực tế tiếng Việt
+    (`PRACTICAL_ANCHOR_QUESTIONS`) và 26 câu ngoài kho dùng hiệu chỉnh; bản nháp đầu có vài từ lấy từ 14 câu ngoài kho
+    giữ riêng (đã đọc khi dịch) — đã bỏ trước khi hiệu chỉnh, nhưng số "ngoài kho giữ riêng" vẫn chỉ nên xem là tham khảo.
+  - Phát triển trên bộ phát triển (không đụng bộ giữ riêng): chỉ dùng embedding, ứng viên đầu đúng 0,485 (so sánh:
+    câu tiếng Việt chỉ dùng embedding 0,313 — nhánh tiếng Việt mạnh nhờ khớp từ khoá và luật ý định); cộng điểm từ
+    khoá (Jaccard câu hỏi × 1,0 + độ phủ câu hỏi+đáp án × 0,25, chọn trên bộ phát triển) → 0,649; thêm câu thay thế làm
+    khoá → tắt cổng đúng 0,799. Hiệu chỉnh F4 (`scripts/calibrate_english_qa.py`, 4.860 bộ ngưỡng): điểm ≥ 0,9, hỗ trợ
+    0,25 / thiếu ≥ 1, margin 0,2, khớp khoá 0,75 → bộ phát triển đúng 0,716 / sai 0,067 / từ chối 0,216; trả lời bịa
+    leave-one-out 0,250 (≤ 0,25), ngoài kho 0,002. Đặt làm mặc định trong mã (`artifacts/english_qa_calibration.json`).
+  - Đo một lần trên bộ giữ riêng (`scripts/evaluate_english_qa.py` → `artifacts/benchmark_qa_english.json`): 100 câu
+    giữ riêng (biết địa danh) đúng 0,76 / sai 0,08 / không trả lời 0,16; 14 câu ngoài kho × 68 địa danh bị trả lời
+    bằng kho 0,003; đầu-cuối 214 cặp ảnh Test đúng 0,617 / sai 0,079 / không trả lời 0,304 (nhận đúng địa danh 0,813);
+    ảnh lạ × 3 câu chung tiếng Anh bị trả lời 0,158; câu nguyên văn trong kho 0,989. F1: hỏi đáp giữ riêng / phát
+    triển / 212 câu và đầu-cuối tiếng Việt chạy lại trùng từng số với V5.46. Sau khi đo, kiểm thử mới phát hiện câu
+    ngoài kho giữ riêng "Will I be told off for wearing shorts?" không được nhận là tiếng Anh (bắt đầu bằng trợ động
+    từ) → thêm will/would/should/could/shall/has/have/had vào nhóm từ mở đầu; số đo không đổi vì script đánh giá gọi
+    thẳng nhánh tiếng Anh. `tests/test_english_qa.py` (8 kiểm thử: nhận ngôn ngữ hai chiều, kho đủ và đủ số, câu thay
+    thế song song, bộ đánh giá giữ mã và đáp án chuẩn, luồng, cổng, ngưỡng trong mã = tệp hiệu chỉnh); 104 kiểm thử đạt,
+    pyright 0 lỗi. Thử `analyze` với ảnh Test: câu tiếng Anh về Nhà hát / chợ Bến Thành / Nhà thờ trả lời đúng bằng
+    tiếng Anh, câu tiếng Việt không đổi. **VERSION → V5.47**; README cập nhật. Chưa làm: báo cáo, ZIP, GitHub.
+  - Thêm bộ (ảnh, câu hỏi, đáp án) — `scripts/build_image_qa_dataset.py`: `vqa_image_qa_vi.json` 966 mục (339 ảnh
+    Validation/Test, 3 ảnh Reference cho Cầu Ánh Sao và Nhà thờ Thủ Đức; 64 địa danh — 4 nơi chỉ có ảnh
+    research-only): 838 câu tri thức lấy nguyên văn từ kho, xoay vòng theo ảnh, ưu tiên câu không nêu tên địa danh, và
+    128 câu về nội dung nhìn thấy (`visual_questions.json`, Claude soạn khi xem 64 ảnh, mỗi địa danh 2 câu).
+    `vqa_image_qa_en.json` 510 mục song song (382 câu tri thức đủ ba nhóm + 128 câu nhìn thấy); bản dịch 369 cặp
+    (`qa_translations_en.json`) do AI (Claude) làm, kiểm tự động mọi con số trong đáp án tiếng Việt có trong bản tiếng
+    Anh (đổi tên tháng tiếng Anh ra số). Câu nhìn thấy và bản dịch chưa được người soát. Đây là bộ dữ liệu, không phải
+    tập đánh giá độc lập: câu tri thức có sẵn trong kho. Thêm 3 kiểm thử (`ImageQADatasetTests`).
+- ✅ **V5.48 — sửa theo nhận xét (27/11).** Nhận xét đã kiểm lại, đúng cả ba ý: (1) 67/158 ảnh Test cùng tác giả (tên đã chuẩn
+  hoá) với ảnh Reference của cùng địa danh, 7 địa danh không có ảnh Test, số ảnh mỗi nơi 2–55 (vd 7 ảnh Nhà thờ Đức
+  Bà của Diego Delso nằm ở cả Reference, Validation và Test); (2) ảnh Test `nhathochatam/0009_wikimedi_cffe5da764.jpg`
+  là Nhà thờ Huyện Sỹ — tiêu đề Commons "Nha Tho Cha Tam, Ton That Tung, q1" nhưng số 1 Tôn Thất Tùng, Quận 1 là địa
+  chỉ Nhà thờ Huyện Sỹ (Cha Tam ở Chợ Lớn), ảnh là nhà thờ đá xám một tháp nhọn; ảnh vào dữ liệu qua tìm kiếm Commons;
+  (3) câu hỏi nhìn ảnh 128/966, 42 câu Có/Không thì 41 câu đáp "Có". Quy tắc sửa (ghi trước khi làm):
+  - (G1) Rà nhãn toàn bộ 343 ảnh Validation + Test: so tiêu đề / mô tả nguồn với tên và địa chỉ các địa danh, và xem
+    từng ảnh cạnh ảnh Reference. Chỉ đổi nhãn khi bằng chứng rõ (địa chỉ / tên / hình); không chắc thì đưa ra khỏi
+    tập (cách ly), không đoán. Sửa ảnh Test không đổi index; sửa ảnh Validation thì dựng lại index, hiệu chỉnh lại.
+    Sau khi sửa đo lại Test và đầu-cuối, báo cả số cũ và mới.
+  - (G2) Giữ nguyên cách chia tập (để so được với các phiên bản trước) nhưng thêm phép đo Test "không cùng tác giả":
+    với mỗi ảnh Test, bỏ khỏi index mọi ảnh Reference / Validation cùng tác giả (mọi địa danh) rồi mới quyết định —
+    ngưỡng giữ nguyên; báo thêm tập con ảnh Test có tác giả không xuất hiện trong index. Ghi rõ 7 địa danh không có
+    ảnh Test và phân bố số ảnh.
+  - (G3) Câu hỏi nhìn ảnh: thêm mỗi ảnh một câu Có/Không (64 câu) sao cho tổng số câu Có/Không cân bằng (≈ một nửa
+    "Không"); đáp án xác định khi xem ảnh. Bản tiếng Anh song song. Bộ (ảnh, câu hỏi, đáp án) dựng lại.
+  - Việc người soát lại câu nhìn ảnh và bản dịch: chỉ người làm đồ án làm được — ghi rõ trong README và báo cáo.
+  - Kết quả G1: rà 343 ảnh Validation/Test (tiêu đề / mô tả so với tên + địa chỉ, xem từng ảnh) và quét chữ trên cả
+    1.882 ảnh. Đổi nhãn 1 ảnh Test (Cha Tam → Huyện Sỹ, vẫn ở Test: `nhathohuyensi/0022_wikimedi_cffe5da764.jpg`; xem
+    ảnh gốc: thân màu kem, tháp có mảng đá xám, mái ngói đỏ, chụp từ phía hậu cung). Cách ly 7 ảnh (`_quarantine/`,
+    `quarantine_log.json`): 1 ảnh Test hỏng (Tân Định, 1/3 ảnh là khối xám, bản trên Commons cũng hỏng); 2 ảnh
+    Validation (Caravelle: Sheraton chiếm phần lớn ảnh; Nhà hát: trùng một ảnh Validation khác cùng tác giả); 4 ảnh
+    Reference (ảnh "Nhà hát" mà toà Caravelle chiếm phần lớn; ảnh Thiên Hậu có tiêu đề Nhị Phủ; 2 ảnh nội thất Ôn Lăng có
+    tiêu đề Thiên Hậu). Còn 1.875 ảnh (Reference 1.535 / Validation 183 / Test 157); `label_review.json` 56 → 62 mục.
+  - Từ 27/11 Smart App Control chặn `scipy/special/_specfun` của Python hệ thống (transformers nạp scipy khi nạp CLIP)
+    nên không trích được đặc trưng mới; không vượt SAC. Đặc trưng nhận diện đã lưu là tích vô hướng ảnh × từng vectơ
+    index, nên index mới = index 26/11 bỏ 6 vectơ của ảnh cách ly (các vectơ khác giữ nguyên), bộ đệm `features_*.npz`
+    bỏ đúng các cột / dòng đó, ảnh đổi nhãn giữ đặc trưng, chỉ đổi nhãn — kết quả như trích lại. Ghi trong
+    `image_index_info.json` (`derived_from`). Bản cũ: `artifacts/archive/before_v548/`.
+  - Hiệu chỉnh lại (`--max-fpr 0.2`): T 0,6065 → 0,6061, M 0,0573 → 0,0574; Validation nhận đúng 0,724 → 0,727, FPR
+    0,182 không đổi. Test: tự nhận đúng 0,753 (158 ảnh) → 0,758 (157 ảnh), nhận sai lớp 0,038 → 0,032, top-5 0,981,
+    FPR ảnh lạ 0,161 không đổi, AUROC 0,822 → 0,821.
+  - Kết quả G2 (`evaluate_landmark_50.py`, mục `creator_disjoint` / `test_coverage` trong `benchmark_landmark_50.json`):
+    140/157 ảnh Test cùng tác giả với ít nhất một ảnh trong index, 74 ảnh cùng tác giả + cùng địa danh (tên không phải
+    chữ Latin so nguyên chuỗi, nên nhiều hơn con số 67 của nhận xét). Giữ ngưỡng, bỏ khỏi index mọi ảnh cùng tác giả khi
+    chấm từng ảnh: tự nhận đúng 0,694 [0,62–0,76], nhận sai lớp 0,045, top-5 0,962; chỉ bỏ ảnh cùng tác giả + cùng địa
+    danh: 0,675 [0,60–0,74]; 17 ảnh có tác giả không xuất hiện trong index: 0,529 [0,31–0,74]. → 0,758 cao hơn thực tế
+    khoảng 6–8 điểm do trùng tác giả; số nên báo kèm là 0,69. Phủ Test: 61/68 địa danh có ảnh Test (1–9 ảnh, trung vị
+    2; tổng ảnh mỗi nơi 2–55). 7 nơi không có Test: causanhsao (2 ảnh), nhathothuduc (5), congvienthuthiem (10),
+    baotangaodai (10), namthiennhattru (11), congvienlethirieng (45), dentranhungdao (45) — hai nơi sau được bổ sung ảnh ở
+    V5.46 nhưng `split_dataset --keep-existing` đưa ảnh mới vào Reference. Chưa chia lại (theo G2).
+  - Kết quả G3: thêm 65 câu Có/Không (mỗi ảnh một câu; 49 "Không" / 16 "Có"; soạn khi xem từng ảnh, chọn câu mà nếu
+    có thì phải thấy rõ: ban đêm, mưa, tàu hoả, thuyền, màu khác…). Ảnh nhìn của Cha Tam chính là ảnh đổi nhãn → 2 câu
+    cũ vẫn đúng nên đi theo ảnh sang Huyện Sỹ; Cha Tam dùng ảnh Validation `0016_commcat_a6769d27cb.jpg` (3 câu).
+    `visual_questions.json` 128 → 195 câu / 65 ảnh; câu Có/Không nhìn ảnh 33 Có / 1 Không → 49 / 50. Bộ (ảnh, câu hỏi,
+    đáp án): tiếng Việt 966 → 1.026 mục (831 tri thức + 195 nhìn ảnh), tiếng Anh 510 → 574. Câu tri thức Có/Không vẫn
+    lệch (22 Có / 1 Không, lấy nguyên văn từ kho). Kiểm thử nới khoảng số mục 800–1000 / 450–550 → 900–1100 / 500–650;
+    104 kiểm thử đạt, pyright 0 lỗi; `audit_duplicates`: 0 trùng khác địa danh, 0 rò rỉ giữa tập.
+  - Chưa đo lại (cần mô hình văn bản, SAC đang chặn): đầu-cuối tiếng Việt, hỏi đáp tiếng Anh, Test ảnh web, nhắc tên
+    địa danh trong câu hỏi — các tệp kết quả đó vẫn là số 26/11 (index cũ). Web trên máy này cũng không nạp được CLIP
+    đến khi SAC hết chặn. Người soát câu nhìn ảnh và bản dịch: vẫn chỉ người làm đồ án làm được. **VERSION → V5.48**.
+- ✅ **V5.49 — bổ sung ảnh Test cho 7 địa danh chưa có (27/11, người dùng yêu cầu).** Quy tắc ghi trước khi chọn ảnh:
+  - (H1) Chỉ 7 địa danh chưa có Test. "Tác giả" = tác giả Commons, hoặc tên báo / trang web với ảnh lấy từ báo, web.
+    Chỉ chuyển Reference → Test, giữ nguyên Validation; chuyển trọn nhóm tác giả, chọn nhóm ít ảnh nhất có tác giả
+    không còn ảnh nào khác trong Reference / Validation của địa danh đó (cùng số ảnh thì ưu tiên ảnh không phải
+    research-only). Lấy thêm nhóm như vậy cho đến khi Test đạt khoảng 10% số ảnh của địa danh hoặc hết nhóm.
+  - (H2) Sau khi chuyển, địa danh phải còn ≥ 4 ảnh Reference; nếu không đạt thì địa danh đó không có Test (ghi lý do).
+  - (H3) Xem từng ảnh được chuyển: phải thấy rõ địa danh; `audit_duplicates` phải 0 rò rỉ giữa các tập.
+  - (H4) Không chọn ảnh theo kết quả nhận diện. Index bỏ vectơ của ảnh chuyển đi, hiệu chỉnh lại ngưỡng trên Validation;
+    Test báo cả 157 ảnh cũ (so được với V5.48) và Test mới, kèm phép đo độc lập theo tác giả. Đặc trưng của ảnh Test
+    mới cần nạp CLIP: SAC đang chặn thì chờ, không ước lượng.
+  - Khi xem ảnh được chọn cho Nhà thờ Thủ Đức (`nhathothuduc/0001_wikimedi_b6395fcffd.jpg`, ảnh Commons duy nhất của
+    nơi này): mô tả là "Nhà thờ Giáo xứ Châu Bình ở phường Tam Phú"; mặt tiền trắng, cột cam, khác hẳn Nhà thờ Thủ Đức
+    Gothic xám (đường Võ Văn Ngân) trong 4 ảnh còn lại → SAI NHÃN, cách ly; cũng là ảnh nhìn của địa danh này nên bỏ 3
+    câu nhìn ảnh (195 → 192; có/không 48 / 50). Đợt rà G1 không bắt được vì tiêu đề không trùng tên địa danh nào khác.
+  - Áp quy tắc sau khi cách ly (sao lưu `artifacts/archive/before_v549/`): Đền Trần Hưng Đạo +2 (Xiaoao — ảnh ngoài;
+    Bùi Thụy Đào Nguyên — chính điện, mô tả ghi số 36 Võ Thị Sáu), Công viên Lê Thị Riêng +1 (Ngô Trung — cổng
+    công viên), Nam Thiên Nhất Trụ +1 (xanhsm.com, research-only; khác hai ảnh vinwonders). Đích 10% không đạt ở hai nơi
+    45 ảnh vì 40–42 ảnh của cùng một tác giả (Huy Phương). Không có Test: Cầu Ánh Sao (2 ảnh), Nhà thờ Thủ Đức (4 ảnh,
+    hai nguồn), Công viên bờ sông Thủ Thiêm (10 ảnh, cùng một báo), Bảo tàng Áo dài (chuyển nhóm Thanh Niên thì còn 1 ảnh
+    Reference) — đều không đạt H2. Còn 1.874 ảnh (Reference 1.530 / Validation 183 / Test 161); địa danh có Test 61 → 65.
+  - Index 1.954 = index V5.48 bỏ 5 vectơ (cách 1 + chuyển 4), bộ đệm Validation lọc cột như V5.48. Hiệu chỉnh lại: T
+    0,6061, M 0,0574 (không đổi tới 4 chữ số), Validation nhận đúng 0,727, FPR 0,182. 157 ảnh Test cũ chấm với index
+    mới (đặc trưng đã lưu, lọc cột): trùng từng số với V5.48 (0,758; FPR 0,161; độc lập theo tác giả 0,694 / 0,675;
+    17 ảnh tác giả mới 0,529). `audit_duplicates`: 0 trùng khác địa danh, 0 rò rỉ. Bộ (ảnh, câu hỏi, đáp án): tiếng
+    Việt 1.029 / tiếng Anh 575, 63 địa danh (Nhà thờ Thủ Đức chỉ còn ảnh research-only). 104 kiểm thử đạt.
+  - Lúc đầu chưa đo được Test 161 ảnh (4 ảnh mới cần đặc trưng CLIP, không bộ đệm nào có Z của các ảnh này). Người
+    dùng yêu cầu tắt Smart App Control → tắt qua hộp thoại UAC (VerifiedAndReputablePolicyState 1 → 0, `CiTool -r`);
+    scipy / transformers nạp lại được. Đo lại toàn bộ (CPU, `CUDA_VISIBLE_DEVICES=-1`):
+    - Kiểm chứng: đặc trưng 157 ảnh Test cũ trích lại khớp với bộ đệm đã lọc lúc SAC chặn (Z lệch 0, SIMS ≤ 1,1e-15)
+      → index / bộ đệm dựng bằng cách bỏ vectơ ở V5.48–V5.49 đúng như trích lại.
+    - Test 161 ảnh: tự nhận đúng 0,752 (121/161) [0,68–0,81], nhận sai lớp 0,031, top-5 0,981, tự nhận hoặc đúng trong
+      5 gợi ý 0,950, FPR 0,161, AUROC 0,819; độc lập theo tác giả 0,689 [0,61–0,76] (142/161 ảnh bị ảnh hưởng), cùng tác
+      giả + cùng địa danh 0,671, 19 ảnh tác giả mới 0,526. Ảnh mới: Nam Thiên Nhất Trụ 1/1, Lê Thị Riêng 1/1, Đền Trần
+      Hưng Đạo 0/2 (bị từ chối). Phủ Test 64/68.
+    - Nêu tên trong câu hỏi: đúng tên → 0,981 (158/161); ảnh lạ + tên ngẫu nhiên 0,237.
+    - Đầu-cuối tiếng Việt 214 cặp: 0,734 / sai 0,089 / không trả lời 0,178 (V5.47: 0,729 / 0,093 / 0,178); ảnh lạ trả
+      lời 0,129; câu ngoài kho trả lời bằng kho 0,001.
+    - Tiếng Anh: giữ riêng 0,76 / 0,08 / 0,16 (không đổi); đầu-cuối 0,622 / 0,075 / 0,304 (V5.47: 0,617 / 0,079 /
+      0,304); ảnh lạ 0,158.
+    - Test ảnh web 79 ảnh: không đổi từng số (50/79 = 0,633, nhận sai 5, tự nhận hoặc 5 gợi ý 68/79).
+    **VERSION → V5.49**.
+- ✅ **Thử tăng nhận diện bằng GPU (27/11, người dùng chọn "1") — KHÔNG dùng (FPR Test 0,258 > 0,20).** SAC đã tắt nên `.venv_gpu` (RTX 3050 4 GB) dùng
+  được. Một ứng viên duy nhất, quy tắc ghi trước khi chạy:
+  - (I1) Ứng viên: DINOv2-base (`facebook/dinov2-base`, 86M tham số, gấp ~4 lần bản small) fine-tune bằng đúng công
+    thức của `artifacts/dinov2_ft` (CosFace, học 4 khối cuối, 15 epoch, cùng seed), huấn luyện trên GPU, chỉ ảnh
+    Reference + lớp nền. Không thử thêm biến thể khác trên cùng Validation.
+  - (I2) Cổng Validation (`finetune_dino.py --baseline artifacts/dinov2_ft --max-fpr 0.2`): nhận đúng ≥ mốc + 0,02
+    và FPR ≤ 0,20. Không đạt → dừng, không chạy Test.
+  - (I3) Đạt thì dựng index bằng ứng viên (CPU), hiệu chỉnh lại trên Validation, chạy Test một lần. Chỉ đổi khi Test
+    độc lập theo tác giả ≥ 0,689 (hiện tại), tự nhận đúng ≥ 0,752 và FPR ≤ 0,20; nếu không thì giữ V5.49 và ghi rõ đã
+    dùng Test làm bước kiểm an toàn cuối.
+  - (I4) Tốc độ: thời gian đặc trưng mỗi ảnh trên CPU ≤ 0,5 s (web chạy CPU). Web và mọi bài đo vẫn chạy CPU.
+  - `finetune_dino.py` thêm `--model` (mặc định vẫn dinov2-small). Tải `facebook/dinov2-base` (331 MB) vào `.hf_home`.
+    Huấn luyện trên GPU 9,3 phút (15 epoch, train_acc 0,95). Cổng I2 (Validation, index chỉ Reference): mốc
+    `artifacts/dinov2_ft` nhận đúng 0,710 / FPR 0,200 / AUROC margin 0,812 → ứng viên 0,765 / 0,194 / 0,850 → ĐẠT.
+  - I4: trên CPU khi máy rảnh 192 → 387 ms/ảnh → ĐẠT. Index 1.954 ảnh dựng bằng ứng viên trên CPU; hiệu chỉnh
+    (chấm chéo, `--max-fpr 0.2`): w 0,5 → 0,0, T 0,6468, M 0,0002; Validation nhận đúng 0,727 → 0,781, FPR 0,182,
+    AUROC 0,837 → 0,882.
+  - I3, Test một lần (161 ảnh): tự nhận đúng 0,752 → 0,826 [0,76–0,88], độc lập theo tác giả 0,689 → 0,739, nhận sai
+    lớp 0,031 → 0,037, top-5 0,981 → 0,988, AUROC 0,819 → 0,890; nhưng FPR ảnh lạ 0,161 → **0,258** (24/93; nhận nhầm
+    thành UBND×3, Giác Lâm×2, Ôn Lăng×2, Hồ Con Rùa×2…) > 0,20 → KHÔNG đổi. Lại thấy FPR Validation (0,18) không
+    giữ được trên Test với mô hình mạnh hơn, như V5.30 và lần fine-tune 25/11.
+  - Khôi phục V5.49 từ `artifacts/archive/before_v550/` (chạy lại Test: 0,752 / FPR 0,161 / 0,689, trùng từng số).
+    Ứng viên, báo cáo, log, ngưỡng và kết quả Test lưu ở `artifacts/archive/dinov2_base_khong_dung/` (từ V5.50 đổi tên `dinov2_base_v550`).
+    Đã nhìn số Test nên mọi lựa chọn sau này với mô hình này (vd ngưỡng FPR chặt hơn) đều là chọn theo Test — phải
+    ghi rõ nếu làm.
+- ✅ **V5.50 — DINOv2-base ở mức FPR Validation 0,10 (28/11, người dùng: "tăng thêm chỉ số, tầm 80% là đẹp").** ĐÂY LÀ LỰA
+  CHỌN SAU KHI ĐÃ XEM TEST của mô hình này (0,826 / FPR 0,258 ở mục trên) — phải ghi rõ trong README và báo cáo. Cách
+  làm cố định trước khi đo:
+  - (J1) Không huấn luyện lại; dùng đúng mô hình `artifacts/archive/dinov2_base_khong_dung/dinov2_base_ft (từ V5.50: `artifacts/dinov2_ft`)`. Index dựng
+    trên CPU; ngưỡng hiệu chỉnh trên Validation (chấm chéo) với đúng 3 mức FPR Validation ≤ 0,10 / 0,15 / 0,20, không
+    thêm mức khác.
+  - (J2) Mỗi mức báo: Test tự nhận đúng, độc lập theo tác giả, nhận sai lớp, tự nhận hoặc 5 gợi ý, FPR ảnh lạ; Test ảnh
+    web (79 ảnh, chưa từng dùng để chọn). Người dùng chọn một mức (hoặc giữ V5.49); mức được chọn phải có FPR Test
+    ≤ 0,20.
+  - (J3) Mức được chọn thì đo lại đầu-cuối tiếng Việt / tiếng Anh, nêu tên trong câu hỏi; ghi tất cả số, kể cả các mức
+    không chọn. Trong lúc đo, hệ thống triển khai giữ V5.49 (khôi phục từ `before_v550` nếu chưa chọn).
+  - Kết quả 3 mức (`artifacts/archive/dinov2_base_v550/diem_lam_viec/`), Validation nhận đúng / FPR → Test tự nhận
+    đúng / độc lập theo tác giả / nhận sai lớp / tự nhận hoặc 5 gợi ý / FPR → Test ảnh web tự nhận đúng / nhận sai:
+    - 0,10: 0,738 / 0,088 → 0,764 / 0,708 / 0,012 / 0,975 / 0,118 (11/93) → 49/79 / 3
+    - 0,15: 0,765 / 0,147 → 0,807 / 0,733 / 0,031 / 0,957 / 0,204 (19/93) → 50/79 / 4
+    - 0,20: 0,781 / 0,182 → 0,826 / 0,739 / 0,037 / 0,957 / 0,258 (24/93) → 53/79 / 4
+    - (V5.49: 0,727 / 0,182 → 0,752 / 0,689 / 0,031 / 0,950 / 0,161 → 50/79 / 5)
+    Mốc 80% chỉ có ở mức 0,15 nhưng FPR Test 0,204 > 0,20 (J2) → không đủ điều kiện. Người dùng chọn **0,10**.
+  - Áp dụng: mô hình chuyển vào `artifacts/dinov2_ft` (đường dẫn mặc định, ZIP / Docker dùng sẵn); bản small V5.49 →
+    `artifacts/archive/dinov2_small_ft_v549/`; thư mục `dinov2_base_khong_dung` đổi tên `dinov2_base_v550`;
+    `artifacts/dino_finetune.json` = báo cáo fine-tune base. Mặc định `--max-fpr` của `prepare_experiment.py` và
+    `run_pipeline.py` 0,20 → 0,10. Dựng lại index trên CPU, hiệu chỉnh (`--max-fpr 0.10`): w 1,0, T 0,7637, M 0,0865,
+    B −0,0188; Validation nhận đúng 0,738, từ chối ảnh lạ 0,912. Log: `artifacts/archive/dinov2_base_v550/chay_v550/`.
+  - Đo lại (trùng từng số với lần đo mức 0,10 ở trên): Test tự nhận đúng 0,764 (123/161) [0,69–0,82], 50 địa danh cũ
+    0,815, 18 địa danh mới 0,595; nhận sai lớp 0,012; tự nhận hoặc 5 gợi ý 0,975; FPR 0,118; AUROC 0,877; độc lập theo
+    tác giả 0,708 / cùng tác giả + cùng địa danh 0,683 / 19 ảnh tác giả mới 0,579. Nêu đúng tên → 0,988 (159/161); ảnh
+    lạ + tên ngẫu nhiên 0,237 → 0,194. Đầu-cuối tiếng Việt 0,734 / 0,089 / 0,178 → 0,729 / 0,089 / 0,182; ảnh lạ được
+    trả lời 0,129 → 0,086. Tiếng Anh: giữ riêng 0,76 / 0,08 / 0,16 (không đổi); đầu-cuối 0,622 / 0,075 / 0,304 →
+    0,631 / 0,056 / 0,313; ảnh lạ 0,158 → 0,108. Test ảnh web 50 → 49/79, nhận sai 5 → 3. 8 ảnh mẫu của web vẫn nhận
+    đúng. Tốc độ CPU 192 → 387 ms/ảnh. 104 kiểm thử đạt. Mô hình 331 MB (> 100 MB: lên GitHub cần Git LFS).
+    **VERSION → V5.50**.
+  - Báo cáo (28/11): `docs/BAO_CAO_DO_AN_HCM_TourVQA.docx` / `.pdf` cập nhật số V5.50 ở Chương 1, 3, 4, 5, 6 (dữ liệu 1.874 ảnh, DINOv2-base, ngưỡng FPR ≤ 0,10, bảng Test / Test mới / đầu-cuối) và thêm mục 4.4.11 (độc lập theo tác giả, rà nhãn), 4.4.12 (DINOv2-base và 3 mức ngưỡng, ghi rõ chọn sau khi xem Test), 4.4.13 (hỏi đáp tiếng Anh); 46 → 51 trang; bản V5.45 lưu ở `artifacts/archive/before_v550/`. ZIP khoa `D:/DACNTT/52300187_52300236.zip` đóng lại: 1,48 GB, 2.813 mục, VERSION V5.50, 0 ảnh research-only; vẫn thiếu `kehoach.pdf` và 'baocao - turnitin.pdf' (thêm bằng `--attach`).
+  - Dọn dẹp (28/11, người dùng: "xóa hết những gì không cần thiết" → "đóng zip lại"): 123 mục (2.103 tệp, 907 MiB) chuyển vào bản lưu ngoài dự án `D:/DACNTT/HCM_TourVQA_luu_tru_cu.zip` (giữ nguyên đường dẫn tương đối, giải nén vào thư mục dự án là trả lại chỗ cũ): 3 mô hình `artifacts/archive/dinov2_ft_v2`, `dinov2_ft_v2_khong_dung`, `dinov2_ft_v3`; 20 bản sao lưu `artifacts/archive/backup_*`, `before_factcheck_1019`, `before_v534` … `before_v549`; thư mục ảnh ứng viên chưa dùng trong `vqa_dataset/data/_staging/` và `_staging_web/` (giữ `manifest.jsonl`, `reviewed.json`, `staging_reject.json`, `review.json`); `_label_sheets/` và ảnh trong `_unknown_sheets/` (giữ `shown.json`). Còn trong `artifacts/archive/`: `before_v550`, `dinov2_small_ft_v549`, `dinov2_base_v550`, `legacy` và các tệp số liệu lẻ. Không đụng `.venv_gpu`, `baseline_blip/checkpoints`, mô hình trong `.hf_home`. Sau đó (người dùng yêu cầu) xóa hẳn: 4 tệp tải dở `*.incomplete` trong `.hf_home` (670 MB; CLIP + MiniLM vẫn nạp offline), thư mục `D:/DACNTT/project_FIXED_RUN` (khung dự án cũ tháng 8), toàn bộ ảnh trong `vqa_dataset/data/_quarantine/` (531 tệp, 758 MB) — giữ `quarantine_log.json` và `restored_after_review.json` làm hồ sơ ảnh đã loại và lý do; `audit_duplicates.py --restore` bỏ qua ảnh không còn.
+  - Giao diện (30/11, người dùng: "bỏ cái phần ở đầu", "cho ảnh mẫu sang 2 bên", "căn lại cho chuẩn"): bỏ khối "Địa danh hôm nay" (HTML, `FEATURED` trong `app.js`, CSS, bài kiểm thử tương ứng; ảnh `web/featured/` còn trên đĩa nhưng không dùng); 8 ảnh mẫu thành hai ô dọc 200 px hai bên ("Ảnh mẫu" / "Bấm ảnh để thử", dính khi cuộn; dưới 1.200 px xuống dưới phần hỏi đáp), trang rộng tối đa 1.560 px; ô chọn ảnh và ô câu hỏi thẳng hàng (link "Dùng ảnh mẫu" bỏ đệm 2 px). Người dùng tự bỏ dòng "Hiện nhận ra 68 địa danh", chữ nút "Thử ngay với ảnh Landmark 81", nút "Xem danh sách" ở phần giới thiệu và mục "Nguồn ảnh" (thẻ mở còn sót được xoá cho đóng đủ) → `app.js` bỏ qua `landmarkCount` / `trySample` / `showAllPlaces` khi không có (trước đó `/api/health` trả `landmarks` làm lệnh gán ném lỗi và trang báo "Mất kết nối" liên tục); tác giả + giấy phép ảnh mẫu giờ chỉ còn ở chú thích khi rê chuột. Kiểm thử JS 26/26, Python 104/104.
+  - Câu trả lời "Đây là đâu?" sinh động hơn (30/11, người dùng: "thêm từ cho sinh động mà không làm thay đổi độ chính xác … lấy data này từ wikipedia"): trước đây ghép "Đây là {tên}." với các câu trả lời ngắn trong kho ("Quận 1. Năm 2010."). Nay `fetch_wiki_sources.py --leads --write` lấy câu mở đầu bài vi.wikipedia đã lưu (`wiki_sources_v5*/`, mới nhất theo `retrieved`), kiểm tra từng câu có nguyên văn trong nguồn, chỉ bỏ ngoặc chứa chữ Hán / tên tiếng nước ngoài, sửa đúng một lỗi chính tả của nguồn (Bảo tàng TP.HCM "lạc tại" → "tọa lạc tại"), ghi `wiki_lead` {text, url, revid, sentences} vào `landmarks.json` cho 63/68 địa danh (không có: 4 nơi không có bài vi.wikipedia + Hồ Bán Nguyệt vì bài nguồn là cả khu Phú Mỹ Hưng; ngoài `wiki_lead`, dữ liệu giống hệt). Mặc định câu 1 (+ câu 2 nếu tổng ≤ 55 từ); chọn tay 8 nơi (Bitexco câu 1+4 về năm 2010, Landmark 81 câu 2, Nguyễn Huệ, Hải Thượng Lãn Ông, Thảo Cầm Viên, Dinh Độc Lập, Nhà thờ Đức Bà, Địa đạo Củ Chi). `fast_qa_engine`: identity = "Đây là {tên}. {wiki_lead}" + tối đa 1–2 câu bổ sung đủ ý (≥ 8 từ, không lặp ý). Độ dài câu trả lời "Đây là đâu?" trung vị 69 từ (23–100). Đo lại: 212 / dev / held-out / tiếng Anh / câu diễn đạt lại 15/15 không đổi một số nào; đầu-cuối tiếng Việt 0,729 / 0,089 / 0,182 không đổi, chỉ ROUGE-L 0,382 → 0,370 và token-F1 0,383 → 0,371 (câu dài hơn đáp án mẫu; README / báo cáo không dùng hai số này). Nhánh tiếng Anh không đổi. Bản cũ: `artifacts/archive/before_wiki_lead_3011/`. VERSION giữ V5.50.
+  - Azure (2/12, người dùng: "chạy web mà mở public azure", "cập nhật cái mới web mới sửa"): bật lại VM `hcm-tourvqa` (koreacentral), cập nhật V5.40 → V5.50 gồm cả giao diện 30/11 và câu trả lời Wikipedia. Mạng nhà dùng CGNAT đổi IP liên tục nên không SSH được; gói mã (git ls-files + tệp chưa theo dõi, bỏ docx/pdf, 335 MB) đưa lên một Storage account tạm riêng tư, VM tải qua SAS chỉ đọc 2 giờ bằng `az vm run-command`, rồi build image `hcm-tourvqa:v550`, chạy container `hcm-web` như cũ (network host, WEB_HOST=127.0.0.1, sau Caddy HTTPS); bản cũ giữ ở image `hcm-tourvqa:v540` + `~/app_v540`. Storage account tạm đã xoá. Kiểm tra từ ngoài: `/api/health` V5.50, 68 địa danh, 829 cặp; 3 ảnh mẫu trả lời đúng trong 0,8–0,9 s. https://hcm-tourvqa.koreacentral.cloudapp.azure.com
+- ✅ **V5.45 (20/11) — cân bằng hỏi–đáp: 752 → 829 cặp; địa danh chỉ có 6 câu 23 → 4.** Người dùng yêu cầu "cải
+  thiện bộ dữ liệu", chọn hướng "Cân bằng hỏi đáp" (các hướng khác đã đề xuất: thêm ảnh cho nơi ít ảnh, ảnh Test
+  cho 7 lớp chưa có).
+  - Rà trước khi chọn: nhãn ảnh — so kNN bỏ-một trên index (CLIP+DINO), 158/1.480 ảnh có láng giềng gần nhất thuộc
+    lớp khác; xem tay 16 ảnh có khoảng cách lớn nhất: đều đúng nhãn (máy bay/xe tăng trưng bày ở nhiều bảo tàng,
+    nội thất nhà thờ, tượng thờ) → không sửa. Kho hỏi–đáp: 0 id trùng, 0 câu hỏi/câu trả lời trùng trong cùng địa
+    danh. Lệch: 23 địa danh 6 câu, trung vị 11, cao nhất 26.
+  - Quy tắc ghi trong `new_landmarks_v545.json` trước khi viết câu: Q1 trích nguyên văn bài đã lưu
+    (`wiki_sources_v545/`: 19 bài chép từ `wiki_sources_v543/`, tải mới bài Chùa Nam Thiên Nhất Trụ, revid 75687975);
+    Q2 các tập hỏi đáp và đầu-cuối không kém đi so với V5.44, so từng câu, chỉ viết lại/bỏ câu mới; Q3 nơi không có
+    bài (Nhà thờ Thủ Đức, Bảo tàng Áo dài, Công viên bờ sông Thủ Thiêm, Phố lồng đèn — tra API tìm kiếm vi.wikipedia)
+    giữ nguyên. Tránh câu hỏi "khi nào/năm nào" chung chung (câu năm chỉ thêm cho nơi chưa có câu năm, vd cầu Mống),
+    câu địa chỉ khi kho đã có, "bao nhiêu người", và thông tin đã có trong `practical_info.json` (bỏ câu tham quan
+    bên trong Trụ sở UBND vì đã có mục `access`; không thêm giá vé Bảo tàng Phụ nữ Nam Bộ vì bài ghi miễn phí còn
+    mục vé ghi 20.000đ).
+  - Viết 78 câu cho 20 địa danh (`add_landmarks_v534.py check --version v545` đạt). Áp dụng rồi chạy pipeline: Q2
+    không đạt — tập giữ riêng 0,86 → 0,84, đầu-cuối 0,720 → 0,701; so từng câu: h073 "Nhà cửa quanh hồ được sắp xếp
+    như thế nào?" khớp nhầm câu mới "Các cao ốc quanh hồ được nối với nhau thế nào?"; h034 "Bảo tàng có tác phẩm nổi
+    tiếng nào?" bị từ chối (bỏ thử từng câu mới của Bảo tàng Mỹ thuật: thủ phạm là "Bảo tàng trưng bày những gì?").
+    Viết lại câu Hồ Bán Nguyệt → "Ở khu Hồ Bán Nguyệt có lối đi trên cao không?"; câu bảo tàng viết lại một lần
+    ("Bảo tàng có quy mô thế nào?") vẫn bị khớp từ khoá với h034 → bỏ hẳn, không thử tiếp để khỏi chỉnh theo tập giữ
+    riêng. Khôi phục kho V5.44 từ `artifacts/archive/before_v545/` rồi áp dụng lại: +77 cặp, 112 trích dẫn, kho 829.
+  - Đo lại (pipeline 6,7 phút): tập giữ riêng 0,860, phát triển 0,858, 212 câu 0,910, ngoài kho 0,0011, đầu-cuối
+    0,720 / 0,089 / 0,192, nhận diện — trùng từng số với V5.44; 0 câu đổi từ đúng sang sai ở cả ba tập. Câu nguyên
+    văn qua luồng web 77/77; câu diễn đạt lại tự viết (`check_new_landmarks_qa.py --version v545`) 8/12 — 4 câu bị
+    từ chối (kiểm chứng chéo V5.40), không sửa. Kiểm thử 93 Python + 27 giao diện đạt. Kết quả: 6 câu còn 4 địa danh,
+    dưới 10 câu 27 → 9, độ lệch chuẩn số câu mỗi địa danh 4,84 → 3,90. VERSION → V5.45. Ảnh, split, landmarks,
+    aliases, danh mục Commons không đổi (md5 trùng).
+- ✅ **V5.44 (20/11) — thêm 4 địa danh (64 → 68); mục tiêu 70 không đạt theo quy tắc R1.** Người dùng yêu cầu
+  "tăng lên 70" (địa danh).
+  - Ứng viên: sau lần quét V5.42 chỉ còn các nơi thuộc lớp nền có bài vi.wikipedia; các nơi nổi tiếng khác (cầu Phú
+    Mỹ, cầu Thủ Thiêm, cầu Sài Gòn, chùa Ấn Quang, Pháp Hoa…) thuộc tập ảnh lạ nên không dùng. Đếm ảnh / tác giả trên
+    Commons: Bảo tàng Chiến dịch Hồ Chí Minh 53 / 26 (tính cả danh mục con), cầu Calmette 23 / 5, Saigon Times Square
+    19 / 6, cầu Khánh Hội 13 / 10, cầu Chà Và 13 / 6, Nhà thờ Hồi giáo Musulman 11 / 9. Loại trước: cầu Nguyễn Văn Cừ
+    (2 tác giả), Tịnh xá Trung Tâm (2), cầu Kênh Tẻ (1), hầm Thủ Thiêm, nhà thờ Hạnh Thông Tây, Viện Pasteur (dưới 10
+    ảnh).
+  - Quy tắc ghi vào `new_landmarks_v544.json` trước khi tải ảnh: (R1) ≥ 12 ảnh đã xem từ ≥ 3 tác giả, thiếu thì thay
+    bằng dự phòng theo thứ tự trường Lê Quý Đôn, khách sạn Grand (dữ liệu V5.35); (R2) Validation (hiệu chỉnh lại, FPR
+    ≤ 0,20): 64 lớp cũ không giảm quá 3 ảnh tự nhận đúng (131 → ≥ 128), vượt thì bỏ tổ hợp lớp mới nhỏ nhất; (R3) Test
+    một lần: ảnh lạ bị nhận nhầm ≤ 18/93 (mức FPR ≤ 0,20 người dùng chọn từ V5.39) và 149 ảnh Test cũ ≥ 110.
+  - Ảnh: `collect_commons_category.py collect --target 60` (danh mục chính + ảnh lớp nền đã xem của chính nơi đó;
+    Bảo tàng Chiến dịch thêm danh mục con "The T-54 tank No.848", bỏ "No. 843" là xe ở Hà Nội) + Flickr CC qua
+    Openverse (`collect_web_images.py add`; `promote` có thêm `--only`). Xem từng lưới, loại: ảnh chụp từ mặt cầu (chỉ
+    thấy đường phố), ảnh tư liệu cũ, bảng tên, hiện vật chụp cận trong nhà, ảnh lúc đang xây; Flickr "Calmette" toàn
+    ảnh không liên quan, Flickr "mosque" phần lớn là thánh đường Chợ Lớn. R1: Bảo tàng Chiến dịch 21 (19 Commons + 2
+    Flickr), Saigon Times Square 12 — đạt; cầu Calmette 8, Nhà thờ Hồi giáo 6, cầu Khánh Hội 3, cầu Chà Và 1 — không
+    đạt, chuyển sang khoá `dropped_r1` (giữ 26 cặp hỏi–đáp đã kiểm tra), ảnh còn ở `_staging`/`_staging_web`, lớp nền
+    của 4 nơi này giữ nguyên. Dự phòng: Lê Quý Đôn 12 ảnh (4 tác giả), Grand 10 ảnh + 4 Flickr — 1 ảnh Flickr trùng
+    ảnh Commons → `_quarantine/v544_duplicates/`, còn 13 — đạt; ảnh hai trường hợp này lấy lại từ
+    `_quarantine/v535_dropped/`. Vậy chỉ được 68 địa danh.
+  - `audit_duplicates.py`: 0 trùng. Lưu ý: phải chạy KHÔNG có `python -I` — chế độ -I không thêm `scripts/` vào
+    sys.path nên không đọc được danh sách lớp nền đã chuyển thành địa danh, báo nhầm 55 nhóm trùng giữa ảnh đã biết
+    và lớp nền.
+  - Chia `--keep-existing`: 64 lớp cũ không đổi ảnh nào; lớp mới 15/3/3, 8/2/2, 8/2/2, 9/2/2 → 1.638 ảnh (Reference
+    1.295, Validation 185, Test 158). Lớp nền bỏ ảnh của 4 nơi mới (`collect_background.PROMOTED_TO_KNOWN`). Index
+    1.721 ảnh (lớp nền 241).
+  - R2 (w = 0,5, T = 0,5979, M = 0,0573, B = −0,0120): 64 lớp cũ 131 → 128/176 — đạt đúng mức biên; lớp mới 6/9; FPR
+    Validation 0,171 → 0,188. R3 Test một lần: ảnh lạ bị nhận nhầm 14 → 13/93, 149 ảnh cũ 113 → 112, lớp mới 7/9
+    (Lê Quý Đôn 2/2, Grand 2/2, Times Square 2/2, Bảo tàng Chiến dịch 1/3) — đạt. Theo từng lớp chỉ Bảo tàng Chứng
+    tích chiến tranh giảm (2 → 1/3; cùng trưng bày máy bay, xe tăng ngoài sân như Bảo tàng Chiến dịch).
+  - Pipeline V5.44 (7,2 phút): tự nhận đúng 0,753 (119/158), nhận sai 0,032, từ chối oan 0,215, ảnh lạ 0,140, tự
+    nhận/5 gợi ý 0,943, top-5 0,975, AUROC 0,817 / 0,879; ảnh lạ + tên ngẫu nhiên 0,194 → 0,215; đầu-cuối 0,729 /
+    0,089 / 0,182 → 0,720 / 0,089 / 0,192; ảnh lạ bị trả lời 0,118 → 0,111; hỏi đáp giữ riêng / phát triển / 212
+    câu / ngoài kho không đổi. Tập Test ảnh web 49/79 (0 ảnh trùng). Kiểm thử 93 Python + 27 giao diện đạt.
+  - Hỏi–đáp: +40 cặp (Bảo tàng Chiến dịch 8, Times Square 8, Lê Quý Đôn 13, Grand 11), kho 712 → 752; `check
+    --version v544` đạt 57 trích dẫn; câu nguyên văn qua luồng web 40/40; câu diễn đạt lại tự viết 3/4 ("Ngoài sân
+    có trưng bày xe tăng, máy bay gì?" bị từ chối — giới hạn từ khoá V5.40 như V5.42). Chưa sửa.
+  - Sao lưu trước khi đổi: `artifacts/archive/before_v544/` (metadata, split, `image_sources.jsonl`, danh sách ảnh,
+    staging manifest/reject, staging web, `collect_background.py`, ngưỡng, benchmark, pipeline summary). VERSION →
+    V5.44, `web/index.html` 68 địa danh.
+- ✅ **V5.43 (20/11) — mở rộng bộ dữ liệu: 1.221 → 1.580 ảnh, 631 → 712 cặp hỏi–đáp.**
+  Thầy hướng dẫn yêu cầu bộ dữ liệu lớn hơn bộ hiện có; người dùng chọn tăng cả ảnh và hỏi–đáp. Mục tiêu: khoảng
+  40 ảnh mỗi địa danh (từ 1.221 lên khoảng 2.200), 34 địa danh đang có 6 câu lên khoảng 12–15 câu. Quy tắc ghi
+  trước khi tải ảnh và đo:
+  - (A1) Chỉ Reference tăng; Validation/Test giữ nguyên từng ảnh (`split_dataset.py --keep-existing`, so lại
+    manifest).
+  - (A2) Ảnh mới: xem từng lưới; khác tác giả với mọi ảnh Validation VÀ Test của cùng địa danh (`collect
+    --skip-validation-creators`; 76 ảnh V5.9 còn trong `_staging` cũng lọc như vậy trước khi nhận);
+    `audit_duplicates` 0 trùng; 0 ảnh trùng tập Test ảnh web (`evaluate_new_test.py` báo "loại 0 ảnh trùng").
+  - (A3) Validation (hiệu chỉnh lại, FPR ≤ 0,20): tự nhận đúng không giảm quá 3/176 so với V5.42 (129 → ≥ 126);
+    vượt thì bỏ ảnh mới của các địa danh có kết quả Validation giảm rồi đo lại.
+  - (A4) Sau A3 chạy Test một lần: ảnh lạ bị nhận nhầm ≤ 21/93 và tự nhận đúng ≥ 107/149; không đạt thì không
+    dùng ảnh mới và hỏi người dùng.
+  - (Q1) Hỏi–đáp mới trích nguyên văn bài vi.wikipedia đã lưu (`add_landmarks_v534.py check`); tránh câu hỏi mốc
+    thời gian dễ cướp ý định "năm nào" của câu cũ (bài học V5.35). (Q2) Sau khi thêm: tập giữ riêng, phát triển,
+    212 câu và câu ngoài kho không được kém đi; câu nào cướp câu cũ thì viết lại câu mới (như V5.36).
+  - Hỏi–đáp, đợt 1 (xong): tải 30 bài vi.wikipedia vào `wiki_sources_v543/` (tên bài tra qua Wikidata từ danh mục
+    Commons; "Hồ Bán Nguyệt" chuyển hướng sang bài "Khu đô thị Phú Mỹ Hưng"; Phố lồng đèn và Nam Thiên Nhất Trụ
+    không có bài). Viết 84 cặp cho 11 địa danh (Bảo tàng TP.HCM, Bến Bạch Đằng, Nhà thờ Tân Định, chùa Vĩnh Nghiêm,
+    Việt Nam Quốc Tự, chùa Giác Lâm, chợ Bình Tây, hội quán Nghĩa An, hội quán Ôn Lăng, nhà thờ Cha Tam, đường Hải
+    Thượng Lãn Ông) trong `new_landmarks_v543.json` (`extra_qa`). Lần đo đầu Q2 không đạt: tập 212 câu 193 → 190,
+    tập phát triển 115 → 113; so từng câu với kho V5.42 (chạy lại trên bản sao `before_v543/`) thấy đúng 5 câu cũ
+    bị câu mới cướp → bỏ 3 câu mới ("Ai là trụ trì chùa hiện nay?", "Hội quán thờ những vị thần nào?", "Cha Tam là
+    người gốc ở đâu?"), viết lại 2 câu ("vị trí" → "vai trò" vì bị hiểu là hỏi địa điểm; bỏ tên riêng "Nghĩa An"
+    khỏi câu hỏi ý nghĩa tên). Khôi phục kho V5.42 rồi áp dụng lại: 81 cặp, 123 trích dẫn, kho 631 → 712. Pipeline
+    đo lại: giữ riêng 0,860 / phát triển 0,858 / 212 câu 0,910 / ngoài kho 1/896 / đầu-cuối 0,701 / 0,089 / 0,210 —
+    trùng từng số với V5.42 → Q2 đạt. Câu nguyên văn của 81 cặp mới qua luồng web: 81/81 đúng. VERSION → V5.43.
+    Còn 19 địa danh có bài đã tải nhưng chưa viết câu (`wiki_sources_v543/`: baotangmythuat, baotangtonducthang,
+    cotcothungu, caumong, caubason, suoitien, chuabuulong, causanhsao, hobannguyet, damsen, congviengiadinh,
+    trusoubndtphcm, hoconrua, langongbachieu, chuaxaloi, nhathohuyensi, denmariamman, chotandinh,
+    baotangphununambo).
+  - Ảnh (xong): `collect --target 40 --skip-validation-creators` (tuỳ chọn mới: bỏ cả ảnh cùng tác giả với ảnh
+    Validation, không chỉ Test), Commons giới hạn tốc độ rất nặng (429, chờ 600 s). Nhiều địa danh đã hết ảnh trong
+    danh mục chính (cột cờ Thủ Ngữ, nhà thờ Tân Định, Bến Nhà Rồng, chùa Ngọc Hoàng, Việt Nam Quốc Tự, hội quán Nghĩa
+    An, Hải Thượng Lãn Ông, Cầu Ánh Sao…) — muốn thêm phải khai báo danh mục con trong `commons_categories.json`.
+    76 ảnh V5.9 còn trong `_staging`: 12 ảnh trùng tác giả với Validation/Test ghi vào `staging_reject.json`.
+    Xem 30 lưới (loại ảnh cận hiện vật, bảng chữ, người, ảnh tư liệu đen trắng, ảnh có địa danh khác làm chủ thể,
+    xe hoa lễ hội tạm thời, ảnh động vật chụp cận ở Thảo Cầm Viên) → `promote --target 40` nhận 364 ảnh cho 33 địa
+    danh. `audit_duplicates`: 2 ảnh mới trùng ảnh Reference cũ (Xá Lợi, Trụ sở UBND), 2 ảnh mới trùng ảnh lớp nền
+    (Bitexco chụp chung IFC One, Nguyễn Huệ chụp chung Sun Wah) → cách ly; `evaluate_new_test` báo 1 ảnh Bảo tàng
+    TP.HCM trùng tập Test ảnh web → cách ly (cả 5 ở `_quarantine/v543_duplicates/`). Còn +359 ảnh, chỉ vào Reference:
+    896 → 1.255; Validation 176 / Test 149 không đổi ảnh nào (A1). Index 1.702 ảnh (gồm 271 ảnh lớp nền).
+  - Đo: A3 Validation (hiệu chỉnh lại, FPR ≤ 0,20, chọn w = 0,5): 129 → 131/176, FPR Validation 0,188 → 0,171 —
+    đạt. A4 Test một lần: tự nhận đúng 110 → 113/149 (0,758), ảnh lạ bị nhận nhầm 20 → 14/93 (0,151), nhận sai địa
+    danh 4 → 5, tự nhận/5 gợi ý 0,953 → 0,940, AUROC 0,787/0,834 → 0,817/0,883 — đạt. (Lần đo đầu còn ảnh trùng
+    tập ảnh web; sau khi cách ly, dựng lại index và đo lại thì mọi số nhận diện trùng khớp.) Pipeline V5.43 (5,3
+    phút): đầu-cuối 0,701 / 0,089 / 0,210 → 0,729 / 0,089 / 0,182, ảnh lạ bị trả lời 0,169 → 0,118, ảnh lạ + tên
+    ngẫu nhiên 0,247 → 0,194, hỏi đáp không đổi; tập Test ảnh web 49/79 (0 ảnh trùng). Kiểm thử 93 Python + 27
+    giao diện đạt. Sao lưu trước khi đổi: `artifacts/archive/before_v543/` (metadata, kho hỏi–đáp V5.42,
+    `image_sources.jsonl`, danh sách ảnh cũ, ngưỡng, benchmark, staging reject).
+- ✅ **V5.42 (19/11) — thêm 2 địa danh: Tuyến Metro số 1 và Phố đi bộ Bùi Viện (62 → 64).** Yêu cầu người dùng
+  "mở rộng bộ dữ liệu", chọn hướng "thêm địa danh mới".
+  - Chọn ứng viên: quét 78 nơi (các nơi lớp nền chưa thành địa danh + 15 ý tưởng mới) theo bài vi.wikipedia và số
+    file Commons. Chỉ 2 nơi đủ: Metro số 1 (139 + 179 file trong 11 danh mục nhà ga, 23 tác giả) và Bùi Viện (122
+    file, 15 tác giả). Loại chùa Huê Nghiêm và chùa Phật Bảo (33/35 ảnh cùng một tác giả, một lần chụp; Phật Bảo
+    chủ yếu nội thất), Chợ Lớn (cả một khu, trùng các lớp cũ), các chùa ở Bình Tân và công viên Kênh Nước Đen
+    (không có bài vi.wikipedia), khách sạn Majestic, đài Thích Quảng Đức (không có bài vi.wikipedia), còn lại dưới
+    25 ảnh. Danh mục "Chùa Huệ Nghiêm" (154 ảnh) là một chùa khác ở Bình Tân. "Cầu Thủ Thiêm 2" chính là cầu Ba Son.
+  - Hỏi–đáp: 16 + 10 cặp, mỗi câu trả lời có trích nguyên văn bài vi.wikipedia đã lưu (revid trong
+    `wiki_sources_v542/`), `add_landmarks_v534.py check --version v542` đạt 38/38 trích dẫn. Kho 605 → 631 cặp.
+  - Ảnh: `collect_commons_category.py collect --target 25`, xem từng lưới: Metro giữ 25/35 (loại biển tên, bản đồ
+    tuyến, cảnh nhìn ra trời/mái nhà, ảnh chủ yếu là cao ốc), Bùi Viện giữ 25/44 (loại ảnh cận người/đồ vật, hẻm,
+    cảnh nhìn từ mái, 2 ảnh có Bitexco chiếm phần lớn hậu cảnh). `audit_duplicates`: 0 trùng. Chia `--keep-existing`:
+    62 lớp cũ không đổi một ảnh; mỗi lớp mới 17/4/4.
+  - Quy tắc ghi vào `new_landmarks_v542.json` trước khi tải ảnh: R1 ≥ 12 ảnh, ≥ 3 tác giả — 25 ảnh, 10 và 9 tác
+    giả. R2 Validation (hiệu chỉnh lại, FPR ≤ 0,20): 62 lớp cũ tự nhận đúng 125 → 122/168 (giảm đúng mức tối đa 3),
+    lớp mới 7/8, FPR Validation 0,182 → 0,188 — đạt ở mức biên. R3 Test một lần: ảnh lạ bị nhận nhầm 20/93 không
+    đổi (≤ 21), 141 ảnh Test cũ 105 → 104 (≥ 102), lớp mới 6/8 — đạt.
+  - Pipeline V5.42 (5,5 phút): tự nhận đúng 0,738 (110/149), nhận sai 0,027, từ chối oan 0,235, ảnh lạ 0,215,
+    tự nhận/5 gợi ý 0,953, top-5 0,973; câu hỏi nêu tên ngẫu nhiên với ảnh lạ 0,290 → 0,247; QA giữ riêng / phát
+    triển / 212 câu không đổi (0,860 / 0,858 / 0,910); đầu-cuối 0,701 / 0,089 / 0,210 (trước 0,701 / 0,093 /
+    0,206). Tập Test ảnh web 50 → 49/79: một ảnh cầu Ba Son chuyển sang bị từ chối, top-1 Metro số 1 (ga Ba Son
+    ngay cạnh cầu). Kiểm thử 93 Python + 27 giao diện đạt.
+  - Câu hỏi mới: nguyên văn 26/26; câu diễn đạt lại tự viết (`check_new_landmarks_qa.py --version v542`) 3/7 — 3
+    câu bị từ chối do luật từ khoá V5.40 không nhận từ đồng nghĩa ("chế tạo"/"sản xuất", "chạy thương mại"/"vận
+    hành"), "Tên cũ của đường Bùi Viện là gì?" nhận câu "Phố Tây ba lô". Chưa sửa.
+  - Bản sao trước khi thêm: `artifacts/archive/before_v542/` (metadata, split, ngưỡng, benchmark, pipeline summary).
+    Quay lại: chép các file đó về chỗ cũ rồi `build_image_index.py`. ZIP nộp và GitHub chưa cập nhật.
+- ✅ **V5.41 (19/11, ghi bù ngày 25/11) — sửa bốn nhóm lỗi hỏi đáp thấy trên bộ độc lập thứ hai.**
+  - Câu hỏi tên: `fast_qa_engine` coi câu hỏi tên chính thức, tên cũ (ban đầu, trước đây, thời …, dưới triều …,
+    trước năm …) và tên dân gian là ý định `alternate_name` thay vì "đây là gì" (`_DESCRIPTIVE_IDENTITY_VETO`,
+    `_NAME_QUESTION_RE`). `_alternate_name_answer` tìm dòng kho có cách hỏi cùng loại tên; không có thì lấy câu trong
+    kho / mô tả chứa "tên chính thức", "tên cũ", "còn gọi là"…; không có nữa thì từ chối. Tầng ngữ nghĩa bị bác khi
+    câu trả lời không khớp loại tên được hỏi (`name_answer_supported`).
+  - Địa chỉ: câu hỏi đường / số nhà dùng dòng kho "nằm ở đâu" khi câu trả lời có tên đường (`_STREET_ANSWER`); chạy
+    offline mà kho không có thì nói rõ "chưa có số nhà, tên đường" kèm quận.
+  - Phạm vi: `general_knowledge_engine.unaddressed_words` — câu trả lời "nằm ở quận …", giờ mở cửa và giá vé chỉ đưa
+    ra khi câu hỏi có không quá 1 từ nội dung mà câu trả lời không nhắc tới (với giá vé / giờ, so theo cặp từ liền
+    nhau trong câu trả lời). "Quầy bán vải nằm ở cửa nào của chợ?", "Mấy giờ có buổi biểu diễn chim?", "Gửi xe máy có
+    mất phí không?" nay bị từ chối; "Giá vé xe điện tham quan dinh bao nhiêu?" vẫn được trả lời.
+  - Thiết kế và thử bằng câu hỏi tự đặt, không lấy từ bộ chấm. Lần đo đầu mất 4 câu tên cũ ở các tập phát triển (chỉ
+    dò câu hỏi gốc của dòng kho và chặn tầng ngữ nghĩa với mọi câu hỏi tên) → sửa (dò cả cách hỏi phụ, nhận thêm mốc
+    "thời …", "dưới triều …", "trước 1975") rồi đo lại. Pipeline 19/11: giữ riêng 0,860, phát triển 0,851 → 0,858,
+    212 câu 0,910, đầu-cuối 0,701 / 0,093 / 0,206 (không đổi); leave-one-out bịa 0,245 → 0,242, phủ 0,681 → 0,687.
+    +5 kiểm thử (`NameAddressAndScopeTests`, tổng 93). Vì thiết kế sau khi xem lỗi của bộ thứ hai, số của bộ này từ
+    V5.41 trở đi chỉ là chẩn đoán.
 - ✅ **V5.39 (12/10) — nới ngưỡng nhận diện và tái lập toàn pipeline.** Tự nhận đúng Test 0,695 → 0,745,
   ảnh lạ bị nhận nhầm 0,140 → 0,215. Sửa pipeline luôn truyền `--max-fpr 0.20`, tách fact practical đã xác
   minh khỏi lỗi "Q&A tự trả lời ngoài kho", và sửa định tuyến sự kiện/đối tượng. Đo lại: QA giữ riêng 0,880,

@@ -1,0 +1,1546 @@
+{
+ "meta": {
+  "created": "2026-11-25",
+  "annotator": "Claude (xem từng ảnh)",
+  "note": "mỗi địa danh một ảnh, 2 câu hỏi mở về nội dung nhìn thấy + 1 câu có/không (27/11: thêm câu có/không để cân bằng Có/Không); đáp án ngắn; chưa có người soát — người làm đồ án cần soát lại",
+  "updated": "2026-11-27"
+ },
+ "items": [
+  {
+   "image": "vqa_dataset/data/images/dinhdoclap/0019_commcat_4718df4de2.jpg",
+   "kind": "indoor_outdoor",
+   "question_vi": "Ảnh được chụp bên trong hay bên ngoài công trình?",
+   "answer_vi": "Bên trong.",
+   "question_en": "Was this photo taken inside or outside the building?",
+   "answer_en": "Inside."
+  },
+  {
+   "image": "vqa_dataset/data/images/dinhdoclap/0019_commcat_4718df4de2.jpg",
+   "kind": "color",
+   "question_vi": "Những chiếc ghế quanh bàn có màu gì?",
+   "answer_vi": "Màu xanh lá.",
+   "question_en": "What color are the chairs around the table?",
+   "answer_en": "Green."
+  },
+  {
+   "image": "vqa_dataset/data/images/dinhdoclap/0019_commcat_4718df4de2.jpg",
+   "kind": "people",
+   "question_vi": "Trong phòng có người không?",
+   "answer_vi": "Không.",
+   "question_en": "Are there any people in the room?",
+   "answer_en": "No."
+  },
+  {
+   "image": "vqa_dataset/data/images/nhatho/0002_wikimedi_867954bb59.jpg",
+   "kind": "vehicle",
+   "question_vi": "Trong ảnh có xe máy không?",
+   "answer_vi": "Có.",
+   "question_en": "Are there any motorbikes in this photo?",
+   "answer_en": "Yes."
+  },
+  {
+   "image": "vqa_dataset/data/images/nhatho/0002_wikimedi_867954bb59.jpg",
+   "kind": "color",
+   "question_vi": "Công trình được xây bằng gạch màu gì?",
+   "answer_vi": "Màu đỏ.",
+   "question_en": "What color are the bricks of the building?",
+   "answer_en": "Red."
+  },
+  {
+   "image": "vqa_dataset/data/images/nhatho/0002_wikimedi_867954bb59.jpg",
+   "kind": "time_of_day",
+   "question_vi": "Ảnh có được chụp vào ban đêm không?",
+   "answer_vi": "Không.",
+   "question_en": "Was this photo taken at night?",
+   "answer_en": "No."
+  },
+  {
+   "image": "vqa_dataset/data/images/buudien/0006_wikimedi_5861ffe9c6.jpg",
+   "kind": "indoor_outdoor",
+   "question_vi": "Ảnh được chụp bên trong hay bên ngoài công trình?",
+   "answer_vi": "Bên trong.",
+   "question_en": "Was this photo taken inside or outside the building?",
+   "answer_en": "Inside."
+  },
+  {
+   "image": "vqa_dataset/data/images/buudien/0006_wikimedi_5861ffe9c6.jpg",
+   "kind": "object",
+   "question_vi": "Trần nhà có dạng gì?",
+   "answer_vi": "Dạng vòm cong.",
+   "question_en": "What shape is the ceiling?",
+   "answer_en": "Arched (vaulted)."
+  },
+  {
+   "image": "vqa_dataset/data/images/buudien/0006_wikimedi_5861ffe9c6.jpg",
+   "kind": "people",
+   "question_vi": "Trong ảnh có người không?",
+   "answer_vi": "Có.",
+   "question_en": "Are there any people in this photo?",
+   "answer_en": "Yes."
+  },
+  {
+   "image": "vqa_dataset/data/images/chobenthanh/0019_commcat_e8507b4e48.jpg",
+   "kind": "text",
+   "question_vi": "Tấm biển trên cổng ghi chữ gì?",
+   "answer_vi": "Cửa Bắc – Chợ Bến Thành.",
+   "question_en": "What does the sign above the entrance say?",
+   "answer_en": "Cửa Bắc – Chợ Bến Thành (North Gate – Ben Thanh Market)."
+  },
+  {
+   "image": "vqa_dataset/data/images/chobenthanh/0019_commcat_e8507b4e48.jpg",
+   "kind": "people",
+   "question_vi": "Trong ảnh có người đang đi bộ không?",
+   "answer_vi": "Có.",
+   "question_en": "Are there people walking in this photo?",
+   "answer_en": "Yes."
+  },
+  {
+   "image": "vqa_dataset/data/images/chobenthanh/0019_commcat_e8507b4e48.jpg",
+   "kind": "people",
+   "question_vi": "Người phụ nữ đi đầu bên trái có đội nón không?",
+   "answer_vi": "Không.",
+   "question_en": "Is the woman walking in front on the left wearing a hat?",
+   "answer_en": "No."
+  },
+  {
+   "image": "vqa_dataset/data/images/nguyenhue/0013_commcat_469a5c0ff4.jpg",
+   "kind": "color",
+   "question_vi": "Đồi hoa trong ảnh chủ yếu có màu gì?",
+   "answer_vi": "Màu vàng.",
+   "question_en": "What is the main color of the flower hill?",
+   "answer_en": "Yellow."
+  },
+  {
+   "image": "vqa_dataset/data/images/nguyenhue/0013_commcat_469a5c0ff4.jpg",
+   "kind": "people",
+   "question_vi": "Trong ảnh có người không?",
+   "answer_vi": "Có.",
+   "question_en": "Are there any people in this photo?",
+   "answer_en": "Yes."
+  },
+  {
+   "image": "vqa_dataset/data/images/nguyenhue/0013_commcat_469a5c0ff4.jpg",
+   "kind": "time_of_day",
+   "question_vi": "Ảnh có được chụp vào ban đêm không?",
+   "answer_vi": "Không.",
+   "question_en": "Was this photo taken at night?",
+   "answer_en": "No."
+  },
+  {
+   "image": "vqa_dataset/data/images/nhahat/0015_commcat_ff6ebe05fa.jpg",
+   "kind": "vehicle",
+   "question_vi": "Trong ảnh có ô tô không?",
+   "answer_vi": "Có.",
+   "question_en": "Are there any cars in this photo?",
+   "answer_en": "Yes."
+  },
+  {
+   "image": "vqa_dataset/data/images/nhahat/0015_commcat_ff6ebe05fa.jpg",
+   "kind": "color",
+   "question_vi": "Mặt tiền công trình có màu gì?",
+   "answer_vi": "Màu kem (trắng ngà).",
+   "question_en": "What color is the building's facade?",
+   "answer_en": "Cream (off-white)."
+  },
+  {
+   "image": "vqa_dataset/data/images/nhahat/0015_commcat_ff6ebe05fa.jpg",
+   "kind": "object",
+   "question_vi": "Trên đỉnh mặt tiền có tượng điêu khắc không?",
+   "answer_vi": "Có.",
+   "question_en": "Is there a sculpture on top of the facade?",
+   "answer_en": "Yes."
+  },
+  {
+   "image": "vqa_dataset/data/images/bennharong/0017_commcat_911708e94f.jpg",
+   "kind": "viewpoint",
+   "question_vi": "Ảnh được chụp từ trên cao nhìn xuống phải không?",
+   "answer_vi": "Đúng.",
+   "question_en": "Was this photo taken from above, looking down?",
+   "answer_en": "Yes."
+  },
+  {
+   "image": "vqa_dataset/data/images/bennharong/0017_commcat_911708e94f.jpg",
+   "kind": "water",
+   "question_vi": "Trên sông có tàu thuyền không?",
+   "answer_vi": "Có.",
+   "question_en": "Are there boats on the river?",
+   "answer_en": "Yes."
+  },
+  {
+   "image": "vqa_dataset/data/images/bennharong/0017_commcat_911708e94f.jpg",
+   "kind": "object",
+   "question_vi": "Trong ảnh có cây cầu không?",
+   "answer_vi": "Không.",
+   "question_en": "Is there a bridge in this photo?",
+   "answer_en": "No."
+  },
+  {
+   "image": "vqa_dataset/data/images/baotangchungtich/0006_wikimedi_cf8fef7f6f.jpg",
+   "kind": "object",
+   "question_vi": "Vật lớn màu xám ở giữa ảnh là gì?",
+   "answer_vi": "Một tháp pháo (khẩu pháo).",
+   "question_en": "What is the large grey object in the middle of the photo?",
+   "answer_en": "A gun turret (artillery piece)."
+  },
+  {
+   "image": "vqa_dataset/data/images/baotangchungtich/0006_wikimedi_cf8fef7f6f.jpg",
+   "kind": "indoor_outdoor",
+   "question_vi": "Ảnh được chụp bên trong hay bên ngoài công trình?",
+   "answer_vi": "Bên ngoài.",
+   "question_en": "Was this photo taken inside or outside the building?",
+   "answer_en": "Outside."
+  },
+  {
+   "image": "vqa_dataset/data/images/baotangchungtich/0006_wikimedi_cf8fef7f6f.jpg",
+   "kind": "object",
+   "question_vi": "Trong ảnh có máy bay không?",
+   "answer_vi": "Không.",
+   "question_en": "Is there an airplane in this photo?",
+   "answer_en": "No."
+  },
+  {
+   "image": "vqa_dataset/data/images/landmark81/0007_wikimedi_fc35d8901c.jpg",
+   "kind": "time_of_day",
+   "question_vi": "Ảnh được chụp vào ban ngày hay ban đêm?",
+   "answer_vi": "Ban đêm.",
+   "question_en": "Was this photo taken during the day or at night?",
+   "answer_en": "At night."
+  },
+  {
+   "image": "vqa_dataset/data/images/landmark81/0007_wikimedi_fc35d8901c.jpg",
+   "kind": "viewpoint",
+   "question_vi": "Ảnh được chụp từ trên cao nhìn xuống phải không?",
+   "answer_vi": "Đúng.",
+   "question_en": "Was this photo taken from above, looking down?",
+   "answer_en": "Yes."
+  },
+  {
+   "image": "vqa_dataset/data/images/landmark81/0007_wikimedi_fc35d8901c.jpg",
+   "kind": "sky",
+   "question_vi": "Trong ảnh có thấy bầu trời không?",
+   "answer_vi": "Không.",
+   "question_en": "Can you see the sky in this photo?",
+   "answer_en": "No."
+  },
+  {
+   "image": "vqa_dataset/data/images/bitexco/0002_wikimedi_d819d16fca.jpg",
+   "kind": "vehicle",
+   "question_vi": "Trong ảnh có ô tô không?",
+   "answer_vi": "Có.",
+   "question_en": "Are there any cars in this photo?",
+   "answer_en": "Yes."
+  },
+  {
+   "image": "vqa_dataset/data/images/bitexco/0002_wikimedi_d819d16fca.jpg",
+   "kind": "sky",
+   "question_vi": "Bầu trời trong ảnh trông như thế nào?",
+   "answer_vi": "Nhiều mây.",
+   "question_en": "What does the sky look like in this photo?",
+   "answer_en": "Cloudy."
+  },
+  {
+   "image": "vqa_dataset/data/images/bitexco/0002_wikimedi_d819d16fca.jpg",
+   "kind": "object",
+   "question_vi": "Tòa tháp có sân đỗ trực thăng nhô ra không?",
+   "answer_vi": "Có.",
+   "question_en": "Does the tower have a helipad sticking out?",
+   "answer_en": "Yes."
+  },
+  {
+   "image": "vqa_dataset/data/images/chuangochoang/0013_commcat_51599813bc.jpg",
+   "kind": "color",
+   "question_vi": "Tường của ngôi chùa có màu gì?",
+   "answer_vi": "Màu đỏ hồng.",
+   "question_en": "What color are the temple's walls?",
+   "answer_en": "Pinkish red."
+  },
+  {
+   "image": "vqa_dataset/data/images/chuangochoang/0013_commcat_51599813bc.jpg",
+   "kind": "vegetation",
+   "question_vi": "Trong ảnh có cây xanh không?",
+   "answer_vi": "Có.",
+   "question_en": "Are there trees in this photo?",
+   "answer_en": "Yes."
+  },
+  {
+   "image": "vqa_dataset/data/images/chuangochoang/0013_commcat_51599813bc.jpg",
+   "kind": "color",
+   "question_vi": "Tường của ngôi chùa có màu xanh dương không?",
+   "answer_vi": "Không.",
+   "question_en": "Are the temple walls blue?",
+   "answer_en": "No."
+  },
+  {
+   "image": "vqa_dataset/data/images/chuabathienhau/0016_commcat_b058cca2ea.jpg",
+   "kind": "object",
+   "question_vi": "Các vật hình nón treo dưới mái là gì?",
+   "answer_vi": "Nhang vòng (nhang khoanh).",
+   "question_en": "What are the cone-shaped objects hanging under the roof?",
+   "answer_en": "Coil incense."
+  },
+  {
+   "image": "vqa_dataset/data/images/chuabathienhau/0016_commcat_b058cca2ea.jpg",
+   "kind": "color",
+   "question_vi": "Màu chủ đạo của gian chính là màu gì?",
+   "answer_vi": "Màu đỏ.",
+   "question_en": "What is the dominant color of the main hall?",
+   "answer_en": "Red."
+  },
+  {
+   "image": "vqa_dataset/data/images/chuabathienhau/0016_commcat_b058cca2ea.jpg",
+   "kind": "vehicle",
+   "question_vi": "Trong ảnh có ô tô không?",
+   "answer_vi": "Không.",
+   "question_en": "Are there any cars in this photo?",
+   "answer_en": "No."
+  },
+  {
+   "image": "vqa_dataset/data/images/thaocamvien/0019_commcat_68926f3cb6.jpg",
+   "kind": "object",
+   "question_vi": "Công trình trong ảnh trông giống cái gì?",
+   "answer_vi": "Một lâu đài nhỏ.",
+   "question_en": "What does the structure in the photo look like?",
+   "answer_en": "A small castle."
+  },
+  {
+   "image": "vqa_dataset/data/images/thaocamvien/0019_commcat_68926f3cb6.jpg",
+   "kind": "color",
+   "question_vi": "Mái của các tháp nhỏ có màu gì?",
+   "answer_vi": "Màu đỏ.",
+   "question_en": "What color are the roofs of the small towers?",
+   "answer_en": "Red."
+  },
+  {
+   "image": "vqa_dataset/data/images/thaocamvien/0019_commcat_68926f3cb6.jpg",
+   "kind": "object",
+   "question_vi": "Có cây cầu nhỏ dẫn tới cổng không?",
+   "answer_vi": "Có.",
+   "question_en": "Is there a small bridge leading to the gate?",
+   "answer_en": "Yes."
+  },
+  {
+   "image": "vqa_dataset/data/images/diadaocuchi/0008_wikimedi_d05f0c3743.jpg",
+   "kind": "object",
+   "question_vi": "Có bậc thang dẫn xuống lối vào không?",
+   "answer_vi": "Có.",
+   "question_en": "Are there steps leading down into the opening?",
+   "answer_en": "Yes."
+  },
+  {
+   "image": "vqa_dataset/data/images/diadaocuchi/0008_wikimedi_d05f0c3743.jpg",
+   "kind": "people",
+   "question_vi": "Trong ảnh có người không?",
+   "answer_vi": "Không.",
+   "question_en": "Are there any people in this photo?",
+   "answer_en": "No."
+  },
+  {
+   "image": "vqa_dataset/data/images/diadaocuchi/0008_wikimedi_d05f0c3743.jpg",
+   "kind": "object",
+   "question_vi": "Lối xuống hầm có bị đậy nắp không?",
+   "answer_vi": "Không.",
+   "question_en": "Is the tunnel entrance covered?",
+   "answer_en": "No."
+  },
+  {
+   "image": "vqa_dataset/data/images/baotanglichsu/0018_commcat_ea0c516af8.jpg",
+   "kind": "object",
+   "question_vi": "Bức tường lớn của công trình được trang trí bằng gì?",
+   "answer_vi": "Phù điêu.",
+   "question_en": "What decorates the large wall of the building?",
+   "answer_en": "A relief sculpture."
+  },
+  {
+   "image": "vqa_dataset/data/images/baotanglichsu/0018_commcat_ea0c516af8.jpg",
+   "kind": "vegetation",
+   "question_vi": "Trước công trình có chậu cây cảnh không?",
+   "answer_vi": "Có.",
+   "question_en": "Are there potted plants in front of the building?",
+   "answer_en": "Yes."
+  },
+  {
+   "image": "vqa_dataset/data/images/baotanglichsu/0018_commcat_ea0c516af8.jpg",
+   "kind": "vehicle",
+   "question_vi": "Trong ảnh có ô tô không?",
+   "answer_vi": "Không.",
+   "question_en": "Are there any cars in this photo?",
+   "answer_en": "No."
+  },
+  {
+   "image": "vqa_dataset/data/images/baotangtphcm/0013_commcat_3269844ae9.jpg",
+   "kind": "photo_type",
+   "question_vi": "Đây là ảnh màu hay ảnh cũ đơn sắc?",
+   "answer_vi": "Ảnh cũ đơn sắc (bưu thiếp tông nâu).",
+   "question_en": "Is this a color photo or an old monochrome one?",
+   "answer_en": "An old monochrome (sepia) postcard."
+  },
+  {
+   "image": "vqa_dataset/data/images/baotangtphcm/0013_commcat_3269844ae9.jpg",
+   "kind": "count",
+   "question_vi": "Có mấy bức tượng đứng hai bên cửa chính?",
+   "answer_vi": "Hai.",
+   "question_en": "How many statues stand beside the main door?",
+   "answer_en": "Two."
+  },
+  {
+   "image": "vqa_dataset/data/images/baotangtphcm/0013_commcat_3269844ae9.jpg",
+   "kind": "vehicle",
+   "question_vi": "Trong ảnh có ô tô không?",
+   "answer_vi": "Không.",
+   "question_en": "Are there any cars in this photo?",
+   "answer_en": "No."
+  },
+  {
+   "image": "vqa_dataset/data/images/baotangmythuat/0012_commcat_20dbacb6aa.jpg",
+   "kind": "object",
+   "question_vi": "Trước cửa có bậc thang không?",
+   "answer_vi": "Có.",
+   "question_en": "Are there steps in front of the door?",
+   "answer_en": "Yes."
+  },
+  {
+   "image": "vqa_dataset/data/images/baotangmythuat/0012_commcat_20dbacb6aa.jpg",
+   "kind": "color",
+   "question_vi": "Tường của công trình có màu gì?",
+   "answer_vi": "Màu vàng.",
+   "question_en": "What color is the building's wall?",
+   "answer_en": "Yellow."
+  },
+  {
+   "image": "vqa_dataset/data/images/baotangmythuat/0012_commcat_20dbacb6aa.jpg",
+   "kind": "object",
+   "question_vi": "Cửa chính có đang mở không?",
+   "answer_vi": "Có.",
+   "question_en": "Is the main door open?",
+   "answer_en": "Yes."
+  },
+  {
+   "image": "vqa_dataset/data/images/baotangtonducthang/0002_wikimedi_0032a5caa7.jpg",
+   "kind": "sky",
+   "question_vi": "Bầu trời trong ảnh trông như thế nào?",
+   "answer_vi": "Trong xanh, gần như không có mây.",
+   "question_en": "What does the sky look like in this photo?",
+   "answer_en": "Clear blue, almost cloudless."
+  },
+  {
+   "image": "vqa_dataset/data/images/baotangtonducthang/0002_wikimedi_0032a5caa7.jpg",
+   "kind": "object",
+   "question_vi": "Trên nóc công trình có cờ không?",
+   "answer_vi": "Có.",
+   "question_en": "Are there flags on top of the building?",
+   "answer_en": "Yes."
+  },
+  {
+   "image": "vqa_dataset/data/images/baotangtonducthang/0002_wikimedi_0032a5caa7.jpg",
+   "kind": "object",
+   "question_vi": "Trong ảnh có cần cẩu không?",
+   "answer_vi": "Có.",
+   "question_en": "Is there a crane in this photo?",
+   "answer_en": "Yes."
+  },
+  {
+   "image": "vqa_dataset/data/images/benbachdang/0002_wikimedi_19d5af24cd.jpg",
+   "kind": "sky",
+   "question_vi": "Bầu trời trong ảnh trông như thế nào?",
+   "answer_vi": "Nhiều mây.",
+   "question_en": "What does the sky look like in this photo?",
+   "answer_en": "Cloudy."
+  },
+  {
+   "image": "vqa_dataset/data/images/benbachdang/0002_wikimedi_19d5af24cd.jpg",
+   "kind": "vegetation",
+   "question_vi": "Trong ảnh có bãi cỏ không?",
+   "answer_vi": "Có.",
+   "question_en": "Is there a lawn in this photo?",
+   "answer_en": "Yes."
+  },
+  {
+   "image": "vqa_dataset/data/images/benbachdang/0002_wikimedi_19d5af24cd.jpg",
+   "kind": "sky",
+   "question_vi": "Trời có đang mưa không?",
+   "answer_vi": "Không.",
+   "question_en": "Is it raining in this photo?",
+   "answer_en": "No."
+  },
+  {
+   "image": "vqa_dataset/data/images/cotcothungu/0003_wikimedi_f5769ac35a.jpg",
+   "kind": "time_of_day",
+   "question_vi": "Ảnh được chụp vào ban ngày hay ban đêm?",
+   "answer_vi": "Ban đêm.",
+   "question_en": "Was this photo taken during the day or at night?",
+   "answer_en": "At night."
+  },
+  {
+   "image": "vqa_dataset/data/images/cotcothungu/0003_wikimedi_f5769ac35a.jpg",
+   "kind": "color",
+   "question_vi": "Lá cờ trên cột có màu gì?",
+   "answer_vi": "Màu đỏ, có ngôi sao vàng.",
+   "question_en": "What colors is the flag on the pole?",
+   "answer_en": "Red with a yellow star."
+  },
+  {
+   "image": "vqa_dataset/data/images/cotcothungu/0003_wikimedi_f5769ac35a.jpg",
+   "kind": "water",
+   "question_vi": "Trong ảnh có mặt nước không?",
+   "answer_vi": "Có.",
+   "question_en": "Is there any water in this photo?",
+   "answer_en": "Yes."
+  },
+  {
+   "image": "vqa_dataset/data/images/nhathotandinh/0007_wikimedi_bc7e41024f.jpg",
+   "kind": "indoor_outdoor",
+   "question_vi": "Ảnh được chụp bên trong hay bên ngoài công trình?",
+   "answer_vi": "Bên trong.",
+   "question_en": "Was this photo taken inside or outside the building?",
+   "answer_en": "Inside."
+  },
+  {
+   "image": "vqa_dataset/data/images/nhathotandinh/0007_wikimedi_bc7e41024f.jpg",
+   "kind": "object",
+   "question_vi": "Hai bên lối đi giữa có gì?",
+   "answer_vi": "Các hàng ghế gỗ.",
+   "question_en": "What is on both sides of the central aisle?",
+   "answer_en": "Rows of wooden pews."
+  },
+  {
+   "image": "vqa_dataset/data/images/nhathotandinh/0007_wikimedi_bc7e41024f.jpg",
+   "kind": "color",
+   "question_vi": "Các hàng ghế có màu trắng không?",
+   "answer_vi": "Không.",
+   "question_en": "Are the pews white?",
+   "answer_en": "No."
+  },
+  {
+   "image": "vqa_dataset/data/images/chuavinhnghiem/0012_commcat_8a63d8d4b0.jpg",
+   "kind": "color",
+   "question_vi": "Lá cờ trên cột cờ có màu gì?",
+   "answer_vi": "Màu đỏ.",
+   "question_en": "What color is the flag on the flagpole?",
+   "answer_en": "Red."
+  },
+  {
+   "image": "vqa_dataset/data/images/chuavinhnghiem/0012_commcat_8a63d8d4b0.jpg",
+   "kind": "object",
+   "question_vi": "Trên dây phía trên sân có treo gì?",
+   "answer_vi": "Đèn lồng và cờ dây nhiều màu.",
+   "question_en": "What is hanging on the strings above the courtyard?",
+   "answer_en": "Lanterns and colorful bunting."
+  },
+  {
+   "image": "vqa_dataset/data/images/chuavinhnghiem/0012_commcat_8a63d8d4b0.jpg",
+   "kind": "color",
+   "question_vi": "Lá cờ trên cột có màu vàng không?",
+   "answer_vi": "Không.",
+   "question_en": "Is the flag on the pole yellow?",
+   "answer_en": "No."
+  },
+  {
+   "image": "vqa_dataset/data/images/vietnamquoctu/0022_commcat_5bf570a736.jpg",
+   "kind": "sky",
+   "question_vi": "Bầu trời trong ảnh trông như thế nào?",
+   "answer_vi": "Trong xanh, có ít mây.",
+   "question_en": "What does the sky look like in this photo?",
+   "answer_en": "Blue with a few clouds."
+  },
+  {
+   "image": "vqa_dataset/data/images/vietnamquoctu/0022_commcat_5bf570a736.jpg",
+   "kind": "color",
+   "question_vi": "Chiếc ghế nhựa trong ảnh có màu gì?",
+   "answer_vi": "Màu đỏ.",
+   "question_en": "What color is the plastic chair in the photo?",
+   "answer_en": "Red."
+  },
+  {
+   "image": "vqa_dataset/data/images/vietnamquoctu/0022_commcat_5bf570a736.jpg",
+   "kind": "indoor_outdoor",
+   "question_vi": "Ảnh có được chụp bên trong công trình không?",
+   "answer_vi": "Không.",
+   "question_en": "Was this photo taken inside the building?",
+   "answer_en": "No."
+  },
+  {
+   "image": "vqa_dataset/data/images/chuagiaclam/0003_wikimedi_9eeecfedb4.jpg",
+   "kind": "object",
+   "question_vi": "Trên ngôi tháp nhỏ bên phải có biểu tượng gì?",
+   "answer_vi": "Chữ Vạn (卍).",
+   "question_en": "What symbol is on the small tower on the right?",
+   "answer_en": "The Buddhist swastika (卍)."
+  },
+  {
+   "image": "vqa_dataset/data/images/chuagiaclam/0003_wikimedi_9eeecfedb4.jpg",
+   "kind": "count",
+   "question_vi": "Trong ảnh thấy rõ mấy ngôi tháp?",
+   "answer_vi": "Hai.",
+   "question_en": "How many towers can be clearly seen in the photo?",
+   "answer_en": "Two."
+  },
+  {
+   "image": "vqa_dataset/data/images/chuagiaclam/0003_wikimedi_9eeecfedb4.jpg",
+   "kind": "people",
+   "question_vi": "Trong ảnh có người không?",
+   "answer_vi": "Không.",
+   "question_en": "Are there any people in this photo?",
+   "answer_en": "No."
+  },
+  {
+   "image": "vqa_dataset/data/images/chobinhtay/0018_commcat_7423fd73a9.jpg",
+   "kind": "indoor_outdoor",
+   "question_vi": "Ảnh được chụp bên trong hay bên ngoài công trình?",
+   "answer_vi": "Bên trong.",
+   "question_en": "Was this photo taken inside or outside the building?",
+   "answer_en": "Inside."
+  },
+  {
+   "image": "vqa_dataset/data/images/chobinhtay/0018_commcat_7423fd73a9.jpg",
+   "kind": "viewpoint",
+   "question_vi": "Ảnh được chụp từ tầng trên nhìn xuống phải không?",
+   "answer_vi": "Đúng.",
+   "question_en": "Was this photo taken from an upper floor, looking down?",
+   "answer_en": "Yes."
+  },
+  {
+   "image": "vqa_dataset/data/images/chobinhtay/0018_commcat_7423fd73a9.jpg",
+   "kind": "vehicle",
+   "question_vi": "Trong ảnh có ô tô không?",
+   "answer_vi": "Không.",
+   "question_en": "Are there any cars in this photo?",
+   "answer_en": "No."
+  },
+  {
+   "image": "vqa_dataset/data/images/hoiquannghiaan/0017_commcat_f29739d3ac.jpg",
+   "kind": "object",
+   "question_vi": "Phía trước gian thờ có lư hương không?",
+   "answer_vi": "Có.",
+   "question_en": "Is there an incense burner in front of the altar hall?",
+   "answer_en": "Yes."
+  },
+  {
+   "image": "vqa_dataset/data/images/hoiquannghiaan/0017_commcat_f29739d3ac.jpg",
+   "kind": "color",
+   "question_vi": "Tấm hoành phi trên cửa chính có nền màu gì?",
+   "answer_vi": "Màu vàng.",
+   "question_en": "What is the background color of the plaque above the main entrance?",
+   "answer_en": "Yellow."
+  },
+  {
+   "image": "vqa_dataset/data/images/hoiquannghiaan/0017_commcat_f29739d3ac.jpg",
+   "kind": "vehicle",
+   "question_vi": "Trong ảnh có xe máy không?",
+   "answer_vi": "Không.",
+   "question_en": "Are there any motorbikes in this photo?",
+   "answer_en": "No."
+  },
+  {
+   "image": "vqa_dataset/data/images/hoiquanonlang/0001_wikimedi_1c60f4537d.jpg",
+   "kind": "text",
+   "question_vi": "Tấm biển trên cổng ghi chữ Latinh gì?",
+   "answer_vi": "Chùa Ôn Lăng.",
+   "question_en": "What Latin-script text is on the sign above the gate?",
+   "answer_en": "Chùa Ôn Lăng."
+  },
+  {
+   "image": "vqa_dataset/data/images/hoiquanonlang/0001_wikimedi_1c60f4537d.jpg",
+   "kind": "color",
+   "question_vi": "Cổng có màu chủ đạo gì?",
+   "answer_vi": "Màu đỏ.",
+   "question_en": "What is the main color of the gate?",
+   "answer_en": "Red."
+  },
+  {
+   "image": "vqa_dataset/data/images/hoiquanonlang/0001_wikimedi_1c60f4537d.jpg",
+   "kind": "vehicle",
+   "question_vi": "Trong ảnh có xe máy không?",
+   "answer_vi": "Có.",
+   "question_en": "Are there any motorbikes in this photo?",
+   "answer_en": "Yes."
+  },
+  {
+   "image": "vqa_dataset/data/images/phodongy/0003_commcat_8dfa1e2c42.jpg",
+   "kind": "vehicle",
+   "question_vi": "Trong ảnh có xe máy không?",
+   "answer_vi": "Có.",
+   "question_en": "Are there any motorbikes in this photo?",
+   "answer_en": "Yes."
+  },
+  {
+   "image": "vqa_dataset/data/images/phodongy/0003_commcat_8dfa1e2c42.jpg",
+   "kind": "color",
+   "question_vi": "Chiếc ô tô đậu bên trái có màu gì?",
+   "answer_vi": "Màu đen.",
+   "question_en": "What color is the car on the left?",
+   "answer_en": "Black."
+  },
+  {
+   "image": "vqa_dataset/data/images/phodongy/0003_commcat_8dfa1e2c42.jpg",
+   "kind": "sky",
+   "question_vi": "Bầu trời có nhiều mây đen không?",
+   "answer_vi": "Không.",
+   "question_en": "Is the sky full of dark clouds?",
+   "answer_en": "No."
+  },
+  {
+   "image": "vqa_dataset/data/images/nhathohuyensi/0022_wikimedi_cffe5da764.jpg",
+   "kind": "count",
+   "question_vi": "Nhà thờ có mấy tháp chuông nhọn?",
+   "answer_vi": "Một.",
+   "question_en": "How many pointed bell towers does the church have?",
+   "answer_en": "One."
+  },
+  {
+   "image": "vqa_dataset/data/images/nhathohuyensi/0022_wikimedi_cffe5da764.jpg",
+   "kind": "color",
+   "question_vi": "Mái của nhà thờ có màu gì?",
+   "answer_vi": "Màu đỏ (ngói đỏ).",
+   "question_en": "What color is the church roof?",
+   "answer_en": "Red (red tiles)."
+  },
+  {
+   "image": "vqa_dataset/data/images/nhathohuyensi/0022_wikimedi_cffe5da764.jpg",
+   "kind": "vehicle",
+   "question_vi": "Trong ảnh có ô tô không?",
+   "answer_vi": "Có.",
+   "question_en": "Are there any cars in this photo?",
+   "answer_en": "Yes."
+  },
+  {
+   "image": "vqa_dataset/data/images/nhathochatam/0016_commcat_a6769d27cb.jpg",
+   "kind": "color",
+   "question_vi": "Mặt tiền nhà thờ có màu gì?",
+   "answer_vi": "Màu vàng, viền trắng.",
+   "question_en": "What color is the church facade?",
+   "answer_en": "Yellow with white trim."
+  },
+  {
+   "image": "vqa_dataset/data/images/nhathochatam/0016_commcat_a6769d27cb.jpg",
+   "kind": "object",
+   "question_vi": "Trên mặt tiền, phía dưới tháp chuông có gì?",
+   "answer_vi": "Một chiếc đồng hồ tròn.",
+   "question_en": "What is on the facade below the bell tower?",
+   "answer_en": "A round clock."
+  },
+  {
+   "image": "vqa_dataset/data/images/nhathochatam/0016_commcat_a6769d27cb.jpg",
+   "kind": "sky",
+   "question_vi": "Bầu trời có nhiều mây không?",
+   "answer_vi": "Không.",
+   "question_en": "Is the sky very cloudy?",
+   "answer_en": "No."
+  },
+  {
+   "image": "vqa_dataset/data/images/caumong/0004_wikimedi_1c9e767565.jpg",
+   "kind": "time_of_day",
+   "question_vi": "Ảnh được chụp vào ban ngày hay ban đêm?",
+   "answer_vi": "Ban đêm.",
+   "question_en": "Was this photo taken during the day or at night?",
+   "answer_en": "At night."
+  },
+  {
+   "image": "vqa_dataset/data/images/caumong/0004_wikimedi_1c9e767565.jpg",
+   "kind": "color",
+   "question_vi": "Cây cầu được chiếu đèn màu gì?",
+   "answer_vi": "Màu xanh lá.",
+   "question_en": "What color are the lights on the bridge?",
+   "answer_en": "Green."
+  },
+  {
+   "image": "vqa_dataset/data/images/caumong/0004_wikimedi_1c9e767565.jpg",
+   "kind": "color",
+   "question_vi": "Cây cầu có được chiếu đèn màu đỏ không?",
+   "answer_vi": "Không.",
+   "question_en": "Is the bridge lit in red?",
+   "answer_en": "No."
+  },
+  {
+   "image": "vqa_dataset/data/images/caubason/0013_commcat_ef9d4c4947.jpg",
+   "kind": "vegetation",
+   "question_vi": "Hoa ở phía trước ảnh là hoa gì?",
+   "answer_vi": "Hoa hướng dương.",
+   "question_en": "What flowers are in the foreground?",
+   "answer_en": "Sunflowers."
+  },
+  {
+   "image": "vqa_dataset/data/images/caubason/0013_commcat_ef9d4c4947.jpg",
+   "kind": "object",
+   "question_vi": "Cây cầu có các dây cáp nối lên trụ không?",
+   "answer_vi": "Có.",
+   "question_en": "Is the bridge held by cables attached to a pylon?",
+   "answer_en": "Yes."
+  },
+  {
+   "image": "vqa_dataset/data/images/caubason/0013_commcat_ef9d4c4947.jpg",
+   "kind": "object",
+   "question_vi": "Trong ảnh có cần cẩu không?",
+   "answer_vi": "Có.",
+   "question_en": "Are there any cranes in this photo?",
+   "answer_en": "Yes."
+  },
+  {
+   "image": "vqa_dataset/data/images/suoitien/0019_commcat_6b438bd9be.jpg",
+   "kind": "color",
+   "question_vi": "Các bức tượng lớn ở giữa ảnh có màu gì?",
+   "answer_vi": "Màu vàng kim.",
+   "question_en": "What color are the large statues in the middle of the photo?",
+   "answer_en": "Gold."
+  },
+  {
+   "image": "vqa_dataset/data/images/suoitien/0019_commcat_6b438bd9be.jpg",
+   "kind": "people",
+   "question_vi": "Trong ảnh có người không?",
+   "answer_vi": "Có.",
+   "question_en": "Are there any people in this photo?",
+   "answer_en": "Yes."
+  },
+  {
+   "image": "vqa_dataset/data/images/suoitien/0019_commcat_6b438bd9be.jpg",
+   "kind": "vehicle",
+   "question_vi": "Trong ảnh có xe máy không?",
+   "answer_vi": "Không.",
+   "question_en": "Are there any motorbikes in this photo?",
+   "answer_en": "No."
+  },
+  {
+   "image": "vqa_dataset/data/images/chuabuulong/0015_commcat_9b065105dd.jpg",
+   "kind": "color",
+   "question_vi": "Đỉnh tháp chính có màu gì?",
+   "answer_vi": "Màu vàng kim.",
+   "question_en": "What color is the top of the main tower?",
+   "answer_en": "Gold."
+  },
+  {
+   "image": "vqa_dataset/data/images/chuabuulong/0015_commcat_9b065105dd.jpg",
+   "kind": "water",
+   "question_vi": "Phía trước công trình có hồ nước không?",
+   "answer_vi": "Có.",
+   "question_en": "Is there a pond in front of the building?",
+   "answer_en": "Yes."
+  },
+  {
+   "image": "vqa_dataset/data/images/chuabuulong/0015_commcat_9b065105dd.jpg",
+   "kind": "time_of_day",
+   "question_vi": "Ảnh có được chụp vào ban đêm không?",
+   "answer_vi": "Không.",
+   "question_en": "Was this photo taken at night?",
+   "answer_en": "No."
+  },
+  {
+   "image": "vqa_dataset/data/images/causanhsao/0002_wikimedi_8352f13464.jpg",
+   "kind": "water",
+   "question_vi": "Trong ảnh có mặt nước không?",
+   "answer_vi": "Có.",
+   "question_en": "Is there water in this photo?",
+   "answer_en": "Yes."
+  },
+  {
+   "image": "vqa_dataset/data/images/causanhsao/0002_wikimedi_8352f13464.jpg",
+   "kind": "object",
+   "question_vi": "Trong ảnh có cây cầu không?",
+   "answer_vi": "Có.",
+   "question_en": "Is there a bridge in this photo?",
+   "answer_en": "Yes."
+  },
+  {
+   "image": "vqa_dataset/data/images/causanhsao/0002_wikimedi_8352f13464.jpg",
+   "kind": "water",
+   "question_vi": "Trên mặt nước có thuyền không?",
+   "answer_vi": "Không.",
+   "question_en": "Are there any boats on the water?",
+   "answer_en": "No."
+  },
+  {
+   "image": "vqa_dataset/data/images/hobannguyet/0004_wikimedi_992f5b3994.jpg",
+   "kind": "sky",
+   "question_vi": "Bầu trời trong ảnh trông như thế nào?",
+   "answer_vi": "Âm u, nhiều mây.",
+   "question_en": "What does the sky look like in this photo?",
+   "answer_en": "Overcast and cloudy."
+  },
+  {
+   "image": "vqa_dataset/data/images/hobannguyet/0004_wikimedi_992f5b3994.jpg",
+   "kind": "object",
+   "question_vi": "Phía sau mặt nước là loại công trình gì?",
+   "answer_vi": "Các tòa nhà cao tầng.",
+   "question_en": "What kind of buildings stand behind the water?",
+   "answer_en": "High-rise buildings."
+  },
+  {
+   "image": "vqa_dataset/data/images/hobannguyet/0004_wikimedi_992f5b3994.jpg",
+   "kind": "object",
+   "question_vi": "Trong ảnh có cây cầu không?",
+   "answer_vi": "Có.",
+   "question_en": "Is there a bridge in this photo?",
+   "answer_en": "Yes."
+  },
+  {
+   "image": "vqa_dataset/data/images/damsen/0001_wikimedi_7a87d84e82.jpg",
+   "kind": "vegetation",
+   "question_vi": "Mặt hồ phía trước phủ đầy lá gì?",
+   "answer_vi": "Lá sen.",
+   "question_en": "What leaves cover the pond in the foreground?",
+   "answer_en": "Lotus leaves."
+  },
+  {
+   "image": "vqa_dataset/data/images/damsen/0001_wikimedi_7a87d84e82.jpg",
+   "kind": "sky",
+   "question_vi": "Bầu trời có mây không?",
+   "answer_vi": "Có, nhiều mây trắng.",
+   "question_en": "Are there clouds in the sky?",
+   "answer_en": "Yes, many white clouds."
+  },
+  {
+   "image": "vqa_dataset/data/images/damsen/0001_wikimedi_7a87d84e82.jpg",
+   "kind": "water",
+   "question_vi": "Trên mặt nước có thuyền không?",
+   "answer_vi": "Không.",
+   "question_en": "Are there any boats on the water?",
+   "answer_en": "No."
+  },
+  {
+   "image": "vqa_dataset/data/images/congviengiadinh/0002_wikimedi_21301dc532.jpg",
+   "kind": "people",
+   "question_vi": "Có người đang chạy bộ trong ảnh không?",
+   "answer_vi": "Có.",
+   "question_en": "Is someone jogging in this photo?",
+   "answer_en": "Yes."
+  },
+  {
+   "image": "vqa_dataset/data/images/congviengiadinh/0002_wikimedi_21301dc532.jpg",
+   "kind": "object",
+   "question_vi": "Trong ảnh có chòi nghỉ mái xanh không?",
+   "answer_vi": "Có.",
+   "question_en": "Is there a gazebo with a green roof?",
+   "answer_en": "Yes."
+  },
+  {
+   "image": "vqa_dataset/data/images/congviengiadinh/0002_wikimedi_21301dc532.jpg",
+   "kind": "sky",
+   "question_vi": "Trời có đang mưa không?",
+   "answer_vi": "Không.",
+   "question_en": "Is it raining in this photo?",
+   "answer_en": "No."
+  },
+  {
+   "image": "vqa_dataset/data/images/trusoubndtphcm/0013_commcat_645e4a156f.jpg",
+   "kind": "vehicle",
+   "question_vi": "Chiếc xe trong ảnh là loại xe gì?",
+   "answer_vi": "Ô tô kiểu cũ.",
+   "question_en": "What kind of vehicle is in the photo?",
+   "answer_en": "An old-style car."
+  },
+  {
+   "image": "vqa_dataset/data/images/trusoubndtphcm/0013_commcat_645e4a156f.jpg",
+   "kind": "time_of_day",
+   "question_vi": "Ảnh được chụp vào ban ngày hay ban đêm?",
+   "answer_vi": "Ban ngày.",
+   "question_en": "Was this photo taken during the day or at night?",
+   "answer_en": "During the day."
+  },
+  {
+   "image": "vqa_dataset/data/images/trusoubndtphcm/0013_commcat_645e4a156f.jpg",
+   "kind": "photo_type",
+   "question_vi": "Đây có phải ảnh đen trắng không?",
+   "answer_vi": "Không.",
+   "question_en": "Is this a black-and-white photo?",
+   "answer_en": "No."
+  },
+  {
+   "image": "vqa_dataset/data/images/hoconrua/0013_commcat_86fabb0abc.jpg",
+   "kind": "sky",
+   "question_vi": "Bầu trời trong ảnh trông như thế nào?",
+   "answer_vi": "Trong xanh.",
+   "question_en": "What does the sky look like in this photo?",
+   "answer_en": "Clear blue."
+  },
+  {
+   "image": "vqa_dataset/data/images/hoconrua/0013_commcat_86fabb0abc.jpg",
+   "kind": "object",
+   "question_vi": "Phía trước có bậc thang dẫn lên không?",
+   "answer_vi": "Có.",
+   "question_en": "Are there steps leading up in the foreground?",
+   "answer_en": "Yes."
+  },
+  {
+   "image": "vqa_dataset/data/images/hoconrua/0013_commcat_86fabb0abc.jpg",
+   "kind": "time_of_day",
+   "question_vi": "Ảnh có được chụp vào ban đêm không?",
+   "answer_vi": "Không.",
+   "question_en": "Was this photo taken at night?",
+   "answer_en": "No."
+  },
+  {
+   "image": "vqa_dataset/data/images/langongbachieu/0017_commcat_d394c871b1.jpg",
+   "kind": "color",
+   "question_vi": "Các cánh cửa có màu gì?",
+   "answer_vi": "Màu đỏ.",
+   "question_en": "What color are the doors?",
+   "answer_en": "Red."
+  },
+  {
+   "image": "vqa_dataset/data/images/langongbachieu/0017_commcat_d394c871b1.jpg",
+   "kind": "object",
+   "question_vi": "Hai bên sân có vật gì ốp sứ xanh trắng?",
+   "answer_vi": "Lư hương ốp mảnh sứ.",
+   "question_en": "What blue-and-white objects stand on both sides of the courtyard?",
+   "answer_en": "Incense burners decorated with porcelain pieces."
+  },
+  {
+   "image": "vqa_dataset/data/images/langongbachieu/0017_commcat_d394c871b1.jpg",
+   "kind": "vehicle",
+   "question_vi": "Trong ảnh có ô tô không?",
+   "answer_vi": "Không.",
+   "question_en": "Are there any cars in this photo?",
+   "answer_en": "No."
+  },
+  {
+   "image": "vqa_dataset/data/images/chuaxaloi/0005_wikimedi_ee324c9aa8.jpg",
+   "kind": "object",
+   "question_vi": "Ngọn tháp trong ảnh có nhiều tầng không?",
+   "answer_vi": "Có, tháp nhiều tầng.",
+   "question_en": "Does the tower in the photo have several tiers?",
+   "answer_en": "Yes, it is a multi-tiered tower."
+  },
+  {
+   "image": "vqa_dataset/data/images/chuaxaloi/0005_wikimedi_ee324c9aa8.jpg",
+   "kind": "vegetation",
+   "question_vi": "Trong sân có nhiều chậu cây cảnh không?",
+   "answer_vi": "Có.",
+   "question_en": "Are there many potted plants in the courtyard?",
+   "answer_en": "Yes."
+  },
+  {
+   "image": "vqa_dataset/data/images/chuaxaloi/0005_wikimedi_ee324c9aa8.jpg",
+   "kind": "vehicle",
+   "question_vi": "Trong ảnh có ô tô không?",
+   "answer_vi": "Không.",
+   "question_en": "Are there any cars in this photo?",
+   "answer_en": "No."
+  },
+  {
+   "image": "vqa_dataset/data/images/nhathohuyensi/0015_commcat_19880e616e.jpg",
+   "kind": "object",
+   "question_vi": "Trước cửa chính có bậc thang không?",
+   "answer_vi": "Có.",
+   "question_en": "Are there steps in front of the main door?",
+   "answer_en": "Yes."
+  },
+  {
+   "image": "vqa_dataset/data/images/nhathohuyensi/0015_commcat_19880e616e.jpg",
+   "kind": "color",
+   "question_vi": "Mặt tiền nhà thờ có màu gì?",
+   "answer_vi": "Màu trắng kem, viền đá xám.",
+   "question_en": "What color is the church facade?",
+   "answer_en": "Cream white with grey stone trim."
+  },
+  {
+   "image": "vqa_dataset/data/images/nhathohuyensi/0015_commcat_19880e616e.jpg",
+   "kind": "time_of_day",
+   "question_vi": "Ảnh có được chụp vào ban đêm không?",
+   "answer_vi": "Không.",
+   "question_en": "Was this photo taken at night?",
+   "answer_en": "No."
+  },
+  {
+   "image": "vqa_dataset/data/images/denmariamman/0006_wikimedi_c0fa5581c4.jpg",
+   "kind": "color",
+   "question_vi": "Các ghế nhựa trong ảnh có màu gì?",
+   "answer_vi": "Màu xanh dương.",
+   "question_en": "What color are the plastic chairs?",
+   "answer_en": "Blue."
+  },
+  {
+   "image": "vqa_dataset/data/images/denmariamman/0006_wikimedi_c0fa5581c4.jpg",
+   "kind": "indoor_outdoor",
+   "question_vi": "Ảnh được chụp bên trong hay bên ngoài công trình?",
+   "answer_vi": "Bên trong (hành lang có mái che).",
+   "question_en": "Was this photo taken inside or outside the building?",
+   "answer_en": "Inside (a covered corridor)."
+  },
+  {
+   "image": "vqa_dataset/data/images/denmariamman/0006_wikimedi_c0fa5581c4.jpg",
+   "kind": "color",
+   "question_vi": "Các ghế nhựa có màu đỏ không?",
+   "answer_vi": "Không.",
+   "question_en": "Are the plastic chairs red?",
+   "answer_en": "No."
+  },
+  {
+   "image": "vqa_dataset/data/images/chotandinh/0002_wikimedi_cac97d1104.jpg",
+   "kind": "object",
+   "question_vi": "Trên nóc công trình có cắm cờ không?",
+   "answer_vi": "Có.",
+   "question_en": "Are there flags on the roof of the building?",
+   "answer_en": "Yes."
+  },
+  {
+   "image": "vqa_dataset/data/images/chotandinh/0002_wikimedi_cac97d1104.jpg",
+   "kind": "sky",
+   "question_vi": "Bầu trời trong ảnh trông như thế nào?",
+   "answer_vi": "Trong xanh.",
+   "question_en": "What does the sky look like in this photo?",
+   "answer_en": "Clear blue."
+  },
+  {
+   "image": "vqa_dataset/data/images/chotandinh/0002_wikimedi_cac97d1104.jpg",
+   "kind": "vehicle",
+   "question_vi": "Trong ảnh có xe máy không?",
+   "answer_vi": "Có.",
+   "question_en": "Are there any motorbikes in this photo?",
+   "answer_en": "Yes."
+  },
+  {
+   "image": "vqa_dataset/data/images/baotangphununambo/0002_webimg_708c3ff961.jpg",
+   "kind": "color",
+   "question_vi": "Tòa nhà có tường màu gì?",
+   "answer_vi": "Màu vàng.",
+   "question_en": "What color are the building's walls?",
+   "answer_en": "Yellow."
+  },
+  {
+   "image": "vqa_dataset/data/images/baotangphununambo/0002_webimg_708c3ff961.jpg",
+   "kind": "color",
+   "question_vi": "Lá cờ trong ảnh có màu gì?",
+   "answer_vi": "Màu đỏ, có ngôi sao vàng.",
+   "question_en": "What colors is the flag in the photo?",
+   "answer_en": "Red with a yellow star."
+  },
+  {
+   "image": "vqa_dataset/data/images/baotangphununambo/0002_webimg_708c3ff961.jpg",
+   "kind": "indoor_outdoor",
+   "question_vi": "Ảnh có được chụp bên trong công trình không?",
+   "answer_vi": "Không.",
+   "question_en": "Was this photo taken inside the building?",
+   "answer_en": "No."
+  },
+  {
+   "image": "vqa_dataset/data/images/dentranhungdao/0014_commcat_7a0f3394e7.jpg",
+   "kind": "vehicle",
+   "question_vi": "Trong ảnh có xe máy không?",
+   "answer_vi": "Có.",
+   "question_en": "Are there any motorbikes in this photo?",
+   "answer_en": "Yes."
+  },
+  {
+   "image": "vqa_dataset/data/images/dentranhungdao/0014_commcat_7a0f3394e7.jpg",
+   "kind": "object",
+   "question_vi": "Hai bên cổng có tượng con vật gì?",
+   "answer_vi": "Sư tử đá.",
+   "question_en": "What stone animals stand on both sides of the gate?",
+   "answer_en": "Stone lions."
+  },
+  {
+   "image": "vqa_dataset/data/images/dentranhungdao/0014_commcat_7a0f3394e7.jpg",
+   "kind": "object",
+   "question_vi": "Cánh cổng chính có đang mở không?",
+   "answer_vi": "Không.",
+   "question_en": "Is the main gate open?",
+   "answer_en": "No."
+  },
+  {
+   "image": "vqa_dataset/data/images/congvientaodan/0009_commcat_d7165ea49f.jpg",
+   "kind": "count",
+   "question_vi": "Bức tượng có mấy nhân vật?",
+   "answer_vi": "Ba.",
+   "question_en": "How many figures does the statue have?",
+   "answer_en": "Three."
+  },
+  {
+   "image": "vqa_dataset/data/images/congvientaodan/0009_commcat_d7165ea49f.jpg",
+   "kind": "object",
+   "question_vi": "Bức tượng đặt trên bệ ốp đá phải không?",
+   "answer_vi": "Đúng.",
+   "question_en": "Does the statue stand on a stone-clad pedestal?",
+   "answer_en": "Yes."
+  },
+  {
+   "image": "vqa_dataset/data/images/congvientaodan/0009_commcat_d7165ea49f.jpg",
+   "kind": "vehicle",
+   "question_vi": "Trong ảnh có ô tô không?",
+   "answer_vi": "Không.",
+   "question_en": "Are there any cars in this photo?",
+   "answer_en": "No."
+  },
+  {
+   "image": "vqa_dataset/data/images/chuagiacvien/0001_commcat_fd2b166cec.jpg",
+   "kind": "object",
+   "question_vi": "Mái của ngôi nhà được lợp bằng gì?",
+   "answer_vi": "Ngói.",
+   "question_en": "What is the roof covered with?",
+   "answer_en": "Clay tiles."
+  },
+  {
+   "image": "vqa_dataset/data/images/chuagiacvien/0001_commcat_fd2b166cec.jpg",
+   "kind": "vegetation",
+   "question_vi": "Phía trước có nhiều chậu cây không?",
+   "answer_vi": "Có.",
+   "question_en": "Are there many potted plants in front?",
+   "answer_en": "Yes."
+  },
+  {
+   "image": "vqa_dataset/data/images/chuagiacvien/0001_commcat_fd2b166cec.jpg",
+   "kind": "object",
+   "question_vi": "Dưới hiên nhà có mắc võng không?",
+   "answer_vi": "Có.",
+   "question_en": "Is there a hammock hanging under the eaves?",
+   "answer_en": "Yes."
+  },
+  {
+   "image": "vqa_dataset/data/images/congvienlethirieng/0002_commcat_3d9e264c67.jpg",
+   "kind": "object",
+   "question_vi": "Biểu tượng khắc ở phía trên bên trái chân dung là gì?",
+   "answer_vi": "Búa liềm.",
+   "question_en": "What symbol is carved to the upper left of the portrait?",
+   "answer_en": "A hammer and sickle."
+  },
+  {
+   "image": "vqa_dataset/data/images/congvienlethirieng/0002_commcat_3d9e264c67.jpg",
+   "kind": "color",
+   "question_vi": "Tượng đài làm bằng đá màu gì?",
+   "answer_vi": "Màu trắng xám.",
+   "question_en": "What color is the stone of the monument?",
+   "answer_en": "Light grey (whitish)."
+  },
+  {
+   "image": "vqa_dataset/data/images/congvienlethirieng/0002_commcat_3d9e264c67.jpg",
+   "kind": "people",
+   "question_vi": "Trước tượng đài có người đứng không?",
+   "answer_vi": "Không.",
+   "question_en": "Is anyone standing in front of the monument?",
+   "answer_en": "No."
+  },
+  {
+   "image": "vqa_dataset/data/images/chuaphungson/0014_commcat_31b1db6d23.jpg",
+   "kind": "object",
+   "question_vi": "Trong sân có tượng chim hạc không?",
+   "answer_vi": "Có.",
+   "question_en": "Are there crane statues in the courtyard?",
+   "answer_en": "Yes."
+  },
+  {
+   "image": "vqa_dataset/data/images/chuaphungson/0014_commcat_31b1db6d23.jpg",
+   "kind": "color",
+   "question_vi": "Mái của ngôi chùa phía sau có màu gì?",
+   "answer_vi": "Màu đỏ nâu.",
+   "question_en": "What color is the roof of the building behind?",
+   "answer_en": "Reddish brown."
+  },
+  {
+   "image": "vqa_dataset/data/images/chuaphungson/0014_commcat_31b1db6d23.jpg",
+   "kind": "vehicle",
+   "question_vi": "Trong ảnh có xe máy không?",
+   "answer_vi": "Không.",
+   "question_en": "Are there any motorbikes in this photo?",
+   "answer_en": "No."
+  },
+  {
+   "image": "vqa_dataset/data/images/khachsancontinental/0014_commcat_7eade866c2.jpg",
+   "kind": "text",
+   "question_vi": "Dòng chữ trên mặt tiền ghi gì?",
+   "answer_vi": "Hotel Continental Saigon.",
+   "question_en": "What does the text on the facade say?",
+   "answer_en": "Hotel Continental Saigon."
+  },
+  {
+   "image": "vqa_dataset/data/images/khachsancontinental/0014_commcat_7eade866c2.jpg",
+   "kind": "vehicle",
+   "question_vi": "Trong ảnh có ô tô không?",
+   "answer_vi": "Có.",
+   "question_en": "Are there any cars in this photo?",
+   "answer_en": "Yes."
+  },
+  {
+   "image": "vqa_dataset/data/images/khachsancontinental/0014_commcat_7eade866c2.jpg",
+   "kind": "object",
+   "question_vi": "Đèn của khách sạn có đang bật sáng không?",
+   "answer_vi": "Có.",
+   "question_en": "Are the hotel lights on?",
+   "answer_en": "Yes."
+  },
+  {
+   "image": "vqa_dataset/data/images/khachsanrex/0001_commcat_920cbb0b1b.jpg",
+   "kind": "text",
+   "question_vi": "Biển trên tòa nhà ghi tên khách sạn bằng tiếng Anh là gì?",
+   "answer_vi": "Rex Hotel.",
+   "question_en": "What English hotel name is written on the sign?",
+   "answer_en": "Rex Hotel."
+  },
+  {
+   "image": "vqa_dataset/data/images/khachsanrex/0001_commcat_920cbb0b1b.jpg",
+   "kind": "count",
+   "question_vi": "Dưới chữ Rex Hotel có mấy ngôi sao?",
+   "answer_vi": "Năm.",
+   "question_en": "How many stars are under the words Rex Hotel?",
+   "answer_en": "Five."
+  },
+  {
+   "image": "vqa_dataset/data/images/khachsanrex/0001_commcat_920cbb0b1b.jpg",
+   "kind": "time_of_day",
+   "question_vi": "Ảnh có được chụp vào ban đêm không?",
+   "answer_vi": "Không.",
+   "question_en": "Was this photo taken at night?",
+   "answer_en": "No."
+  },
+  {
+   "image": "vqa_dataset/data/images/hoiquannhiphu/0004_commcat_e2f93bb75c.jpg",
+   "kind": "object",
+   "question_vi": "Giữa sân có vật gì lớn bằng kim loại?",
+   "answer_vi": "Một lư hương lớn.",
+   "question_en": "What large metal object stands in the middle of the courtyard?",
+   "answer_en": "A large incense burner."
+  },
+  {
+   "image": "vqa_dataset/data/images/hoiquannhiphu/0004_commcat_e2f93bb75c.jpg",
+   "kind": "sky",
+   "question_vi": "Bầu trời có mây không?",
+   "answer_vi": "Có, nhiều mây trắng.",
+   "question_en": "Are there clouds in the sky?",
+   "answer_en": "Yes, many white clouds."
+  },
+  {
+   "image": "vqa_dataset/data/images/hoiquannhiphu/0004_commcat_e2f93bb75c.jpg",
+   "kind": "sky",
+   "question_vi": "Trời có đang mưa không?",
+   "answer_vi": "Không.",
+   "question_en": "Is it raining in this photo?",
+   "answer_en": "No."
+  },
+  {
+   "image": "vqa_dataset/data/images/gasaigon/0002_commcat_f8ecd30ac4.jpg",
+   "kind": "text",
+   "question_vi": "Tấm biển trên cổng ghi gì?",
+   "answer_vi": "Ga Sài Gòn.",
+   "question_en": "What does the sign over the entrance say?",
+   "answer_en": "Ga Sài Gòn (Saigon Railway Station)."
+  },
+  {
+   "image": "vqa_dataset/data/images/gasaigon/0002_commcat_f8ecd30ac4.jpg",
+   "kind": "sky",
+   "question_vi": "Bầu trời trong ảnh trông như thế nào?",
+   "answer_vi": "Âm u, nhiều mây.",
+   "question_en": "What does the sky look like in this photo?",
+   "answer_en": "Overcast."
+  },
+  {
+   "image": "vqa_dataset/data/images/gasaigon/0002_commcat_f8ecd30ac4.jpg",
+   "kind": "vehicle",
+   "question_vi": "Trong ảnh có tàu hỏa không?",
+   "answer_vi": "Không.",
+   "question_en": "Is there a train in this photo?",
+   "answer_en": "No."
+  },
+  {
+   "image": "vqa_dataset/data/images/khachsancaravelle/0003_commcat_154812d921.jpg",
+   "kind": "object",
+   "question_vi": "Người phụ nữ ở góc phải đội loại mũ gì?",
+   "answer_vi": "Nón lá.",
+   "question_en": "What kind of hat is the woman on the right wearing?",
+   "answer_en": "A conical hat (nón lá)."
+  },
+  {
+   "image": "vqa_dataset/data/images/khachsancaravelle/0003_commcat_154812d921.jpg",
+   "kind": "vehicle",
+   "question_vi": "Trong ảnh có xe máy không?",
+   "answer_vi": "Có.",
+   "question_en": "Are there any motorbikes in this photo?",
+   "answer_en": "Yes."
+  },
+  {
+   "image": "vqa_dataset/data/images/khachsancaravelle/0003_commcat_154812d921.jpg",
+   "kind": "sky",
+   "question_vi": "Trời có đang mưa không?",
+   "answer_vi": "Không.",
+   "question_en": "Is it raining in this photo?",
+   "answer_en": "No."
+  },
+  {
+   "image": "vqa_dataset/data/images/kenhnhieuloc/0002_commcat_279dbbcddd.jpg",
+   "kind": "water",
+   "question_vi": "Ở giữa ảnh là gì?",
+   "answer_vi": "Một dòng kênh.",
+   "question_en": "What is in the middle of the photo?",
+   "answer_en": "A canal."
+  },
+  {
+   "image": "vqa_dataset/data/images/kenhnhieuloc/0002_commcat_279dbbcddd.jpg",
+   "kind": "vegetation",
+   "question_vi": "Hai bên bờ có cây xanh không?",
+   "answer_vi": "Có.",
+   "question_en": "Are there trees along both banks?",
+   "answer_en": "Yes."
+  },
+  {
+   "image": "vqa_dataset/data/images/kenhnhieuloc/0002_commcat_279dbbcddd.jpg",
+   "kind": "sky",
+   "question_vi": "Trời có đang mưa không?",
+   "answer_vi": "Không.",
+   "question_en": "Is it raining in this photo?",
+   "answer_en": "No."
+  },
+  {
+   "image": "vqa_dataset/data/images/rungsaccangio/0010_commcat_8bf8e4aa9f.jpg",
+   "kind": "vegetation",
+   "question_vi": "Phía bên kia sông là gì?",
+   "answer_vi": "Rừng cây (rừng ngập mặn).",
+   "question_en": "What is on the far side of the river?",
+   "answer_en": "A forest (mangroves)."
+  },
+  {
+   "image": "vqa_dataset/data/images/rungsaccangio/0010_commcat_8bf8e4aa9f.jpg",
+   "kind": "color",
+   "question_vi": "Nước sông có màu gì?",
+   "answer_vi": "Màu nâu đục.",
+   "question_en": "What color is the river water?",
+   "answer_en": "Muddy brown."
+  },
+  {
+   "image": "vqa_dataset/data/images/rungsaccangio/0010_commcat_8bf8e4aa9f.jpg",
+   "kind": "water",
+   "question_vi": "Trên mặt nước có thuyền không?",
+   "answer_vi": "Không.",
+   "question_en": "Are there any boats on the water?",
+   "answer_en": "No."
+  },
+  {
+   "image": "vqa_dataset/data/images/metroso1/0002_commcat_a58a862d8e.jpg",
+   "kind": "time_of_day",
+   "question_vi": "Ảnh được chụp vào ban ngày hay ban đêm?",
+   "answer_vi": "Ban đêm.",
+   "question_en": "Was this photo taken during the day or at night?",
+   "answer_en": "At night."
+  },
+  {
+   "image": "vqa_dataset/data/images/metroso1/0002_commcat_a58a862d8e.jpg",
+   "kind": "text",
+   "question_vi": "Biển màu xanh trên lối vào ghi tên ga nào?",
+   "answer_vi": "Nhà Hát Thành Phố (Opera House).",
+   "question_en": "Which station name is on the blue sign over the entrance?",
+   "answer_en": "Nhà Hát Thành Phố (Opera House)."
+  },
+  {
+   "image": "vqa_dataset/data/images/metroso1/0002_commcat_a58a862d8e.jpg",
+   "kind": "people",
+   "question_vi": "Trong ảnh có người không?",
+   "answer_vi": "Có.",
+   "question_en": "Are there any people in this photo?",
+   "answer_en": "Yes."
+  },
+  {
+   "image": "vqa_dataset/data/images/phobuivien/0010_commcat_64c8ddffe4.jpg",
+   "kind": "text",
+   "question_vi": "Tấm biển màu xanh lá ghi dịch vụ gì?",
+   "answer_vi": "Cho thuê xe hai bánh (Motorbike for rent).",
+   "question_en": "What service is advertised on the green sign?",
+   "answer_en": "Motorbike rental (Motorbike for rent)."
+  },
+  {
+   "image": "vqa_dataset/data/images/phobuivien/0010_commcat_64c8ddffe4.jpg",
+   "kind": "vehicle",
+   "question_vi": "Trong ảnh có xe máy không?",
+   "answer_vi": "Có, nhiều xe máy đậu trước cửa hàng.",
+   "question_en": "Are there any motorbikes in this photo?",
+   "answer_en": "Yes, many motorbikes are parked in front of the shop."
+  },
+  {
+   "image": "vqa_dataset/data/images/phobuivien/0010_commcat_64c8ddffe4.jpg",
+   "kind": "time_of_day",
+   "question_vi": "Ảnh có được chụp vào ban đêm không?",
+   "answer_vi": "Không.",
+   "question_en": "Was this photo taken at night?",
+   "answer_en": "No."
+  },
+  {
+   "image": "vqa_dataset/data/images/baotangchiendich/0014_commcat_c0b326be8b.jpg",
+   "kind": "object",
+   "question_vi": "Vật lớn đặt trên bệ là gì?",
+   "answer_vi": "Một chiếc xe tăng.",
+   "question_en": "What is the large object on the platform?",
+   "answer_en": "A tank."
+  },
+  {
+   "image": "vqa_dataset/data/images/baotangchiendich/0014_commcat_c0b326be8b.jpg",
+   "kind": "text",
+   "question_vi": "Số hiệu sơn trên tháp pháo là gì?",
+   "answer_vi": "848.",
+   "question_en": "What number is painted on the turret?",
+   "answer_en": "848."
+  },
+  {
+   "image": "vqa_dataset/data/images/baotangchiendich/0014_commcat_c0b326be8b.jpg",
+   "kind": "color",
+   "question_vi": "Chiếc xe tăng có màu vàng không?",
+   "answer_vi": "Không.",
+   "question_en": "Is the tank yellow?",
+   "answer_en": "No."
+  },
+  {
+   "image": "vqa_dataset/data/images/saigontimessquare/0009_commcat_b25f7c894a.jpg",
+   "kind": "object",
+   "question_vi": "Mặt ngoài tòa nhà cao tầng chủ yếu làm bằng gì?",
+   "answer_vi": "Kính.",
+   "question_en": "What is the facade of the tall building mainly made of?",
+   "answer_en": "Glass."
+  },
+  {
+   "image": "vqa_dataset/data/images/saigontimessquare/0009_commcat_b25f7c894a.jpg",
+   "kind": "color",
+   "question_vi": "Kính của tòa nhà có màu gì?",
+   "answer_vi": "Màu xanh ngọc.",
+   "question_en": "What color is the building's glass?",
+   "answer_en": "Teal (blue-green)."
+  },
+  {
+   "image": "vqa_dataset/data/images/saigontimessquare/0009_commcat_b25f7c894a.jpg",
+   "kind": "people",
+   "question_vi": "Trong ảnh có người không?",
+   "answer_vi": "Không.",
+   "question_en": "Are there any people in this photo?",
+   "answer_en": "No."
+  },
+  {
+   "image": "vqa_dataset/data/images/truonglequydon/0005_commcat_b6a5713f8a.jpg",
+   "kind": "people",
+   "question_vi": "Trong ảnh có học sinh mặc đồng phục không?",
+   "answer_vi": "Có.",
+   "question_en": "Are there students in uniform in this photo?",
+   "answer_en": "Yes."
+  },
+  {
+   "image": "vqa_dataset/data/images/truonglequydon/0005_commcat_b6a5713f8a.jpg",
+   "kind": "color",
+   "question_vi": "Cánh cổng hai bên ảnh có màu gì?",
+   "answer_vi": "Màu xanh lá.",
+   "question_en": "What color are the gates on both sides of the photo?",
+   "answer_en": "Green."
+  },
+  {
+   "image": "vqa_dataset/data/images/truonglequydon/0005_commcat_b6a5713f8a.jpg",
+   "kind": "object",
+   "question_vi": "Cánh cổng trường có đang đóng không?",
+   "answer_vi": "Không.",
+   "question_en": "Is the school gate closed?",
+   "answer_en": "No."
+  },
+  {
+   "image": "vqa_dataset/data/images/khachsangrand/0002_commcat_af466f353e.jpg",
+   "kind": "text",
+   "question_vi": "Biển ở góc tòa nhà ghi tên gì?",
+   "answer_vi": "Grand Hotel Saigon.",
+   "question_en": "What name is on the sign at the corner of the building?",
+   "answer_en": "Grand Hotel Saigon."
+  },
+  {
+   "image": "vqa_dataset/data/images/khachsangrand/0002_commcat_af466f353e.jpg",
+   "kind": "object",
+   "question_vi": "Trên tòa nhà có treo cờ không?",
+   "answer_vi": "Có.",
+   "question_en": "Is there a flag on the building?",
+   "answer_en": "Yes."
+  },
+  {
+   "image": "vqa_dataset/data/images/khachsangrand/0002_commcat_af466f353e.jpg",
+   "kind": "sky",
+   "question_vi": "Bầu trời có nhiều mây không?",
+   "answer_vi": "Không.",
+   "question_en": "Is the sky very cloudy?",
+   "answer_en": "No."
+  }
+ ]
+}

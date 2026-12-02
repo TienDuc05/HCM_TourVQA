@@ -13,7 +13,16 @@
       "modernist palace",
       "white facade",
       "large front lawn"
-    ]
+    ],
+    "wiki_lead": {
+      "text": "Dinh Độc Lập là một tòa dinh thự tại Thành phố Hồ Chí Minh, từng là nơi ở và làm việc của Tổng thống Việt Nam Cộng hòa trước Sự kiện 30 tháng 4 năm 1975. Hiện nay, Dinh Độc Lập đã được Chính phủ Việt Nam xếp hạng là di tích quốc gia đặc biệt.",
+      "url": "https://vi.wikipedia.org/wiki/Dinh_Độc_Lập",
+      "revid": 75604266,
+      "sentences": [
+        0,
+        1
+      ]
+    }
   },
   {
     "id": "nhatho",
@@ -29,7 +38,16 @@
       "red brick cathedral",
       "twin bell towers",
       "Romanesque facade"
-    ]
+    ],
+    "wiki_lead": {
+      "text": "Nhà thờ Chánh tòa Đức Bà Sài Gòn, thường được gọi tắt là Nhà thờ Đức Bà, là nhà thờ chính tòa của Tổng giáo phận Sài Gòn. Nhà thờ không chỉ là biểu tượng của Công giáo ở Việt Nam, mà còn là một trong những công trình kiến trúc độc đáo của Thành phố Hồ Chí Minh và điểm đến nổi tiếng với du khách.",
+      "url": "https://vi.wikipedia.org/wiki/Nhà_thờ_chính_tòa_Đức_Bà_Sài_Gòn",
+      "revid": 75598135,
+      "sentences": [
+        0,
+        1
+      ]
+    }
   },
   {
     "id": "buudien",
@@ -45,7 +63,15 @@
       "yellow colonial facade",
       "arched windows",
       "historic post office"
-    ]
+    ],
+    "wiki_lead": {
+      "text": "Bưu điện Trung tâm Sài Gòn, còn gọi là Tòa nhà Bưu điện Thành phố Hồ Chí Minh, là một trong những công trình kiến trúc tiêu biểu tại Thành phố Hồ Chí Minh, tọa lạc tại số 2, Công trường Công xã Paris, phường Sài Gòn.",
+      "url": "https://vi.wikipedia.org/wiki/Bưu_điện_Sài_Gòn",
+      "revid": 74535115,
+      "sentences": [
+        0
+      ]
+    }
   },
   {
     "id": "chobenthanh",
@@ -61,7 +87,16 @@
       "clock tower",
       "cream market building",
       "busy city market"
-    ]
+    ],
+    "wiki_lead": {
+      "text": "Chợ Bến Thành là một ngôi chợ nằm tại phường Bến Thành, Thành phố Hồ Chí Minh. Chợ được khởi công xây dựng từ năm 1912, hình ảnh đồng hồ ở cửa nam của ngôi chợ này được xem là biểu tượng không chính thức của Thành phố Hồ Chí Minh.",
+      "url": "https://vi.wikipedia.org/wiki/Chợ_Bến_Thành",
+      "revid": 75383236,
+      "sentences": [
+        0,
+        1
+      ]
+    }
   },
   {
     "id": "nguyenhue",
@@ -77,7 +112,16 @@
       "wide pedestrian boulevard",
       "city hall axis",
       "urban plaza"
-    ]
+    ],
+    "wiki_lead": {
+      "text": "Đường Nguyễn Huệ là một tuyến đường tại phường Sài Gòn (Quận 1 cũ), trung tâm Thành phố Hồ Chí Minh, chạy từ Trụ sở Ủy ban nhân dân Thành phố đến Bến Bạch Đằng, bờ sông Sài Gòn. Hiện nay chính giữa con đường này là một quảng trường đi bộ rộng 27 m được đưa vào sử dụng từ năm 2015, là quảng trường đi bộ đầu tiên của Việt Nam.",
+      "url": "https://vi.wikipedia.org/wiki/Đường_Nguyễn_Huệ,_Thành_phố_Hồ_Chí_Minh",
+      "revid": 75444436,
+      "sentences": [
+        0,
+        1
+      ]
+    }
   },
   {
     "id": "nhahat",
@@ -93,7 +137,15 @@
       "French colonial opera house",
       "ornate white facade",
       "arched entrance"
-    ]
+    ],
+    "wiki_lead": {
+      "text": "Nhà hát Sài Gòn, thường được gọi ngắn gọn là Nhà hát Thành phố, là một nhà hát có mặt tiền hướng ra Công trường Lam Sơn và đường Đồng Khởi, phường Sài Gòn, Thành phố Hồ Chí Minh.",
+      "url": "https://vi.wikipedia.org/wiki/Nhà_hát_Thành_phố_Hồ_Chí_Minh",
+      "revid": 75444432,
+      "sentences": [
+        0
+      ]
+    }
   },
   {
     "id": "bennharong",
@@ -109,7 +161,15 @@
       "historic riverside building",
       "dragon roof ornaments",
       "Saigon River"
-    ]
+    ],
+    "wiki_lead": {
+      "text": "Bến Nhà Rồng, tên chính thức là Bảo tàng Hồ Chí Minh - Chi nhánh Thành phố Hồ Chí Minh, là cụm di tích kiến trúc - bảo tàng nằm bên sông Sài Gòn, thuộc phường Xóm Chiếu (xưa là Quận 4), Thành phố Hồ Chí Minh.",
+      "url": "https://vi.wikipedia.org/wiki/Bến_Nhà_Rồng",
+      "revid": 75540186,
+      "sentences": [
+        0
+      ]
+    }
   },
   {
     "id": "baotangchungtich",
@@ -125,7 +185,15 @@
       "museum building",
       "military exhibits",
       "urban museum"
-    ]
+    ],
+    "wiki_lead": {
+      "text": "Bảo tàng Chứng tích Chiến tranh là một bảo tàng vì hòa bình ở số 28 đường Võ Văn Tần, phường Xuân Hòa, Thành phố Hồ Chí Minh.",
+      "url": "https://vi.wikipedia.org/wiki/Bảo_tàng_Chứng_tích_chiến_tranh",
+      "revid": 75601789,
+      "sentences": [
+        0
+      ]
+    }
   },
   {
     "id": "landmark81",
@@ -141,7 +209,15 @@
       "very tall blue glass skyscraper",
       "Saigon skyline",
       "tapered tower"
-    ]
+    ],
+    "wiki_lead": {
+      "text": "Landmark 81 là tòa nhà cao nhất Việt Nam, tòa nhà cao thứ hai Đông Nam Á (bị phá kỉ lục là tòa nhà cao nhất bởi Merdeka 118 vào năm 2022), và là tòa nhà cao thứ 17 trên thế giới.",
+      "url": "https://vi.wikipedia.org/wiki/Landmark_81",
+      "revid": 75434969,
+      "sentences": [
+        1
+      ]
+    }
   },
   {
     "id": "bitexco",
@@ -157,7 +233,16 @@
       "glass skyscraper",
       "helipad-like protrusion",
       "Saigon skyline"
-    ]
+    ],
+    "wiki_lead": {
+      "text": "Bitexco Financial Tower hay Tháp Tài chính Bitexco là một tòa nhà chọc trời được xây dựng tại phường Sài Gòn, Thành phố Hồ Chí Minh. Công trình đã hoàn thành và đưa vào sử dụng vào ngày 31/10/2010 trở thành toà nhà cao nhất Việt Nam cho đến khi Keangnam Hanoi Landmark Tower vượt qua nó vào năm 2011.",
+      "url": "https://vi.wikipedia.org/wiki/Bitexco_Financial_Tower",
+      "revid": 74752751,
+      "sentences": [
+        0,
+        3
+      ]
+    }
   },
   {
     "id": "chuangochoang",
@@ -173,7 +258,15 @@
       "red temple",
       "Chinese style roof",
       "incense temple courtyard"
-    ]
+    ],
+    "wiki_lead": {
+      "text": "Chùa Ngọc Hoàng là tên thường gọi của Điện Ngọc Hoàng, tên chữ là Phước Hải Tự (người Pháp thì gọi là chùa Đa Kao); hiện tọa lạc tại số 73 đường Mai Thị Lựu, phường Tân Định, Thành phố Hồ Chí Minh, Việt Nam.",
+      "url": "https://vi.wikipedia.org/wiki/Chùa_Ngọc_Hoàng",
+      "revid": 74670965,
+      "sentences": [
+        0
+      ]
+    }
   },
   {
     "id": "chuabathienhau",
@@ -189,7 +282,15 @@
       "Chinese temple",
       "red lanterns",
       "ornate tiled roof"
-    ]
+    ],
+    "wiki_lead": {
+      "text": "Hội quán Tuệ Thành, thường được gọi là Miếu Thiên Hậu hay Chùa Bà Chợ Lớn, là một cơ sở tín ngưỡng thờ Thiên Hậu Thánh mẫu tọa lạc tại số 710 đường Nguyễn Trãi, phường Chợ Lớn (Quận 5 cũ), Thành phố Hồ Chí Minh.",
+      "url": "https://vi.wikipedia.org/wiki/Hội_quán_Tuệ_Thành",
+      "revid": 75444427,
+      "sentences": [
+        0
+      ]
+    }
   },
   {
     "id": "thaocamvien",
@@ -205,7 +306,16 @@
       "historic zoo entrance",
       "large tropical trees",
       "botanical garden"
-    ]
+    ],
+    "wiki_lead": {
+      "text": "Thảo Cầm Viên Sài Gòn, hay còn được gọi ở địa phương là Sở Thú, là công viên bảo tồn động vật - thực vật rộng hơn 20 ha ở Thành phố Hồ Chí Minh, Việt Nam. Theo các dữ liệu lịch sử được tổng hợp, Thảo Cầm Viên Sài Gòn là một trong những vườn thú lâu đời nhất còn tồn tại trên thế giới.",
+      "url": "https://vi.wikipedia.org/wiki/Thảo_Cầm_Viên_Sài_Gòn",
+      "revid": 75472678,
+      "sentences": [
+        0,
+        2
+      ]
+    }
   },
   {
     "id": "diadaocuchi",
@@ -221,7 +331,16 @@
       "forest historical site",
       "underground tunnel entrance",
       "wartime heritage"
-    ]
+    ],
+    "wiki_lead": {
+      "text": "Địa đạo Củ Chi là một hệ thống phòng thủ trong lòng đất ở xã An Nhơn Tây, cách trung tâm Thành phố Hồ Chí Minh 69 km về hướng Tây-Bắc. Hệ thống này được quân kháng chiến Việt Minh và Mặt trận Dân tộc Giải phóng miền Nam Việt Nam đào trong thời kỳ Chiến tranh Đông Dương và Chiến tranh Việt Nam.",
+      "url": "https://vi.wikipedia.org/wiki/Địa_đạo_Củ_Chi",
+      "revid": 75233784,
+      "sentences": [
+        0,
+        1
+      ]
+    }
   },
   {
     "id": "baotanglichsu",
@@ -237,7 +356,16 @@
       "historic museum",
       "Asian colonial architecture",
       "museum near zoo"
-    ]
+    ],
+    "wiki_lead": {
+      "text": "Bảo tàng Lịch sử Thành phố Hồ Chí Minh tọa lạc tại số 2 đường Nguyễn Bỉnh Khiêm, phường Sài Gòn, trong khuôn viên Thảo Cầm Viên Sài Gòn. Đây là nơi bảo tồn và trưng bày hàng chục ngàn hiện vật quý được sưu tầm trong và ngoài nước Việt Nam.",
+      "url": "https://vi.wikipedia.org/wiki/Bảo_tàng_Lịch_sử_Thành_phố_Hồ_Chí_Minh",
+      "revid": 75405161,
+      "sentences": [
+        0,
+        1
+      ]
+    }
   },
   {
     "id": "baotangtphcm",
@@ -253,7 +381,15 @@
       "central Saigon museum"
     ],
     "image_file": "baotangtphcm.jpg",
-    "source": "manual_review"
+    "source": "manual_review",
+    "wiki_lead": {
+      "text": "Bảo tàng Thành phố Hồ Chí Minh là một bảo tàng ở Thành phố Hồ Chí Minh, Việt Nam, tọa lạc tại số 65 Lý Tự Trọng, Phường Sài Gòn, Thành phố Hồ Chí Minh, trên một khu đất rộng gần 2 ha, giới hạn bởi các con đường Lý Tự Trọng, Pasteur, Lê Thánh Tôn và Nam Kỳ Khởi Nghĩa.",
+      "url": "https://vi.wikipedia.org/wiki/Bảo_tàng_Thành_phố_Hồ_Chí_Minh",
+      "revid": 75548069,
+      "sentences": [
+        0
+      ]
+    }
   },
   {
     "id": "baotangmythuat",
@@ -269,7 +405,15 @@
       "fine arts museum"
     ],
     "image_file": "baotangmythuat.jpg",
-    "source": "manual_review"
+    "source": "manual_review",
+    "wiki_lead": {
+      "text": "Bảo tàng Mỹ thuật Thành phố Hồ Chí Minh tọa lạc tại số 97 Phó Đức Chính, phường Bến Thành, Thành phố Hồ Chí Minh, Việt Nam; được thành lập năm 1987 và đi vào hoạt động năm 1991.",
+      "url": "https://vi.wikipedia.org/wiki/Bảo_tàng_Mỹ_thuật_Thành_phố_Hồ_Chí_Minh",
+      "revid": 75336557,
+      "sentences": [
+        0
+      ]
+    }
   },
   {
     "id": "baotangtonducthang",
@@ -285,7 +429,15 @@
       "Saigon riverside area"
     ],
     "image_file": "baotangtonducthang.jpg",
-    "source": "manual_review"
+    "source": "manual_review",
+    "wiki_lead": {
+      "text": "Bảo tàng Tôn Đức Thắng là một bảo tàng lưu niệm danh nhân ở Việt Nam, tọa lạc tại địa chỉ số 5 đường Tôn Đức Thắng, phường Sài Gòn, Thành phố Hồ Chí Minh.",
+      "url": "https://vi.wikipedia.org/wiki/Bảo_tàng_Tôn_Đức_Thắng",
+      "revid": 75663704,
+      "sentences": [
+        0
+      ]
+    }
   },
   {
     "id": "benbachdang",
@@ -301,7 +453,16 @@
       "downtown skyline"
     ],
     "image_file": "benbachdang.jpg",
-    "source": "manual_review"
+    "source": "manual_review",
+    "wiki_lead": {
+      "text": "Bến Bạch Đằng là tên của khu vực công viên và bến sông bên bờ sông Sài Gòn tại Sài Gòn, trung tâm Thành phố Hồ Chí Minh, Việt Nam. Đây là nơi người dân thành phố và du khách tới vui chơi và là địa điểm ngắm pháo hoa mỗi dịp lễ, Tết.",
+      "url": "https://vi.wikipedia.org/wiki/Bến_Bạch_Đằng",
+      "revid": 75687971,
+      "sentences": [
+        0,
+        1
+      ]
+    }
   },
   {
     "id": "cotcothungu",
@@ -317,7 +478,16 @@
       "old port landmark"
     ],
     "image_file": "cotcothungu.jpg",
-    "source": "manual_review"
+    "source": "manual_review",
+    "wiki_lead": {
+      "text": "Cột cờ Thủ Ngữ là một công trình nằm tại đường Tôn Đức Thắng, phường Sài Gòn, Thành phố Hồ Chí Minh, Việt Nam. Cột cờ được người Pháp xây dựng vào tháng 10 năm 1865 trên nền cũ của dinh quan thủ ngự chuyên chăm lo thương chính của nhà Nguyễn.",
+      "url": "https://vi.wikipedia.org/wiki/Cột_cờ_Thủ_Ngữ",
+      "revid": 74354504,
+      "sentences": [
+        0,
+        1
+      ]
+    }
   },
   {
     "id": "nhathotandinh",
@@ -333,7 +503,15 @@
       "Gothic church facade"
     ],
     "image_file": "nhathotandinh.jpg",
-    "source": "manual_review"
+    "source": "manual_review",
+    "wiki_lead": {
+      "text": "Nhà thờ Tân Định (tên chính thức: Nhà thờ Thánh Tâm Chúa Giêsu, Tân Định) là một nhà thờ Công giáo tại Thành phố Hồ Chí Minh, thuộc giáo xứ Tân Định.",
+      "url": "https://vi.wikipedia.org/wiki/Nhà_thờ_Tân_Định",
+      "revid": 75414544,
+      "sentences": [
+        0
+      ]
+    }
   },
   {
     "id": "chuavinhnghiem",
@@ -349,7 +527,15 @@
       "stone tower"
     ],
     "image_file": "chuavinhnghiem.jpg",
-    "source": "manual_review"
+    "source": "manual_review",
+    "wiki_lead": {
+      "text": "Chùa Vĩnh Nghiêm là một danh lam, hiện tọa lạc tại số 339 Nam Kỳ Khởi Nghĩa (gần cầu Công Lý), thuộc phường Xuân Hoà, Thành phố Hồ Chí Minh, Việt Nam.",
+      "url": "https://vi.wikipedia.org/wiki/Chùa_Vĩnh_Nghiêm_(Thành_phố_Hồ_Chí_Minh)",
+      "revid": 74749982,
+      "sentences": [
+        0
+      ]
+    }
   },
   {
     "id": "vietnamquoctu",
@@ -365,7 +551,15 @@
       "Vietnam Quoc Tu"
     ],
     "image_file": "vietnamquoctu.jpg",
-    "source": "manual_review"
+    "source": "manual_review",
+    "wiki_lead": {
+      "text": "Việt Nam Quốc Tự là ngôi chùa tọa lạc tại 244 đường Ba tháng Hai, phường Hòa Hưng, Thành phố Hồ Chí Minh do Hòa thượng Thích Tâm Giác - viện trưởng Viện Hóa Đạo Giáo hội Phật giáo Việt Nam Thống nhất khai sơn.",
+      "url": "https://vi.wikipedia.org/wiki/Việt_Nam_Quốc_Tự",
+      "revid": 74508224,
+      "sentences": [
+        0
+      ]
+    }
   },
   {
     "id": "chuagiaclam",
@@ -381,7 +575,16 @@
       "old Buddhist complex"
     ],
     "image_file": "chuagiaclam.jpg",
-    "source": "manual_review"
+    "source": "manual_review",
+    "wiki_lead": {
+      "text": "Chùa Giác Lâm còn có các tên khác: Cẩm Sơn, Sơn Can hay Cẩm Đệm; là một trong những ngôi chùa cổ nhất của Thành phố Hồ Chí Minh. Đây chính là tổ đình của phái Thiền Lâm Tế tông ở Nam Bộ.",
+      "url": "https://vi.wikipedia.org/wiki/Chùa_Giác_Lâm",
+      "revid": 74947174,
+      "sentences": [
+        0,
+        1
+      ]
+    }
   },
   {
     "id": "chobinhtay",
@@ -397,7 +600,15 @@
       "Cho Lon market architecture"
     ],
     "image_file": "chobinhtay.jpg",
-    "source": "manual_review"
+    "source": "manual_review",
+    "wiki_lead": {
+      "text": "Chợ Bình Tây, còn được gọi là Chợ Lớn Mới, là một ngôi chợ tại phường Bình Tây (Quận 6 cũ), Thành phố Hồ Chí Minh, tọa lạc trong khu vực gọi là Chợ Lớn.",
+      "url": "https://vi.wikipedia.org/wiki/Chợ_Bình_Tây",
+      "revid": 75618890,
+      "sentences": [
+        0
+      ]
+    }
   },
   {
     "id": "hoiquannghiaan",
@@ -413,7 +624,15 @@
       "ornate Chinese roof"
     ],
     "image_file": "hoiquannghiaan.jpg",
-    "source": "manual_review"
+    "source": "manual_review",
+    "wiki_lead": {
+      "text": "Hội quán Nghĩa An, thường được gọi là Miếu Quan Đế hay Chùa Ông, là một cơ sở tín ngưỡng của người Tiều tại 678 đường Nguyễn Trãi, thuộc Phường Chợ Lớn, Thành phố Hồ Chí Minh, Việt Nam.",
+      "url": "https://vi.wikipedia.org/wiki/Hội_quán_Nghĩa_An",
+      "revid": 75345664,
+      "sentences": [
+        0
+      ]
+    }
   },
   {
     "id": "hoiquanonlang",
@@ -429,7 +648,15 @@
       "Cho Lon heritage"
     ],
     "image_file": "hoiquanonlang.jpg",
-    "source": "manual_review"
+    "source": "manual_review",
+    "wiki_lead": {
+      "text": "Hội quán Ôn Lăng còn được gọi là chùa Ôn Lăng, chùa Quan Âm hay chùa Ông Lào; là một ngôi chùa của người Việt gốc Hoa, hiện tọa lạc tại số 12 đường Lão Tử, Phường Chợ Lớn, Thành phố Hồ Chí Minh (Việt Nam).",
+      "url": "https://vi.wikipedia.org/wiki/Hội_quán_Ôn_Lăng",
+      "revid": 75345694,
+      "sentences": [
+        0
+      ]
+    }
   },
   {
     "id": "phodongy",
@@ -445,7 +672,16 @@
       "herbal medicine storefronts"
     ],
     "image_file": "phodongy.jpg",
-    "source": "manual_review"
+    "source": "manual_review",
+    "wiki_lead": {
+      "text": "Đường Hải Thượng Lãn Ông là một tuyến đường trên địa bàn phường Chợ Lớn, Thành phố Hồ Chí Minh. Đây là con đường lớn, có lịch sử lâu đời tại khu vực Chợ Lớn, dọc hai bên đường hiện nay vẫn nhiều ngôi nhà có kiến trúc cổ cùng với nét sinh hoạt truyền thống của cộng đồng người Hoa.",
+      "url": "https://vi.wikipedia.org/wiki/Đường_Hải_Thượng_Lãn_Ông,_Thành_phố_Hồ_Chí_Minh",
+      "revid": 75566518,
+      "sentences": [
+        0,
+        1
+      ]
+    }
   },
   {
     "id": "pholongden",
@@ -477,7 +713,15 @@
       "cream church facade"
     ],
     "image_file": "nhathochatam.jpg",
-    "source": "manual_review"
+    "source": "manual_review",
+    "wiki_lead": {
+      "text": "Nhà thờ Cha Tam (tên chính thức: Nhà thờ Thánh Phanxicô Xaviê vì thuộc Giáo xứ Phanxicô Xaviê, Tổng Giáo phận Sài Gòn) là một nhà thờ cổ, hiện tọa lạc tại số 25 đường Học Lạc, phường Chợ Lớn, Thành phố Hồ Chí Minh.",
+      "url": "https://vi.wikipedia.org/wiki/Nhà_thờ_Cha_Tam",
+      "revid": 75688005,
+      "sentences": [
+        0
+      ]
+    }
   },
   {
     "id": "caumong",
@@ -493,7 +737,16 @@
       "Ben Nghe canal"
     ],
     "image_file": "caumong.jpg",
-    "source": "manual_review"
+    "source": "manual_review",
+    "wiki_lead": {
+      "text": "Cầu Mống hay cầu Arc-en-ciel là một cây cầu bắc qua kênh Bến Nghé, nối liền giữa Quận 1 và Quận 4, Thành phố Hồ Chí Minh, Việt Nam. Đây được coi là một trong những cây cầu cổ xưa nhất tại thành phố này.",
+      "url": "https://vi.wikipedia.org/wiki/Cầu_Mống",
+      "revid": 75684784,
+      "sentences": [
+        0,
+        1
+      ]
+    }
   },
   {
     "id": "caubason",
@@ -509,7 +762,15 @@
       "tall bridge pylon"
     ],
     "image_file": "caubason.jpg",
-    "source": "manual_review"
+    "source": "manual_review",
+    "wiki_lead": {
+      "text": "Cầu Ba Son là cây cầu dây văng bắc qua sông Sài Gòn, nối liền hai phường Sài Gòn với An Khánh tại Thành phố Hồ Chí Minh, Việt Nam (trước đây nối liền Quận 1 và thành phố Thủ Đức cũ).",
+      "url": "https://vi.wikipedia.org/wiki/Cầu_Ba_Son",
+      "revid": 75687281,
+      "sentences": [
+        0
+      ]
+    }
   },
   {
     "id": "congvienthuthiem",
@@ -557,7 +818,16 @@
       "Vietnamese cultural theme park"
     ],
     "image_file": "suoitien.jpg",
-    "source": "manual_review"
+    "source": "manual_review",
+    "wiki_lead": {
+      "text": "Khu Du lịch Văn hóa Suối Tiên là một công viên liên hợp vui chơi giải trí kết hợp truyền thống các yếu tố văn hóa – lịch sử – tâm linh. Vị trí khu du lịch tại 120 Xa lộ Hà Nội, Phường Tăng Nhơn Phú, Thành phố Hồ Chí Minh.",
+      "url": "https://vi.wikipedia.org/wiki/Khu_du_lịch_Văn_hóa_Suối_Tiên",
+      "revid": 75687996,
+      "sentences": [
+        0,
+        1
+      ]
+    }
   },
   {
     "id": "chuabuulong",
@@ -573,7 +843,15 @@
       "white and gold temple"
     ],
     "image_file": "chuabuulong.jpg",
-    "source": "manual_review"
+    "source": "manual_review",
+    "wiki_lead": {
+      "text": "Chùa Bửu Long, tên chính thức là Thiền viện Tổ đình Bửu Long, là một ngôi chùa tọa lạc trên một ngọn đồi bên sông Đồng Nai tại địa chỉ số 81 đường Nguyễn Xiển, phường Long Bình, Thành phố Hồ Chí Minh.",
+      "url": "https://vi.wikipedia.org/wiki/Chùa_Bửu_Long",
+      "revid": 75198385,
+      "sentences": [
+        0
+      ]
+    }
   },
   {
     "id": "causanhsao",
@@ -589,7 +867,15 @@
       "night illuminated bridge"
     ],
     "image_file": "causanhsao.jpg",
-    "source": "manual_review"
+    "source": "manual_review",
+    "wiki_lead": {
+      "text": "Cầu Ánh Sao là cầu chỉ dành cho người đi bộ để ngắm cảnh và cũng là cây cầu bộ hành hiện đại đầu tiên của Việt Nam.",
+      "url": "https://vi.wikipedia.org/wiki/Cầu_Ánh_Sao",
+      "revid": 74451087,
+      "sentences": [
+        0
+      ]
+    }
   },
   {
     "id": "hobannguyet",
@@ -621,7 +907,16 @@
       "theme park rides"
     ],
     "image_file": "damsen.jpg",
-    "source": "manual_review"
+    "source": "manual_review",
+    "wiki_lead": {
+      "text": "Công viên Văn hóa Đầm Sen là công viên giải trí nằm trên đường Hòa Bình, phường Bình Thới, Thành phố Hồ Chí Minh. Công viên có diện tích 50 hecta gồm 20% là mặt hồ và 60% cây xanh và vườn hoa.",
+      "url": "https://vi.wikipedia.org/wiki/Công_viên_Văn_hóa_Đầm_Sen",
+      "revid": 74886277,
+      "sentences": [
+        0,
+        1
+      ]
+    }
   },
   {
     "id": "congviengiadinh",
@@ -637,7 +932,16 @@
       "open lawns"
     ],
     "image_file": "congviengiadinh.jpg",
-    "source": "manual_review"
+    "source": "manual_review",
+    "wiki_lead": {
+      "text": "Công viên Gia Định là một công viên cây xanh ở phường Hạnh Thông, Thành phố Hồ Chí Minh. Đây được xem là lá phổi của thành phố Hồ Chí Minh với diện tích phủ xanh khá lớn, với vị trí đắc địa giáp ranh giữa hai phường Hạnh Thông và Đức Nhuận.",
+      "url": "https://vi.wikipedia.org/wiki/Công_viên_Gia_Định",
+      "revid": 74530471,
+      "sentences": [
+        0,
+        1
+      ]
+    }
   },
   {
     "id": "trusoubndtphcm",
@@ -653,7 +957,15 @@
       "central tower and symmetrical facade"
     ],
     "image_file": "trusoubndtphcm.jpg",
-    "source": "expansion_50_manual"
+    "source": "expansion_50_manual",
+    "wiki_lead": {
+      "text": "Trụ sở Ủy ban nhân dân Thành phố Hồ Chí Minh là một trong những công trình kiến trúc cổ điển ở Thành phố Hồ Chí Minh, được xây dựng từ năm 1898 đến 1908, khánh thành năm 1909.",
+      "url": "https://vi.wikipedia.org/wiki/Trụ_sở_Ủy_ban_nhân_dân_Thành_phố_Hồ_Chí_Minh",
+      "revid": 74505760,
+      "sentences": [
+        0
+      ]
+    }
   },
   {
     "id": "hoconrua",
@@ -669,7 +981,15 @@
       "urban public plaza"
     ],
     "image_file": "hoconrua.jpg",
-    "source": "expansion_50_manual"
+    "source": "expansion_50_manual",
+    "wiki_lead": {
+      "text": "Hồ Con Rùa là tên gọi dân gian của một hồ phun nước nhân tạo nằm giữa nơi giao nhau của ba con đường Võ Văn Tần, Phạm Ngọc Thạch và Trần Cao Vân, phường Xuân Hòa (Quận 3 cũ), Thành phố Hồ Chí Minh, tạo thành một nút giao thông cùng mức kiểu bùng binh.",
+      "url": "https://vi.wikipedia.org/wiki/Hồ_Con_Rùa",
+      "revid": 75687991,
+      "sentences": [
+        0
+      ]
+    }
   },
   {
     "id": "langongbachieu",
@@ -685,7 +1005,15 @@
       "ornate red temple architecture"
     ],
     "image_file": "langongbachieu.jpg",
-    "source": "expansion_50_manual"
+    "source": "expansion_50_manual",
+    "wiki_lead": {
+      "text": "Lăng Tả quân Lê Văn Duyệt là quần thể lăng mộ và miếu thờ Tả quân Lê Văn Duyệt (1764–1832), kèm phần mộ song táng của phu nhân Đỗ Thị Phẫn.",
+      "url": "https://vi.wikipedia.org/wiki/Lăng_Ông_(Bà_Chiểu)",
+      "revid": 75703212,
+      "sentences": [
+        0
+      ]
+    }
   },
   {
     "id": "chuaxaloi",
@@ -701,7 +1029,15 @@
       "Vietnamese Buddhist temple courtyard"
     ],
     "image_file": "chuaxaloi.jpg",
-    "source": "expansion_50_manual"
+    "source": "expansion_50_manual",
+    "wiki_lead": {
+      "text": "Chùa Xá Lợi là một ngôi chùa lớn và là một di tích cấp thành phố của Thành phố Hồ Chí Minh, tọa lạc tại góc đường Bà Huyện Thanh Quan và Sư Thiện Chiếu, phường Xuân Hòa, trong một khuôn viên rộng 2.500 m².",
+      "url": "https://vi.wikipedia.org/wiki/Chùa_Xá_Lợi",
+      "revid": 75512845,
+      "sentences": [
+        0
+      ]
+    }
   },
   {
     "id": "nhathohuyensi",
@@ -717,7 +1053,15 @@
       "stone church facade"
     ],
     "image_file": "nhathohuyensi.jpg",
-    "source": "expansion_50_manual"
+    "source": "expansion_50_manual",
+    "wiki_lead": {
+      "text": "Nhà thờ Huyện Sỹ (tên chính thức là: Nhà thờ Thánh Philipphê Tông đồ) là một nhà thờ Công giáo cổ hơn 100 tuổi, tọa lạc tại số 1 đường Tôn Thất Tùng, phường Bến Thành, Thành phố Hồ Chí Minh, Việt Nam.",
+      "url": "https://vi.wikipedia.org/wiki/Nhà_thờ_Huyện_Sỹ",
+      "revid": 75655731,
+      "sentences": [
+        0
+      ]
+    }
   },
   {
     "id": "denmariamman",
@@ -733,7 +1077,16 @@
       "dense deity sculptures on temple facade"
     ],
     "image_file": "denmariamman.jpg",
-    "source": "expansion_50_manual"
+    "source": "expansion_50_manual",
+    "wiki_lead": {
+      "text": "Đền Bà Ấn còn gọi là Đền Bà Mariamman là một ngôi đền thờ nữ thần Mariamman của Ấn Độ giáo ở Thành phố Hồ Chí Minh, Việt Nam. Đền này được Palaniappa Thevar từ Pattukkottai, huyện Thanjavur, một cộng đồng thương mại xứ Tamil Nadu, Ấn Độ xây dựng vào cuối thế kỷ 19.",
+      "url": "https://vi.wikipedia.org/wiki/Đền_Bà_Ấn_(Thành_phố_Hồ_Chí_Minh)",
+      "revid": 70952477,
+      "sentences": [
+        0,
+        1
+      ]
+    }
   },
   {
     "id": "chotandinh",
@@ -749,7 +1102,16 @@
       "busy Vietnamese market entrance"
     ],
     "image_file": "chotandinh.jpg",
-    "source": "expansion_50_manual"
+    "source": "expansion_50_manual",
+    "wiki_lead": {
+      "text": "Chợ Tân Định là một ngôi chợ nằm trên đường Hai Bà Trưng thuộc địa bàn phường Tân Định, Thành phố Hồ Chí Minh, Việt Nam. Đây là một trong những ngôi chợ có lịch sử lâu đời nhất tại thành phố.",
+      "url": "https://vi.wikipedia.org/wiki/Chợ_Tân_Định",
+      "revid": 75205728,
+      "sentences": [
+        0,
+        1
+      ]
+    }
   },
   {
     "id": "baotangphununambo",
@@ -765,7 +1127,16 @@
       "Vietnamese women's history museum"
     ],
     "image_file": "baotangphununambo.jpg",
-    "source": "expansion_50_manual"
+    "source": "expansion_50_manual",
+    "wiki_lead": {
+      "text": "Bảo tàng Phụ nữ Nam Bộ ngụ tại 202 Võ Thị Sáu, Xuân Hòa, Thành phố Hồ Chí Minh. Bảo tàng có diện tích trưng bày 2000 m² bao gồm 10 phòng trưng bày về truyền thống xây dựng và bảo vệ tổ quốc của phụ nữ Nam Bộ.",
+      "url": "https://vi.wikipedia.org/wiki/Bảo_tàng_Phụ_nữ_Nam_Bộ",
+      "revid": 75548020,
+      "sentences": [
+        0,
+        1
+      ]
+    }
   },
   {
     "id": "nhathothuduc",
@@ -797,7 +1168,15 @@
       "Buddhist pagoda in Thu Duc"
     ],
     "image_file": "namthiennhattru.jpg",
-    "source": "expansion_50_manual"
+    "source": "expansion_50_manual",
+    "wiki_lead": {
+      "text": "Chùa Nam Thiên Nhất Trụ hay chùa Một Cột là một ngôi chùa ở phường Thủ Đức, Thành phố Hồ Chí Minh, chùa được biết tới nhiều vì có cấu trúc tương tự với ngôi chùa Một Cột ở Hà Nội.",
+      "url": "https://vi.wikipedia.org/wiki/Chùa_Nam_Thiên_Nhất_Trụ",
+      "revid": 75687975,
+      "sentences": [
+        0
+      ]
+    }
   },
   {
     "id": "dentranhungdao",
@@ -813,7 +1192,16 @@
       "ornate temple gate with curved tiled roof",
       "dragon and phoenix decorations",
       "courtyard with a statue of Tran Hung Dao"
-    ]
+    ],
+    "wiki_lead": {
+      "text": "Đền thờ Đức Thánh Trần Hưng Đạo ở số 36 đường Võ Thị Sáu, phường Tân Định, Thành phố Hồ Chí Minh, Việt Nam. Đây là một ngôi đền có lịch sử ở Thành phố Hồ Chí Minh và được xem là một trong những địa điểm tín ngưỡng linh thiêng của Thành phố.",
+      "url": "https://vi.wikipedia.org/wiki/Đền_thờ_Trần_Hưng_Đạo_(Thành_phố_Hồ_Chí_Minh)",
+      "revid": 74646713,
+      "sentences": [
+        0,
+        1
+      ]
+    }
   },
   {
     "id": "congvientaodan",
@@ -829,7 +1217,16 @@
       "large old shade trees",
       "park paths and lawns",
       "city park in downtown Saigon"
-    ]
+    ],
+    "wiki_lead": {
+      "text": "Công viên Tao Đàn (hay Công viên Văn hóa Tao Đàn) là một công viên tại Quận 1, Thành phố Hồ Chí Minh, Việt Nam. Công viên được giới hạn bởi 4 tuyến đường: Nguyễn Thị Minh Khai, Huyền Trân Công Chúa, Nguyễn Du và Cách Mạng Tháng Tám thuộc địa bàn phường Bến Thành.",
+      "url": "https://vi.wikipedia.org/wiki/Công_viên_Tao_Đàn",
+      "revid": 75550621,
+      "sentences": [
+        0,
+        1
+      ]
+    }
   },
   {
     "id": "chuagiacvien",
@@ -845,7 +1242,15 @@
       "old Vietnamese Buddhist pagoda",
       "carved wooden interior",
       "traditional tiled roof"
-    ]
+    ],
+    "wiki_lead": {
+      "text": "Chùa Giác Viên hay tổ đình Giác Viên còn có tên là chùa Hố Đất (vì trước đây ở bên rạch Hố Đất) là một ngôi cổ tự; hiện tọa lạc tại số 161/35/20 đường Lạc Long Quân, phường Bình Thới (Phường 3 Quận 11 cũ), Thành phố Hồ Chí Minh, Việt Nam.",
+      "url": "https://vi.wikipedia.org/wiki/Chùa_Giác_Viên",
+      "revid": 74945365,
+      "sentences": [
+        0
+      ]
+    }
   },
   {
     "id": "congvienlethirieng",
@@ -861,7 +1266,16 @@
       "urban park with an artificial lake",
       "large old shade trees",
       "memorial stele in a park"
-    ]
+    ],
+    "wiki_lead": {
+      "text": "Công viên Văn hóa Lê Thị Riêng là một công viên đô thị nằm ở phường Hòa Hưng, Thành phố Hồ Chí Minh. Công viên có diện tích khoảng 9 ha, giáp các đường Cách Mạng Tháng Tám, Bắc Hải và Trường Sơn.",
+      "url": "https://vi.wikipedia.org/wiki/Công_viên_Văn_hóa_Lê_Thị_Riêng",
+      "revid": 75446729,
+      "sentences": [
+        0,
+        1
+      ]
+    }
   },
   {
     "id": "chuaphungson",
@@ -877,7 +1291,15 @@
       "old pagoda with tiled roof",
       "triple-arch temple gate",
       "courtyard with rockery and bonsai"
-    ]
+    ],
+    "wiki_lead": {
+      "text": "Chùa Phụng Sơn, tên chữ là Phụng Sơn Tự, còn có tên là chùa Gò, tọa lạc ở số 1408 Đường 3 tháng 2, phường Minh Phụng, Thành phố Hồ Chí Minh, Việt Nam.",
+      "url": "https://vi.wikipedia.org/wiki/Chùa_Phụng_Sơn",
+      "revid": 74132011,
+      "sentences": [
+        0
+      ]
+    }
   },
   {
     "id": "khachsancontinental",
@@ -893,7 +1315,15 @@
       "white colonial hotel facade",
       "arched windows",
       "corner building on Dong Khoi street"
-    ]
+    ],
+    "wiki_lead": {
+      "text": "Khách sạn Continental hay khách sạn Continental Saigon là một khách sạn lịch sử nổi tiếng ở Thành phố Hồ Chí Minh, nằm ở số nhà 132 - 134 đường Đồng Khởi.",
+      "url": "https://vi.wikipedia.org/wiki/Khách_sạn_Continental",
+      "revid": 75508916,
+      "sentences": [
+        0
+      ]
+    }
   },
   {
     "id": "khachsanrex",
@@ -909,7 +1339,15 @@
       "hotel with a crown on the rooftop",
       "corner building on Nguyen Hue street",
       "illuminated REX sign"
-    ]
+    ],
+    "wiki_lead": {
+      "text": "Khách sạn Rex là một khách sạn hạng sang nổi tiếng ở Thành phố Hồ Chí Minh, thuộc sở hữu của Tổng Công ty Du lịch Sài Gòn.",
+      "url": "https://vi.wikipedia.org/wiki/Khách_sạn_Rex",
+      "revid": 74477026,
+      "sentences": [
+        0
+      ]
+    }
   },
   {
     "id": "hoiquannhiphu",
@@ -925,7 +1363,15 @@
       "Chinese temple facade",
       "colorful ceramic figurines on the roof ridge",
       "carved wooden altars and incense"
-    ]
+    ],
+    "wiki_lead": {
+      "text": "Hội quán Nhị Phủ, còn được gọi là Miếu Nhị Phủ hay Chùa Ông Bổn, là một cơ sở tín ngưỡng tại địa chỉ số 264 đường Hải Thượng Lãn Ông, Phường Chợ Lớn, Thành phố Hồ Chí Minh.",
+      "url": "https://vi.wikipedia.org/wiki/Hội_quán_Nhị_Phủ",
+      "revid": 74530963,
+      "sentences": [
+        0
+      ]
+    }
   },
   {
     "id": "gasaigon",
@@ -941,7 +1387,15 @@
       "railway station building",
       "station sign Ga Sai Gon",
       "trains at platforms"
-    ]
+    ],
+    "wiki_lead": {
+      "text": "Ga Sài Gòn (còn được biết đến với tên gọi cũ là Ga Hòa Hưng) là 1 nhà ga xe lửa lớn của Việt Nam tại phường Nhiêu Lộc, Thành phố Hồ Chí Minh, cách trung tâm thành phố khoảng 1 km.",
+      "url": "https://vi.wikipedia.org/wiki/Ga_Sài_Gòn",
+      "revid": 75024417,
+      "sentences": [
+        0
+      ]
+    }
   },
   {
     "id": "khachsancaravelle",
@@ -957,7 +1411,15 @@
       "modern high-rise hotel",
       "Lam Son square",
       "tall tower next to an older building"
-    ]
+    ],
+    "wiki_lead": {
+      "text": "Khách sạn Caravelle Sai Gon là một khách sạn 5 sao nằm ở số 19 Công trường Lam Sơn, phường Sài Gòn, Thành phố Hồ Chí Minh.",
+      "url": "https://vi.wikipedia.org/wiki/Khách_sạn_Caravelle_Sài_Gòn",
+      "revid": 75623316,
+      "sentences": [
+        0
+      ]
+    }
   },
   {
     "id": "kenhnhieuloc",
@@ -973,7 +1435,16 @@
       "urban canal with concrete embankments",
       "tree-lined roads along the canal",
       "bridges over the canal"
-    ]
+    ],
+    "wiki_lead": {
+      "text": "Kênh Nhiêu Lộc – Thị Nghè là một tuyến kênh rạch chảy qua trung tâm Thành phố Hồ Chí Minh, Việt Nam. Kênh dài gần 9 km, đi qua nhiều khu vực nội thành và đổ ra sông Sài Gòn.",
+      "url": "https://vi.wikipedia.org/wiki/Kênh_Nhiêu_Lộc_–_Thị_Nghè",
+      "revid": 75414644,
+      "sentences": [
+        0,
+        1
+      ]
+    }
   },
   {
     "id": "rungsaccangio",
@@ -989,6 +1460,160 @@
       "mangrove forest",
       "wooden boardwalk among mangroves",
       "long-tailed macaques"
-    ]
+    ],
+    "wiki_lead": {
+      "text": "Khu dự trữ sinh quyển Cần Giờ còn gọi là Rừng Sác là một quần thể gồm các loài động, thực vật rừng trên cạn và thủy sinh, được hình thành trên vùng châu thổ rộng lớn của các cửa sông Đồng Nai, sông Sài Gòn và sông Vàm Cỏ.",
+      "url": "https://vi.wikipedia.org/wiki/Khu_dự_trữ_sinh_quyển_rừng_ngập_mặn_Cần_Giờ",
+      "revid": 75196429,
+      "sentences": [
+        0
+      ]
+    }
+  },
+  {
+    "id": "metroso1",
+    "landmark": "Tuyến Metro số 1 (Bến Thành – Suối Tiên)",
+    "district": "Quận 1, Bình Thạnh, Thủ Đức",
+    "category_group": "Công trình đô thị",
+    "type": "Tuyến đường sắt đô thị (metro)",
+    "description": "Tuyến Metro số 1 (Tuyến 1, Bến Thành – Suối Tiên) thuộc hệ thống Đường sắt đô thị Thành phố Hồ Chí Minh, dài 19,687 km gồm 2,6 km đi ngầm và 17,1 km đi trên cao, có 14 nhà ga từ ga Bến Thành đến ga Bến xe Suối Tiên. Tuyến vận hành thương mại từ ngày 22/12/2024; đoàn tàu do Hitachi (Nhật Bản) sản xuất, sơn màu chủ đạo xanh dương.",
+    "image_file": "metroso1.jpg",
+    "source": "https://vi.wikipedia.org/wiki/Tuyến_1_(Đường_sắt_đô_thị_Thành_phố_Hồ_Chí_Minh)",
+    "english_alias": "Ho Chi Minh City Metro Line 1",
+    "visual_cues": [
+      "blue and white Hitachi metro train",
+      "elevated concrete viaduct along Hanoi Highway",
+      "modern metro station with platform screen doors"
+    ],
+    "wiki_lead": {
+      "text": "Tuyến 1 (tên gọi khác: Tuyến Bến Thành – Suối Tiên) là tuyến metro thuộc hệ thống Đường sắt đô thị Thành phố Hồ Chí Minh, vận hành vào lúc 10:00 ngày 22 tháng 12 năm 2024.",
+      "url": "https://vi.wikipedia.org/wiki/Tuyến_1_(Đường_sắt_đô_thị_Thành_phố_Hồ_Chí_Minh)",
+      "revid": 75711634,
+      "sentences": [
+        0
+      ]
+    }
+  },
+  {
+    "id": "phobuivien",
+    "landmark": "Phố đi bộ Bùi Viện",
+    "district": "Quận 1",
+    "category_group": "Phố văn hóa - thương mại",
+    "type": "Phố đi bộ, phố Tây về đêm",
+    "description": "Phố đi bộ Bùi Viện ở phường Bến Thành, Thành phố Hồ Chí Minh, chạy từ đường Trần Hưng Đạo đến đường Cống Quỳnh. Đây là tuyến đường vui chơi về đêm nổi tiếng với nhiều quán bar và quán bia nhỏ lề đường; cùng các đường Đề Thám, Phạm Ngũ Lão và Đỗ Quang Đẩu tạo nên khu Phố Tây ba lô. Phố đi bộ khai trương ngày 20/8/2017.",
+    "image_file": "phobuivien.jpg",
+    "source": "https://vi.wikipedia.org/wiki/Đường_Bùi_Viện,_Thành_phố_Hồ_Chí_Minh",
+    "english_alias": "Bui Vien Walking Street",
+    "visual_cues": [
+      "narrow street lined with bars and neon signs",
+      "backpacker street crowded at night",
+      "sidewalk beer stalls with small plastic stools"
+    ],
+    "wiki_lead": {
+      "text": "Đường Bùi Viện là một tuyến đường tại phường Bến Thành, Thành phố Hồ Chí Minh. Đây là tuyến đường vui chơi về đêm nổi tiếng của thành phố với nhiều quán bar và quán bia nhỏ lề đường, chuyên kinh doanh các mặt hàng, dịch vụ du lịch giá rẻ.",
+      "url": "https://vi.wikipedia.org/wiki/Đường_Bùi_Viện,_Thành_phố_Hồ_Chí_Minh",
+      "revid": 75059925,
+      "sentences": [
+        0,
+        1
+      ]
+    }
+  },
+  {
+    "id": "baotangchiendich",
+    "landmark": "Bảo tàng Chiến dịch Hồ Chí Minh",
+    "district": "Quận 1",
+    "category_group": "Bảo tàng",
+    "type": "Bảo tàng lịch sử quân sự",
+    "description": "Bảo tàng Chiến dịch Hồ Chí Minh là bảo tàng lịch sử quân sự ở số 2 đường Lê Duẩn, phường Sài Gòn, Thành phố Hồ Chí Minh, thuộc Bảo tàng Quân khu 7. Bảo tàng thành lập ngày 27/7/1987, trưng bày hiện vật, hình ảnh, sa bàn về cuộc Tổng tiến công và nổi dậy mùa xuân năm 1975; ngoài trời có xe tăng T54 số hiệu 848, máy bay F5E, máy bay A37, xe thiết giáp M113 và nhiều loại pháo.",
+    "image_file": "baotangchiendich.jpg",
+    "source": "https://vi.wikipedia.org/wiki/Bảo_tàng_Chiến_dịch_Hồ_Chí_Minh",
+    "english_alias": "Museum of Ho Chi Minh Campaign",
+    "visual_cues": [
+      "colonial yellow building with tanks and fighter jets displayed in the yard",
+      "T-54 tank and F-5 fighter jet on outdoor display at a military museum",
+      "military museum courtyard with artillery guns and armored vehicles"
+    ],
+    "wiki_lead": {
+      "text": "Bảo tàng Chiến dịch Hồ Chí Minh (cùng với Bảo tàng LLVT miền Đông Nam bộ thuộc Bảo tàng Quân khu 7), là loại hình Bảo tàng Lịch sử Quân sự, tọa lạc ở số 2, đường Lê Duẩn, phường Sài Gòn, Thành phố Hồ Chí Minh.",
+      "url": "https://vi.wikipedia.org/wiki/Bảo_tàng_Chiến_dịch_Hồ_Chí_Minh",
+      "revid": 74298664,
+      "sentences": [
+        0
+      ]
+    }
+  },
+  {
+    "id": "saigontimessquare",
+    "landmark": "Tòa nhà Saigon Times Square",
+    "district": "Quận 1",
+    "category_group": "Kiến trúc hiện đại",
+    "type": "Toà nhà cao tầng (khách sạn - căn hộ)",
+    "description": "Tòa nhà Saigon Times Square (Tòa nhà Quảng trường Thời đại) là cao ốc gồm hai tòa tháp đôi cao khoảng 165 m ở số 22-36 đường Nguyễn Huệ và 57-69F đường Đồng Khởi, Quận 1, Thành phố Hồ Chí Minh. Tháp mặt đường Nguyễn Huệ là khách sạn Saigon Reverie tiêu chuẩn 6 sao, có bãi đổ trực thăng trên nóc; tháp mặt đường Đồng Khởi là khu căn hộ cao cấp. Công trình hoàn thành năm 2012.",
+    "image_file": "saigontimessquare.jpg",
+    "source": "https://vi.wikipedia.org/wiki/Tòa_nhà_Saigon_Times_Square",
+    "english_alias": "Saigon Times Square",
+    "visual_cues": [
+      "twin glass skyscrapers between Nguyen Hue and Dong Khoi streets",
+      "slim tower with a helipad on the roof in downtown Saigon",
+      "luxury hotel tower with a gold-toned facade on Nguyen Hue boulevard"
+    ],
+    "wiki_lead": {
+      "text": "Tòa nhà Quảng trường Thời đại, hay Tòa nhà Saigon Times Square, là một cao ốc tại Thành phố Hồ Chí Minh do chủ đầu tư là công ty Vạn Thịnh Phát.",
+      "url": "https://vi.wikipedia.org/wiki/Tòa_nhà_Saigon_Times_Square",
+      "revid": 75688034,
+      "sentences": [
+        0
+      ]
+    }
+  },
+  {
+    "id": "truonglequydon",
+    "landmark": "Trường THPT Lê Quý Đôn",
+    "district": "Quận 3",
+    "category_group": "Kiến trúc thời Pháp",
+    "type": "Trường học lịch sử",
+    "description": "Trường THPT Lê Quý Đôn thành lập năm 1874 với tên Collège Chasseloup-Laubat, là trường trung học đầu tiên của Sài Gòn và được xem là lâu đời nhất Việt Nam. Kiến trúc ban đầu gồm bốn dãy nhà hai tầng ghép thành hình chữ \"khẩu\" kiểu Tây Âu, còn gần như nguyên vẹn; trường là di tích cấp Thành phố từ năm 2020.",
+    "image_file": "truonglequydon.jpg",
+    "source": "https://vi.wikipedia.org/wiki/Trường_Trung_học_phổ_thông_Lê_Quý_Đôn,_Thành_phố_Hồ_Chí_Minh",
+    "english_alias": "Le Quy Don High School Saigon",
+    "visual_cues": [
+      "yellow French colonial school building",
+      "two-storey buildings around a courtyard",
+      "green window shutters"
+    ],
+    "wiki_lead": {
+      "text": "Trường Trung học Phổ thông Lê Quý Đôn là một trường trung học phổ thông công lập của Thành phố Hồ Chí Minh. Đây là trường trung học đầu tiên của Sài Gòn, được thành lập năm 1874, với tên gọi ban đầu Collège Chasseloup-Laubat.",
+      "url": "https://vi.wikipedia.org/wiki/Trường_Trung_học_phổ_thông_Lê_Quý_Đôn,_Thành_phố_Hồ_Chí_Minh",
+      "revid": 75343199,
+      "sentences": [
+        0,
+        1
+      ]
+    }
+  },
+  {
+    "id": "khachsangrand",
+    "landmark": "Khách sạn Grand Sài Gòn",
+    "district": "Quận 1",
+    "category_group": "Kiến trúc thời Pháp",
+    "type": "Khách sạn lịch sử",
+    "description": "Khách sạn Grand Sài Gòn ở số 8 Đồng Khởi, Quận 1, khởi công năm 1929 và khánh thành năm 1930, vẫn giữ dáng dấp kiến trúc Pháp gần một thế kỷ. Khách sạn từng mang tên Saigon Palace, Sài Gòn Đại Lữ Quán và khách sạn Đồng Khởi; nay là khách sạn năm sao 233 phòng.",
+    "image_file": "khachsangrand.jpg",
+    "source": "https://vi.wikipedia.org/wiki/Khách_sạn_Grand_Sài_Gòn",
+    "english_alias": "Grand Hotel Saigon",
+    "visual_cues": [
+      "white French colonial hotel",
+      "corner tower with a dome",
+      "Dong Khoi street corner"
+    ],
+    "wiki_lead": {
+      "text": "Grand Hotel Saigon là một khách sạn sang trọng có địa chỉ tại số 8 Đồng Khởi, Quận 1, Thành phố Hồ Chí Minh, Việt Nam.",
+      "url": "https://vi.wikipedia.org/wiki/Khách_sạn_Grand_Sài_Gòn",
+      "revid": 74531025,
+      "sentences": [
+        0
+      ]
+    }
   }
 ]

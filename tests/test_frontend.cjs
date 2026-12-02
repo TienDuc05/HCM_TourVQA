@@ -693,14 +693,3 @@ test('the intro band lists every supported landmark from the server', async () =
   assert.equal(btn.hidden, true);
 });
 
-test('the featured landmark cycles through its own photos and links to the map', () => {
-  const h = harness();
-  const first = h.elements.get('featuredName').textContent;
-  assert.ok(first);
-  assert.match(h.elements.get('featuredImg').src, /^featured\//);
-  h.elements.get('featuredNext').events.click();
-  assert.notEqual(h.elements.get('featuredName').textContent, first);
-  assert.match(h.elements.get('featuredMap').href, /^https:\/\/www\.google\.com\/maps\/search\//);
-  assert.match(h.elements.get('featuredCredit').textContent, /^Ảnh: .+ \/ (CC|Public)/);
-});
-

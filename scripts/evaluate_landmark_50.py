@@ -4,6 +4,7 @@ import shutil
 import sys
 from collections import Counter
 from pathlib import Path
+from typing import Any
 
 import numpy as np
 
@@ -52,6 +53,52 @@ def summarize(pred_k, known_k, top5_k, y, known_u):
 
 def fmt(x, nd=4):
     return "—" if x is None else f"{x:.{nd}f}"
+
+
+def creator_disjoint(fk, dk, th, idx, n_cls):
+    from collect_commons_category import creator_tokens, same_creator
+    from hcm_tourvqa.recognition_core import retrieval_matrix
+
+    creators = {}
+    for line in (rc.DATA / "metadata" / "image_sources.jsonl").read_text(encoding="utf-8").splitlines():
+        if line.strip():
+            r = json.loads(line)
+            creators[str(r.get("local_file", "")).replace("\\", "/")] = str(r.get("creator") or "")
+
+    def key(f):
+        s = creators.get(f, "").strip()
+        return creator_tokens(s) or (frozenset({s.lower()}) if s else frozenset())
+
+    _, meta, labels = idx
+    n_cols = n_cls + 1 if (labels == n_cls).any() else n_cls
+    col_keys = [key(m["file"]) for m in meta]
+    y = fk["y"]
+    same = np.array([[bool(k) and same_creator(key(f), [k]) for k in col_keys] for f in fk["files"]], dtype=bool)
+    out: dict[str, Any] = {"images": int(len(y)), "images_without_creator": int(sum(not key(f) for f in fk["files"]))}
+    for mode, drop_all in (("drop_same_creator", same),
+                           ("drop_same_creator_same_landmark", same & (labels[None, :] == y[:, None]))):
+        R = np.stack([retrieval_matrix(fk["SIMS"][i, ~drop_all[i]][None], labels[~drop_all[i]], n_cols)[0][0]
+                      for i in range(len(y))])
+        d = decide_batch(R, fk["Z"], th)
+        s = summarize(d["pred"], d["known"], [list(o[:5]) for o in d["order"]], y, np.zeros(0, dtype=bool))
+        out[mode] = {**{k: v for k, v in s.items() if not k.startswith("unknown")},
+                     "images_affected": int(drop_all.any(axis=1).sum()),
+                     "index_entries_dropped_median": float(np.median(drop_all.sum(axis=1)))}
+    fresh = ~same.any(axis=1)
+    if fresh.any():
+        s = summarize(dk["pred"][fresh], dk["known"][fresh], [list(dk["order"][i][:5]) for i in np.where(fresh)[0]],
+                      y[fresh], np.zeros(0, dtype=bool))
+        out["creator_not_in_index"] = {k: v for k, v in s.items() if not k.startswith("unknown")}
+    return out
+
+
+def test_coverage(L):
+    data = json.loads(rc.SPLIT_PATH.read_text(encoding="utf-8"))["classes"]
+    counts = {x["id"]: len(data.get(x["id"], {}).get("test", [])) for x in L}
+    present = sorted(v for v in counts.values() if v)
+    return {"landmarks_with_test": len(present), "landmarks_without_test": sorted(k for k, v in counts.items() if not v),
+            "test_per_landmark_min": present[0] if present else 0, "test_per_landmark_max": present[-1] if present else 0,
+            "test_per_landmark_median": float(np.median(present)) if present else 0.0}
 
 
 def main():
@@ -137,6 +184,9 @@ def main():
                           y[mask], np.zeros(0, dtype=bool))
             by_group[name] = {k: v for k, v in s.items() if not k.startswith("unknown")}
 
+    disjoint = creator_disjoint(fk, dk, th, idx, n_cls)
+    coverage = test_coverage(L)
+
     known_ref = idx[2] < n_cls
     labels = idx[2][known_ref]
     ids = [x["id"] for x in L]
@@ -179,6 +229,8 @@ def main():
         "errors": errors,
         "per_class": per_class,
         "by_group": by_group,
+        "creator_disjoint": disjoint,
+        "test_coverage": coverage,
         "top_confusions": [{"true": a, "pred": b, "count": c} for (a, b), c in confusions.most_common(10)],
         "unknown_mapped_to": dict(fp_targets.most_common()),
     }
@@ -217,6 +269,20 @@ def main():
               f"top-5 {fmt(g['top5_recall'])}, tự nhận/5 gợi ý {fmt(g['auto_or_suggest_top5'])}")
     if fp_targets:
         print("Ảnh lạ bị nhận nhầm thành:", ", ".join(f"{k}×{v}" for k, v in fp_targets.most_common(5)))
+    print("\nĐộc lập theo tác giả (giữ ngưỡng, chỉ đổi index khi chấm từng ảnh Test):")
+    for mode, name in (("drop_same_creator", "bỏ mọi ảnh cùng tác giả"),
+                       ("drop_same_creator_same_landmark", "bỏ ảnh cùng tác giả + cùng địa danh")):
+        g = disjoint[mode]
+        print(f"  {name}: {g['images_affected']}/{disjoint['images']} ảnh bị ảnh hưởng -> tự nhận đúng "
+              f"{fmt(g['top1_known_accuracy'])}{ci(g['top1_known_accuracy_ci95'])}, "
+              f"nhận sai lớp {fmt(g['known_misidentified_rate'])}, top-5 {fmt(g['top5_recall'])}")
+    g = disjoint.get("creator_not_in_index")
+    if g:
+        print(f"  chỉ ảnh có tác giả không xuất hiện trong index: {g['known_test_images']} ảnh -> tự nhận đúng "
+              f"{fmt(g['top1_known_accuracy'])}{ci(g['top1_known_accuracy_ci95'])}")
+    print(f"Phủ Test: {coverage['landmarks_with_test']}/{len(L)} địa danh có ảnh Test "
+          f"({coverage['test_per_landmark_min']}–{coverage['test_per_landmark_max']} ảnh, trung vị "
+          f"{coverage['test_per_landmark_median']:g}); không có Test: {', '.join(coverage['landmarks_without_test'])}")
     print(f"\nKiểm tra tái lập: Top-1 V5.6 tính lại = {fmt(old['top1_known_accuracy'])} "
           f"trên {len(y)} ảnh. Nếu split và index giữ nguyên như lần chạy 15/9 (47 ảnh Test) "
           "thì số này phải đúng bằng 0.5106.")

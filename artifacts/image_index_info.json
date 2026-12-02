@@ -1,8 +1,8 @@
 {
   "clip_model": "openai/clip-vit-base-patch32",
   "retrieval_model": "openai/clip-vit-base-patch32+artifacts/dinov2_ft",
-  "count": 1301,
+  "count": 1954,
   "skipped": 0,
   "views": [],
-  "built_at": "2026-10-09 10:43:54"
+  "built_at": "2026-11-28 14:25:47"
 }

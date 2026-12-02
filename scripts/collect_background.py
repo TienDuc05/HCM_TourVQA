@@ -121,6 +121,8 @@ PROMOTED_TO_KNOWN = {
     "congvienlethirieng": "congvienlethirieng", "chuaphungson": "chuaphungson",
     "khachsancontinental": "khachsancontinental", "khachsanrex": "khachsanrex",
     "mieunhiphu": "hoiquannhiphu", "gasaigon": "gasaigon", "khachsancaravelle": "khachsancaravelle",
+    "baotangchiendich": "baotangchiendich", "saigontimessquare": "saigontimessquare",
+    "truonglequydon": "truonglequydon", "khachsangrand": "khachsangrand",
 }
 OVERLAPS_KNOWN = {"cauthinghe", "caukieu", "caubong"}
 EXCLUDED = set(PROMOTED_TO_KNOWN) | OVERLAPS_KNOWN

@@ -1,0 +1,50 @@
+{
+ "version": "V5.47",
+ "measured_at": "2026-11-30T11:16:37",
+ "note": "bộ tiếng Anh do AI dịch, chưa có người soát; đo một lần sau khi chốt ngưỡng",
+ "heldout_gold_landmark": {
+  "n": 100,
+  "right": 0.76,
+  "wrong": 0.08,
+  "abstain": 0.16,
+  "by_source": {
+   "english_semantic_qa": 63,
+   "english_unresolved": 16,
+   "english_identity": 21
+  }
+ },
+ "out_of_kb_eval": {
+  "n": 952,
+  "answered_from_kb": 0.0032
+ },
+ "kb_verbatim": {
+  "n": 829,
+  "right": 0.9891,
+  "wrong": 0.0072,
+  "abstain": 0.0036
+ },
+ "image_qa_en_knowledge_verbatim": {
+  "n": 383,
+  "right": 0.9896,
+  "wrong": 0.0078,
+  "abstain": 0.0026
+ },
+ "end_to_end_test_images": {
+  "n": 214,
+  "right": 0.6308,
+  "wrong": 0.0561,
+  "abstain": 0.3131,
+  "recognized_correct_landmark": 0.8318,
+  "status": {
+   "english_semantic_qa": 111,
+   "english_identity": 36,
+   "english_unresolved": 34,
+   "rejected": 33
+  }
+ },
+ "end_to_end_unknown_images": {
+  "n": 279,
+  "answered": 0.1075
+ },
+ "seconds": 54.7
+}

@@ -3,6 +3,7 @@ from unittest.mock import patch
 
 from hcm_tourvqa import fast_qa_engine as fast
 from hcm_tourvqa import general_knowledge_engine as knowledge
+from hcm_tourvqa import local_qa
 
 
 class LocalQaSafetyTests(unittest.TestCase):
@@ -185,8 +186,8 @@ class AskedDateAndLocationTests(unittest.TestCase):
                  "answer_source": "semantic_rag_local", "matched_question": "Dinh Độc Lập bị ném bom năm 1975 như thế nào?",
                  "rag_score": 0.9, "intents": set()}
         place = engine.LANDMARK_BY_ID["dinhdoclap"]
-        with patch.object(engine, "_get_rag", return_value=False), \
-                patch.object(engine, "answer_via_semantic_rag", return_value=wrong):
+        with patch.object(local_qa, "_get_rag", return_value=False), \
+                patch.object(local_qa, "answer_via_semantic_rag", return_value=wrong):
             ans, _ext = engine.answer_known_local(place, "Ngày 30/4/1975 ở đây xảy ra gì?")
         self.assertNotIn("8 tháng 4", ans["answer"])
         if ans["answer"]:
@@ -223,7 +224,7 @@ class MeasureQuestionTests(unittest.TestCase):
         from hcm_tourvqa import ai_engine as engine
 
         place = engine.LANDMARK_BY_ID["bitexco"]
-        with patch.object(engine, "answer_via_semantic_rag", return_value=None):
+        with patch.object(local_qa, "answer_via_semantic_rag", return_value=None):
             floors, floors_ext = engine.answer_known_local(place, "Toà nhà có bao nhiêu tầng?")
             height, _ext = engine.answer_known_local(place, "Công trình cao bao nhiêu mét?")
         self.assertEqual(floors["answer_source"], "local_description")
@@ -238,7 +239,7 @@ class MeasureQuestionTests(unittest.TestCase):
         area = {"answer": "13.056 m², nằm giữa các đường Phan Bội Châu, Phan Chu Trinh.",
                 "answer_source": "semantic_rag_local", "matched_question": "Chợ rộng bao nhiêu?",
                 "rag_score": 0.99, "intents": {"height"}}
-        with patch.object(engine, "answer_via_semantic_rag", return_value=area):
+        with patch.object(local_qa, "answer_via_semantic_rag", return_value=area):
             ans, _ext = engine.answer_known_local(engine.LANDMARK_BY_ID["chobenthanh"], "Công trình cao bao nhiêu mét?")
         self.assertNotIn("m²", ans["answer"])
 
@@ -247,10 +248,55 @@ class MeasureQuestionTests(unittest.TestCase):
 
         statue = {"answer": "Bằng đồng, cao 1,7 m.", "answer_source": "semantic_rag_local",
                   "matched_question": "Tượng Đức Thánh Trần làm bằng gì?", "rag_score": 0.99, "intents": {"height"}}
-        with patch.object(engine, "answer_via_semantic_rag", return_value=statue):
+        with patch.object(local_qa, "answer_via_semantic_rag", return_value=statue):
             ans, _ext = engine.answer_known_local(engine.LANDMARK_BY_ID["dentranhungdao"],
                                                   "Tượng Đức Thánh Trần trong đền làm bằng gì, cao bao nhiêu?")
         self.assertEqual(ans["answer_source"], "semantic_rag_local")
+
+
+class NameAddressAndScopeTests(unittest.TestCase):
+    def answer(self, landmark_id, question):
+        return fast.answer_known_fast(fast.LANDMARK_BY_ID[landmark_id], question)
+
+    def test_official_and_former_names_are_not_answered_with_identity(self):
+        self.assertEqual(fast.detect_intent("Chợ này lúc đầu tên là gì?"), "alternate_name")
+        self.assertEqual(fast.detect_intent("Chùa này dân gian gọi là chùa gì?"), "alternate_name")
+        self.assertEqual(fast.detect_intent("Chợ này tên gì vậy?"), "identity")
+        official = self.answer("chuabathienhau", "Chùa Bà Thiên Hậu tên chính thức là gì?")
+        self.assertEqual(official["answer_source"], "fast_name_fact")
+        self.assertIn("Tuệ Thành", official["answer"])
+        former = self.answer("chobinhtay", "Chợ Bình Tây ban đầu tên là gì?")
+        self.assertNotIn("Đây là", former["answer"])
+        self.assertNotIn("Chợ Lớn Mới", former["answer"])
+
+    def test_former_name_question_rejects_a_semantic_alias(self):
+        alias = {"answer": "Chợ Lớn Mới.", "answer_source": "semantic_rag_local",
+                 "matched_question": "Chợ Bình Tây còn được gọi là gì?", "rag_score": 0.99,
+                 "intents": {"alternate_name"}}
+        with patch.object(local_qa, "answer_via_semantic_rag", return_value=alias):
+            ans, _ext = local_qa.answer_known_local(fast.LANDMARK_BY_ID["chobinhtay"], "Chợ Bình Tây ban đầu tên là gì?")
+        self.assertNotEqual(ans["answer_source"], "semantic_rag_local")
+
+    def test_street_question_uses_the_address_in_a_location_answer(self):
+        self.assertIn("141", self.answer("khachsanrex", "Khách sạn Rex ở số mấy?")["answer"])
+
+    def test_district_fallback_only_for_questions_about_the_place_location(self):
+        place = fast.LANDMARK_BY_ID["chobenthanh"]
+        self.assertIsNone(knowledge._location_fallback(place, "location", "Quầy bán vải nằm ở cửa nào của chợ?"))
+        located = knowledge._location_fallback(place, "location", "Chợ Bến Thành nằm ở đâu?")
+        assert located is not None
+        self.assertIn("Quận 1", located["answer"])
+        street = knowledge._location_fallback(place, "street", "Chợ Bến Thành ở đường nào?")
+        assert street is not None
+        self.assertIn("chưa có số nhà", street["answer"])
+
+    def test_hours_and_prices_only_answer_what_was_asked(self):
+        zoo = fast.LANDMARK_BY_ID["thaocamvien"]
+        palace = fast.LANDMARK_BY_ID["dinhdoclap"]
+        self.assertIsNone(knowledge.answer_practical_local(zoo, "Mấy giờ có buổi biểu diễn chim?"))
+        self.assertIsNotNone(knowledge.answer_practical_local(zoo, "Thảo Cầm Viên mở cửa mấy giờ?"))
+        self.assertIsNone(knowledge.answer_practical_local(palace, "Gửi xe máy ở dinh có mất phí không?"))
+        self.assertIsNotNone(knowledge.answer_practical_local(palace, "Giá vé xe điện tham quan dinh bao nhiêu?"))
 
 
 if __name__ == "__main__":

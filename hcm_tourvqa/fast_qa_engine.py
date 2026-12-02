@@ -46,6 +46,8 @@ _EVENT_VERBS = re.compile(
 )
 _NUMBER_Q = re.compile(r"\bbao nhieu\b(?! tien)|\bmay (tang|met|km|ha|phong|thap|hien vat)\b")
 _ADDRESS_Q = re.compile(r"\b(dia chi|so nha|so may)\b")
+_STREET_ANSWER = re.compile(r"\b(?:so \d+|\d+[a-z]?(?: \d+)? (?:duong|pho)|duong [a-z]|pho [a-z]|cong truong|dai lo"
+                            r"|xa lo|quoc lo)")
 _TYPE_ANSWER = {
     "time": re.compile(r"\d{3,4}|the ky|thap nien|khang chien|\bthoi\b|trieu"),
     "number": re.compile(r"\d|\b(mot|hai|ba|bon|sau|bay|tam|chin|muoi|tram|nghin|ngan|trieu)\b"),
@@ -127,8 +129,42 @@ _DESCRIPTIVE_IDENTITY_RE = re.compile(
     r"(?: (?:vay|the|a|ban|nhi|day))*$")
 _DESCRIPTIVE_IDENTITY_VETO = re.compile(
     r"\b(noi bat|dac biet|dac trung|dac sac|truoc day|truoc kia|ngay xua|ten cu|ten khac|ten goi khac"
-    r"|con goi|thoi phap|thoi nha nguyen)\b"
+    r"|con goi|thoi phap|thoi nha nguyen|ban dau|luc dau|chinh thuc|tieng phap|tieng anh|tieng hoa|chu han"
+    r"|dan gian|hay goi|thuong goi|nguoi dan|ten goc|ten xua)\b"
     r"|\b(?:song|kenh|rach|cong|nguoi|ong|ba|vi|vua|dai|tang) ten (?:la )?gi\b")
+_NAME_QUESTION_RE = re.compile(
+    r"\bten (?:chinh thuc|ban dau|luc dau|cu|xua|goc|tieng \w+|chu han)\b"
+    r"|\b(?:ban dau|luc dau|truoc day|truoc kia|ngay xua|thoi phap)\b.*\b(?:ten|goi)\b.*\bgi\b"
+    r"|\b(?:dan gian|nguoi dan|hay|thuong|quen) (?:\w+ )?goi\b.*\bgi\b")
+_OFFICIAL_NAME_Q = re.compile(r"\bchinh thuc\b")
+_FORMER_NAME_Q = re.compile(
+    r"\b(?:ban dau|luc dau|truoc day|truoc kia|ngay xua|thoi xua|ten cu|ten xua|tieng phap|tung (?:co|mang)"
+    r"|thoi (?!gian|diem|ky nao)\w+|duoi (?:thoi|trieu|che do|chinh quyen)|trieu \w+|truoc (?:nam )?\d{4}|truoc khi)\b")
+_NAME_KEY = re.compile(r"\b(?:ten|goi)\b")
+_OFFICIAL_NAME_TEXT = re.compile(r"\bten chinh thuc\b")
+_FORMER_NAME_TEXT = re.compile(
+    r"\b(?:ten cu|ten ban dau|ten luc dau|ten tieng phap|(?:ban dau|luc dau|truoc day|truoc kia) (?:co ten|mang ten|ten"
+    r"|goi la|duoc goi la)|thoi phap (?:thuoc )?(?:goi la|ten la|co ten|mang ten)|tieng phap (?:goi la|la))\b")
+_ALIAS_NAME_TEXT = re.compile(
+    r"\b(?:con (?:duoc )?goi (?:la|bang)|con co ten|thuong (?:duoc )?goi|dan gian (?:\w+ )?goi|hay goi|quen goi"
+    r"|ten (?:goi )?(?:nao )?khac|goi tat)\b")
+
+
+def _name_qualifier(q_norm: str) -> tuple[re.Pattern[str], re.Pattern[str]] | None:
+    if _OFFICIAL_NAME_Q.search(q_norm):
+        return _OFFICIAL_NAME_Q, _OFFICIAL_NAME_TEXT
+    if _FORMER_NAME_Q.search(q_norm):
+        return _FORMER_NAME_Q, _FORMER_NAME_TEXT
+    return None
+
+
+def name_answer_supported(q_norm: str, matched_question: str | None, answer: str | None) -> bool:
+    qualifier = _name_qualifier(q_norm)
+    if qualifier is None:
+        return True
+    asked, text = qualifier
+    key = norm(matched_question or "")
+    return bool((asked.search(key) and _NAME_KEY.search(key)) or text.search(norm(f"{key} {answer or ''}")))
 
 
 def is_descriptive_identity(q_norm: str) -> bool:
@@ -138,7 +174,7 @@ def is_descriptive_identity(q_norm: str) -> bool:
 def detect_intent(question: str) -> str:
     q = norm(question)
 
-    if has_any(q, ["con duoc goi bang ten", "duoc goi bang ten", "con duoc goi", "ten goi khac"]):
+    if has_any(q, ["con duoc goi bang ten", "duoc goi bang ten", "con duoc goi", "ten goi khac"]) or _NAME_QUESTION_RE.search(q):
         return "alternate_name"
     if has_any(q, ["nhon nhip nhat", "dong vui nhat"]):
         return "seasonal_event"
@@ -299,6 +335,22 @@ def answer_overlap(question: str, answer: str, skip: frozenset[str] = frozenset(
     return len(qt & set(norm(answer).split())) / len(qt)
 
 
+_SUPPORT_STOP = _OVERLAP_STOP | {
+    "vay", "nhi", "nhe", "oi", "ma", "roi", "cai", "con", "chiec", "ngoi", "can", "buc",
+    "minh", "em", "anh", "xin", "giup", "biet", "muon", "tat",
+}
+
+
+def content_tokens(text: str, skip: frozenset[str] = frozenset()) -> list[str]:
+    return [t for t in dict.fromkeys(norm(text).split())
+            if t not in _SUPPORT_STOP and t not in skip and len(t) > 1]
+
+
+def unsupported_tokens(question: str, evidence: str, skip: frozenset[str] = frozenset()) -> list[str]:
+    have = set(norm(evidence).split())
+    return [t for t in content_tokens(question, skip) if t not in have]
+
+
 def rank_rows(question: str, rows: Iterable[Row], place: Place | None = None) -> list[tuple[float, Row]]:
     skip = frozenset(norm((place or {}).get("landmark", "")).split())
     return sorted(
@@ -395,6 +447,32 @@ def _missing_fact(place: Place, intent: str) -> Answer:
     }
 
 
+def _alternate_name_answer(place: Place, q_norm: str) -> Answer | None:
+    rows = QA_INDEX.get(place["landmark"], [])
+    qualifier = _name_qualifier(q_norm)
+    if qualifier is None:
+        if any("alternate_name" in x["_intents"] for x in rows):
+            return None
+        pattern = _ALIAS_NAME_TEXT
+    else:
+        asked_re, pattern = qualifier
+        asked = [x for x in rows if any(asked_re.search(k) and _NAME_KEY.search(k) for k in x["_norm_keys"])]
+        if asked:
+            best = rank_rows(q_norm, asked, place)[0][1]
+            return {"answer": best.get("answer", ""), "answer_source": "fast_intent_qa", "intent": "alternate_name",
+                    "matched_question": best.get("question"), "qa_score": 0.95, "focus_reason": "name_question",
+                    "evidence": []}
+    texts = [str(x.get("answer") or "") for x in rows] + [str(place.get("description") or "")]
+    for text in texts:
+        for sentence in re.split(r"(?<=[.;!?])\s+", text):
+            if pattern.search(norm(sentence)):
+                sentence = sentence.strip()
+                return {"answer": sentence[:1].upper() + sentence[1:], "answer_source": "fast_name_fact",
+                        "intent": "alternate_name",
+                        "matched_question": None, "qa_score": 1.0, "focus_reason": "name_fact", "evidence": []}
+    return _missing_fact(place, "alternate_name")
+
+
 def build_index() -> defaultdict[str, list[Row]]:
     by_landmark: defaultdict[str, list[Row]] = defaultdict(list)
     for qa in QA_DATA:
@@ -429,6 +507,8 @@ def intent_candidates(place: Place, intent: str) -> list[Row]:
     exact = [x for x in rows if intent in x["_intents"]]
     if exact:
         return exact
+    if intent == "street":
+        return [x for x in rows if "location" in x["_intents"] and _STREET_ANSWER.search(norm(x.get("answer", "")))]
 
     compatible: dict[str, set[str]] = {
         "history": {"historical_event", "historical_use", "construction_date", "historical_status", "description"},
@@ -498,6 +578,11 @@ def _cached_answer(landmark_id: str, question_norm: str) -> Answer:
                     "source": "vqa_dataset.json",
                 }],
             }
+
+    if intent == "alternate_name":
+        named = _alternate_name_answer(place, question)
+        if named is not None:
+            return named
 
     direct = direct_metadata(place, intent, question)
     kb_rows = [x for x in landmark_rows if intent in x["_intents"] and _row_matches_question(question, x, place)] if direct and intent in {"identity", "location"} else []
@@ -604,6 +689,17 @@ def _clean_sentence(text: str | None) -> str:
     return text
 
 
+def wiki_lead(place: Place) -> str:
+    lead: Any = place.get("wiki_lead")
+    return str(lead.get("text") or "").strip() if isinstance(lead, dict) else ""
+
+
+def _mostly_in(text: str, other: str) -> bool:
+    words = [w for w in norm(text).split() if len(w) > 1]
+    pool = set(norm(other).split())
+    return bool(words) and sum(w in pool for w in words) / len(words) >= 0.6
+
+
 def _focused_primary(place: Place, intent: str, answer: str | None) -> str:
     ans = _clean_sentence(answer)
     raw = (answer or "").strip()
@@ -622,7 +718,8 @@ def _focused_primary(place: Place, intent: str, answer: str | None) -> str:
     if intent == "belief" and len(raw.split()) <= 8:
         return f"{name} gắn với {raw.rstrip('.')}."
     if intent == "identity":
-        return f"Đây là {name}."
+        lead = wiki_lead(place)
+        return f"Đây là {name}. {lead}" if lead else f"Đây là {name}."
     if intent == "construction_date" and not any(
         x in norm(raw) for x in ["xay", "khoi cong", "hoan thanh", "thanh lap", "khanh thanh"]
     ):
@@ -730,6 +827,10 @@ def expand_focused_answer(place: Place, question: str, result: Answer) -> str:
 
     primary = _focused_primary(place, intent, result.get("answer", ""))
     supplements = _supplemental_answers(place, intent, primary, max_items=4)
+    lead = wiki_lead(place) if intent == "identity" else ""
+    if lead:
+        keep = 1 if len(lead.split()) >= 40 else 2
+        supplements = [s for s in supplements if len(s.split()) >= 8 and not _mostly_in(s, primary)][:keep]
 
     parts: list[str] = [primary] if primary else []
     for fact in supplements:

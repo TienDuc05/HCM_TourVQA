@@ -1,287 +1,323 @@
 {
-  "description": "Ảnh SAI NHÃN phát hiện 25/9: rà tiêu đề file Wikimedia của toàn bộ 446 ảnh, lọc 87 ảnh có tiêu đề không khớp tên địa danh, rồi XEM TỪNG ẢNH. Đây là các ảnh xác nhận sai (31 ảnh tiêu đề lạ nhưng đúng địa danh đã được giữ lại). Ảnh có tiêu đề khớp tên chưa được xem, nên danh sách có thể chưa đủ.",
-  "reviewed": "2026-09-25",
-  "num_images": 56,
-  "images": [
-    {
-      "file": "vqa_dataset/data/images/baotangaodai/0002_wikimedi_1c68ca9c42.jpg",
-      "landmark_id": "baotangaodai",
-      "reason": "Cáp quang ở Berlin (Bundesglasfaser), cạnh toà Reichstag"
-    },
-    {
-      "file": "vqa_dataset/data/images/baotangaodai/0003_wikimedi_dbdcd42ca4.jpg",
-      "landmark_id": "baotangaodai",
-      "reason": "Cáp quang ở Berlin (Bundesglasfaser), cạnh toà Reichstag"
-    },
-    {
-      "file": "vqa_dataset/data/images/baotangaodai/0004_wikimedi_03ed0bcb43.jpg",
-      "landmark_id": "baotangaodai",
-      "reason": "Cáp quang ở Berlin (Bundesglasfaser), cạnh toà Reichstag"
-    },
-    {
-      "file": "vqa_dataset/data/images/baotangaodai/0005_wikimedi_feaacececc.jpg",
-      "landmark_id": "baotangaodai",
-      "reason": "Cáp quang ở Berlin (Bundesglasfaser), cạnh toà Reichstag"
-    },
-    {
-      "file": "vqa_dataset/data/images/baotangaodai/0006_wikimedi_5557afa6a2.jpg",
-      "landmark_id": "baotangaodai",
-      "reason": "Cáp quang ở Berlin (Bundesglasfaser), cạnh toà Reichstag"
-    },
-    {
-      "file": "vqa_dataset/data/images/baotangaodai/0007_wikimedi_ae9092a122.jpg",
-      "landmark_id": "baotangaodai",
-      "reason": "Cáp quang ở Berlin (Bundesglasfaser), cạnh toà Reichstag"
-    },
-    {
-      "file": "vqa_dataset/data/images/baotangaodai/0008_wikimedi_586c475cf5.jpg",
-      "landmark_id": "baotangaodai",
-      "reason": "Cáp quang ở Berlin (Bundesglasfaser), cạnh toà Reichstag"
-    },
-    {
-      "file": "vqa_dataset/data/images/baotangaodai/0010_wikimedi_567fc5b79f.jpg",
-      "landmark_id": "baotangaodai",
-      "reason": "Văn bản chữ Hán (sắc phong thời Minh Mạng)"
-    },
-    {
-      "file": "vqa_dataset/data/images/baotangtphcm/0006_wikimedi_8f83a2a612.jpg",
-      "landmark_id": "baotangtphcm",
-      "reason": "Trực thăng trưng bày ở Bảo tàng Chứng tích Chiến tranh (sai lớp)"
-    },
-    {
-      "file": "vqa_dataset/data/images/baotangtphcm/0007_wikimedi_1469230c11.jpg",
-      "landmark_id": "baotangtphcm",
-      "reason": "Trực thăng ở Bảo tàng Chứng tích Chiến tranh (sai lớp)"
-    },
-    {
-      "file": "vqa_dataset/data/images/baotangtphcm/0008_wikimedi_690272948f.jpg",
-      "landmark_id": "baotangtphcm",
-      "reason": "Trực thăng ở Bảo tàng Chứng tích Chiến tranh (sai lớp)"
-    },
-    {
-      "file": "vqa_dataset/data/images/baotangtonducthang/0006_wikimedi_3eb79bfc51.jpg",
-      "landmark_id": "baotangtonducthang",
-      "reason": "Toàn cảnh Sài Gòn về đêm, không thấy bảo tàng"
-    },
-    {
-      "file": "vqa_dataset/data/images/bennharong/0006_wikimedi_dbeeae170f.jpg",
-      "landmark_id": "bennharong",
-      "reason": "Biển xanh 'Dragon House' ở Petersfield, Anh"
-    },
-    {
-      "file": "vqa_dataset/data/images/chobinhtay/0001_wikimedi_51cf70ba29.jpg",
-      "landmark_id": "chobinhtay",
-      "reason": "Xe buýt ở bến xe"
-    },
-    {
-      "file": "vqa_dataset/data/images/chobinhtay/0002_wikimedi_87403f4c47.jpg",
-      "landmark_id": "chobinhtay",
-      "reason": "Xe buýt ở bến xe"
-    },
-    {
-      "file": "vqa_dataset/data/images/cotcothungu/0001_wikimedi_ff0948ced6.jpg",
-      "landmark_id": "cotcothungu",
-      "reason": "Toàn cảnh bờ sông, không thấy cột cờ"
-    },
-    {
-      "file": "vqa_dataset/data/images/cotcothungu/0002_wikimedi_b61088747f.jpg",
-      "landmark_id": "cotcothungu",
-      "reason": "Toàn cảnh bờ sông (tiêu đề: Bảo tàng Hồ Chí Minh / Bến Nhà Rồng)"
-    },
-    {
-      "file": "vqa_dataset/data/images/nguyenhue/0009_wikimedi_3714dff58e.jpg",
-      "landmark_id": "nguyenhue",
-      "reason": "Nhà thờ Đức Bà (sai lớp)"
-    },
-    {
-      "file": "vqa_dataset/data/images/nhathochatam/0003_wikimedi_b6f44d20a1.jpg",
-      "landmark_id": "nhathochatam",
-      "reason": "Nhà thờ Francis Xavier ở Kuta, Bali"
-    },
-    {
-      "file": "vqa_dataset/data/images/nhathochatam/0004_wikimedi_91d49e9da3.jpg",
-      "landmark_id": "nhathochatam",
-      "reason": "Nhà thờ St Francis Xavier ở Kansas City, Mỹ"
-    },
-    {
-      "file": "vqa_dataset/data/images/nhathochatam/0005_wikimedi_d6a219deea.jpg",
-      "landmark_id": "nhathochatam",
-      "reason": "Đá đặt móng nhà thờ ở Perth, Úc"
-    },
-    {
-      "file": "vqa_dataset/data/images/nhathochatam/0007_wikimedi_74ca017ce4.jpg",
-      "landmark_id": "nhathochatam",
-      "reason": "Nội thất nhà thờ ở Kuta, Bali"
-    },
-    {
-      "file": "vqa_dataset/data/images/nhathotandinh/0009_wikimedi_3ba2f70ca9.jpg",
-      "landmark_id": "nhathotandinh",
-      "reason": "Bia mộ (Minh Ky Grave)"
-    },
-    {
-      "file": "vqa_dataset/data/images/pholongden/0001_wikimedi_fe3ab64a1b.jpg",
-      "landmark_id": "pholongden",
-      "reason": "Nhóm thiếu nữ mặc trang phục biểu diễn"
-    },
-    {
-      "file": "vqa_dataset/data/images/pholongden/0002_wikimedi_8253fa8a9e.jpg",
-      "landmark_id": "pholongden",
-      "reason": "Sửa chữa động cơ máy phát điện"
-    },
-    {
-      "file": "vqa_dataset/data/images/pholongden/0003_wikimedi_855ef2ba12.jpg",
-      "landmark_id": "pholongden",
-      "reason": "Tranh thư pháp Nguyễn Mộng Tuân - Nguyễn Trãi"
-    },
-    {
-      "file": "vqa_dataset/data/images/vietnamquoctu/0004_wikimedi_fae5e516ae.jpg",
-      "landmark_id": "vietnamquoctu",
-      "reason": "Bút tích Lời kêu gọi toàn quốc kháng chiến"
-    },
-    {
-      "file": "vqa_dataset/data/images/vietnamquoctu/0005_wikimedi_5bbcb18b5a.jpg",
-      "landmark_id": "vietnamquoctu",
-      "reason": "Bút tích Chủ tịch Hồ Chí Minh 1949"
-    },
-    {
-      "file": "vqa_dataset/data/images/vietnamquoctu/0008_wikimedi_9de0663688.jpg",
-      "landmark_id": "vietnamquoctu",
-      "reason": "Ảnh tư liệu Chủ tịch Hồ Chí Minh và cụ Nguyễn Văn Tố"
-    },
-    {
-      "file": "vqa_dataset/data/images/baotangphununambo/0004_wikimedi_481ae305ed.jpg",
-      "landmark_id": "baotangphununambo",
-      "reason": "Quần thể mộ cổ Phước Vĩnh Đông, Cần Giuộc"
-    },
-    {
-      "file": "vqa_dataset/data/images/baotangphununambo/0007_wikimedi_4011a18c47.jpg",
-      "landmark_id": "baotangphununambo",
-      "reason": "Quần thể mộ cổ Phước Vĩnh Đông, Cần Giuộc"
-    },
-    {
-      "file": "vqa_dataset/data/images/baotangphununambo/0008_wikimedi_5c6fbedde0.jpg",
-      "landmark_id": "baotangphununambo",
-      "reason": "Quần thể mộ cổ Phước Vĩnh Đông, Cần Giuộc"
-    },
-    {
-      "file": "vqa_dataset/data/images/baotangphununambo/0009_wikimedi_9aac4be125.jpg",
-      "landmark_id": "baotangphununambo",
-      "reason": "Quần thể mộ cổ Phước Vĩnh Đông, Cần Giuộc"
-    },
-    {
-      "file": "vqa_dataset/data/images/nhathothuduc/0006_wikimedi_e189078ce7.jpg",
-      "landmark_id": "nhathothuduc",
-      "reason": "Quần thể mộ cổ Phước Vĩnh Đông, Cần Giuộc"
-    },
-    {
-      "file": "vqa_dataset/data/images/nhathothuduc/0009_wikimedi_73cf32a711.jpg",
-      "landmark_id": "nhathothuduc",
-      "reason": "Quần thể mộ cổ Phước Vĩnh Đông, Cần Giuộc"
-    },
-    {
-      "file": "vqa_dataset/data/images/nhathothuduc/0010_wikimedi_0cb627d974.jpg",
-      "landmark_id": "nhathothuduc",
-      "reason": "Quần thể mộ cổ Phước Vĩnh Đông, Cần Giuộc"
-    },
-    {
-      "file": "vqa_dataset/data/images/causanhsao/0003_wikimedi_1254e011bb.jpg",
-      "landmark_id": "causanhsao",
-      "reason": "Cầu Thầy Tiêu 2 (cầu khác ở Phú Mỹ Hưng)"
-    },
-    {
-      "file": "vqa_dataset/data/images/causanhsao/0005_wikimedi_099f08c3a2.jpg",
-      "landmark_id": "causanhsao",
-      "reason": "Tượng nước ở Hatfield House, Anh"
-    },
-    {
-      "file": "vqa_dataset/data/images/causanhsao/0006_wikimedi_fa2201c9ea.jpg",
-      "landmark_id": "causanhsao",
-      "reason": "Bờ biển Brighton, Anh"
-    },
-    {
-      "file": "vqa_dataset/data/images/causanhsao/0007_wikimedi_d9d20f2042.jpg",
-      "landmark_id": "causanhsao",
-      "reason": "Cầu tàu West Pier, Brighton, Anh"
-    },
-    {
-      "file": "vqa_dataset/data/images/causanhsao/0008_wikimedi_d39827e4fb.jpg",
-      "landmark_id": "causanhsao",
-      "reason": "Bristol, Anh"
-    },
-    {
-      "file": "vqa_dataset/data/images/causanhsao/0009_wikimedi_592b94c5c6.jpg",
-      "landmark_id": "causanhsao",
-      "reason": "Clarendon Building, Oxford, Anh"
-    },
-    {
-      "file": "vqa_dataset/data/images/causanhsao/0010_wikimedi_123ca9767c.jpg",
-      "landmark_id": "causanhsao",
-      "reason": "Eastbourne, Anh"
-    },
-    {
-      "file": "vqa_dataset/data/images/chotandinh/0006_wikimedi_d7f38829b0.jpg",
-      "landmark_id": "chotandinh",
-      "reason": "Toà nhà văn phòng luật ACC"
-    },
-    {
-      "file": "vqa_dataset/data/images/chotandinh/0007_wikimedi_8cca810cea.jpg",
-      "landmark_id": "chotandinh",
-      "reason": "Văn bản lưu trữ (diễn văn UBND Cách mạng Thừa Thiên)"
-    },
-    {
-      "file": "vqa_dataset/data/images/hoconrua/0001_wikimedi_9b34e1db7a.jpg",
-      "landmark_id": "hoconrua",
-      "reason": "Bản scan báo về đài tưởng niệm 43 quốc gia"
-    },
-    {
-      "file": "vqa_dataset/data/images/hoconrua/0002_wikimedi_8616c53122.jpg",
-      "landmark_id": "hoconrua",
-      "reason": "Bản scan báo về đài tưởng niệm 43 quốc gia"
-    },
-    {
-      "file": "vqa_dataset/data/images/hoconrua/0003_wikimedi_3192403e72.jpg",
-      "landmark_id": "hoconrua",
-      "reason": "Ga Juvisy, Pháp"
-    },
-    {
-      "file": "vqa_dataset/data/images/hoconrua/0004_wikimedi_c069aaad20.jpg",
-      "landmark_id": "hoconrua",
-      "reason": "Tủ sách ở quảng trường Joffre, Amiens, Pháp"
-    },
-    {
-      "file": "vqa_dataset/data/images/hoconrua/0005_wikimedi_e61ff170ea.jpg",
-      "landmark_id": "hoconrua",
-      "reason": "Tượng Charles Dallery, Amiens, Pháp"
-    },
-    {
-      "file": "vqa_dataset/data/images/hoconrua/0006_wikimedi_3aa1957881.jpg",
-      "landmark_id": "hoconrua",
-      "reason": "Tượng đài ở quảng trường Joffre, Amiens, Pháp"
-    },
-    {
-      "file": "vqa_dataset/data/images/hoconrua/0007_wikimedi_e8600811ce.jpg",
-      "landmark_id": "hoconrua",
-      "reason": "Bùng binh quảng trường Joffre, Amiens, Pháp"
-    },
-    {
-      "file": "vqa_dataset/data/images/namthiennhattru/0003_wikimedi_fb522eda19.jpg",
-      "landmark_id": "namthiennhattru",
-      "reason": "Sơ đồ nghi thức tế Nam Giao 1929"
-    },
-    {
-      "file": "vqa_dataset/data/images/namthiennhattru/0004_wikimedi_57594791c2.jpg",
-      "landmark_id": "namthiennhattru",
-      "reason": "Sơ đồ đàn tế Nam Giao"
-    },
-    {
-      "file": "vqa_dataset/data/images/namthiennhattru/0005_wikimedi_e34e70ff69.jpg",
-      "landmark_id": "namthiennhattru",
-      "reason": "Tờ chương trình lễ tế Nam Giao 1936"
-    },
-    {
-      "file": "vqa_dataset/data/images/congvienthuthiem/0001_wikimedi_488c7f34d0.jpg",
-      "landmark_id": "congvienthuthiem",
-      "reason": "Toàn cảnh Landmark 81 từ sông, không thấy công viên"
-    }
-  ]
+ "description": "Ảnh SAI NHÃN phát hiện 25/9: rà tiêu đề file Wikimedia của toàn bộ 446 ảnh, lọc 87 ảnh có tiêu đề không khớp tên địa danh, rồi XEM TỪNG ẢNH. Đây là các ảnh xác nhận sai (31 ảnh tiêu đề lạ nhưng đúng địa danh đã được giữ lại). Ảnh có tiêu đề khớp tên chưa được xem, nên danh sách có thể chưa đủ.",
+ "reviewed": "2026-09-25",
+ "num_images": 63,
+ "images": [
+  {
+   "file": "vqa_dataset/data/images/baotangaodai/0002_wikimedi_1c68ca9c42.jpg",
+   "landmark_id": "baotangaodai",
+   "reason": "Cáp quang ở Berlin (Bundesglasfaser), cạnh toà Reichstag"
+  },
+  {
+   "file": "vqa_dataset/data/images/baotangaodai/0003_wikimedi_dbdcd42ca4.jpg",
+   "landmark_id": "baotangaodai",
+   "reason": "Cáp quang ở Berlin (Bundesglasfaser), cạnh toà Reichstag"
+  },
+  {
+   "file": "vqa_dataset/data/images/baotangaodai/0004_wikimedi_03ed0bcb43.jpg",
+   "landmark_id": "baotangaodai",
+   "reason": "Cáp quang ở Berlin (Bundesglasfaser), cạnh toà Reichstag"
+  },
+  {
+   "file": "vqa_dataset/data/images/baotangaodai/0005_wikimedi_feaacececc.jpg",
+   "landmark_id": "baotangaodai",
+   "reason": "Cáp quang ở Berlin (Bundesglasfaser), cạnh toà Reichstag"
+  },
+  {
+   "file": "vqa_dataset/data/images/baotangaodai/0006_wikimedi_5557afa6a2.jpg",
+   "landmark_id": "baotangaodai",
+   "reason": "Cáp quang ở Berlin (Bundesglasfaser), cạnh toà Reichstag"
+  },
+  {
+   "file": "vqa_dataset/data/images/baotangaodai/0007_wikimedi_ae9092a122.jpg",
+   "landmark_id": "baotangaodai",
+   "reason": "Cáp quang ở Berlin (Bundesglasfaser), cạnh toà Reichstag"
+  },
+  {
+   "file": "vqa_dataset/data/images/baotangaodai/0008_wikimedi_586c475cf5.jpg",
+   "landmark_id": "baotangaodai",
+   "reason": "Cáp quang ở Berlin (Bundesglasfaser), cạnh toà Reichstag"
+  },
+  {
+   "file": "vqa_dataset/data/images/baotangaodai/0010_wikimedi_567fc5b79f.jpg",
+   "landmark_id": "baotangaodai",
+   "reason": "Văn bản chữ Hán (sắc phong thời Minh Mạng)"
+  },
+  {
+   "file": "vqa_dataset/data/images/baotangtphcm/0006_wikimedi_8f83a2a612.jpg",
+   "landmark_id": "baotangtphcm",
+   "reason": "Trực thăng trưng bày ở Bảo tàng Chứng tích Chiến tranh (sai lớp)"
+  },
+  {
+   "file": "vqa_dataset/data/images/baotangtphcm/0007_wikimedi_1469230c11.jpg",
+   "landmark_id": "baotangtphcm",
+   "reason": "Trực thăng ở Bảo tàng Chứng tích Chiến tranh (sai lớp)"
+  },
+  {
+   "file": "vqa_dataset/data/images/baotangtphcm/0008_wikimedi_690272948f.jpg",
+   "landmark_id": "baotangtphcm",
+   "reason": "Trực thăng ở Bảo tàng Chứng tích Chiến tranh (sai lớp)"
+  },
+  {
+   "file": "vqa_dataset/data/images/baotangtonducthang/0006_wikimedi_3eb79bfc51.jpg",
+   "landmark_id": "baotangtonducthang",
+   "reason": "Toàn cảnh Sài Gòn về đêm, không thấy bảo tàng"
+  },
+  {
+   "file": "vqa_dataset/data/images/bennharong/0006_wikimedi_dbeeae170f.jpg",
+   "landmark_id": "bennharong",
+   "reason": "Biển xanh 'Dragon House' ở Petersfield, Anh"
+  },
+  {
+   "file": "vqa_dataset/data/images/chobinhtay/0001_wikimedi_51cf70ba29.jpg",
+   "landmark_id": "chobinhtay",
+   "reason": "Xe buýt ở bến xe"
+  },
+  {
+   "file": "vqa_dataset/data/images/chobinhtay/0002_wikimedi_87403f4c47.jpg",
+   "landmark_id": "chobinhtay",
+   "reason": "Xe buýt ở bến xe"
+  },
+  {
+   "file": "vqa_dataset/data/images/cotcothungu/0001_wikimedi_ff0948ced6.jpg",
+   "landmark_id": "cotcothungu",
+   "reason": "Toàn cảnh bờ sông, không thấy cột cờ"
+  },
+  {
+   "file": "vqa_dataset/data/images/cotcothungu/0002_wikimedi_b61088747f.jpg",
+   "landmark_id": "cotcothungu",
+   "reason": "Toàn cảnh bờ sông (tiêu đề: Bảo tàng Hồ Chí Minh / Bến Nhà Rồng)"
+  },
+  {
+   "file": "vqa_dataset/data/images/nguyenhue/0009_wikimedi_3714dff58e.jpg",
+   "landmark_id": "nguyenhue",
+   "reason": "Nhà thờ Đức Bà (sai lớp)"
+  },
+  {
+   "file": "vqa_dataset/data/images/nhathochatam/0003_wikimedi_b6f44d20a1.jpg",
+   "landmark_id": "nhathochatam",
+   "reason": "Nhà thờ Francis Xavier ở Kuta, Bali"
+  },
+  {
+   "file": "vqa_dataset/data/images/nhathochatam/0004_wikimedi_91d49e9da3.jpg",
+   "landmark_id": "nhathochatam",
+   "reason": "Nhà thờ St Francis Xavier ở Kansas City, Mỹ"
+  },
+  {
+   "file": "vqa_dataset/data/images/nhathochatam/0005_wikimedi_d6a219deea.jpg",
+   "landmark_id": "nhathochatam",
+   "reason": "Đá đặt móng nhà thờ ở Perth, Úc"
+  },
+  {
+   "file": "vqa_dataset/data/images/nhathochatam/0007_wikimedi_74ca017ce4.jpg",
+   "landmark_id": "nhathochatam",
+   "reason": "Nội thất nhà thờ ở Kuta, Bali"
+  },
+  {
+   "file": "vqa_dataset/data/images/nhathotandinh/0009_wikimedi_3ba2f70ca9.jpg",
+   "landmark_id": "nhathotandinh",
+   "reason": "Bia mộ (Minh Ky Grave)"
+  },
+  {
+   "file": "vqa_dataset/data/images/pholongden/0001_wikimedi_fe3ab64a1b.jpg",
+   "landmark_id": "pholongden",
+   "reason": "Nhóm thiếu nữ mặc trang phục biểu diễn"
+  },
+  {
+   "file": "vqa_dataset/data/images/pholongden/0002_wikimedi_8253fa8a9e.jpg",
+   "landmark_id": "pholongden",
+   "reason": "Sửa chữa động cơ máy phát điện"
+  },
+  {
+   "file": "vqa_dataset/data/images/pholongden/0003_wikimedi_855ef2ba12.jpg",
+   "landmark_id": "pholongden",
+   "reason": "Tranh thư pháp Nguyễn Mộng Tuân - Nguyễn Trãi"
+  },
+  {
+   "file": "vqa_dataset/data/images/vietnamquoctu/0004_wikimedi_fae5e516ae.jpg",
+   "landmark_id": "vietnamquoctu",
+   "reason": "Bút tích Lời kêu gọi toàn quốc kháng chiến"
+  },
+  {
+   "file": "vqa_dataset/data/images/vietnamquoctu/0005_wikimedi_5bbcb18b5a.jpg",
+   "landmark_id": "vietnamquoctu",
+   "reason": "Bút tích Chủ tịch Hồ Chí Minh 1949"
+  },
+  {
+   "file": "vqa_dataset/data/images/vietnamquoctu/0008_wikimedi_9de0663688.jpg",
+   "landmark_id": "vietnamquoctu",
+   "reason": "Ảnh tư liệu Chủ tịch Hồ Chí Minh và cụ Nguyễn Văn Tố"
+  },
+  {
+   "file": "vqa_dataset/data/images/baotangphununambo/0004_wikimedi_481ae305ed.jpg",
+   "landmark_id": "baotangphununambo",
+   "reason": "Quần thể mộ cổ Phước Vĩnh Đông, Cần Giuộc"
+  },
+  {
+   "file": "vqa_dataset/data/images/baotangphununambo/0007_wikimedi_4011a18c47.jpg",
+   "landmark_id": "baotangphununambo",
+   "reason": "Quần thể mộ cổ Phước Vĩnh Đông, Cần Giuộc"
+  },
+  {
+   "file": "vqa_dataset/data/images/baotangphununambo/0008_wikimedi_5c6fbedde0.jpg",
+   "landmark_id": "baotangphununambo",
+   "reason": "Quần thể mộ cổ Phước Vĩnh Đông, Cần Giuộc"
+  },
+  {
+   "file": "vqa_dataset/data/images/baotangphununambo/0009_wikimedi_9aac4be125.jpg",
+   "landmark_id": "baotangphununambo",
+   "reason": "Quần thể mộ cổ Phước Vĩnh Đông, Cần Giuộc"
+  },
+  {
+   "file": "vqa_dataset/data/images/nhathothuduc/0006_wikimedi_e189078ce7.jpg",
+   "landmark_id": "nhathothuduc",
+   "reason": "Quần thể mộ cổ Phước Vĩnh Đông, Cần Giuộc"
+  },
+  {
+   "file": "vqa_dataset/data/images/nhathothuduc/0009_wikimedi_73cf32a711.jpg",
+   "landmark_id": "nhathothuduc",
+   "reason": "Quần thể mộ cổ Phước Vĩnh Đông, Cần Giuộc"
+  },
+  {
+   "file": "vqa_dataset/data/images/nhathothuduc/0010_wikimedi_0cb627d974.jpg",
+   "landmark_id": "nhathothuduc",
+   "reason": "Quần thể mộ cổ Phước Vĩnh Đông, Cần Giuộc"
+  },
+  {
+   "file": "vqa_dataset/data/images/causanhsao/0003_wikimedi_1254e011bb.jpg",
+   "landmark_id": "causanhsao",
+   "reason": "Cầu Thầy Tiêu 2 (cầu khác ở Phú Mỹ Hưng)"
+  },
+  {
+   "file": "vqa_dataset/data/images/causanhsao/0005_wikimedi_099f08c3a2.jpg",
+   "landmark_id": "causanhsao",
+   "reason": "Tượng nước ở Hatfield House, Anh"
+  },
+  {
+   "file": "vqa_dataset/data/images/causanhsao/0006_wikimedi_fa2201c9ea.jpg",
+   "landmark_id": "causanhsao",
+   "reason": "Bờ biển Brighton, Anh"
+  },
+  {
+   "file": "vqa_dataset/data/images/causanhsao/0007_wikimedi_d9d20f2042.jpg",
+   "landmark_id": "causanhsao",
+   "reason": "Cầu tàu West Pier, Brighton, Anh"
+  },
+  {
+   "file": "vqa_dataset/data/images/causanhsao/0008_wikimedi_d39827e4fb.jpg",
+   "landmark_id": "causanhsao",
+   "reason": "Bristol, Anh"
+  },
+  {
+   "file": "vqa_dataset/data/images/causanhsao/0009_wikimedi_592b94c5c6.jpg",
+   "landmark_id": "causanhsao",
+   "reason": "Clarendon Building, Oxford, Anh"
+  },
+  {
+   "file": "vqa_dataset/data/images/causanhsao/0010_wikimedi_123ca9767c.jpg",
+   "landmark_id": "causanhsao",
+   "reason": "Eastbourne, Anh"
+  },
+  {
+   "file": "vqa_dataset/data/images/chotandinh/0006_wikimedi_d7f38829b0.jpg",
+   "landmark_id": "chotandinh",
+   "reason": "Toà nhà văn phòng luật ACC"
+  },
+  {
+   "file": "vqa_dataset/data/images/chotandinh/0007_wikimedi_8cca810cea.jpg",
+   "landmark_id": "chotandinh",
+   "reason": "Văn bản lưu trữ (diễn văn UBND Cách mạng Thừa Thiên)"
+  },
+  {
+   "file": "vqa_dataset/data/images/hoconrua/0001_wikimedi_9b34e1db7a.jpg",
+   "landmark_id": "hoconrua",
+   "reason": "Bản scan báo về đài tưởng niệm 43 quốc gia"
+  },
+  {
+   "file": "vqa_dataset/data/images/hoconrua/0002_wikimedi_8616c53122.jpg",
+   "landmark_id": "hoconrua",
+   "reason": "Bản scan báo về đài tưởng niệm 43 quốc gia"
+  },
+  {
+   "file": "vqa_dataset/data/images/hoconrua/0003_wikimedi_3192403e72.jpg",
+   "landmark_id": "hoconrua",
+   "reason": "Ga Juvisy, Pháp"
+  },
+  {
+   "file": "vqa_dataset/data/images/hoconrua/0004_wikimedi_c069aaad20.jpg",
+   "landmark_id": "hoconrua",
+   "reason": "Tủ sách ở quảng trường Joffre, Amiens, Pháp"
+  },
+  {
+   "file": "vqa_dataset/data/images/hoconrua/0005_wikimedi_e61ff170ea.jpg",
+   "landmark_id": "hoconrua",
+   "reason": "Tượng Charles Dallery, Amiens, Pháp"
+  },
+  {
+   "file": "vqa_dataset/data/images/hoconrua/0006_wikimedi_3aa1957881.jpg",
+   "landmark_id": "hoconrua",
+   "reason": "Tượng đài ở quảng trường Joffre, Amiens, Pháp"
+  },
+  {
+   "file": "vqa_dataset/data/images/hoconrua/0007_wikimedi_e8600811ce.jpg",
+   "landmark_id": "hoconrua",
+   "reason": "Bùng binh quảng trường Joffre, Amiens, Pháp"
+  },
+  {
+   "file": "vqa_dataset/data/images/namthiennhattru/0003_wikimedi_fb522eda19.jpg",
+   "landmark_id": "namthiennhattru",
+   "reason": "Sơ đồ nghi thức tế Nam Giao 1929"
+  },
+  {
+   "file": "vqa_dataset/data/images/namthiennhattru/0004_wikimedi_57594791c2.jpg",
+   "landmark_id": "namthiennhattru",
+   "reason": "Sơ đồ đàn tế Nam Giao"
+  },
+  {
+   "file": "vqa_dataset/data/images/namthiennhattru/0005_wikimedi_e34e70ff69.jpg",
+   "landmark_id": "namthiennhattru",
+   "reason": "Tờ chương trình lễ tế Nam Giao 1936"
+  },
+  {
+   "file": "vqa_dataset/data/images/congvienthuthiem/0001_wikimedi_488c7f34d0.jpg",
+   "landmark_id": "congvienthuthiem",
+   "reason": "Toàn cảnh Landmark 81 từ sông, không thấy công viên"
+  },
+  {
+   "file": "vqa_dataset/data/images/khachsancaravelle/0001_commcat_e46224f9a0.jpg",
+   "landmark_id": "khachsancaravelle",
+   "reason": "HAI ĐỊA DANH (27/11): Sheraton chiếm phần lớn ảnh, Caravelle bên cạnh"
+  },
+  {
+   "file": "vqa_dataset/data/images/nhahat/0033_commcat_d0ce4e01bc.jpg",
+   "landmark_id": "nhahat",
+   "reason": "HAI ĐỊA DANH (27/11): toà Caravelle chiếm phần lớn ảnh, Nhà hát bên trái"
+  },
+  {
+   "file": "vqa_dataset/data/images/chuabathienhau/0039_commcat_7c565f2cec.jpg",
+   "landmark_id": "chuabathienhau",
+   "reason": "MÂU THUẪN NHÃN (27/11): tiêu đề Nhị Phủ, danh mục Tuệ Thành (Thiên Hậu), mái đá xám giống Thiên Hậu"
+  },
+  {
+   "file": "vqa_dataset/data/images/hoiquanonlang/0028_commcat_800e47e00f.jpg",
+   "landmark_id": "hoiquanonlang",
+   "reason": "MÂU THUẪN NHÃN (27/11): tiêu đề Thiên Hậu, danh mục Quan Âm (Ôn Lăng); ảnh nội thất, không phân biệt được"
+  },
+  {
+   "file": "vqa_dataset/data/images/hoiquanonlang/0029_commcat_4b3487ca46.jpg",
+   "landmark_id": "hoiquanonlang",
+   "reason": "MÂU THUẪN NHÃN (27/11): tiêu đề Thiên Hậu, danh mục Quan Âm (Ôn Lăng); ảnh nội thất, không phân biệt được"
+  },
+  {
+   "file": "vqa_dataset/data/images/nhathochatam/0009_wikimedi_cffe5da764.jpg",
+   "landmark_id": "nhathochatam",
+   "reason": "SAI NHÃN (27/11): tiêu đề Commons ghi Cha Tam nhưng địa chỉ 'Ton That Tung, q1' là Nhà thờ Huyện Sỹ; ảnh là nhà thờ đá xám một tháp nhọn",
+   "relabeled_to": "vqa_dataset/data/images/nhathohuyensi/0022_wikimedi_cffe5da764.jpg"
+  },
+  {
+   "file": "vqa_dataset/data/images/nhathothuduc/0001_wikimedi_b6395fcffd.jpg",
+   "landmark_id": "nhathothuduc",
+   "reason": "SAI NHÃN (27/11): mô tả Commons 'Nhà thờ Giáo xứ Châu Bình ở phường Tam Phú'; mặt tiền trắng, cột cam, khác Nhà thờ Thủ Đức (Gothic xám, đường Võ Văn Ngân) trong 4 ảnh còn lại"
+  }
+ ]
 }

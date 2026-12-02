@@ -1,0 +1,1 @@
+artifacts/dinov2_ft/*.safetensors filter=lfs diff=lfs merge=lfs -text

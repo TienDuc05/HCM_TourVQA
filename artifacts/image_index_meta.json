@@ -126,6 +126,156 @@
     "split": "reference"
   },
   {
+    "landmark_id": "dinhdoclap",
+    "landmark": "Dinh Độc Lập",
+    "file": "vqa_dataset/data/images/dinhdoclap/0039_commcat_e6e4846348.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "dinhdoclap",
+    "landmark": "Dinh Độc Lập",
+    "file": "vqa_dataset/data/images/dinhdoclap/0040_commcat_d9db104c46.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "dinhdoclap",
+    "landmark": "Dinh Độc Lập",
+    "file": "vqa_dataset/data/images/dinhdoclap/0041_commcat_4164205d5e.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "dinhdoclap",
+    "landmark": "Dinh Độc Lập",
+    "file": "vqa_dataset/data/images/dinhdoclap/0042_commcat_627ae89729.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "dinhdoclap",
+    "landmark": "Dinh Độc Lập",
+    "file": "vqa_dataset/data/images/dinhdoclap/0043_commcat_83c56965d5.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "dinhdoclap",
+    "landmark": "Dinh Độc Lập",
+    "file": "vqa_dataset/data/images/dinhdoclap/0044_commcat_f30b7ee681.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "dinhdoclap",
+    "landmark": "Dinh Độc Lập",
+    "file": "vqa_dataset/data/images/dinhdoclap/0045_commcat_10f1d1264c.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "dinhdoclap",
+    "landmark": "Dinh Độc Lập",
+    "file": "vqa_dataset/data/images/dinhdoclap/0046_commcat_98452adf59.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "dinhdoclap",
+    "landmark": "Dinh Độc Lập",
+    "file": "vqa_dataset/data/images/dinhdoclap/0047_commcat_d2d514eb5f.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "dinhdoclap",
+    "landmark": "Dinh Độc Lập",
+    "file": "vqa_dataset/data/images/dinhdoclap/0048_commcat_0e57c5cc0d.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "dinhdoclap",
+    "landmark": "Dinh Độc Lập",
+    "file": "vqa_dataset/data/images/dinhdoclap/0049_commcat_49f2f3b03b.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "dinhdoclap",
+    "landmark": "Dinh Độc Lập",
+    "file": "vqa_dataset/data/images/dinhdoclap/0050_commcat_939b138fa4.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "dinhdoclap",
+    "landmark": "Dinh Độc Lập",
+    "file": "vqa_dataset/data/images/dinhdoclap/0051_commcat_46f55aee1f.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "dinhdoclap",
+    "landmark": "Dinh Độc Lập",
+    "file": "vqa_dataset/data/images/dinhdoclap/0052_commcat_6f0a26dea4.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "dinhdoclap",
+    "landmark": "Dinh Độc Lập",
+    "file": "vqa_dataset/data/images/dinhdoclap/0053_commcat_34f3afe4cc.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "dinhdoclap",
+    "landmark": "Dinh Độc Lập",
+    "file": "vqa_dataset/data/images/dinhdoclap/0054_commcat_0f289ae22a.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "dinhdoclap",
+    "landmark": "Dinh Độc Lập",
+    "file": "vqa_dataset/data/images/dinhdoclap/0055_commcat_06840facf6.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "dinhdoclap",
+    "landmark": "Dinh Độc Lập",
+    "file": "vqa_dataset/data/images/dinhdoclap/0056_commcat_fdb7ec3cc1.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "dinhdoclap",
+    "landmark": "Dinh Độc Lập",
+    "file": "vqa_dataset/data/images/dinhdoclap/0057_commcat_45aa08714b.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "dinhdoclap",
+    "landmark": "Dinh Độc Lập",
+    "file": "vqa_dataset/data/images/dinhdoclap/0058_commcat_8e0d5638eb.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "dinhdoclap",
+    "landmark": "Dinh Độc Lập",
+    "file": "vqa_dataset/data/images/dinhdoclap/0059_commcat_6e38a93002.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "dinhdoclap",
+    "landmark": "Dinh Độc Lập",
+    "file": "vqa_dataset/data/images/dinhdoclap/0060_commcat_d578181a9c.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "dinhdoclap",
+    "landmark": "Dinh Độc Lập",
+    "file": "vqa_dataset/data/images/dinhdoclap/0061_commcat_732b845128.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "dinhdoclap",
+    "landmark": "Dinh Độc Lập",
+    "file": "vqa_dataset/data/images/dinhdoclap/0062_commcat_21b0baa9c8.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "dinhdoclap",
+    "landmark": "Dinh Độc Lập",
+    "file": "vqa_dataset/data/images/dinhdoclap/0063_commcat_96f7a03dd8.jpg",
+    "split": "reference"
+  },
+  {
     "landmark_id": "nhatho",
     "landmark": "Nhà thờ Đức Bà Sài Gòn",
     "file": "vqa_dataset/data/images/nhatho/0004_wikimedi_fb3f15b5f6.jpg",
@@ -249,6 +399,144 @@
     "landmark_id": "nhatho",
     "landmark": "Nhà thờ Đức Bà Sài Gòn",
     "file": "vqa_dataset/data/images/nhatho/0033_commcat_d2eceedb73.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "nhatho",
+    "landmark": "Nhà thờ Đức Bà Sài Gòn",
+    "file": "vqa_dataset/data/images/nhatho/0034_commcat_6ff19a9f65.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "nhatho",
+    "landmark": "Nhà thờ Đức Bà Sài Gòn",
+    "file": "vqa_dataset/data/images/nhatho/0035_commcat_89a7322915.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "nhatho",
+    "landmark": "Nhà thờ Đức Bà Sài Gòn",
+    "file": "vqa_dataset/data/images/nhatho/0036_commcat_e767131e66.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "nhatho",
+    "landmark": "Nhà thờ Đức Bà Sài Gòn",
+    "file": "vqa_dataset/data/images/nhatho/0037_commcat_f317503f92.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "nhatho",
+    "landmark": "Nhà thờ Đức Bà Sài Gòn",
+    "file": "vqa_dataset/data/images/nhatho/0038_commcat_eea9794616.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "nhatho",
+    "landmark": "Nhà thờ Đức Bà Sài Gòn",
+    "file": "vqa_dataset/data/images/nhatho/0039_commcat_b6c29a0293.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "nhatho",
+    "landmark": "Nhà thờ Đức Bà Sài Gòn",
+    "file": "vqa_dataset/data/images/nhatho/0040_commcat_729c517144.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "nhatho",
+    "landmark": "Nhà thờ Đức Bà Sài Gòn",
+    "file": "vqa_dataset/data/images/nhatho/0041_commcat_bdaba940d2.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "nhatho",
+    "landmark": "Nhà thờ Đức Bà Sài Gòn",
+    "file": "vqa_dataset/data/images/nhatho/0042_commcat_d048bf1d6c.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "nhatho",
+    "landmark": "Nhà thờ Đức Bà Sài Gòn",
+    "file": "vqa_dataset/data/images/nhatho/0043_commcat_18d0d04d2c.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "nhatho",
+    "landmark": "Nhà thờ Đức Bà Sài Gòn",
+    "file": "vqa_dataset/data/images/nhatho/0044_commcat_d193c28c2d.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "nhatho",
+    "landmark": "Nhà thờ Đức Bà Sài Gòn",
+    "file": "vqa_dataset/data/images/nhatho/0045_commcat_1cb38852b6.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "nhatho",
+    "landmark": "Nhà thờ Đức Bà Sài Gòn",
+    "file": "vqa_dataset/data/images/nhatho/0046_commcat_6b536a815f.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "nhatho",
+    "landmark": "Nhà thờ Đức Bà Sài Gòn",
+    "file": "vqa_dataset/data/images/nhatho/0047_commcat_6df5e67a9f.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "nhatho",
+    "landmark": "Nhà thờ Đức Bà Sài Gòn",
+    "file": "vqa_dataset/data/images/nhatho/0048_commcat_16c18a9984.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "nhatho",
+    "landmark": "Nhà thờ Đức Bà Sài Gòn",
+    "file": "vqa_dataset/data/images/nhatho/0049_commcat_3f7fe8ef08.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "nhatho",
+    "landmark": "Nhà thờ Đức Bà Sài Gòn",
+    "file": "vqa_dataset/data/images/nhatho/0050_commcat_fa252075cd.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "nhatho",
+    "landmark": "Nhà thờ Đức Bà Sài Gòn",
+    "file": "vqa_dataset/data/images/nhatho/0051_commcat_2e83284616.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "nhatho",
+    "landmark": "Nhà thờ Đức Bà Sài Gòn",
+    "file": "vqa_dataset/data/images/nhatho/0052_commcat_c298a5be68.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "nhatho",
+    "landmark": "Nhà thờ Đức Bà Sài Gòn",
+    "file": "vqa_dataset/data/images/nhatho/0053_commcat_e9df64ab69.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "nhatho",
+    "landmark": "Nhà thờ Đức Bà Sài Gòn",
+    "file": "vqa_dataset/data/images/nhatho/0054_commcat_8430347f80.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "nhatho",
+    "landmark": "Nhà thờ Đức Bà Sài Gòn",
+    "file": "vqa_dataset/data/images/nhatho/0055_commcat_d5e641e4a6.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "nhatho",
+    "landmark": "Nhà thờ Đức Bà Sài Gòn",
+    "file": "vqa_dataset/data/images/nhatho/0056_commcat_84121e605d.jpg",
     "split": "reference"
   },
   {
@@ -378,6 +666,156 @@
     "split": "reference"
   },
   {
+    "landmark_id": "buudien",
+    "landmark": "Bưu điện trung tâm Sài Gòn",
+    "file": "vqa_dataset/data/images/buudien/0036_commcat_da1d945b80.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "buudien",
+    "landmark": "Bưu điện trung tâm Sài Gòn",
+    "file": "vqa_dataset/data/images/buudien/0037_commcat_aa3da0c29c.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "buudien",
+    "landmark": "Bưu điện trung tâm Sài Gòn",
+    "file": "vqa_dataset/data/images/buudien/0038_commcat_a40112317e.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "buudien",
+    "landmark": "Bưu điện trung tâm Sài Gòn",
+    "file": "vqa_dataset/data/images/buudien/0039_commcat_8129bc0115.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "buudien",
+    "landmark": "Bưu điện trung tâm Sài Gòn",
+    "file": "vqa_dataset/data/images/buudien/0040_commcat_7597f71427.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "buudien",
+    "landmark": "Bưu điện trung tâm Sài Gòn",
+    "file": "vqa_dataset/data/images/buudien/0041_commcat_574d3d54fb.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "buudien",
+    "landmark": "Bưu điện trung tâm Sài Gòn",
+    "file": "vqa_dataset/data/images/buudien/0042_commcat_3298f10849.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "buudien",
+    "landmark": "Bưu điện trung tâm Sài Gòn",
+    "file": "vqa_dataset/data/images/buudien/0043_commcat_67527bb2b3.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "buudien",
+    "landmark": "Bưu điện trung tâm Sài Gòn",
+    "file": "vqa_dataset/data/images/buudien/0044_commcat_aad403e28d.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "buudien",
+    "landmark": "Bưu điện trung tâm Sài Gòn",
+    "file": "vqa_dataset/data/images/buudien/0045_commcat_eaf1eb4e60.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "buudien",
+    "landmark": "Bưu điện trung tâm Sài Gòn",
+    "file": "vqa_dataset/data/images/buudien/0046_commcat_bd1c7a6b4d.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "buudien",
+    "landmark": "Bưu điện trung tâm Sài Gòn",
+    "file": "vqa_dataset/data/images/buudien/0047_commcat_3207807eb1.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "buudien",
+    "landmark": "Bưu điện trung tâm Sài Gòn",
+    "file": "vqa_dataset/data/images/buudien/0048_commcat_5c15195dd0.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "buudien",
+    "landmark": "Bưu điện trung tâm Sài Gòn",
+    "file": "vqa_dataset/data/images/buudien/0049_commcat_d04c84f2fc.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "buudien",
+    "landmark": "Bưu điện trung tâm Sài Gòn",
+    "file": "vqa_dataset/data/images/buudien/0050_commcat_ff144d785a.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "buudien",
+    "landmark": "Bưu điện trung tâm Sài Gòn",
+    "file": "vqa_dataset/data/images/buudien/0051_commcat_f3c5137d7f.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "buudien",
+    "landmark": "Bưu điện trung tâm Sài Gòn",
+    "file": "vqa_dataset/data/images/buudien/0052_commcat_1f7c3338e1.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "buudien",
+    "landmark": "Bưu điện trung tâm Sài Gòn",
+    "file": "vqa_dataset/data/images/buudien/0053_commcat_f37fed228a.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "buudien",
+    "landmark": "Bưu điện trung tâm Sài Gòn",
+    "file": "vqa_dataset/data/images/buudien/0054_commcat_65d4f9272e.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "buudien",
+    "landmark": "Bưu điện trung tâm Sài Gòn",
+    "file": "vqa_dataset/data/images/buudien/0055_commcat_db7c7f8858.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "buudien",
+    "landmark": "Bưu điện trung tâm Sài Gòn",
+    "file": "vqa_dataset/data/images/buudien/0056_commcat_5d8e33b59d.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "buudien",
+    "landmark": "Bưu điện trung tâm Sài Gòn",
+    "file": "vqa_dataset/data/images/buudien/0057_commcat_765d5fdc81.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "buudien",
+    "landmark": "Bưu điện trung tâm Sài Gòn",
+    "file": "vqa_dataset/data/images/buudien/0058_commcat_71222c5c7c.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "buudien",
+    "landmark": "Bưu điện trung tâm Sài Gòn",
+    "file": "vqa_dataset/data/images/buudien/0059_commcat_e15fa33d22.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "buudien",
+    "landmark": "Bưu điện trung tâm Sài Gòn",
+    "file": "vqa_dataset/data/images/buudien/0060_commcat_c415ee04d8.jpg",
+    "split": "reference"
+  },
+  {
     "landmark_id": "chobenthanh",
     "landmark": "Chợ Bến Thành",
     "file": "vqa_dataset/data/images/chobenthanh/0001_wikimedi_19a7a0a54c.jpg",
@@ -504,6 +942,144 @@
     "split": "reference"
   },
   {
+    "landmark_id": "chobenthanh",
+    "landmark": "Chợ Bến Thành",
+    "file": "vqa_dataset/data/images/chobenthanh/0037_commcat_5b50f6fded.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "chobenthanh",
+    "landmark": "Chợ Bến Thành",
+    "file": "vqa_dataset/data/images/chobenthanh/0038_commcat_d4000d4136.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "chobenthanh",
+    "landmark": "Chợ Bến Thành",
+    "file": "vqa_dataset/data/images/chobenthanh/0039_commcat_38a2b591db.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "chobenthanh",
+    "landmark": "Chợ Bến Thành",
+    "file": "vqa_dataset/data/images/chobenthanh/0040_commcat_ddc24d8917.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "chobenthanh",
+    "landmark": "Chợ Bến Thành",
+    "file": "vqa_dataset/data/images/chobenthanh/0041_commcat_f34799c9c9.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "chobenthanh",
+    "landmark": "Chợ Bến Thành",
+    "file": "vqa_dataset/data/images/chobenthanh/0042_commcat_aa309a2b13.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "chobenthanh",
+    "landmark": "Chợ Bến Thành",
+    "file": "vqa_dataset/data/images/chobenthanh/0043_commcat_abf1ee2e18.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "chobenthanh",
+    "landmark": "Chợ Bến Thành",
+    "file": "vqa_dataset/data/images/chobenthanh/0044_commcat_d05ae92e13.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "chobenthanh",
+    "landmark": "Chợ Bến Thành",
+    "file": "vqa_dataset/data/images/chobenthanh/0045_commcat_730fb04e60.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "chobenthanh",
+    "landmark": "Chợ Bến Thành",
+    "file": "vqa_dataset/data/images/chobenthanh/0046_commcat_0bb30f2d7c.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "chobenthanh",
+    "landmark": "Chợ Bến Thành",
+    "file": "vqa_dataset/data/images/chobenthanh/0047_commcat_3f536f6d5f.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "chobenthanh",
+    "landmark": "Chợ Bến Thành",
+    "file": "vqa_dataset/data/images/chobenthanh/0048_commcat_a8ce6845d0.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "chobenthanh",
+    "landmark": "Chợ Bến Thành",
+    "file": "vqa_dataset/data/images/chobenthanh/0049_commcat_7164d28e64.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "chobenthanh",
+    "landmark": "Chợ Bến Thành",
+    "file": "vqa_dataset/data/images/chobenthanh/0050_commcat_80fbfad891.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "chobenthanh",
+    "landmark": "Chợ Bến Thành",
+    "file": "vqa_dataset/data/images/chobenthanh/0051_commcat_3778370b04.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "chobenthanh",
+    "landmark": "Chợ Bến Thành",
+    "file": "vqa_dataset/data/images/chobenthanh/0052_commcat_02d77a6a34.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "chobenthanh",
+    "landmark": "Chợ Bến Thành",
+    "file": "vqa_dataset/data/images/chobenthanh/0053_commcat_d17873a3eb.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "chobenthanh",
+    "landmark": "Chợ Bến Thành",
+    "file": "vqa_dataset/data/images/chobenthanh/0054_commcat_87d2737335.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "chobenthanh",
+    "landmark": "Chợ Bến Thành",
+    "file": "vqa_dataset/data/images/chobenthanh/0055_commcat_59130be778.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "chobenthanh",
+    "landmark": "Chợ Bến Thành",
+    "file": "vqa_dataset/data/images/chobenthanh/0056_commcat_f935e529cf.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "chobenthanh",
+    "landmark": "Chợ Bến Thành",
+    "file": "vqa_dataset/data/images/chobenthanh/0057_commcat_61d0112a4e.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "chobenthanh",
+    "landmark": "Chợ Bến Thành",
+    "file": "vqa_dataset/data/images/chobenthanh/0058_commcat_3d771deba6.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "chobenthanh",
+    "landmark": "Chợ Bến Thành",
+    "file": "vqa_dataset/data/images/chobenthanh/0059_commcat_5b233d9b91.jpg",
+    "split": "reference"
+  },
+  {
     "landmark_id": "nguyenhue",
     "landmark": "Phố đi bộ Nguyễn Huệ",
     "file": "vqa_dataset/data/images/nguyenhue/0001_wikimedi_328f0032bf.jpg",
@@ -597,6 +1173,132 @@
     "landmark_id": "nguyenhue",
     "landmark": "Phố đi bộ Nguyễn Huệ",
     "file": "vqa_dataset/data/images/nguyenhue/0025_commcat_d844c0b532.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "nguyenhue",
+    "landmark": "Phố đi bộ Nguyễn Huệ",
+    "file": "vqa_dataset/data/images/nguyenhue/0027_commcat_05db79fde3.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "nguyenhue",
+    "landmark": "Phố đi bộ Nguyễn Huệ",
+    "file": "vqa_dataset/data/images/nguyenhue/0028_commcat_2310e7f8ad.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "nguyenhue",
+    "landmark": "Phố đi bộ Nguyễn Huệ",
+    "file": "vqa_dataset/data/images/nguyenhue/0029_commcat_46b2becb53.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "nguyenhue",
+    "landmark": "Phố đi bộ Nguyễn Huệ",
+    "file": "vqa_dataset/data/images/nguyenhue/0030_commcat_0146a5d6da.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "nguyenhue",
+    "landmark": "Phố đi bộ Nguyễn Huệ",
+    "file": "vqa_dataset/data/images/nguyenhue/0031_commcat_f366a762b6.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "nguyenhue",
+    "landmark": "Phố đi bộ Nguyễn Huệ",
+    "file": "vqa_dataset/data/images/nguyenhue/0032_commcat_61ebd252e7.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "nguyenhue",
+    "landmark": "Phố đi bộ Nguyễn Huệ",
+    "file": "vqa_dataset/data/images/nguyenhue/0033_commcat_79919243dc.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "nguyenhue",
+    "landmark": "Phố đi bộ Nguyễn Huệ",
+    "file": "vqa_dataset/data/images/nguyenhue/0035_commcat_15b6f2aa3b.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "nguyenhue",
+    "landmark": "Phố đi bộ Nguyễn Huệ",
+    "file": "vqa_dataset/data/images/nguyenhue/0036_commcat_42a7831840.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "nguyenhue",
+    "landmark": "Phố đi bộ Nguyễn Huệ",
+    "file": "vqa_dataset/data/images/nguyenhue/0037_commcat_20bc1d9402.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "nguyenhue",
+    "landmark": "Phố đi bộ Nguyễn Huệ",
+    "file": "vqa_dataset/data/images/nguyenhue/0038_commcat_42d92786b2.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "nguyenhue",
+    "landmark": "Phố đi bộ Nguyễn Huệ",
+    "file": "vqa_dataset/data/images/nguyenhue/0039_commcat_495d061b23.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "nguyenhue",
+    "landmark": "Phố đi bộ Nguyễn Huệ",
+    "file": "vqa_dataset/data/images/nguyenhue/0040_commcat_546fe73c64.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "nguyenhue",
+    "landmark": "Phố đi bộ Nguyễn Huệ",
+    "file": "vqa_dataset/data/images/nguyenhue/0041_commcat_80ec154119.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "nguyenhue",
+    "landmark": "Phố đi bộ Nguyễn Huệ",
+    "file": "vqa_dataset/data/images/nguyenhue/0042_commcat_e2bc59896d.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "nguyenhue",
+    "landmark": "Phố đi bộ Nguyễn Huệ",
+    "file": "vqa_dataset/data/images/nguyenhue/0043_commcat_626a224375.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "nguyenhue",
+    "landmark": "Phố đi bộ Nguyễn Huệ",
+    "file": "vqa_dataset/data/images/nguyenhue/0044_commcat_d5d469a259.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "nguyenhue",
+    "landmark": "Phố đi bộ Nguyễn Huệ",
+    "file": "vqa_dataset/data/images/nguyenhue/0045_commcat_76977d3454.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "nguyenhue",
+    "landmark": "Phố đi bộ Nguyễn Huệ",
+    "file": "vqa_dataset/data/images/nguyenhue/0046_commcat_3e05135717.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "nguyenhue",
+    "landmark": "Phố đi bộ Nguyễn Huệ",
+    "file": "vqa_dataset/data/images/nguyenhue/0047_commcat_344e19fca6.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "nguyenhue",
+    "landmark": "Phố đi bộ Nguyễn Huệ",
+    "file": "vqa_dataset/data/images/nguyenhue/0048_commcat_80dc147b8a.jpg",
     "split": "reference"
   },
   {
@@ -723,6 +1425,144 @@
     "landmark_id": "nhahat",
     "landmark": "Nhà hát Thành phố Hồ Chí Minh",
     "file": "vqa_dataset/data/images/nhahat/0030_commcat_8ed2cd6430.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "nhahat",
+    "landmark": "Nhà hát Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/nhahat/0032_commcat_57cba49b25.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "nhahat",
+    "landmark": "Nhà hát Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/nhahat/0034_commcat_93358c1c53.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "nhahat",
+    "landmark": "Nhà hát Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/nhahat/0035_commcat_92c8aa7794.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "nhahat",
+    "landmark": "Nhà hát Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/nhahat/0036_commcat_0f92f8fad1.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "nhahat",
+    "landmark": "Nhà hát Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/nhahat/0037_commcat_d62e2812ef.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "nhahat",
+    "landmark": "Nhà hát Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/nhahat/0038_commcat_cdccb1e821.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "nhahat",
+    "landmark": "Nhà hát Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/nhahat/0039_commcat_7a0ac7070a.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "nhahat",
+    "landmark": "Nhà hát Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/nhahat/0040_commcat_25ca87cb26.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "nhahat",
+    "landmark": "Nhà hát Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/nhahat/0041_commcat_95031c7191.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "nhahat",
+    "landmark": "Nhà hát Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/nhahat/0042_commcat_007554fd2f.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "nhahat",
+    "landmark": "Nhà hát Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/nhahat/0043_commcat_5556d32d95.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "nhahat",
+    "landmark": "Nhà hát Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/nhahat/0044_commcat_b56d2811d3.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "nhahat",
+    "landmark": "Nhà hát Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/nhahat/0045_commcat_ba9993f7cd.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "nhahat",
+    "landmark": "Nhà hát Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/nhahat/0046_commcat_859a7b7129.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "nhahat",
+    "landmark": "Nhà hát Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/nhahat/0047_commcat_91e3bb0556.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "nhahat",
+    "landmark": "Nhà hát Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/nhahat/0048_commcat_2a0ed9fd38.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "nhahat",
+    "landmark": "Nhà hát Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/nhahat/0049_commcat_4fcdd0fe9e.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "nhahat",
+    "landmark": "Nhà hát Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/nhahat/0050_commcat_7e4aa8c821.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "nhahat",
+    "landmark": "Nhà hát Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/nhahat/0051_commcat_632466df71.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "nhahat",
+    "landmark": "Nhà hát Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/nhahat/0052_commcat_12fd9a872b.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "nhahat",
+    "landmark": "Nhà hát Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/nhahat/0053_commcat_c56b74bc33.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "nhahat",
+    "landmark": "Nhà hát Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/nhahat/0054_commcat_94996d6f2e.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "nhahat",
+    "landmark": "Nhà hát Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/nhahat/0055_commcat_8e51b333e4.jpg",
     "split": "reference"
   },
   {
@@ -888,6 +1728,132 @@
     "split": "reference"
   },
   {
+    "landmark_id": "baotangchungtich",
+    "landmark": "Bảo tàng Chứng tích Chiến tranh",
+    "file": "vqa_dataset/data/images/baotangchungtich/0027_commcat_8768676178.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "baotangchungtich",
+    "landmark": "Bảo tàng Chứng tích Chiến tranh",
+    "file": "vqa_dataset/data/images/baotangchungtich/0028_commcat_14c24d78a1.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "baotangchungtich",
+    "landmark": "Bảo tàng Chứng tích Chiến tranh",
+    "file": "vqa_dataset/data/images/baotangchungtich/0029_commcat_94eb05824b.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "baotangchungtich",
+    "landmark": "Bảo tàng Chứng tích Chiến tranh",
+    "file": "vqa_dataset/data/images/baotangchungtich/0030_commcat_6d34cf5b6c.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "baotangchungtich",
+    "landmark": "Bảo tàng Chứng tích Chiến tranh",
+    "file": "vqa_dataset/data/images/baotangchungtich/0031_commcat_fb45c7dd2b.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "baotangchungtich",
+    "landmark": "Bảo tàng Chứng tích Chiến tranh",
+    "file": "vqa_dataset/data/images/baotangchungtich/0032_commcat_2d1b939ca0.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "baotangchungtich",
+    "landmark": "Bảo tàng Chứng tích Chiến tranh",
+    "file": "vqa_dataset/data/images/baotangchungtich/0033_commcat_1437455fee.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "baotangchungtich",
+    "landmark": "Bảo tàng Chứng tích Chiến tranh",
+    "file": "vqa_dataset/data/images/baotangchungtich/0034_commcat_9286e47028.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "baotangchungtich",
+    "landmark": "Bảo tàng Chứng tích Chiến tranh",
+    "file": "vqa_dataset/data/images/baotangchungtich/0035_commcat_9dea3d7241.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "baotangchungtich",
+    "landmark": "Bảo tàng Chứng tích Chiến tranh",
+    "file": "vqa_dataset/data/images/baotangchungtich/0036_commcat_f29131f679.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "baotangchungtich",
+    "landmark": "Bảo tàng Chứng tích Chiến tranh",
+    "file": "vqa_dataset/data/images/baotangchungtich/0037_commcat_c171e50733.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "baotangchungtich",
+    "landmark": "Bảo tàng Chứng tích Chiến tranh",
+    "file": "vqa_dataset/data/images/baotangchungtich/0038_commcat_f768366cca.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "baotangchungtich",
+    "landmark": "Bảo tàng Chứng tích Chiến tranh",
+    "file": "vqa_dataset/data/images/baotangchungtich/0039_commcat_3009ee2a96.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "baotangchungtich",
+    "landmark": "Bảo tàng Chứng tích Chiến tranh",
+    "file": "vqa_dataset/data/images/baotangchungtich/0040_commcat_25d4f5447c.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "baotangchungtich",
+    "landmark": "Bảo tàng Chứng tích Chiến tranh",
+    "file": "vqa_dataset/data/images/baotangchungtich/0041_commcat_d6e2f3fb04.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "baotangchungtich",
+    "landmark": "Bảo tàng Chứng tích Chiến tranh",
+    "file": "vqa_dataset/data/images/baotangchungtich/0042_commcat_37245edecf.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "baotangchungtich",
+    "landmark": "Bảo tàng Chứng tích Chiến tranh",
+    "file": "vqa_dataset/data/images/baotangchungtich/0043_commcat_c435c55da6.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "baotangchungtich",
+    "landmark": "Bảo tàng Chứng tích Chiến tranh",
+    "file": "vqa_dataset/data/images/baotangchungtich/0044_commcat_fc25124a28.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "baotangchungtich",
+    "landmark": "Bảo tàng Chứng tích Chiến tranh",
+    "file": "vqa_dataset/data/images/baotangchungtich/0045_commcat_fc4ccb04d8.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "baotangchungtich",
+    "landmark": "Bảo tàng Chứng tích Chiến tranh",
+    "file": "vqa_dataset/data/images/baotangchungtich/0046_commcat_e06496d201.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "baotangchungtich",
+    "landmark": "Bảo tàng Chứng tích Chiến tranh",
+    "file": "vqa_dataset/data/images/baotangchungtich/0047_commcat_d4bea8120d.jpg",
+    "split": "reference"
+  },
+  {
     "landmark_id": "landmark81",
     "landmark": "Landmark 81",
     "file": "vqa_dataset/data/images/landmark81/0004_wikimedi_57f1955d29.jpg",
@@ -999,6 +1965,96 @@
     "landmark_id": "landmark81",
     "landmark": "Landmark 81",
     "file": "vqa_dataset/data/images/landmark81/0027_commcat_9d2677cd32.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "landmark81",
+    "landmark": "Landmark 81",
+    "file": "vqa_dataset/data/images/landmark81/0028_commcat_d6758b4e48.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "landmark81",
+    "landmark": "Landmark 81",
+    "file": "vqa_dataset/data/images/landmark81/0029_commcat_fe2be44a50.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "landmark81",
+    "landmark": "Landmark 81",
+    "file": "vqa_dataset/data/images/landmark81/0030_commcat_2072970f5b.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "landmark81",
+    "landmark": "Landmark 81",
+    "file": "vqa_dataset/data/images/landmark81/0031_commcat_c86f9f1566.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "landmark81",
+    "landmark": "Landmark 81",
+    "file": "vqa_dataset/data/images/landmark81/0032_commcat_ffc0c3054e.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "landmark81",
+    "landmark": "Landmark 81",
+    "file": "vqa_dataset/data/images/landmark81/0033_commcat_20b50a4936.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "landmark81",
+    "landmark": "Landmark 81",
+    "file": "vqa_dataset/data/images/landmark81/0034_commcat_32d90fd542.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "landmark81",
+    "landmark": "Landmark 81",
+    "file": "vqa_dataset/data/images/landmark81/0035_commcat_40e8a7126b.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "landmark81",
+    "landmark": "Landmark 81",
+    "file": "vqa_dataset/data/images/landmark81/0036_commcat_744a8ffd50.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "landmark81",
+    "landmark": "Landmark 81",
+    "file": "vqa_dataset/data/images/landmark81/0037_commcat_c790b7a880.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "landmark81",
+    "landmark": "Landmark 81",
+    "file": "vqa_dataset/data/images/landmark81/0038_commcat_25d5e3e428.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "landmark81",
+    "landmark": "Landmark 81",
+    "file": "vqa_dataset/data/images/landmark81/0039_commcat_001b4e9379.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "landmark81",
+    "landmark": "Landmark 81",
+    "file": "vqa_dataset/data/images/landmark81/0040_commcat_e64a689ae3.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "landmark81",
+    "landmark": "Landmark 81",
+    "file": "vqa_dataset/data/images/landmark81/0041_commcat_cf3760b7d2.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "landmark81",
+    "landmark": "Landmark 81",
+    "file": "vqa_dataset/data/images/landmark81/0042_commcat_42e76d6e9c.jpg",
     "split": "reference"
   },
   {
@@ -1119,6 +2175,156 @@
     "landmark_id": "bitexco",
     "landmark": "Bitexco Financial Tower",
     "file": "vqa_dataset/data/images/bitexco/0030_commcat_57457c5cff.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "bitexco",
+    "landmark": "Bitexco Financial Tower",
+    "file": "vqa_dataset/data/images/bitexco/0031_commcat_e12109fc3b.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "bitexco",
+    "landmark": "Bitexco Financial Tower",
+    "file": "vqa_dataset/data/images/bitexco/0033_commcat_7545ac0957.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "bitexco",
+    "landmark": "Bitexco Financial Tower",
+    "file": "vqa_dataset/data/images/bitexco/0034_commcat_a04e8ef247.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "bitexco",
+    "landmark": "Bitexco Financial Tower",
+    "file": "vqa_dataset/data/images/bitexco/0035_commcat_37bb43b45a.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "bitexco",
+    "landmark": "Bitexco Financial Tower",
+    "file": "vqa_dataset/data/images/bitexco/0036_commcat_45ae774d58.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "bitexco",
+    "landmark": "Bitexco Financial Tower",
+    "file": "vqa_dataset/data/images/bitexco/0037_commcat_306cd8593f.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "bitexco",
+    "landmark": "Bitexco Financial Tower",
+    "file": "vqa_dataset/data/images/bitexco/0038_commcat_81f8d6a06d.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "bitexco",
+    "landmark": "Bitexco Financial Tower",
+    "file": "vqa_dataset/data/images/bitexco/0039_commcat_ea4024730f.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "bitexco",
+    "landmark": "Bitexco Financial Tower",
+    "file": "vqa_dataset/data/images/bitexco/0040_commcat_c443aa6843.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "bitexco",
+    "landmark": "Bitexco Financial Tower",
+    "file": "vqa_dataset/data/images/bitexco/0041_commcat_fcabae3b72.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "bitexco",
+    "landmark": "Bitexco Financial Tower",
+    "file": "vqa_dataset/data/images/bitexco/0042_commcat_97959e1021.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "bitexco",
+    "landmark": "Bitexco Financial Tower",
+    "file": "vqa_dataset/data/images/bitexco/0043_commcat_34fba01f85.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "bitexco",
+    "landmark": "Bitexco Financial Tower",
+    "file": "vqa_dataset/data/images/bitexco/0044_commcat_7074ce1c42.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "bitexco",
+    "landmark": "Bitexco Financial Tower",
+    "file": "vqa_dataset/data/images/bitexco/0045_commcat_343375d634.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "bitexco",
+    "landmark": "Bitexco Financial Tower",
+    "file": "vqa_dataset/data/images/bitexco/0046_commcat_51dba8f8d0.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "bitexco",
+    "landmark": "Bitexco Financial Tower",
+    "file": "vqa_dataset/data/images/bitexco/0047_commcat_3d99ce87f7.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "bitexco",
+    "landmark": "Bitexco Financial Tower",
+    "file": "vqa_dataset/data/images/bitexco/0048_commcat_74e8686f57.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "bitexco",
+    "landmark": "Bitexco Financial Tower",
+    "file": "vqa_dataset/data/images/bitexco/0049_commcat_91f3a43b93.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "bitexco",
+    "landmark": "Bitexco Financial Tower",
+    "file": "vqa_dataset/data/images/bitexco/0051_commcat_ab80c80cd2.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "bitexco",
+    "landmark": "Bitexco Financial Tower",
+    "file": "vqa_dataset/data/images/bitexco/0052_commcat_d2c3246a70.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "bitexco",
+    "landmark": "Bitexco Financial Tower",
+    "file": "vqa_dataset/data/images/bitexco/0053_commcat_1f04b600c2.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "bitexco",
+    "landmark": "Bitexco Financial Tower",
+    "file": "vqa_dataset/data/images/bitexco/0054_commcat_aff49860dc.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "bitexco",
+    "landmark": "Bitexco Financial Tower",
+    "file": "vqa_dataset/data/images/bitexco/0055_commcat_cc7538dea1.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "bitexco",
+    "landmark": "Bitexco Financial Tower",
+    "file": "vqa_dataset/data/images/bitexco/0056_commcat_c819bd506f.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "bitexco",
+    "landmark": "Bitexco Financial Tower",
+    "file": "vqa_dataset/data/images/bitexco/0057_commcat_65516ba909.jpg",
     "split": "reference"
   },
   {
@@ -1314,6 +2520,72 @@
     "split": "reference"
   },
   {
+    "landmark_id": "chuabathienhau",
+    "landmark": "Chùa Bà Thiên Hậu",
+    "file": "vqa_dataset/data/images/chuabathienhau/0030_commcat_51a595944d.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "chuabathienhau",
+    "landmark": "Chùa Bà Thiên Hậu",
+    "file": "vqa_dataset/data/images/chuabathienhau/0031_commcat_0bfc3af132.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "chuabathienhau",
+    "landmark": "Chùa Bà Thiên Hậu",
+    "file": "vqa_dataset/data/images/chuabathienhau/0032_commcat_2017070bfe.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "chuabathienhau",
+    "landmark": "Chùa Bà Thiên Hậu",
+    "file": "vqa_dataset/data/images/chuabathienhau/0033_commcat_a8ebfb5738.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "chuabathienhau",
+    "landmark": "Chùa Bà Thiên Hậu",
+    "file": "vqa_dataset/data/images/chuabathienhau/0034_commcat_a47cf785be.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "chuabathienhau",
+    "landmark": "Chùa Bà Thiên Hậu",
+    "file": "vqa_dataset/data/images/chuabathienhau/0035_commcat_0f79401121.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "chuabathienhau",
+    "landmark": "Chùa Bà Thiên Hậu",
+    "file": "vqa_dataset/data/images/chuabathienhau/0036_commcat_d9314e60b8.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "chuabathienhau",
+    "landmark": "Chùa Bà Thiên Hậu",
+    "file": "vqa_dataset/data/images/chuabathienhau/0037_commcat_8415e752f9.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "chuabathienhau",
+    "landmark": "Chùa Bà Thiên Hậu",
+    "file": "vqa_dataset/data/images/chuabathienhau/0038_commcat_f6f83f0f80.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "chuabathienhau",
+    "landmark": "Chùa Bà Thiên Hậu",
+    "file": "vqa_dataset/data/images/chuabathienhau/0040_commcat_25d9aee98a.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "chuabathienhau",
+    "landmark": "Chùa Bà Thiên Hậu",
+    "file": "vqa_dataset/data/images/chuabathienhau/0041_commcat_157d0c51dc.jpg",
+    "split": "reference"
+  },
+  {
     "landmark_id": "thaocamvien",
     "landmark": "Thảo Cầm Viên Sài Gòn",
     "file": "vqa_dataset/data/images/thaocamvien/0011_commcat_4ed336a1a3.jpg",
@@ -1401,6 +2673,108 @@
     "landmark_id": "thaocamvien",
     "landmark": "Thảo Cầm Viên Sài Gòn",
     "file": "vqa_dataset/data/images/thaocamvien/0030_commcat_6c08f275f5.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "thaocamvien",
+    "landmark": "Thảo Cầm Viên Sài Gòn",
+    "file": "vqa_dataset/data/images/thaocamvien/0031_commcat_f0915ad766.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "thaocamvien",
+    "landmark": "Thảo Cầm Viên Sài Gòn",
+    "file": "vqa_dataset/data/images/thaocamvien/0032_commcat_25b810ce8e.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "thaocamvien",
+    "landmark": "Thảo Cầm Viên Sài Gòn",
+    "file": "vqa_dataset/data/images/thaocamvien/0033_commcat_0ec8acd0ed.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "thaocamvien",
+    "landmark": "Thảo Cầm Viên Sài Gòn",
+    "file": "vqa_dataset/data/images/thaocamvien/0034_commcat_b5027ee53a.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "thaocamvien",
+    "landmark": "Thảo Cầm Viên Sài Gòn",
+    "file": "vqa_dataset/data/images/thaocamvien/0035_commcat_4431551cf2.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "thaocamvien",
+    "landmark": "Thảo Cầm Viên Sài Gòn",
+    "file": "vqa_dataset/data/images/thaocamvien/0036_commcat_7eec893ab2.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "thaocamvien",
+    "landmark": "Thảo Cầm Viên Sài Gòn",
+    "file": "vqa_dataset/data/images/thaocamvien/0037_commcat_e352ae3bc7.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "thaocamvien",
+    "landmark": "Thảo Cầm Viên Sài Gòn",
+    "file": "vqa_dataset/data/images/thaocamvien/0038_commcat_3b70c6490f.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "thaocamvien",
+    "landmark": "Thảo Cầm Viên Sài Gòn",
+    "file": "vqa_dataset/data/images/thaocamvien/0039_commcat_43a565c126.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "thaocamvien",
+    "landmark": "Thảo Cầm Viên Sài Gòn",
+    "file": "vqa_dataset/data/images/thaocamvien/0040_commcat_b7515c33f5.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "thaocamvien",
+    "landmark": "Thảo Cầm Viên Sài Gòn",
+    "file": "vqa_dataset/data/images/thaocamvien/0041_commcat_ce3a9a2177.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "thaocamvien",
+    "landmark": "Thảo Cầm Viên Sài Gòn",
+    "file": "vqa_dataset/data/images/thaocamvien/0042_commcat_2607b82849.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "thaocamvien",
+    "landmark": "Thảo Cầm Viên Sài Gòn",
+    "file": "vqa_dataset/data/images/thaocamvien/0043_commcat_30f5a3e712.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "thaocamvien",
+    "landmark": "Thảo Cầm Viên Sài Gòn",
+    "file": "vqa_dataset/data/images/thaocamvien/0044_commcat_4bd4398ee0.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "thaocamvien",
+    "landmark": "Thảo Cầm Viên Sài Gòn",
+    "file": "vqa_dataset/data/images/thaocamvien/0045_commcat_3f718c2f9f.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "thaocamvien",
+    "landmark": "Thảo Cầm Viên Sài Gòn",
+    "file": "vqa_dataset/data/images/thaocamvien/0046_commcat_e93fbe945b.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "thaocamvien",
+    "landmark": "Thảo Cầm Viên Sài Gòn",
+    "file": "vqa_dataset/data/images/thaocamvien/0047_commcat_ada8f4ef1b.jpg",
     "split": "reference"
   },
   {
@@ -1524,6 +2898,174 @@
     "split": "reference"
   },
   {
+    "landmark_id": "diadaocuchi",
+    "landmark": "Địa đạo Củ Chi",
+    "file": "vqa_dataset/data/images/diadaocuchi/0031_commcat_f9c9c8a4a5.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "diadaocuchi",
+    "landmark": "Địa đạo Củ Chi",
+    "file": "vqa_dataset/data/images/diadaocuchi/0032_commcat_756876a38a.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "diadaocuchi",
+    "landmark": "Địa đạo Củ Chi",
+    "file": "vqa_dataset/data/images/diadaocuchi/0033_commcat_11af677bfc.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "diadaocuchi",
+    "landmark": "Địa đạo Củ Chi",
+    "file": "vqa_dataset/data/images/diadaocuchi/0034_commcat_fda031ce41.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "diadaocuchi",
+    "landmark": "Địa đạo Củ Chi",
+    "file": "vqa_dataset/data/images/diadaocuchi/0035_commcat_294363ce49.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "diadaocuchi",
+    "landmark": "Địa đạo Củ Chi",
+    "file": "vqa_dataset/data/images/diadaocuchi/0036_commcat_fb7f686f5b.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "diadaocuchi",
+    "landmark": "Địa đạo Củ Chi",
+    "file": "vqa_dataset/data/images/diadaocuchi/0037_commcat_95eec83314.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "diadaocuchi",
+    "landmark": "Địa đạo Củ Chi",
+    "file": "vqa_dataset/data/images/diadaocuchi/0038_commcat_15d3bb999a.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "diadaocuchi",
+    "landmark": "Địa đạo Củ Chi",
+    "file": "vqa_dataset/data/images/diadaocuchi/0039_commcat_32daf31669.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "diadaocuchi",
+    "landmark": "Địa đạo Củ Chi",
+    "file": "vqa_dataset/data/images/diadaocuchi/0040_commcat_34f7eb6d00.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "diadaocuchi",
+    "landmark": "Địa đạo Củ Chi",
+    "file": "vqa_dataset/data/images/diadaocuchi/0041_commcat_56ee2e8086.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "diadaocuchi",
+    "landmark": "Địa đạo Củ Chi",
+    "file": "vqa_dataset/data/images/diadaocuchi/0042_commcat_8e30cf81a6.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "diadaocuchi",
+    "landmark": "Địa đạo Củ Chi",
+    "file": "vqa_dataset/data/images/diadaocuchi/0043_commcat_bff8625864.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "diadaocuchi",
+    "landmark": "Địa đạo Củ Chi",
+    "file": "vqa_dataset/data/images/diadaocuchi/0044_commcat_5f601de867.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "diadaocuchi",
+    "landmark": "Địa đạo Củ Chi",
+    "file": "vqa_dataset/data/images/diadaocuchi/0045_commcat_661224a457.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "diadaocuchi",
+    "landmark": "Địa đạo Củ Chi",
+    "file": "vqa_dataset/data/images/diadaocuchi/0046_commcat_3fa7a242d6.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "diadaocuchi",
+    "landmark": "Địa đạo Củ Chi",
+    "file": "vqa_dataset/data/images/diadaocuchi/0047_commcat_df2f63688e.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "diadaocuchi",
+    "landmark": "Địa đạo Củ Chi",
+    "file": "vqa_dataset/data/images/diadaocuchi/0048_commcat_78f7e612b2.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "diadaocuchi",
+    "landmark": "Địa đạo Củ Chi",
+    "file": "vqa_dataset/data/images/diadaocuchi/0049_commcat_773fd0ad23.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "diadaocuchi",
+    "landmark": "Địa đạo Củ Chi",
+    "file": "vqa_dataset/data/images/diadaocuchi/0050_commcat_413a18f716.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "diadaocuchi",
+    "landmark": "Địa đạo Củ Chi",
+    "file": "vqa_dataset/data/images/diadaocuchi/0051_commcat_647ed320a4.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "diadaocuchi",
+    "landmark": "Địa đạo Củ Chi",
+    "file": "vqa_dataset/data/images/diadaocuchi/0052_commcat_b3a03bf9c9.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "diadaocuchi",
+    "landmark": "Địa đạo Củ Chi",
+    "file": "vqa_dataset/data/images/diadaocuchi/0053_commcat_3baf55b9c6.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "diadaocuchi",
+    "landmark": "Địa đạo Củ Chi",
+    "file": "vqa_dataset/data/images/diadaocuchi/0054_commcat_4c99df462a.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "diadaocuchi",
+    "landmark": "Địa đạo Củ Chi",
+    "file": "vqa_dataset/data/images/diadaocuchi/0055_commcat_97c1e782aa.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "diadaocuchi",
+    "landmark": "Địa đạo Củ Chi",
+    "file": "vqa_dataset/data/images/diadaocuchi/0056_commcat_2ea2fb97b5.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "diadaocuchi",
+    "landmark": "Địa đạo Củ Chi",
+    "file": "vqa_dataset/data/images/diadaocuchi/0057_commcat_4db2f8ecd7.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "diadaocuchi",
+    "landmark": "Địa đạo Củ Chi",
+    "file": "vqa_dataset/data/images/diadaocuchi/0058_commcat_2af0f17a6b.jpg",
+    "split": "reference"
+  },
+  {
     "landmark_id": "baotanglichsu",
     "landmark": "Bảo tàng Lịch sử Thành phố Hồ Chí Minh",
     "file": "vqa_dataset/data/images/baotanglichsu/0011_commcat_ea3f0af2af.jpg",
@@ -1599,6 +3141,60 @@
     "landmark_id": "baotanglichsu",
     "landmark": "Bảo tàng Lịch sử Thành phố Hồ Chí Minh",
     "file": "vqa_dataset/data/images/baotanglichsu/0028_commcat_de1da1e34b.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "baotanglichsu",
+    "landmark": "Bảo tàng Lịch sử Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/baotanglichsu/0029_commcat_4121ce5514.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "baotanglichsu",
+    "landmark": "Bảo tàng Lịch sử Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/baotanglichsu/0030_commcat_c2857e90f7.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "baotanglichsu",
+    "landmark": "Bảo tàng Lịch sử Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/baotanglichsu/0031_commcat_ddb2805f08.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "baotanglichsu",
+    "landmark": "Bảo tàng Lịch sử Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/baotanglichsu/0032_commcat_a06a78129b.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "baotanglichsu",
+    "landmark": "Bảo tàng Lịch sử Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/baotanglichsu/0033_commcat_31afdaee34.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "baotanglichsu",
+    "landmark": "Bảo tàng Lịch sử Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/baotanglichsu/0034_commcat_8e469eff02.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "baotanglichsu",
+    "landmark": "Bảo tàng Lịch sử Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/baotanglichsu/0035_commcat_bb52d05d59.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "baotanglichsu",
+    "landmark": "Bảo tàng Lịch sử Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/baotanglichsu/0036_commcat_32b4afb407.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "baotanglichsu",
+    "landmark": "Bảo tàng Lịch sử Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/baotanglichsu/0037_commcat_f4902d0d80.jpg",
     "split": "reference"
   },
   {
@@ -1707,6 +3303,168 @@
     "landmark_id": "baotangtphcm",
     "landmark": "Bảo tàng Thành phố Hồ Chí Minh",
     "file": "vqa_dataset/data/images/baotangtphcm/0031_commcat_c0a0c52d10.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "baotangtphcm",
+    "landmark": "Bảo tàng Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/baotangtphcm/0032_commcat_424c707401.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "baotangtphcm",
+    "landmark": "Bảo tàng Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/baotangtphcm/0033_commcat_85e3fccbe4.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "baotangtphcm",
+    "landmark": "Bảo tàng Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/baotangtphcm/0034_commcat_a795431b6f.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "baotangtphcm",
+    "landmark": "Bảo tàng Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/baotangtphcm/0036_commcat_dc9a91b571.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "baotangtphcm",
+    "landmark": "Bảo tàng Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/baotangtphcm/0037_commcat_1c4715e121.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "baotangtphcm",
+    "landmark": "Bảo tàng Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/baotangtphcm/0038_commcat_ac9b7d22cf.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "baotangtphcm",
+    "landmark": "Bảo tàng Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/baotangtphcm/0039_commcat_a18d986963.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "baotangtphcm",
+    "landmark": "Bảo tàng Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/baotangtphcm/0040_commcat_afa1cf7f86.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "baotangtphcm",
+    "landmark": "Bảo tàng Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/baotangtphcm/0041_commcat_934d04a160.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "baotangtphcm",
+    "landmark": "Bảo tàng Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/baotangtphcm/0042_commcat_6d3cb82e5b.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "baotangtphcm",
+    "landmark": "Bảo tàng Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/baotangtphcm/0043_commcat_912b8cd583.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "baotangtphcm",
+    "landmark": "Bảo tàng Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/baotangtphcm/0044_commcat_f656f91105.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "baotangtphcm",
+    "landmark": "Bảo tàng Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/baotangtphcm/0045_commcat_bf46738093.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "baotangtphcm",
+    "landmark": "Bảo tàng Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/baotangtphcm/0046_commcat_5cabf29a43.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "baotangtphcm",
+    "landmark": "Bảo tàng Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/baotangtphcm/0047_commcat_688f5d35e1.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "baotangtphcm",
+    "landmark": "Bảo tàng Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/baotangtphcm/0048_commcat_105c643b82.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "baotangtphcm",
+    "landmark": "Bảo tàng Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/baotangtphcm/0049_commcat_72f95c78ba.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "baotangtphcm",
+    "landmark": "Bảo tàng Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/baotangtphcm/0050_commcat_be88eb310d.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "baotangtphcm",
+    "landmark": "Bảo tàng Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/baotangtphcm/0051_commcat_73b1929c86.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "baotangtphcm",
+    "landmark": "Bảo tàng Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/baotangtphcm/0052_commcat_e8e3eef864.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "baotangtphcm",
+    "landmark": "Bảo tàng Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/baotangtphcm/0053_commcat_fd70257fdc.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "baotangtphcm",
+    "landmark": "Bảo tàng Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/baotangtphcm/0054_commcat_85dd8ed631.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "baotangtphcm",
+    "landmark": "Bảo tàng Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/baotangtphcm/0055_commcat_c6b8973132.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "baotangtphcm",
+    "landmark": "Bảo tàng Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/baotangtphcm/0056_commcat_17697c3988.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "baotangtphcm",
+    "landmark": "Bảo tàng Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/baotangtphcm/0057_commcat_32badbd286.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "baotangtphcm",
+    "landmark": "Bảo tàng Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/baotangtphcm/0058_commcat_0dddd634c0.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "baotangtphcm",
+    "landmark": "Bảo tàng Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/baotangtphcm/0059_commcat_81259433be.jpg",
     "split": "reference"
   },
   {
@@ -1830,6 +3588,96 @@
     "split": "reference"
   },
   {
+    "landmark_id": "baotangmythuat",
+    "landmark": "Bảo tàng Mỹ thuật Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/baotangmythuat/0034_commcat_46ed5fe760.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "baotangmythuat",
+    "landmark": "Bảo tàng Mỹ thuật Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/baotangmythuat/0035_commcat_cc0ab8f224.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "baotangmythuat",
+    "landmark": "Bảo tàng Mỹ thuật Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/baotangmythuat/0036_commcat_13b465e273.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "baotangmythuat",
+    "landmark": "Bảo tàng Mỹ thuật Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/baotangmythuat/0037_commcat_4dd41933a1.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "baotangmythuat",
+    "landmark": "Bảo tàng Mỹ thuật Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/baotangmythuat/0038_commcat_4e1c091d40.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "baotangmythuat",
+    "landmark": "Bảo tàng Mỹ thuật Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/baotangmythuat/0039_commcat_eecc4c8a98.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "baotangmythuat",
+    "landmark": "Bảo tàng Mỹ thuật Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/baotangmythuat/0040_commcat_08567ffb76.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "baotangmythuat",
+    "landmark": "Bảo tàng Mỹ thuật Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/baotangmythuat/0041_commcat_d0890e0dfe.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "baotangmythuat",
+    "landmark": "Bảo tàng Mỹ thuật Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/baotangmythuat/0042_commcat_eec588ba5d.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "baotangmythuat",
+    "landmark": "Bảo tàng Mỹ thuật Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/baotangmythuat/0043_commcat_4a3ccc6429.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "baotangmythuat",
+    "landmark": "Bảo tàng Mỹ thuật Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/baotangmythuat/0044_commcat_85ab8a13ca.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "baotangmythuat",
+    "landmark": "Bảo tàng Mỹ thuật Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/baotangmythuat/0045_commcat_1344559db4.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "baotangmythuat",
+    "landmark": "Bảo tàng Mỹ thuật Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/baotangmythuat/0046_commcat_65249b27b7.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "baotangmythuat",
+    "landmark": "Bảo tàng Mỹ thuật Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/baotangmythuat/0047_commcat_8f1a19946c.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "baotangmythuat",
+    "landmark": "Bảo tàng Mỹ thuật Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/baotangmythuat/0048_commcat_98f8c84ed8.jpg",
+    "split": "reference"
+  },
+  {
     "landmark_id": "baotangtonducthang",
     "landmark": "Bảo tàng Tôn Đức Thắng",
     "file": "vqa_dataset/data/images/baotangtonducthang/0001_wikimedi_ac3338263c.jpg",
@@ -1947,6 +3795,36 @@
     "landmark_id": "benbachdang",
     "landmark": "Bến Bạch Đằng",
     "file": "vqa_dataset/data/images/benbachdang/0023_commcat_49b9df4008.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "benbachdang",
+    "landmark": "Bến Bạch Đằng",
+    "file": "vqa_dataset/data/images/benbachdang/0024_commcat_06b6ea5047.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "benbachdang",
+    "landmark": "Bến Bạch Đằng",
+    "file": "vqa_dataset/data/images/benbachdang/0025_commcat_65594fb860.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "benbachdang",
+    "landmark": "Bến Bạch Đằng",
+    "file": "vqa_dataset/data/images/benbachdang/0026_commcat_1431e2ecb2.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "benbachdang",
+    "landmark": "Bến Bạch Đằng",
+    "file": "vqa_dataset/data/images/benbachdang/0027_commcat_66f18c96f2.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "benbachdang",
+    "landmark": "Bến Bạch Đằng",
+    "file": "vqa_dataset/data/images/benbachdang/0028_commcat_81e7f1d24a.jpg",
     "split": "reference"
   },
   {
@@ -2190,6 +4068,48 @@
     "split": "reference"
   },
   {
+    "landmark_id": "chuavinhnghiem",
+    "landmark": "Chùa Vĩnh Nghiêm",
+    "file": "vqa_dataset/data/images/chuavinhnghiem/0030_commcat_b5656034d8.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "chuavinhnghiem",
+    "landmark": "Chùa Vĩnh Nghiêm",
+    "file": "vqa_dataset/data/images/chuavinhnghiem/0031_commcat_99a098c93a.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "chuavinhnghiem",
+    "landmark": "Chùa Vĩnh Nghiêm",
+    "file": "vqa_dataset/data/images/chuavinhnghiem/0032_commcat_276c8cac69.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "chuavinhnghiem",
+    "landmark": "Chùa Vĩnh Nghiêm",
+    "file": "vqa_dataset/data/images/chuavinhnghiem/0033_commcat_90db324b86.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "chuavinhnghiem",
+    "landmark": "Chùa Vĩnh Nghiêm",
+    "file": "vqa_dataset/data/images/chuavinhnghiem/0034_commcat_0c69bf011c.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "chuavinhnghiem",
+    "landmark": "Chùa Vĩnh Nghiêm",
+    "file": "vqa_dataset/data/images/chuavinhnghiem/0035_commcat_416fbe68f9.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "chuavinhnghiem",
+    "landmark": "Chùa Vĩnh Nghiêm",
+    "file": "vqa_dataset/data/images/chuavinhnghiem/0036_commcat_4365e189a2.jpg",
+    "split": "reference"
+  },
+  {
     "landmark_id": "vietnamquoctu",
     "landmark": "Việt Nam Quốc Tự",
     "file": "vqa_dataset/data/images/vietnamquoctu/0001_wikimedi_5e2ac1cba3.jpg",
@@ -2370,6 +4290,126 @@
     "split": "reference"
   },
   {
+    "landmark_id": "chuagiaclam",
+    "landmark": "Chùa Giác Lâm",
+    "file": "vqa_dataset/data/images/chuagiaclam/0024_commcat_65808769d9.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "chuagiaclam",
+    "landmark": "Chùa Giác Lâm",
+    "file": "vqa_dataset/data/images/chuagiaclam/0025_commcat_a34ccb9307.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "chuagiaclam",
+    "landmark": "Chùa Giác Lâm",
+    "file": "vqa_dataset/data/images/chuagiaclam/0026_commcat_6a880a7a18.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "chuagiaclam",
+    "landmark": "Chùa Giác Lâm",
+    "file": "vqa_dataset/data/images/chuagiaclam/0027_commcat_9186ac39fa.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "chuagiaclam",
+    "landmark": "Chùa Giác Lâm",
+    "file": "vqa_dataset/data/images/chuagiaclam/0028_commcat_8f3465f784.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "chuagiaclam",
+    "landmark": "Chùa Giác Lâm",
+    "file": "vqa_dataset/data/images/chuagiaclam/0029_commcat_0e1d57b2d9.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "chuagiaclam",
+    "landmark": "Chùa Giác Lâm",
+    "file": "vqa_dataset/data/images/chuagiaclam/0030_commcat_269e1683d5.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "chuagiaclam",
+    "landmark": "Chùa Giác Lâm",
+    "file": "vqa_dataset/data/images/chuagiaclam/0031_commcat_400daa7317.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "chuagiaclam",
+    "landmark": "Chùa Giác Lâm",
+    "file": "vqa_dataset/data/images/chuagiaclam/0032_commcat_547470db13.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "chuagiaclam",
+    "landmark": "Chùa Giác Lâm",
+    "file": "vqa_dataset/data/images/chuagiaclam/0033_commcat_12c0fa1ed5.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "chuagiaclam",
+    "landmark": "Chùa Giác Lâm",
+    "file": "vqa_dataset/data/images/chuagiaclam/0034_commcat_cb347bc97d.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "chuagiaclam",
+    "landmark": "Chùa Giác Lâm",
+    "file": "vqa_dataset/data/images/chuagiaclam/0035_commcat_5fcada53ef.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "chuagiaclam",
+    "landmark": "Chùa Giác Lâm",
+    "file": "vqa_dataset/data/images/chuagiaclam/0036_commcat_38937fed2b.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "chuagiaclam",
+    "landmark": "Chùa Giác Lâm",
+    "file": "vqa_dataset/data/images/chuagiaclam/0037_commcat_c1bc748e4a.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "chuagiaclam",
+    "landmark": "Chùa Giác Lâm",
+    "file": "vqa_dataset/data/images/chuagiaclam/0038_commcat_2443fa88c7.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "chuagiaclam",
+    "landmark": "Chùa Giác Lâm",
+    "file": "vqa_dataset/data/images/chuagiaclam/0039_commcat_a3f0229b41.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "chuagiaclam",
+    "landmark": "Chùa Giác Lâm",
+    "file": "vqa_dataset/data/images/chuagiaclam/0040_commcat_66ac17b078.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "chuagiaclam",
+    "landmark": "Chùa Giác Lâm",
+    "file": "vqa_dataset/data/images/chuagiaclam/0041_commcat_4f6473fe7c.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "chuagiaclam",
+    "landmark": "Chùa Giác Lâm",
+    "file": "vqa_dataset/data/images/chuagiaclam/0042_commcat_17e3e860bf.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "chuagiaclam",
+    "landmark": "Chùa Giác Lâm",
+    "file": "vqa_dataset/data/images/chuagiaclam/0043_commcat_37d3bf6fa1.jpg",
+    "split": "reference"
+  },
+  {
     "landmark_id": "chobinhtay",
     "landmark": "Chợ Bình Tây",
     "file": "vqa_dataset/data/images/chobinhtay/0003_wikimedi_3ce368ac56.jpg",
@@ -2481,6 +4521,60 @@
     "landmark_id": "chobinhtay",
     "landmark": "Chợ Bình Tây",
     "file": "vqa_dataset/data/images/chobinhtay/0031_commcat_e45fb15df7.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "chobinhtay",
+    "landmark": "Chợ Bình Tây",
+    "file": "vqa_dataset/data/images/chobinhtay/0032_commcat_7d5e3afd8b.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "chobinhtay",
+    "landmark": "Chợ Bình Tây",
+    "file": "vqa_dataset/data/images/chobinhtay/0033_commcat_99cbbb8151.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "chobinhtay",
+    "landmark": "Chợ Bình Tây",
+    "file": "vqa_dataset/data/images/chobinhtay/0034_commcat_667339f761.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "chobinhtay",
+    "landmark": "Chợ Bình Tây",
+    "file": "vqa_dataset/data/images/chobinhtay/0035_commcat_bab6afd5ad.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "chobinhtay",
+    "landmark": "Chợ Bình Tây",
+    "file": "vqa_dataset/data/images/chobinhtay/0036_commcat_956fbd4c99.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "chobinhtay",
+    "landmark": "Chợ Bình Tây",
+    "file": "vqa_dataset/data/images/chobinhtay/0037_commcat_63a7aae671.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "chobinhtay",
+    "landmark": "Chợ Bình Tây",
+    "file": "vqa_dataset/data/images/chobinhtay/0038_commcat_e6216eebdf.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "chobinhtay",
+    "landmark": "Chợ Bình Tây",
+    "file": "vqa_dataset/data/images/chobinhtay/0039_commcat_222afa6604.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "chobinhtay",
+    "landmark": "Chợ Bình Tây",
+    "file": "vqa_dataset/data/images/chobinhtay/0040_commcat_fabf5472b4.jpg",
     "split": "reference"
   },
   {
@@ -2631,6 +4725,12 @@
     "landmark_id": "hoiquanonlang",
     "landmark": "Hội quán Ôn Lăng",
     "file": "vqa_dataset/data/images/hoiquanonlang/0027_commcat_c39f6a50da.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "hoiquanonlang",
+    "landmark": "Hội quán Ôn Lăng",
+    "file": "vqa_dataset/data/images/hoiquanonlang/0030_commcat_f27cfa6172.jpg",
     "split": "reference"
   },
   {
@@ -3168,6 +5268,150 @@
     "split": "reference"
   },
   {
+    "landmark_id": "suoitien",
+    "landmark": "Khu du lịch Suối Tiên",
+    "file": "vqa_dataset/data/images/suoitien/0034_commcat_fa2b70eca4.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "suoitien",
+    "landmark": "Khu du lịch Suối Tiên",
+    "file": "vqa_dataset/data/images/suoitien/0035_commcat_95e7f307b7.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "suoitien",
+    "landmark": "Khu du lịch Suối Tiên",
+    "file": "vqa_dataset/data/images/suoitien/0036_commcat_aefd1665cd.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "suoitien",
+    "landmark": "Khu du lịch Suối Tiên",
+    "file": "vqa_dataset/data/images/suoitien/0037_commcat_c23b4721d9.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "suoitien",
+    "landmark": "Khu du lịch Suối Tiên",
+    "file": "vqa_dataset/data/images/suoitien/0038_commcat_cc428cc594.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "suoitien",
+    "landmark": "Khu du lịch Suối Tiên",
+    "file": "vqa_dataset/data/images/suoitien/0039_commcat_675eea6553.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "suoitien",
+    "landmark": "Khu du lịch Suối Tiên",
+    "file": "vqa_dataset/data/images/suoitien/0040_commcat_596f07643a.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "suoitien",
+    "landmark": "Khu du lịch Suối Tiên",
+    "file": "vqa_dataset/data/images/suoitien/0041_commcat_973be21ad6.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "suoitien",
+    "landmark": "Khu du lịch Suối Tiên",
+    "file": "vqa_dataset/data/images/suoitien/0042_commcat_f4aebda59f.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "suoitien",
+    "landmark": "Khu du lịch Suối Tiên",
+    "file": "vqa_dataset/data/images/suoitien/0043_commcat_b9543ad2bc.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "suoitien",
+    "landmark": "Khu du lịch Suối Tiên",
+    "file": "vqa_dataset/data/images/suoitien/0044_commcat_6c37f74410.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "suoitien",
+    "landmark": "Khu du lịch Suối Tiên",
+    "file": "vqa_dataset/data/images/suoitien/0045_commcat_99a97d8b64.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "suoitien",
+    "landmark": "Khu du lịch Suối Tiên",
+    "file": "vqa_dataset/data/images/suoitien/0046_commcat_e7fa782350.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "suoitien",
+    "landmark": "Khu du lịch Suối Tiên",
+    "file": "vqa_dataset/data/images/suoitien/0047_commcat_7f7aa85609.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "suoitien",
+    "landmark": "Khu du lịch Suối Tiên",
+    "file": "vqa_dataset/data/images/suoitien/0048_commcat_6f22f49fbd.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "suoitien",
+    "landmark": "Khu du lịch Suối Tiên",
+    "file": "vqa_dataset/data/images/suoitien/0049_commcat_112105cb44.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "suoitien",
+    "landmark": "Khu du lịch Suối Tiên",
+    "file": "vqa_dataset/data/images/suoitien/0050_commcat_2c7a143681.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "suoitien",
+    "landmark": "Khu du lịch Suối Tiên",
+    "file": "vqa_dataset/data/images/suoitien/0051_commcat_adda5ff9c5.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "suoitien",
+    "landmark": "Khu du lịch Suối Tiên",
+    "file": "vqa_dataset/data/images/suoitien/0052_commcat_693a00bd4b.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "suoitien",
+    "landmark": "Khu du lịch Suối Tiên",
+    "file": "vqa_dataset/data/images/suoitien/0053_commcat_b7a61a1227.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "suoitien",
+    "landmark": "Khu du lịch Suối Tiên",
+    "file": "vqa_dataset/data/images/suoitien/0054_commcat_7cf6c1c745.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "suoitien",
+    "landmark": "Khu du lịch Suối Tiên",
+    "file": "vqa_dataset/data/images/suoitien/0055_commcat_e734f83169.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "suoitien",
+    "landmark": "Khu du lịch Suối Tiên",
+    "file": "vqa_dataset/data/images/suoitien/0056_commcat_ba661812d2.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "suoitien",
+    "landmark": "Khu du lịch Suối Tiên",
+    "file": "vqa_dataset/data/images/suoitien/0057_commcat_ec0e2338ea.jpg",
+    "split": "reference"
+  },
+  {
     "landmark_id": "chuabuulong",
     "landmark": "Chùa Bửu Long",
     "file": "vqa_dataset/data/images/chuabuulong/0011_commcat_975627a15c.jpg",
@@ -3402,6 +5646,132 @@
     "split": "reference"
   },
   {
+    "landmark_id": "damsen",
+    "landmark": "Công viên Văn hóa Đầm Sen",
+    "file": "vqa_dataset/data/images/damsen/0028_commcat_a36571269a.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "damsen",
+    "landmark": "Công viên Văn hóa Đầm Sen",
+    "file": "vqa_dataset/data/images/damsen/0029_commcat_9765c20714.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "damsen",
+    "landmark": "Công viên Văn hóa Đầm Sen",
+    "file": "vqa_dataset/data/images/damsen/0030_commcat_5bd34a6bd0.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "damsen",
+    "landmark": "Công viên Văn hóa Đầm Sen",
+    "file": "vqa_dataset/data/images/damsen/0031_commcat_876cccaad8.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "damsen",
+    "landmark": "Công viên Văn hóa Đầm Sen",
+    "file": "vqa_dataset/data/images/damsen/0032_commcat_a78f22740a.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "damsen",
+    "landmark": "Công viên Văn hóa Đầm Sen",
+    "file": "vqa_dataset/data/images/damsen/0033_commcat_cfd26a0d88.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "damsen",
+    "landmark": "Công viên Văn hóa Đầm Sen",
+    "file": "vqa_dataset/data/images/damsen/0034_commcat_d54eeaadc4.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "damsen",
+    "landmark": "Công viên Văn hóa Đầm Sen",
+    "file": "vqa_dataset/data/images/damsen/0035_commcat_24537747ac.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "damsen",
+    "landmark": "Công viên Văn hóa Đầm Sen",
+    "file": "vqa_dataset/data/images/damsen/0036_commcat_b7cc05924a.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "damsen",
+    "landmark": "Công viên Văn hóa Đầm Sen",
+    "file": "vqa_dataset/data/images/damsen/0037_commcat_107565467e.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "damsen",
+    "landmark": "Công viên Văn hóa Đầm Sen",
+    "file": "vqa_dataset/data/images/damsen/0038_commcat_015b167770.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "damsen",
+    "landmark": "Công viên Văn hóa Đầm Sen",
+    "file": "vqa_dataset/data/images/damsen/0039_commcat_55d4986e74.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "damsen",
+    "landmark": "Công viên Văn hóa Đầm Sen",
+    "file": "vqa_dataset/data/images/damsen/0040_commcat_03508c4dd1.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "damsen",
+    "landmark": "Công viên Văn hóa Đầm Sen",
+    "file": "vqa_dataset/data/images/damsen/0041_commcat_cdea40f57e.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "damsen",
+    "landmark": "Công viên Văn hóa Đầm Sen",
+    "file": "vqa_dataset/data/images/damsen/0042_commcat_123c256ab2.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "damsen",
+    "landmark": "Công viên Văn hóa Đầm Sen",
+    "file": "vqa_dataset/data/images/damsen/0043_commcat_fa0f110926.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "damsen",
+    "landmark": "Công viên Văn hóa Đầm Sen",
+    "file": "vqa_dataset/data/images/damsen/0044_commcat_e88f4babae.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "damsen",
+    "landmark": "Công viên Văn hóa Đầm Sen",
+    "file": "vqa_dataset/data/images/damsen/0045_commcat_a12027d868.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "damsen",
+    "landmark": "Công viên Văn hóa Đầm Sen",
+    "file": "vqa_dataset/data/images/damsen/0046_commcat_17a683adce.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "damsen",
+    "landmark": "Công viên Văn hóa Đầm Sen",
+    "file": "vqa_dataset/data/images/damsen/0047_commcat_3213d41059.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "damsen",
+    "landmark": "Công viên Văn hóa Đầm Sen",
+    "file": "vqa_dataset/data/images/damsen/0048_commcat_8e6705bd7e.jpg",
+    "split": "reference"
+  },
+  {
     "landmark_id": "congviengiadinh",
     "landmark": "Công viên Gia Định",
     "file": "vqa_dataset/data/images/congviengiadinh/0003_wikimedi_14db38a03e.jpg",
@@ -3585,6 +5955,180 @@
     "landmark_id": "trusoubndtphcm",
     "landmark": "Trụ sở Ủy ban Nhân dân Thành phố Hồ Chí Minh",
     "file": "vqa_dataset/data/images/trusoubndtphcm/0029_commcat_2a05d5a3d1.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "trusoubndtphcm",
+    "landmark": "Trụ sở Ủy ban Nhân dân Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/trusoubndtphcm/0030_commcat_8c57002133.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "trusoubndtphcm",
+    "landmark": "Trụ sở Ủy ban Nhân dân Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/trusoubndtphcm/0031_commcat_ec0ccd304d.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "trusoubndtphcm",
+    "landmark": "Trụ sở Ủy ban Nhân dân Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/trusoubndtphcm/0032_commcat_da3d62bb32.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "trusoubndtphcm",
+    "landmark": "Trụ sở Ủy ban Nhân dân Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/trusoubndtphcm/0033_commcat_cd8e6155de.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "trusoubndtphcm",
+    "landmark": "Trụ sở Ủy ban Nhân dân Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/trusoubndtphcm/0034_commcat_772424a145.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "trusoubndtphcm",
+    "landmark": "Trụ sở Ủy ban Nhân dân Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/trusoubndtphcm/0035_commcat_b6ffc9fd18.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "trusoubndtphcm",
+    "landmark": "Trụ sở Ủy ban Nhân dân Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/trusoubndtphcm/0036_commcat_f26b66781b.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "trusoubndtphcm",
+    "landmark": "Trụ sở Ủy ban Nhân dân Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/trusoubndtphcm/0037_commcat_532c961b4e.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "trusoubndtphcm",
+    "landmark": "Trụ sở Ủy ban Nhân dân Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/trusoubndtphcm/0039_commcat_fc87a1c126.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "trusoubndtphcm",
+    "landmark": "Trụ sở Ủy ban Nhân dân Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/trusoubndtphcm/0040_commcat_a39ff406fa.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "trusoubndtphcm",
+    "landmark": "Trụ sở Ủy ban Nhân dân Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/trusoubndtphcm/0041_commcat_fdb4600dd8.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "trusoubndtphcm",
+    "landmark": "Trụ sở Ủy ban Nhân dân Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/trusoubndtphcm/0042_commcat_fbfefbff44.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "trusoubndtphcm",
+    "landmark": "Trụ sở Ủy ban Nhân dân Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/trusoubndtphcm/0043_commcat_96dd87232c.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "trusoubndtphcm",
+    "landmark": "Trụ sở Ủy ban Nhân dân Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/trusoubndtphcm/0044_commcat_3b31c99f5d.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "trusoubndtphcm",
+    "landmark": "Trụ sở Ủy ban Nhân dân Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/trusoubndtphcm/0045_commcat_da3226f9b9.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "trusoubndtphcm",
+    "landmark": "Trụ sở Ủy ban Nhân dân Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/trusoubndtphcm/0046_commcat_11087f1fa4.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "trusoubndtphcm",
+    "landmark": "Trụ sở Ủy ban Nhân dân Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/trusoubndtphcm/0047_commcat_6ecd4653d7.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "trusoubndtphcm",
+    "landmark": "Trụ sở Ủy ban Nhân dân Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/trusoubndtphcm/0048_commcat_ac1d0360fd.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "trusoubndtphcm",
+    "landmark": "Trụ sở Ủy ban Nhân dân Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/trusoubndtphcm/0049_commcat_e732a489a6.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "trusoubndtphcm",
+    "landmark": "Trụ sở Ủy ban Nhân dân Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/trusoubndtphcm/0050_commcat_25353800ab.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "trusoubndtphcm",
+    "landmark": "Trụ sở Ủy ban Nhân dân Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/trusoubndtphcm/0051_commcat_5c3b349ede.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "trusoubndtphcm",
+    "landmark": "Trụ sở Ủy ban Nhân dân Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/trusoubndtphcm/0052_commcat_b5640056c4.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "trusoubndtphcm",
+    "landmark": "Trụ sở Ủy ban Nhân dân Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/trusoubndtphcm/0053_commcat_6f9786afde.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "trusoubndtphcm",
+    "landmark": "Trụ sở Ủy ban Nhân dân Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/trusoubndtphcm/0054_commcat_efbcabe04a.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "trusoubndtphcm",
+    "landmark": "Trụ sở Ủy ban Nhân dân Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/trusoubndtphcm/0055_commcat_190e8395b9.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "trusoubndtphcm",
+    "landmark": "Trụ sở Ủy ban Nhân dân Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/trusoubndtphcm/0056_commcat_3cb9a4cdd4.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "trusoubndtphcm",
+    "landmark": "Trụ sở Ủy ban Nhân dân Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/trusoubndtphcm/0057_commcat_5c3427eda6.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "trusoubndtphcm",
+    "landmark": "Trụ sở Ủy ban Nhân dân Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/trusoubndtphcm/0058_commcat_8996db5a06.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "trusoubndtphcm",
+    "landmark": "Trụ sở Ủy ban Nhân dân Thành phố Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/trusoubndtphcm/0059_commcat_81e1cfd572.jpg",
     "split": "reference"
   },
   {
@@ -3828,6 +6372,36 @@
     "split": "reference"
   },
   {
+    "landmark_id": "chuaxaloi",
+    "landmark": "Chùa Xá Lợi",
+    "file": "vqa_dataset/data/images/chuaxaloi/0029_commcat_ca87cb4745.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "chuaxaloi",
+    "landmark": "Chùa Xá Lợi",
+    "file": "vqa_dataset/data/images/chuaxaloi/0030_commcat_03ede435ac.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "chuaxaloi",
+    "landmark": "Chùa Xá Lợi",
+    "file": "vqa_dataset/data/images/chuaxaloi/0031_commcat_93e269ffa8.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "chuaxaloi",
+    "landmark": "Chùa Xá Lợi",
+    "file": "vqa_dataset/data/images/chuaxaloi/0032_commcat_d0d85c8bd2.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "chuaxaloi",
+    "landmark": "Chùa Xá Lợi",
+    "file": "vqa_dataset/data/images/chuaxaloi/0033_commcat_74c5ca1cbe.jpg",
+    "split": "reference"
+  },
+  {
     "landmark_id": "nhathohuyensi",
     "landmark": "Nhà thờ Huyện Sỹ",
     "file": "vqa_dataset/data/images/nhathohuyensi/0001_wikimedi_a7ec453aad.jpg",
@@ -4058,12 +6632,6 @@
   {
     "landmark_id": "nhathothuduc",
     "landmark": "Nhà thờ Thủ Đức",
-    "file": "vqa_dataset/data/images/nhathothuduc/0001_wikimedi_b6395fcffd.jpg",
-    "split": "reference"
-  },
-  {
-    "landmark_id": "nhathothuduc",
-    "landmark": "Nhà thờ Thủ Đức",
     "file": "vqa_dataset/data/images/nhathothuduc/0002_webimg_76f42266a6.jpg",
     "split": "reference"
   },
@@ -4143,12 +6711,6 @@
     "landmark_id": "namthiennhattru",
     "landmark": "Chùa Nam Thiên Nhất Trụ",
     "file": "vqa_dataset/data/images/namthiennhattru/0010_webimg_0a8a2637f7.jpg",
-    "split": "reference"
-  },
-  {
-    "landmark_id": "namthiennhattru",
-    "landmark": "Chùa Nam Thiên Nhất Trụ",
-    "file": "vqa_dataset/data/images/namthiennhattru/0011_webimg_35e5ea9214.jpg",
     "split": "reference"
   },
   {
@@ -4266,6 +6828,144 @@
     "split": "reference"
   },
   {
+    "landmark_id": "dentranhungdao",
+    "landmark": "Đền thờ Trần Hưng Đạo",
+    "file": "vqa_dataset/data/images/dentranhungdao/0021_commcat_67ac92ae0f.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "dentranhungdao",
+    "landmark": "Đền thờ Trần Hưng Đạo",
+    "file": "vqa_dataset/data/images/dentranhungdao/0022_commcat_aadf9a5faa.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "dentranhungdao",
+    "landmark": "Đền thờ Trần Hưng Đạo",
+    "file": "vqa_dataset/data/images/dentranhungdao/0023_commcat_3d8d5aa220.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "dentranhungdao",
+    "landmark": "Đền thờ Trần Hưng Đạo",
+    "file": "vqa_dataset/data/images/dentranhungdao/0024_commcat_aed80289d4.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "dentranhungdao",
+    "landmark": "Đền thờ Trần Hưng Đạo",
+    "file": "vqa_dataset/data/images/dentranhungdao/0025_commcat_e85b77d2eb.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "dentranhungdao",
+    "landmark": "Đền thờ Trần Hưng Đạo",
+    "file": "vqa_dataset/data/images/dentranhungdao/0026_commcat_64d6ac88f3.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "dentranhungdao",
+    "landmark": "Đền thờ Trần Hưng Đạo",
+    "file": "vqa_dataset/data/images/dentranhungdao/0027_commcat_57e0001fb9.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "dentranhungdao",
+    "landmark": "Đền thờ Trần Hưng Đạo",
+    "file": "vqa_dataset/data/images/dentranhungdao/0029_commcat_3af89d7752.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "dentranhungdao",
+    "landmark": "Đền thờ Trần Hưng Đạo",
+    "file": "vqa_dataset/data/images/dentranhungdao/0030_commcat_f00c830eb7.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "dentranhungdao",
+    "landmark": "Đền thờ Trần Hưng Đạo",
+    "file": "vqa_dataset/data/images/dentranhungdao/0031_commcat_b15231f736.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "dentranhungdao",
+    "landmark": "Đền thờ Trần Hưng Đạo",
+    "file": "vqa_dataset/data/images/dentranhungdao/0033_commcat_d3bfe4d527.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "dentranhungdao",
+    "landmark": "Đền thờ Trần Hưng Đạo",
+    "file": "vqa_dataset/data/images/dentranhungdao/0034_commcat_a2ff08c3f7.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "dentranhungdao",
+    "landmark": "Đền thờ Trần Hưng Đạo",
+    "file": "vqa_dataset/data/images/dentranhungdao/0035_commcat_ebf3a85a09.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "dentranhungdao",
+    "landmark": "Đền thờ Trần Hưng Đạo",
+    "file": "vqa_dataset/data/images/dentranhungdao/0036_commcat_40999b42c4.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "dentranhungdao",
+    "landmark": "Đền thờ Trần Hưng Đạo",
+    "file": "vqa_dataset/data/images/dentranhungdao/0037_commcat_18db5b215c.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "dentranhungdao",
+    "landmark": "Đền thờ Trần Hưng Đạo",
+    "file": "vqa_dataset/data/images/dentranhungdao/0038_commcat_8e916febdc.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "dentranhungdao",
+    "landmark": "Đền thờ Trần Hưng Đạo",
+    "file": "vqa_dataset/data/images/dentranhungdao/0039_commcat_563bf00095.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "dentranhungdao",
+    "landmark": "Đền thờ Trần Hưng Đạo",
+    "file": "vqa_dataset/data/images/dentranhungdao/0040_commcat_83381ca0f7.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "dentranhungdao",
+    "landmark": "Đền thờ Trần Hưng Đạo",
+    "file": "vqa_dataset/data/images/dentranhungdao/0041_commcat_25ebcceebf.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "dentranhungdao",
+    "landmark": "Đền thờ Trần Hưng Đạo",
+    "file": "vqa_dataset/data/images/dentranhungdao/0042_commcat_54e6f0b7f8.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "dentranhungdao",
+    "landmark": "Đền thờ Trần Hưng Đạo",
+    "file": "vqa_dataset/data/images/dentranhungdao/0043_commcat_0a7345cb27.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "dentranhungdao",
+    "landmark": "Đền thờ Trần Hưng Đạo",
+    "file": "vqa_dataset/data/images/dentranhungdao/0044_commcat_e401e8e7be.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "dentranhungdao",
+    "landmark": "Đền thờ Trần Hưng Đạo",
+    "file": "vqa_dataset/data/images/dentranhungdao/0045_commcat_9b6771f6b9.jpg",
+    "split": "reference"
+  },
+  {
     "landmark_id": "congvientaodan",
     "landmark": "Công viên Tao Đàn",
     "file": "vqa_dataset/data/images/congvientaodan/0001_commcat_79fde1c418.jpg",
@@ -4368,6 +7068,186 @@
     "split": "reference"
   },
   {
+    "landmark_id": "congvientaodan",
+    "landmark": "Công viên Tao Đàn",
+    "file": "vqa_dataset/data/images/congvientaodan/0026_commcat_7ef75f7def.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "congvientaodan",
+    "landmark": "Công viên Tao Đàn",
+    "file": "vqa_dataset/data/images/congvientaodan/0027_commcat_0f13d6094a.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "congvientaodan",
+    "landmark": "Công viên Tao Đàn",
+    "file": "vqa_dataset/data/images/congvientaodan/0028_commcat_935ed61399.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "congvientaodan",
+    "landmark": "Công viên Tao Đàn",
+    "file": "vqa_dataset/data/images/congvientaodan/0029_commcat_49dfc5786d.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "congvientaodan",
+    "landmark": "Công viên Tao Đàn",
+    "file": "vqa_dataset/data/images/congvientaodan/0030_commcat_ed2d4eac15.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "congvientaodan",
+    "landmark": "Công viên Tao Đàn",
+    "file": "vqa_dataset/data/images/congvientaodan/0031_commcat_8422f82ac4.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "congvientaodan",
+    "landmark": "Công viên Tao Đàn",
+    "file": "vqa_dataset/data/images/congvientaodan/0032_commcat_efe2f556b0.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "congvientaodan",
+    "landmark": "Công viên Tao Đàn",
+    "file": "vqa_dataset/data/images/congvientaodan/0033_commcat_46f11d7178.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "congvientaodan",
+    "landmark": "Công viên Tao Đàn",
+    "file": "vqa_dataset/data/images/congvientaodan/0034_commcat_04954a494b.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "congvientaodan",
+    "landmark": "Công viên Tao Đàn",
+    "file": "vqa_dataset/data/images/congvientaodan/0035_commcat_68c7cde6b5.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "congvientaodan",
+    "landmark": "Công viên Tao Đàn",
+    "file": "vqa_dataset/data/images/congvientaodan/0036_commcat_43746547b2.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "congvientaodan",
+    "landmark": "Công viên Tao Đàn",
+    "file": "vqa_dataset/data/images/congvientaodan/0037_commcat_0f8ae57d5b.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "congvientaodan",
+    "landmark": "Công viên Tao Đàn",
+    "file": "vqa_dataset/data/images/congvientaodan/0038_commcat_5273f474ff.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "congvientaodan",
+    "landmark": "Công viên Tao Đàn",
+    "file": "vqa_dataset/data/images/congvientaodan/0039_commcat_ef7c0f83c7.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "congvientaodan",
+    "landmark": "Công viên Tao Đàn",
+    "file": "vqa_dataset/data/images/congvientaodan/0040_commcat_6116f24bd8.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "congvientaodan",
+    "landmark": "Công viên Tao Đàn",
+    "file": "vqa_dataset/data/images/congvientaodan/0041_commcat_7e2a15acc3.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "congvientaodan",
+    "landmark": "Công viên Tao Đàn",
+    "file": "vqa_dataset/data/images/congvientaodan/0042_commcat_fc693b9496.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "congvientaodan",
+    "landmark": "Công viên Tao Đàn",
+    "file": "vqa_dataset/data/images/congvientaodan/0043_commcat_3ab9a9c5af.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "congvientaodan",
+    "landmark": "Công viên Tao Đàn",
+    "file": "vqa_dataset/data/images/congvientaodan/0044_commcat_f754616f2a.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "congvientaodan",
+    "landmark": "Công viên Tao Đàn",
+    "file": "vqa_dataset/data/images/congvientaodan/0045_commcat_afdac0ac7e.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "congvientaodan",
+    "landmark": "Công viên Tao Đàn",
+    "file": "vqa_dataset/data/images/congvientaodan/0046_commcat_897bf972fd.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "congvientaodan",
+    "landmark": "Công viên Tao Đàn",
+    "file": "vqa_dataset/data/images/congvientaodan/0047_commcat_cee9ab5bb4.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "congvientaodan",
+    "landmark": "Công viên Tao Đàn",
+    "file": "vqa_dataset/data/images/congvientaodan/0048_commcat_4a5c103417.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "congvientaodan",
+    "landmark": "Công viên Tao Đàn",
+    "file": "vqa_dataset/data/images/congvientaodan/0049_commcat_c7b45d20f7.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "congvientaodan",
+    "landmark": "Công viên Tao Đàn",
+    "file": "vqa_dataset/data/images/congvientaodan/0050_commcat_815a865bf4.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "congvientaodan",
+    "landmark": "Công viên Tao Đàn",
+    "file": "vqa_dataset/data/images/congvientaodan/0051_commcat_7e12e24626.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "congvientaodan",
+    "landmark": "Công viên Tao Đàn",
+    "file": "vqa_dataset/data/images/congvientaodan/0052_commcat_21bc0ad51a.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "congvientaodan",
+    "landmark": "Công viên Tao Đàn",
+    "file": "vqa_dataset/data/images/congvientaodan/0053_commcat_bacf62ab8e.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "congvientaodan",
+    "landmark": "Công viên Tao Đàn",
+    "file": "vqa_dataset/data/images/congvientaodan/0054_commcat_93626cbe33.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "congvientaodan",
+    "landmark": "Công viên Tao Đàn",
+    "file": "vqa_dataset/data/images/congvientaodan/0055_commcat_2d93f85416.jpg",
+    "split": "reference"
+  },
+  {
     "landmark_id": "chuagiacvien",
     "landmark": "Chùa Giác Viên",
     "file": "vqa_dataset/data/images/chuagiacvien/0004_commcat_c0aac6d596.jpg",
@@ -4437,6 +7317,66 @@
     "landmark_id": "chuagiacvien",
     "landmark": "Chùa Giác Viên",
     "file": "vqa_dataset/data/images/chuagiacvien/0022_commcat_875e4f5fd6.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "chuagiacvien",
+    "landmark": "Chùa Giác Viên",
+    "file": "vqa_dataset/data/images/chuagiacvien/0023_commcat_c245471b63.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "chuagiacvien",
+    "landmark": "Chùa Giác Viên",
+    "file": "vqa_dataset/data/images/chuagiacvien/0024_commcat_eaaf9d7c52.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "chuagiacvien",
+    "landmark": "Chùa Giác Viên",
+    "file": "vqa_dataset/data/images/chuagiacvien/0025_commcat_52777b7603.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "chuagiacvien",
+    "landmark": "Chùa Giác Viên",
+    "file": "vqa_dataset/data/images/chuagiacvien/0026_commcat_1b6e784bc2.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "chuagiacvien",
+    "landmark": "Chùa Giác Viên",
+    "file": "vqa_dataset/data/images/chuagiacvien/0027_commcat_67808e095f.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "chuagiacvien",
+    "landmark": "Chùa Giác Viên",
+    "file": "vqa_dataset/data/images/chuagiacvien/0028_commcat_90f3d24f31.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "chuagiacvien",
+    "landmark": "Chùa Giác Viên",
+    "file": "vqa_dataset/data/images/chuagiacvien/0029_commcat_904c72a525.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "chuagiacvien",
+    "landmark": "Chùa Giác Viên",
+    "file": "vqa_dataset/data/images/chuagiacvien/0030_commcat_5e39468630.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "chuagiacvien",
+    "landmark": "Chùa Giác Viên",
+    "file": "vqa_dataset/data/images/chuagiacvien/0031_commcat_82b066d97a.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "chuagiacvien",
+    "landmark": "Chùa Giác Viên",
+    "file": "vqa_dataset/data/images/chuagiacvien/0032_commcat_406cf15a9d.jpg",
     "split": "reference"
   },
   {
@@ -4533,6 +7473,150 @@
     "landmark_id": "congvienlethirieng",
     "landmark": "Công viên Văn hóa Lê Thị Riêng",
     "file": "vqa_dataset/data/images/congvienlethirieng/0020_commcat_3223d21200.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "congvienlethirieng",
+    "landmark": "Công viên Văn hóa Lê Thị Riêng",
+    "file": "vqa_dataset/data/images/congvienlethirieng/0021_commcat_1b9ce47ad0.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "congvienlethirieng",
+    "landmark": "Công viên Văn hóa Lê Thị Riêng",
+    "file": "vqa_dataset/data/images/congvienlethirieng/0022_commcat_6b0784087a.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "congvienlethirieng",
+    "landmark": "Công viên Văn hóa Lê Thị Riêng",
+    "file": "vqa_dataset/data/images/congvienlethirieng/0023_commcat_401b188f8f.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "congvienlethirieng",
+    "landmark": "Công viên Văn hóa Lê Thị Riêng",
+    "file": "vqa_dataset/data/images/congvienlethirieng/0024_commcat_7e68b46c94.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "congvienlethirieng",
+    "landmark": "Công viên Văn hóa Lê Thị Riêng",
+    "file": "vqa_dataset/data/images/congvienlethirieng/0025_commcat_2a4ca7ef0a.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "congvienlethirieng",
+    "landmark": "Công viên Văn hóa Lê Thị Riêng",
+    "file": "vqa_dataset/data/images/congvienlethirieng/0026_commcat_8c59e9222a.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "congvienlethirieng",
+    "landmark": "Công viên Văn hóa Lê Thị Riêng",
+    "file": "vqa_dataset/data/images/congvienlethirieng/0027_commcat_e036a3d1ee.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "congvienlethirieng",
+    "landmark": "Công viên Văn hóa Lê Thị Riêng",
+    "file": "vqa_dataset/data/images/congvienlethirieng/0028_commcat_6c7fcc66bc.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "congvienlethirieng",
+    "landmark": "Công viên Văn hóa Lê Thị Riêng",
+    "file": "vqa_dataset/data/images/congvienlethirieng/0029_commcat_7d49560115.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "congvienlethirieng",
+    "landmark": "Công viên Văn hóa Lê Thị Riêng",
+    "file": "vqa_dataset/data/images/congvienlethirieng/0030_commcat_004178cc3e.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "congvienlethirieng",
+    "landmark": "Công viên Văn hóa Lê Thị Riêng",
+    "file": "vqa_dataset/data/images/congvienlethirieng/0031_commcat_0a8968d8d4.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "congvienlethirieng",
+    "landmark": "Công viên Văn hóa Lê Thị Riêng",
+    "file": "vqa_dataset/data/images/congvienlethirieng/0032_commcat_02451f2822.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "congvienlethirieng",
+    "landmark": "Công viên Văn hóa Lê Thị Riêng",
+    "file": "vqa_dataset/data/images/congvienlethirieng/0033_commcat_d885f4b512.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "congvienlethirieng",
+    "landmark": "Công viên Văn hóa Lê Thị Riêng",
+    "file": "vqa_dataset/data/images/congvienlethirieng/0034_commcat_5a909bb2ee.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "congvienlethirieng",
+    "landmark": "Công viên Văn hóa Lê Thị Riêng",
+    "file": "vqa_dataset/data/images/congvienlethirieng/0035_commcat_fd164910cd.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "congvienlethirieng",
+    "landmark": "Công viên Văn hóa Lê Thị Riêng",
+    "file": "vqa_dataset/data/images/congvienlethirieng/0037_commcat_54dc30e53d.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "congvienlethirieng",
+    "landmark": "Công viên Văn hóa Lê Thị Riêng",
+    "file": "vqa_dataset/data/images/congvienlethirieng/0038_commcat_a971ca8dcd.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "congvienlethirieng",
+    "landmark": "Công viên Văn hóa Lê Thị Riêng",
+    "file": "vqa_dataset/data/images/congvienlethirieng/0039_commcat_d74be26b3e.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "congvienlethirieng",
+    "landmark": "Công viên Văn hóa Lê Thị Riêng",
+    "file": "vqa_dataset/data/images/congvienlethirieng/0040_commcat_7e48e097f1.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "congvienlethirieng",
+    "landmark": "Công viên Văn hóa Lê Thị Riêng",
+    "file": "vqa_dataset/data/images/congvienlethirieng/0041_commcat_6679ce9b79.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "congvienlethirieng",
+    "landmark": "Công viên Văn hóa Lê Thị Riêng",
+    "file": "vqa_dataset/data/images/congvienlethirieng/0042_commcat_a1fac24865.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "congvienlethirieng",
+    "landmark": "Công viên Văn hóa Lê Thị Riêng",
+    "file": "vqa_dataset/data/images/congvienlethirieng/0043_commcat_ec9d9a4a58.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "congvienlethirieng",
+    "landmark": "Công viên Văn hóa Lê Thị Riêng",
+    "file": "vqa_dataset/data/images/congvienlethirieng/0044_commcat_a12657b22b.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "congvienlethirieng",
+    "landmark": "Công viên Văn hóa Lê Thị Riêng",
+    "file": "vqa_dataset/data/images/congvienlethirieng/0045_commcat_fa0bb22da4.jpg",
     "split": "reference"
   },
   {
@@ -4710,6 +7794,42 @@
     "split": "reference"
   },
   {
+    "landmark_id": "khachsancontinental",
+    "landmark": "Khách sạn Continental",
+    "file": "vqa_dataset/data/images/khachsancontinental/0026_commcat_afd3873d11.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "khachsancontinental",
+    "landmark": "Khách sạn Continental",
+    "file": "vqa_dataset/data/images/khachsancontinental/0027_commcat_f69474f70b.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "khachsancontinental",
+    "landmark": "Khách sạn Continental",
+    "file": "vqa_dataset/data/images/khachsancontinental/0028_commcat_6189c31d07.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "khachsancontinental",
+    "landmark": "Khách sạn Continental",
+    "file": "vqa_dataset/data/images/khachsancontinental/0029_commcat_ce45263d02.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "khachsancontinental",
+    "landmark": "Khách sạn Continental",
+    "file": "vqa_dataset/data/images/khachsancontinental/0030_commcat_1103c5b0d4.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "khachsancontinental",
+    "landmark": "Khách sạn Continental",
+    "file": "vqa_dataset/data/images/khachsancontinental/0031_commcat_80c2999ba5.jpg",
+    "split": "reference"
+  },
+  {
     "landmark_id": "khachsanrex",
     "landmark": "Khách sạn Rex",
     "file": "vqa_dataset/data/images/khachsanrex/0002_commcat_20af7ede16.jpg",
@@ -4809,6 +7929,36 @@
     "landmark_id": "khachsanrex",
     "landmark": "Khách sạn Rex",
     "file": "vqa_dataset/data/images/khachsanrex/0025_commcat_68b335f59b.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "khachsanrex",
+    "landmark": "Khách sạn Rex",
+    "file": "vqa_dataset/data/images/khachsanrex/0026_commcat_b844f77659.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "khachsanrex",
+    "landmark": "Khách sạn Rex",
+    "file": "vqa_dataset/data/images/khachsanrex/0027_commcat_af96c55f17.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "khachsanrex",
+    "landmark": "Khách sạn Rex",
+    "file": "vqa_dataset/data/images/khachsanrex/0028_commcat_bf1dfa2252.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "khachsanrex",
+    "landmark": "Khách sạn Rex",
+    "file": "vqa_dataset/data/images/khachsanrex/0029_commcat_7951765ace.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "khachsanrex",
+    "landmark": "Khách sạn Rex",
+    "file": "vqa_dataset/data/images/khachsanrex/0030_commcat_7e9a7b9eb2.jpg",
     "split": "reference"
   },
   {
@@ -5082,6 +8232,96 @@
     "split": "reference"
   },
   {
+    "landmark_id": "kenhnhieuloc",
+    "landmark": "Kênh Nhiêu Lộc – Thị Nghè",
+    "file": "vqa_dataset/data/images/kenhnhieuloc/0026_commcat_676c5761b5.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "kenhnhieuloc",
+    "landmark": "Kênh Nhiêu Lộc – Thị Nghè",
+    "file": "vqa_dataset/data/images/kenhnhieuloc/0027_commcat_a5294fe4db.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "kenhnhieuloc",
+    "landmark": "Kênh Nhiêu Lộc – Thị Nghè",
+    "file": "vqa_dataset/data/images/kenhnhieuloc/0028_commcat_30520b0cbe.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "kenhnhieuloc",
+    "landmark": "Kênh Nhiêu Lộc – Thị Nghè",
+    "file": "vqa_dataset/data/images/kenhnhieuloc/0029_commcat_befcce301f.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "kenhnhieuloc",
+    "landmark": "Kênh Nhiêu Lộc – Thị Nghè",
+    "file": "vqa_dataset/data/images/kenhnhieuloc/0030_commcat_d006596c4b.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "kenhnhieuloc",
+    "landmark": "Kênh Nhiêu Lộc – Thị Nghè",
+    "file": "vqa_dataset/data/images/kenhnhieuloc/0031_commcat_45b1f632d2.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "kenhnhieuloc",
+    "landmark": "Kênh Nhiêu Lộc – Thị Nghè",
+    "file": "vqa_dataset/data/images/kenhnhieuloc/0032_commcat_f8becabfcc.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "kenhnhieuloc",
+    "landmark": "Kênh Nhiêu Lộc – Thị Nghè",
+    "file": "vqa_dataset/data/images/kenhnhieuloc/0033_commcat_723a4567d4.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "kenhnhieuloc",
+    "landmark": "Kênh Nhiêu Lộc – Thị Nghè",
+    "file": "vqa_dataset/data/images/kenhnhieuloc/0034_commcat_cb15521f4a.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "kenhnhieuloc",
+    "landmark": "Kênh Nhiêu Lộc – Thị Nghè",
+    "file": "vqa_dataset/data/images/kenhnhieuloc/0035_commcat_89a349adf0.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "kenhnhieuloc",
+    "landmark": "Kênh Nhiêu Lộc – Thị Nghè",
+    "file": "vqa_dataset/data/images/kenhnhieuloc/0036_commcat_12dbd225f8.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "kenhnhieuloc",
+    "landmark": "Kênh Nhiêu Lộc – Thị Nghè",
+    "file": "vqa_dataset/data/images/kenhnhieuloc/0037_commcat_3913392e6d.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "kenhnhieuloc",
+    "landmark": "Kênh Nhiêu Lộc – Thị Nghè",
+    "file": "vqa_dataset/data/images/kenhnhieuloc/0038_commcat_93c5cb883d.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "kenhnhieuloc",
+    "landmark": "Kênh Nhiêu Lộc – Thị Nghè",
+    "file": "vqa_dataset/data/images/kenhnhieuloc/0039_commcat_51d4e3e9b2.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "kenhnhieuloc",
+    "landmark": "Kênh Nhiêu Lộc – Thị Nghè",
+    "file": "vqa_dataset/data/images/kenhnhieuloc/0040_commcat_93b3bd76a2.jpg",
+    "split": "reference"
+  },
+  {
     "landmark_id": "rungsaccangio",
     "landmark": "Rừng Sác Cần Giờ",
     "file": "vqa_dataset/data/images/rungsaccangio/0001_commcat_f9f0c9950e.jpg",
@@ -5169,6 +8409,774 @@
     "landmark_id": "rungsaccangio",
     "landmark": "Rừng Sác Cần Giờ",
     "file": "vqa_dataset/data/images/rungsaccangio/0021_commcat_69977cf200.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "metroso1",
+    "landmark": "Tuyến Metro số 1 (Bến Thành – Suối Tiên)",
+    "file": "vqa_dataset/data/images/metroso1/0001_commcat_9ed4457d1d.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "metroso1",
+    "landmark": "Tuyến Metro số 1 (Bến Thành – Suối Tiên)",
+    "file": "vqa_dataset/data/images/metroso1/0003_commcat_de3fb6e664.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "metroso1",
+    "landmark": "Tuyến Metro số 1 (Bến Thành – Suối Tiên)",
+    "file": "vqa_dataset/data/images/metroso1/0004_commcat_5d0188ed23.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "metroso1",
+    "landmark": "Tuyến Metro số 1 (Bến Thành – Suối Tiên)",
+    "file": "vqa_dataset/data/images/metroso1/0005_commcat_22392d530e.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "metroso1",
+    "landmark": "Tuyến Metro số 1 (Bến Thành – Suối Tiên)",
+    "file": "vqa_dataset/data/images/metroso1/0006_commcat_7d6a6bc95b.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "metroso1",
+    "landmark": "Tuyến Metro số 1 (Bến Thành – Suối Tiên)",
+    "file": "vqa_dataset/data/images/metroso1/0008_commcat_c6c95f3c34.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "metroso1",
+    "landmark": "Tuyến Metro số 1 (Bến Thành – Suối Tiên)",
+    "file": "vqa_dataset/data/images/metroso1/0009_commcat_7ba46f5817.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "metroso1",
+    "landmark": "Tuyến Metro số 1 (Bến Thành – Suối Tiên)",
+    "file": "vqa_dataset/data/images/metroso1/0010_commcat_9d7a140c56.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "metroso1",
+    "landmark": "Tuyến Metro số 1 (Bến Thành – Suối Tiên)",
+    "file": "vqa_dataset/data/images/metroso1/0011_commcat_3ec6120ed0.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "metroso1",
+    "landmark": "Tuyến Metro số 1 (Bến Thành – Suối Tiên)",
+    "file": "vqa_dataset/data/images/metroso1/0013_commcat_57b42ec00a.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "metroso1",
+    "landmark": "Tuyến Metro số 1 (Bến Thành – Suối Tiên)",
+    "file": "vqa_dataset/data/images/metroso1/0015_commcat_9721db3192.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "metroso1",
+    "landmark": "Tuyến Metro số 1 (Bến Thành – Suối Tiên)",
+    "file": "vqa_dataset/data/images/metroso1/0016_commcat_f1a9cc7904.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "metroso1",
+    "landmark": "Tuyến Metro số 1 (Bến Thành – Suối Tiên)",
+    "file": "vqa_dataset/data/images/metroso1/0018_commcat_369ed07fcd.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "metroso1",
+    "landmark": "Tuyến Metro số 1 (Bến Thành – Suối Tiên)",
+    "file": "vqa_dataset/data/images/metroso1/0021_commcat_52f352b47a.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "metroso1",
+    "landmark": "Tuyến Metro số 1 (Bến Thành – Suối Tiên)",
+    "file": "vqa_dataset/data/images/metroso1/0022_commcat_f4fb05d575.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "metroso1",
+    "landmark": "Tuyến Metro số 1 (Bến Thành – Suối Tiên)",
+    "file": "vqa_dataset/data/images/metroso1/0023_commcat_23dfd67909.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "metroso1",
+    "landmark": "Tuyến Metro số 1 (Bến Thành – Suối Tiên)",
+    "file": "vqa_dataset/data/images/metroso1/0025_commcat_aa1c3042b4.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "metroso1",
+    "landmark": "Tuyến Metro số 1 (Bến Thành – Suối Tiên)",
+    "file": "vqa_dataset/data/images/metroso1/0026_commcat_eca861d64d.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "metroso1",
+    "landmark": "Tuyến Metro số 1 (Bến Thành – Suối Tiên)",
+    "file": "vqa_dataset/data/images/metroso1/0027_commcat_56d5440500.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "metroso1",
+    "landmark": "Tuyến Metro số 1 (Bến Thành – Suối Tiên)",
+    "file": "vqa_dataset/data/images/metroso1/0028_commcat_cf0d21978c.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "metroso1",
+    "landmark": "Tuyến Metro số 1 (Bến Thành – Suối Tiên)",
+    "file": "vqa_dataset/data/images/metroso1/0029_commcat_dc6d2fa0c9.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "metroso1",
+    "landmark": "Tuyến Metro số 1 (Bến Thành – Suối Tiên)",
+    "file": "vqa_dataset/data/images/metroso1/0030_commcat_23d19df983.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "metroso1",
+    "landmark": "Tuyến Metro số 1 (Bến Thành – Suối Tiên)",
+    "file": "vqa_dataset/data/images/metroso1/0031_commcat_d46b830fce.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "metroso1",
+    "landmark": "Tuyến Metro số 1 (Bến Thành – Suối Tiên)",
+    "file": "vqa_dataset/data/images/metroso1/0032_commcat_b463677a8b.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "metroso1",
+    "landmark": "Tuyến Metro số 1 (Bến Thành – Suối Tiên)",
+    "file": "vqa_dataset/data/images/metroso1/0033_commcat_89c0264909.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "metroso1",
+    "landmark": "Tuyến Metro số 1 (Bến Thành – Suối Tiên)",
+    "file": "vqa_dataset/data/images/metroso1/0034_commcat_6fa6708add.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "metroso1",
+    "landmark": "Tuyến Metro số 1 (Bến Thành – Suối Tiên)",
+    "file": "vqa_dataset/data/images/metroso1/0035_commcat_9eea3cdc1c.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "metroso1",
+    "landmark": "Tuyến Metro số 1 (Bến Thành – Suối Tiên)",
+    "file": "vqa_dataset/data/images/metroso1/0036_commcat_5cf18141a4.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "metroso1",
+    "landmark": "Tuyến Metro số 1 (Bến Thành – Suối Tiên)",
+    "file": "vqa_dataset/data/images/metroso1/0037_commcat_be21630434.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "metroso1",
+    "landmark": "Tuyến Metro số 1 (Bến Thành – Suối Tiên)",
+    "file": "vqa_dataset/data/images/metroso1/0038_commcat_2206048013.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "metroso1",
+    "landmark": "Tuyến Metro số 1 (Bến Thành – Suối Tiên)",
+    "file": "vqa_dataset/data/images/metroso1/0039_commcat_d379cf8c0b.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "metroso1",
+    "landmark": "Tuyến Metro số 1 (Bến Thành – Suối Tiên)",
+    "file": "vqa_dataset/data/images/metroso1/0040_commcat_8b4eca0154.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "metroso1",
+    "landmark": "Tuyến Metro số 1 (Bến Thành – Suối Tiên)",
+    "file": "vqa_dataset/data/images/metroso1/0041_commcat_9fce1bd674.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "metroso1",
+    "landmark": "Tuyến Metro số 1 (Bến Thành – Suối Tiên)",
+    "file": "vqa_dataset/data/images/metroso1/0042_commcat_b950dc3a64.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "metroso1",
+    "landmark": "Tuyến Metro số 1 (Bến Thành – Suối Tiên)",
+    "file": "vqa_dataset/data/images/metroso1/0043_commcat_039bbb6e67.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "metroso1",
+    "landmark": "Tuyến Metro số 1 (Bến Thành – Suối Tiên)",
+    "file": "vqa_dataset/data/images/metroso1/0044_commcat_1b5a1fa922.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "metroso1",
+    "landmark": "Tuyến Metro số 1 (Bến Thành – Suối Tiên)",
+    "file": "vqa_dataset/data/images/metroso1/0045_commcat_9f04da1439.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "metroso1",
+    "landmark": "Tuyến Metro số 1 (Bến Thành – Suối Tiên)",
+    "file": "vqa_dataset/data/images/metroso1/0046_commcat_f97643c42b.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "metroso1",
+    "landmark": "Tuyến Metro số 1 (Bến Thành – Suối Tiên)",
+    "file": "vqa_dataset/data/images/metroso1/0047_commcat_65412804ea.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "metroso1",
+    "landmark": "Tuyến Metro số 1 (Bến Thành – Suối Tiên)",
+    "file": "vqa_dataset/data/images/metroso1/0048_commcat_66d819f02f.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "metroso1",
+    "landmark": "Tuyến Metro số 1 (Bến Thành – Suối Tiên)",
+    "file": "vqa_dataset/data/images/metroso1/0049_commcat_70db820991.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "metroso1",
+    "landmark": "Tuyến Metro số 1 (Bến Thành – Suối Tiên)",
+    "file": "vqa_dataset/data/images/metroso1/0050_commcat_27090455c6.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "metroso1",
+    "landmark": "Tuyến Metro số 1 (Bến Thành – Suối Tiên)",
+    "file": "vqa_dataset/data/images/metroso1/0051_commcat_4b983e21f1.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "metroso1",
+    "landmark": "Tuyến Metro số 1 (Bến Thành – Suối Tiên)",
+    "file": "vqa_dataset/data/images/metroso1/0052_commcat_7a28f3a9a1.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "metroso1",
+    "landmark": "Tuyến Metro số 1 (Bến Thành – Suối Tiên)",
+    "file": "vqa_dataset/data/images/metroso1/0053_commcat_cb8c71c3b9.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "phobuivien",
+    "landmark": "Phố đi bộ Bùi Viện",
+    "file": "vqa_dataset/data/images/phobuivien/0001_commcat_9e85f051c2.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "phobuivien",
+    "landmark": "Phố đi bộ Bùi Viện",
+    "file": "vqa_dataset/data/images/phobuivien/0002_commcat_ed9e4d563d.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "phobuivien",
+    "landmark": "Phố đi bộ Bùi Viện",
+    "file": "vqa_dataset/data/images/phobuivien/0003_commcat_610e7acd97.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "phobuivien",
+    "landmark": "Phố đi bộ Bùi Viện",
+    "file": "vqa_dataset/data/images/phobuivien/0005_commcat_23f11c8a0d.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "phobuivien",
+    "landmark": "Phố đi bộ Bùi Viện",
+    "file": "vqa_dataset/data/images/phobuivien/0007_commcat_8403901031.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "phobuivien",
+    "landmark": "Phố đi bộ Bùi Viện",
+    "file": "vqa_dataset/data/images/phobuivien/0008_commcat_4ca1155601.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "phobuivien",
+    "landmark": "Phố đi bộ Bùi Viện",
+    "file": "vqa_dataset/data/images/phobuivien/0009_commcat_08196e0515.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "phobuivien",
+    "landmark": "Phố đi bộ Bùi Viện",
+    "file": "vqa_dataset/data/images/phobuivien/0011_commcat_b34b936b4c.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "phobuivien",
+    "landmark": "Phố đi bộ Bùi Viện",
+    "file": "vqa_dataset/data/images/phobuivien/0012_commcat_be844044d3.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "phobuivien",
+    "landmark": "Phố đi bộ Bùi Viện",
+    "file": "vqa_dataset/data/images/phobuivien/0013_commcat_acfc7e612d.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "phobuivien",
+    "landmark": "Phố đi bộ Bùi Viện",
+    "file": "vqa_dataset/data/images/phobuivien/0014_commcat_e9e33902af.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "phobuivien",
+    "landmark": "Phố đi bộ Bùi Viện",
+    "file": "vqa_dataset/data/images/phobuivien/0016_commcat_11d135db9d.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "phobuivien",
+    "landmark": "Phố đi bộ Bùi Viện",
+    "file": "vqa_dataset/data/images/phobuivien/0017_commcat_2e14167474.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "phobuivien",
+    "landmark": "Phố đi bộ Bùi Viện",
+    "file": "vqa_dataset/data/images/phobuivien/0020_commcat_d64034e2dd.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "phobuivien",
+    "landmark": "Phố đi bộ Bùi Viện",
+    "file": "vqa_dataset/data/images/phobuivien/0022_commcat_c8053825c4.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "phobuivien",
+    "landmark": "Phố đi bộ Bùi Viện",
+    "file": "vqa_dataset/data/images/phobuivien/0023_commcat_1ec6ea51a7.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "phobuivien",
+    "landmark": "Phố đi bộ Bùi Viện",
+    "file": "vqa_dataset/data/images/phobuivien/0025_commcat_cc2ae7236f.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "phobuivien",
+    "landmark": "Phố đi bộ Bùi Viện",
+    "file": "vqa_dataset/data/images/phobuivien/0026_commcat_995f67bfe7.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "phobuivien",
+    "landmark": "Phố đi bộ Bùi Viện",
+    "file": "vqa_dataset/data/images/phobuivien/0027_commcat_d10863bb93.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "phobuivien",
+    "landmark": "Phố đi bộ Bùi Viện",
+    "file": "vqa_dataset/data/images/phobuivien/0028_commcat_f50ad34102.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "phobuivien",
+    "landmark": "Phố đi bộ Bùi Viện",
+    "file": "vqa_dataset/data/images/phobuivien/0029_commcat_119a40aad8.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "phobuivien",
+    "landmark": "Phố đi bộ Bùi Viện",
+    "file": "vqa_dataset/data/images/phobuivien/0030_commcat_3b027c1de6.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "phobuivien",
+    "landmark": "Phố đi bộ Bùi Viện",
+    "file": "vqa_dataset/data/images/phobuivien/0031_commcat_1e2bb8cb19.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "phobuivien",
+    "landmark": "Phố đi bộ Bùi Viện",
+    "file": "vqa_dataset/data/images/phobuivien/0032_commcat_56be4f4dbc.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "phobuivien",
+    "landmark": "Phố đi bộ Bùi Viện",
+    "file": "vqa_dataset/data/images/phobuivien/0033_commcat_c836de7fca.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "phobuivien",
+    "landmark": "Phố đi bộ Bùi Viện",
+    "file": "vqa_dataset/data/images/phobuivien/0034_commcat_ade544d4db.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "phobuivien",
+    "landmark": "Phố đi bộ Bùi Viện",
+    "file": "vqa_dataset/data/images/phobuivien/0035_commcat_99af6b0a43.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "phobuivien",
+    "landmark": "Phố đi bộ Bùi Viện",
+    "file": "vqa_dataset/data/images/phobuivien/0036_commcat_b6bc158898.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "phobuivien",
+    "landmark": "Phố đi bộ Bùi Viện",
+    "file": "vqa_dataset/data/images/phobuivien/0037_commcat_95df4b1d4b.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "phobuivien",
+    "landmark": "Phố đi bộ Bùi Viện",
+    "file": "vqa_dataset/data/images/phobuivien/0038_commcat_9db6b3f013.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "phobuivien",
+    "landmark": "Phố đi bộ Bùi Viện",
+    "file": "vqa_dataset/data/images/phobuivien/0039_commcat_6c966782db.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "phobuivien",
+    "landmark": "Phố đi bộ Bùi Viện",
+    "file": "vqa_dataset/data/images/phobuivien/0040_commcat_52d2e98d1e.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "phobuivien",
+    "landmark": "Phố đi bộ Bùi Viện",
+    "file": "vqa_dataset/data/images/phobuivien/0041_commcat_deb2ec85f2.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "phobuivien",
+    "landmark": "Phố đi bộ Bùi Viện",
+    "file": "vqa_dataset/data/images/phobuivien/0042_commcat_5fd3a1f89b.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "phobuivien",
+    "landmark": "Phố đi bộ Bùi Viện",
+    "file": "vqa_dataset/data/images/phobuivien/0043_commcat_4b3a5dd7a6.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "phobuivien",
+    "landmark": "Phố đi bộ Bùi Viện",
+    "file": "vqa_dataset/data/images/phobuivien/0044_commcat_7f9b461fc0.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "phobuivien",
+    "landmark": "Phố đi bộ Bùi Viện",
+    "file": "vqa_dataset/data/images/phobuivien/0045_commcat_0effd25881.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "phobuivien",
+    "landmark": "Phố đi bộ Bùi Viện",
+    "file": "vqa_dataset/data/images/phobuivien/0046_commcat_834999c11f.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "phobuivien",
+    "landmark": "Phố đi bộ Bùi Viện",
+    "file": "vqa_dataset/data/images/phobuivien/0047_commcat_5ea91b8f89.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "phobuivien",
+    "landmark": "Phố đi bộ Bùi Viện",
+    "file": "vqa_dataset/data/images/phobuivien/0048_commcat_4a8d218e85.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "phobuivien",
+    "landmark": "Phố đi bộ Bùi Viện",
+    "file": "vqa_dataset/data/images/phobuivien/0049_commcat_55a045ff7a.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "phobuivien",
+    "landmark": "Phố đi bộ Bùi Viện",
+    "file": "vqa_dataset/data/images/phobuivien/0050_commcat_20b0452de2.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "phobuivien",
+    "landmark": "Phố đi bộ Bùi Viện",
+    "file": "vqa_dataset/data/images/phobuivien/0051_commcat_471588b36f.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "baotangchiendich",
+    "landmark": "Bảo tàng Chiến dịch Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/baotangchiendich/0001_commcat_10eb69ecce.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "baotangchiendich",
+    "landmark": "Bảo tàng Chiến dịch Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/baotangchiendich/0002_commcat_4d9cc93789.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "baotangchiendich",
+    "landmark": "Bảo tàng Chiến dịch Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/baotangchiendich/0003_commcat_e2739daf5c.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "baotangchiendich",
+    "landmark": "Bảo tàng Chiến dịch Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/baotangchiendich/0004_commcat_e3b015c9fd.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "baotangchiendich",
+    "landmark": "Bảo tàng Chiến dịch Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/baotangchiendich/0005_commcat_f08d94c944.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "baotangchiendich",
+    "landmark": "Bảo tàng Chiến dịch Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/baotangchiendich/0006_commcat_4492fc52c1.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "baotangchiendich",
+    "landmark": "Bảo tàng Chiến dịch Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/baotangchiendich/0007_commcat_aae5c1ed0a.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "baotangchiendich",
+    "landmark": "Bảo tàng Chiến dịch Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/baotangchiendich/0008_commcat_6500db9440.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "baotangchiendich",
+    "landmark": "Bảo tàng Chiến dịch Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/baotangchiendich/0010_commcat_6f6bece242.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "baotangchiendich",
+    "landmark": "Bảo tàng Chiến dịch Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/baotangchiendich/0011_commcat_a4ca24d446.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "baotangchiendich",
+    "landmark": "Bảo tàng Chiến dịch Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/baotangchiendich/0012_commcat_1f1457c971.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "baotangchiendich",
+    "landmark": "Bảo tàng Chiến dịch Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/baotangchiendich/0013_commcat_eb5ed44440.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "baotangchiendich",
+    "landmark": "Bảo tàng Chiến dịch Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/baotangchiendich/0016_commcat_dc1e2b7408.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "baotangchiendich",
+    "landmark": "Bảo tàng Chiến dịch Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/baotangchiendich/0017_commcat_6224e1e184.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "baotangchiendich",
+    "landmark": "Bảo tàng Chiến dịch Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/baotangchiendich/0018_commcat_9a5b7ddb4d.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "saigontimessquare",
+    "landmark": "Tòa nhà Saigon Times Square",
+    "file": "vqa_dataset/data/images/saigontimessquare/0003_commcat_35e759b232.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "saigontimessquare",
+    "landmark": "Tòa nhà Saigon Times Square",
+    "file": "vqa_dataset/data/images/saigontimessquare/0004_commcat_28624be32f.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "saigontimessquare",
+    "landmark": "Tòa nhà Saigon Times Square",
+    "file": "vqa_dataset/data/images/saigontimessquare/0005_commcat_89e8c92a56.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "saigontimessquare",
+    "landmark": "Tòa nhà Saigon Times Square",
+    "file": "vqa_dataset/data/images/saigontimessquare/0006_commcat_60635fb663.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "saigontimessquare",
+    "landmark": "Tòa nhà Saigon Times Square",
+    "file": "vqa_dataset/data/images/saigontimessquare/0007_commcat_e17a183e83.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "saigontimessquare",
+    "landmark": "Tòa nhà Saigon Times Square",
+    "file": "vqa_dataset/data/images/saigontimessquare/0008_commcat_18b8bb8068.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "saigontimessquare",
+    "landmark": "Tòa nhà Saigon Times Square",
+    "file": "vqa_dataset/data/images/saigontimessquare/0010_commcat_4c59fc3a12.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "saigontimessquare",
+    "landmark": "Tòa nhà Saigon Times Square",
+    "file": "vqa_dataset/data/images/saigontimessquare/0012_commcat_9c1a870bdc.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "truonglequydon",
+    "landmark": "Trường THPT Lê Quý Đôn",
+    "file": "vqa_dataset/data/images/truonglequydon/0001_commcat_383eaba53f.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "truonglequydon",
+    "landmark": "Trường THPT Lê Quý Đôn",
+    "file": "vqa_dataset/data/images/truonglequydon/0002_commcat_4fe84aa418.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "truonglequydon",
+    "landmark": "Trường THPT Lê Quý Đôn",
+    "file": "vqa_dataset/data/images/truonglequydon/0003_commcat_d73c36b57c.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "truonglequydon",
+    "landmark": "Trường THPT Lê Quý Đôn",
+    "file": "vqa_dataset/data/images/truonglequydon/0007_commcat_3c0104b3b2.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "truonglequydon",
+    "landmark": "Trường THPT Lê Quý Đôn",
+    "file": "vqa_dataset/data/images/truonglequydon/0008_commcat_fab770ab04.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "truonglequydon",
+    "landmark": "Trường THPT Lê Quý Đôn",
+    "file": "vqa_dataset/data/images/truonglequydon/0010_commcat_7fcb11fb02.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "truonglequydon",
+    "landmark": "Trường THPT Lê Quý Đôn",
+    "file": "vqa_dataset/data/images/truonglequydon/0011_commcat_a5cd90e61b.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "truonglequydon",
+    "landmark": "Trường THPT Lê Quý Đôn",
+    "file": "vqa_dataset/data/images/truonglequydon/0012_commcat_38e13dab82.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "khachsangrand",
+    "landmark": "Khách sạn Grand Sài Gòn",
+    "file": "vqa_dataset/data/images/khachsangrand/0001_commcat_ef67fbbe79.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "khachsangrand",
+    "landmark": "Khách sạn Grand Sài Gòn",
+    "file": "vqa_dataset/data/images/khachsangrand/0004_commcat_e61e6cc424.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "khachsangrand",
+    "landmark": "Khách sạn Grand Sài Gòn",
+    "file": "vqa_dataset/data/images/khachsangrand/0005_commcat_a68340e814.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "khachsangrand",
+    "landmark": "Khách sạn Grand Sài Gòn",
+    "file": "vqa_dataset/data/images/khachsangrand/0006_commcat_2b31c89a41.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "khachsangrand",
+    "landmark": "Khách sạn Grand Sài Gòn",
+    "file": "vqa_dataset/data/images/khachsangrand/0007_commcat_100e810951.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "khachsangrand",
+    "landmark": "Khách sạn Grand Sài Gòn",
+    "file": "vqa_dataset/data/images/khachsangrand/0009_commcat_a820459ec3.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "khachsangrand",
+    "landmark": "Khách sạn Grand Sài Gòn",
+    "file": "vqa_dataset/data/images/khachsangrand/0011_webimg_b50b9a7fb5.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "khachsangrand",
+    "landmark": "Khách sạn Grand Sài Gòn",
+    "file": "vqa_dataset/data/images/khachsangrand/0013_webimg_4a6101630f.jpg",
+    "split": "reference"
+  },
+  {
+    "landmark_id": "khachsangrand",
+    "landmark": "Khách sạn Grand Sài Gòn",
+    "file": "vqa_dataset/data/images/khachsangrand/0014_webimg_d528fc3789.jpg",
     "split": "reference"
   },
   {
@@ -5319,12 +9327,6 @@
     "landmark_id": "nhahat",
     "landmark": "Nhà hát Thành phố Hồ Chí Minh",
     "file": "vqa_dataset/data/images/nhahat/0010_wikimedi_a93c6fe90b.jpg",
-    "split": "validation"
-  },
-  {
-    "landmark_id": "nhahat",
-    "landmark": "Nhà hát Thành phố Hồ Chí Minh",
-    "file": "vqa_dataset/data/images/nhahat/0019_commcat_0ac91d3c65.jpg",
     "split": "validation"
   },
   {
@@ -6132,12 +10134,6 @@
     "split": "validation"
   },
   {
-    "landmark_id": "khachsancaravelle",
-    "landmark": "Khách sạn Caravelle",
-    "file": "vqa_dataset/data/images/khachsancaravelle/0001_commcat_e46224f9a0.jpg",
-    "split": "validation"
-  },
-  {
     "landmark_id": "kenhnhieuloc",
     "landmark": "Kênh Nhiêu Lộc – Thị Nghè",
     "file": "vqa_dataset/data/images/kenhnhieuloc/0001_commcat_e174d99703.jpg",
@@ -6177,6 +10173,108 @@
     "landmark_id": "rungsaccangio",
     "landmark": "Rừng Sác Cần Giờ",
     "file": "vqa_dataset/data/images/rungsaccangio/0019_commcat_8499dacf83.jpg",
+    "split": "validation"
+  },
+  {
+    "landmark_id": "metroso1",
+    "landmark": "Tuyến Metro số 1 (Bến Thành – Suối Tiên)",
+    "file": "vqa_dataset/data/images/metroso1/0007_commcat_e56a407b3a.jpg",
+    "split": "validation"
+  },
+  {
+    "landmark_id": "metroso1",
+    "landmark": "Tuyến Metro số 1 (Bến Thành – Suối Tiên)",
+    "file": "vqa_dataset/data/images/metroso1/0012_commcat_a69a988a43.jpg",
+    "split": "validation"
+  },
+  {
+    "landmark_id": "metroso1",
+    "landmark": "Tuyến Metro số 1 (Bến Thành – Suối Tiên)",
+    "file": "vqa_dataset/data/images/metroso1/0017_commcat_0a4eb1f8be.jpg",
+    "split": "validation"
+  },
+  {
+    "landmark_id": "metroso1",
+    "landmark": "Tuyến Metro số 1 (Bến Thành – Suối Tiên)",
+    "file": "vqa_dataset/data/images/metroso1/0024_commcat_6e45c0fa75.jpg",
+    "split": "validation"
+  },
+  {
+    "landmark_id": "phobuivien",
+    "landmark": "Phố đi bộ Bùi Viện",
+    "file": "vqa_dataset/data/images/phobuivien/0004_commcat_83a8f1dff2.jpg",
+    "split": "validation"
+  },
+  {
+    "landmark_id": "phobuivien",
+    "landmark": "Phố đi bộ Bùi Viện",
+    "file": "vqa_dataset/data/images/phobuivien/0006_commcat_4543134a95.jpg",
+    "split": "validation"
+  },
+  {
+    "landmark_id": "phobuivien",
+    "landmark": "Phố đi bộ Bùi Viện",
+    "file": "vqa_dataset/data/images/phobuivien/0018_commcat_0d743e6671.jpg",
+    "split": "validation"
+  },
+  {
+    "landmark_id": "phobuivien",
+    "landmark": "Phố đi bộ Bùi Viện",
+    "file": "vqa_dataset/data/images/phobuivien/0019_commcat_2f8e211cd8.jpg",
+    "split": "validation"
+  },
+  {
+    "landmark_id": "baotangchiendich",
+    "landmark": "Bảo tàng Chiến dịch Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/baotangchiendich/0009_commcat_f73302c69d.jpg",
+    "split": "validation"
+  },
+  {
+    "landmark_id": "baotangchiendich",
+    "landmark": "Bảo tàng Chiến dịch Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/baotangchiendich/0020_webimg_6685c3c4c6.jpg",
+    "split": "validation"
+  },
+  {
+    "landmark_id": "baotangchiendich",
+    "landmark": "Bảo tàng Chiến dịch Hồ Chí Minh",
+    "file": "vqa_dataset/data/images/baotangchiendich/0021_webimg_6fb3da13a1.jpg",
+    "split": "validation"
+  },
+  {
+    "landmark_id": "saigontimessquare",
+    "landmark": "Tòa nhà Saigon Times Square",
+    "file": "vqa_dataset/data/images/saigontimessquare/0001_commcat_f715ed46d7.jpg",
+    "split": "validation"
+  },
+  {
+    "landmark_id": "saigontimessquare",
+    "landmark": "Tòa nhà Saigon Times Square",
+    "file": "vqa_dataset/data/images/saigontimessquare/0002_commcat_a2fab9204e.jpg",
+    "split": "validation"
+  },
+  {
+    "landmark_id": "truonglequydon",
+    "landmark": "Trường THPT Lê Quý Đôn",
+    "file": "vqa_dataset/data/images/truonglequydon/0004_commcat_2bbe7fd7e9.jpg",
+    "split": "validation"
+  },
+  {
+    "landmark_id": "truonglequydon",
+    "landmark": "Trường THPT Lê Quý Đôn",
+    "file": "vqa_dataset/data/images/truonglequydon/0006_commcat_6a25e4a575.jpg",
+    "split": "validation"
+  },
+  {
+    "landmark_id": "khachsangrand",
+    "landmark": "Khách sạn Grand Sài Gòn",
+    "file": "vqa_dataset/data/images/khachsangrand/0008_commcat_5c0c291275.jpg",
+    "split": "validation"
+  },
+  {
+    "landmark_id": "khachsangrand",
+    "landmark": "Khách sạn Grand Sài Gòn",
+    "file": "vqa_dataset/data/images/khachsangrand/0010_commcat_1fdba57e1d.jpg",
     "split": "validation"
   },
   {
@@ -6357,42 +10455,6 @@
     "landmark_id": "__background__",
     "landmark": "Lớp nền: truonglehongphong",
     "file": "vqa_dataset/data/background/truonglehongphong_959b012b22.jpg",
-    "split": "background"
-  },
-  {
-    "landmark_id": "__background__",
-    "landmark": "Lớp nền: truonglequydon",
-    "file": "vqa_dataset/data/background/truonglequydon_38e13dab82.jpg",
-    "split": "background"
-  },
-  {
-    "landmark_id": "__background__",
-    "landmark": "Lớp nền: truonglequydon",
-    "file": "vqa_dataset/data/background/truonglequydon_aedae686d8.jpg",
-    "split": "background"
-  },
-  {
-    "landmark_id": "__background__",
-    "landmark": "Lớp nền: truonglequydon",
-    "file": "vqa_dataset/data/background/truonglequydon_b6a5713f8a.jpg",
-    "split": "background"
-  },
-  {
-    "landmark_id": "__background__",
-    "landmark": "Lớp nền: truonglequydon",
-    "file": "vqa_dataset/data/background/truonglequydon_4fe84aa418.jpg",
-    "split": "background"
-  },
-  {
-    "landmark_id": "__background__",
-    "landmark": "Lớp nền: truonglequydon",
-    "file": "vqa_dataset/data/background/truonglequydon_633c8a628c.jpg",
-    "split": "background"
-  },
-  {
-    "landmark_id": "__background__",
-    "landmark": "Lớp nền: truonglequydon",
-    "file": "vqa_dataset/data/background/truonglequydon_fab770ab04.jpg",
     "split": "background"
   },
   {
@@ -7117,30 +11179,6 @@
   },
   {
     "landmark_id": "__background__",
-    "landmark": "Lớp nền: saigontimessquare",
-    "file": "vqa_dataset/data/background/saigontimessquare_f715ed46d7.jpg",
-    "split": "background"
-  },
-  {
-    "landmark_id": "__background__",
-    "landmark": "Lớp nền: saigontimessquare",
-    "file": "vqa_dataset/data/background/saigontimessquare_a2fab9204e.jpg",
-    "split": "background"
-  },
-  {
-    "landmark_id": "__background__",
-    "landmark": "Lớp nền: saigontimessquare",
-    "file": "vqa_dataset/data/background/saigontimessquare_b60a8f1cf6.jpg",
-    "split": "background"
-  },
-  {
-    "landmark_id": "__background__",
-    "landmark": "Lớp nền: saigontimessquare",
-    "file": "vqa_dataset/data/background/saigontimessquare_35e759b232.jpg",
-    "split": "background"
-  },
-  {
-    "landmark_id": "__background__",
     "landmark": "Lớp nền: sunwahtower2",
     "file": "vqa_dataset/data/background/sunwahtower2_3505cd0538.jpg",
     "split": "background"
@@ -7297,42 +11335,6 @@
   },
   {
     "landmark_id": "__background__",
-    "landmark": "Lớp nền: khachsangrand",
-    "file": "vqa_dataset/data/background/khachsangrand_1678d2f821.jpg",
-    "split": "background"
-  },
-  {
-    "landmark_id": "__background__",
-    "landmark": "Lớp nền: khachsangrand",
-    "file": "vqa_dataset/data/background/khachsangrand_5c0c291275.jpg",
-    "split": "background"
-  },
-  {
-    "landmark_id": "__background__",
-    "landmark": "Lớp nền: khachsangrand",
-    "file": "vqa_dataset/data/background/khachsangrand_a820459ec3.jpg",
-    "split": "background"
-  },
-  {
-    "landmark_id": "__background__",
-    "landmark": "Lớp nền: khachsangrand",
-    "file": "vqa_dataset/data/background/khachsangrand_af466f353e.jpg",
-    "split": "background"
-  },
-  {
-    "landmark_id": "__background__",
-    "landmark": "Lớp nền: khachsangrand",
-    "file": "vqa_dataset/data/background/khachsangrand_e61e6cc424.jpg",
-    "split": "background"
-  },
-  {
-    "landmark_id": "__background__",
-    "landmark": "Lớp nền: khachsangrand",
-    "file": "vqa_dataset/data/background/khachsangrand_ef67fbbe79.jpg",
-    "split": "background"
-  },
-  {
-    "landmark_id": "__background__",
     "landmark": "Lớp nền: khachsanmajestic2",
     "file": "vqa_dataset/data/background/khachsanmajestic2_88e669d20c.jpg",
     "split": "background"
@@ -7365,42 +11367,6 @@
     "landmark_id": "__background__",
     "landmark": "Lớp nền: khachsanriverside",
     "file": "vqa_dataset/data/background/khachsanriverside_b54bbf77f3.jpg",
-    "split": "background"
-  },
-  {
-    "landmark_id": "__background__",
-    "landmark": "Lớp nền: baotangchiendich",
-    "file": "vqa_dataset/data/background/baotangchiendich_10eb69ecce.jpg",
-    "split": "background"
-  },
-  {
-    "landmark_id": "__background__",
-    "landmark": "Lớp nền: baotangchiendich",
-    "file": "vqa_dataset/data/background/baotangchiendich_4d9cc93789.jpg",
-    "split": "background"
-  },
-  {
-    "landmark_id": "__background__",
-    "landmark": "Lớp nền: baotangchiendich",
-    "file": "vqa_dataset/data/background/baotangchiendich_e2739daf5c.jpg",
-    "split": "background"
-  },
-  {
-    "landmark_id": "__background__",
-    "landmark": "Lớp nền: baotangchiendich",
-    "file": "vqa_dataset/data/background/baotangchiendich_738b0b771b.jpg",
-    "split": "background"
-  },
-  {
-    "landmark_id": "__background__",
-    "landmark": "Lớp nền: baotangchiendich",
-    "file": "vqa_dataset/data/background/baotangchiendich_e3b015c9fd.jpg",
-    "split": "background"
-  },
-  {
-    "landmark_id": "__background__",
-    "landmark": "Lớp nền: baotangchiendich",
-    "file": "vqa_dataset/data/background/baotangchiendich_f08d94c944.jpg",
     "split": "background"
   },
   {
@@ -7527,18 +11493,6 @@
     "landmark_id": "__background__",
     "landmark": "Lớp nền: truonglehongphong",
     "file": "vqa_dataset/data/background/truonglehongphong_3b8e5de35b.jpg",
-    "split": "background"
-  },
-  {
-    "landmark_id": "__background__",
-    "landmark": "Lớp nền: truonglequydon",
-    "file": "vqa_dataset/data/background/truonglequydon_3c0104b3b2.jpg",
-    "split": "background"
-  },
-  {
-    "landmark_id": "__background__",
-    "landmark": "Lớp nền: truonglequydon",
-    "file": "vqa_dataset/data/background/truonglequydon_a5cd90e61b.jpg",
     "split": "background"
   },
   {
@@ -7717,18 +11671,6 @@
   },
   {
     "landmark_id": "__background__",
-    "landmark": "Lớp nền: saigontimessquare",
-    "file": "vqa_dataset/data/background/saigontimessquare_bca236df80.jpg",
-    "split": "background"
-  },
-  {
-    "landmark_id": "__background__",
-    "landmark": "Lớp nền: saigontimessquare",
-    "file": "vqa_dataset/data/background/saigontimessquare_8db8dc9c84.jpg",
-    "split": "background"
-  },
-  {
-    "landmark_id": "__background__",
     "landmark": "Lớp nền: vincomdongkhoi",
     "file": "vqa_dataset/data/background/vincomdongkhoi_9d429a28dd.jpg",
     "split": "background"
@@ -7777,32 +11719,8 @@
   },
   {
     "landmark_id": "__background__",
-    "landmark": "Lớp nền: khachsangrand",
-    "file": "vqa_dataset/data/background/khachsangrand_2b31c89a41.jpg",
-    "split": "background"
-  },
-  {
-    "landmark_id": "__background__",
-    "landmark": "Lớp nền: khachsangrand",
-    "file": "vqa_dataset/data/background/khachsangrand_8b3a9c3aa0.jpg",
-    "split": "background"
-  },
-  {
-    "landmark_id": "__background__",
     "landmark": "Lớp nền: khachsanmajestic2",
     "file": "vqa_dataset/data/background/khachsanmajestic2_08f8de715a.jpg",
-    "split": "background"
-  },
-  {
-    "landmark_id": "__background__",
-    "landmark": "Lớp nền: baotangchiendich",
-    "file": "vqa_dataset/data/background/baotangchiendich_4492fc52c1.jpg",
-    "split": "background"
-  },
-  {
-    "landmark_id": "__background__",
-    "landmark": "Lớp nền: baotangchiendich",
-    "file": "vqa_dataset/data/background/baotangchiendich_8b80c0427e.jpg",
     "split": "background"
   }
 ]

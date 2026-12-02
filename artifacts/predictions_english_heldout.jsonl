@@ -1,0 +1,100 @@
+{"id": "h001", "question": "Before 1975, who used the palace as their workplace?", "outcome": "right", "source": "english_semantic_qa", "qa_id": "dinhdoclap_kien_thuc_nen_2", "gold": ["dinhdoclap_kien_thuc_nen_2"]}
+{"id": "h002", "question": "Which district is the palace in?", "outcome": "right", "source": "english_semantic_qa", "qa_id": "dinhdoclap_nhan_dien_2", "gold": ["dinhdoclap_nhan_dien_2"]}
+{"id": "h003", "question": "From what year to what year was Notre-Dame Cathedral built?", "outcome": "right", "source": "english_semantic_qa", "qa_id": "nhatho_kien_thuc_nen_1", "gold": ["nhatho_kien_thuc_nen_1"]}
+{"id": "h004", "question": "Which country did the red bricks on the outside of the cathedral come from?", "outcome": "right", "source": "english_semantic_qa", "qa_id": "nhatho_kien_thuc_nen_2", "gold": ["nhatho_kien_thuc_nen_2"]}
+{"id": "h005", "question": "Which architect drew up the plans for the post office?", "outcome": "right", "source": "english_semantic_qa", "qa_id": "buudien_kien_thuc_nen_3", "gold": ["buudien_kien_thuc_nen_3"]}
+{"id": "h006", "question": "Can you still send letters at the post office now, or is it only for sightseeing?", "outcome": "abstain", "source": "english_unresolved", "qa_id": null, "gold": ["buudien_kien_thuc_nen_2"]}
+{"id": "h007", "question": "What year was Ben Thanh Market completed?", "outcome": "right", "source": "english_semantic_qa", "qa_id": "chobenthanh_kien_thuc_nen_1", "gold": ["chobenthanh_kien_thuc_nen_1"]}
+{"id": "h008", "question": "Can I ask what market this is?", "outcome": "right", "source": "english_identity", "qa_id": null, "gold": ["chobenthanh_nhan_dien_1"]}
+{"id": "h009", "question": "Where does this street run from and to?", "outcome": "abstain", "source": "english_unresolved", "qa_id": null, "gold": ["nguyenhue_nhan_dien_2"]}
+{"id": "h010", "question": "Are motorbikes allowed to ride in here?", "outcome": "abstain", "source": "english_unresolved", "qa_id": null, "gold": ["nguyenhue_mo_ta_1"]}
+{"id": "h011", "question": "What is this building called?", "outcome": "right", "source": "english_identity", "qa_id": null, "gold": ["nhahat_nhan_dien_1"]}
+{"id": "h012", "question": "Which architectural school was the Opera House built in?", "outcome": "abstain", "source": "english_unresolved", "qa_id": null, "gold": ["nhahat_mo_ta_1"]}
+{"id": "h013", "question": "What wharf is this?", "outcome": "right", "source": "english_identity", "qa_id": null, "gold": ["bennharong_nhan_dien_1"]}
+{"id": "h014", "question": "What is this place used for now?", "outcome": "wrong", "source": "english_semantic_qa", "qa_id": "bennharong_nhan_dien_1", "gold": ["bennharong_nhan_dien_2"]}
+{"id": "h015", "question": "What year was the museum founded?", "outcome": "right", "source": "english_semantic_qa", "qa_id": "baotangchungtich_kien_thuc_nen_1", "gold": ["baotangchungtich_kien_thuc_nen_1"]}
+{"id": "h016", "question": "Who are most of the visitors here?", "outcome": "abstain", "source": "english_unresolved", "qa_id": null, "gold": ["baotangchungtich_kien_thuc_nen_2"]}
+{"id": "h017", "question": "How many floors does the tower have?", "outcome": "right", "source": "english_semantic_qa", "qa_id": "landmark81_mo_ta_1", "gold": ["landmark81_mo_ta_1"]}
+{"id": "h018", "question": "How many meters tall is Landmark 81?", "outcome": "right", "source": "english_semantic_qa", "qa_id": "landmark81_kien_thuc_nen_2", "gold": ["landmark81_kien_thuc_nen_2"]}
+{"id": "h019", "question": "What is the name of Bitexco's observation deck?", "outcome": "right", "source": "english_semantic_qa", "qa_id": "bitexco_kien_thuc_nen_2", "gold": ["bitexco_kien_thuc_nen_2"]}
+{"id": "h020", "question": "Which flower does the shape of the building imitate?", "outcome": "right", "source": "english_semantic_qa", "qa_id": "bitexco_mo_ta_1", "gold": ["bitexco_mo_ta_1"]}
+{"id": "h021", "question": "Who is the main deity at this pagoda?", "outcome": "right", "source": "english_semantic_qa", "qa_id": "chuangochoang_mo_ta_2", "gold": ["chuangochoang_mo_ta_2"]}
+{"id": "h022", "question": "What other name is the Jade Emperor Pagoda known by?", "outcome": "right", "source": "english_semantic_qa", "qa_id": "chuangochoang_nhan_dien_2", "gold": ["chuangochoang_nhan_dien_2"]}
+{"id": "h023", "question": "Who do people worship at this pagoda?", "outcome": "abstain", "source": "english_unresolved", "qa_id": null, "gold": ["chuabathienhau_mo_ta_2"]}
+{"id": "h024", "question": "Which district is Thien Hau Temple in?", "outcome": "right", "source": "english_semantic_qa", "qa_id": "chuabathienhau_nhan_dien_2", "gold": ["chuabathienhau_nhan_dien_2"]}
+{"id": "h025", "question": "Since what year has this zoo existed?", "outcome": "right", "source": "english_semantic_qa", "qa_id": "thaocamvien_kien_thuc_nen_1", "gold": ["thaocamvien_kien_thuc_nen_1"]}
+{"id": "h026", "question": "Which park is this?", "outcome": "right", "source": "english_identity", "qa_id": null, "gold": ["thaocamvien_nhan_dien_1"]}
+{"id": "h027", "question": "What did people use these tunnels for in the past?", "outcome": "right", "source": "english_semantic_qa", "qa_id": "diadaocuchi_mo_ta_2", "gold": ["diadaocuchi_mo_ta_2"]}
+{"id": "h028", "question": "Around when did they start digging the tunnels?", "outcome": "abstain", "source": "english_unresolved", "qa_id": null, "gold": ["diadaocuchi_kien_thuc_nen_1"]}
+{"id": "h029", "question": "What museum is this building?", "outcome": "right", "source": "english_identity", "qa_id": null, "gold": ["baotanglichsu_nhan_dien_1"]}
+{"id": "h030", "question": "What can you see inside the museum?", "outcome": "wrong", "source": "english_semantic_qa", "qa_id": "baotanglichsu_nhan_dien_2", "gold": ["baotanglichsu_mo_ta_2"]}
+{"id": "h031", "question": "What color is Tan Dinh Church painted?", "outcome": "right", "source": "english_semantic_qa", "qa_id": "nhathotandinh_mo_ta_1", "gold": ["nhathotandinh_mo_ta_1"]}
+{"id": "h032", "question": "What is the name of this church?", "outcome": "right", "source": "english_identity", "qa_id": null, "gold": ["nhathotandinh_nhan_dien_1"]}
+{"id": "h033", "question": "Before it became a museum, whose house was the building?", "outcome": "abstain", "source": "english_unresolved", "qa_id": null, "gold": ["baotangmythuat_nhan_dien_2"]}
+{"id": "h034", "question": "What famous works does the museum have?", "outcome": "right", "source": "english_semantic_qa", "qa_id": "baotangmythuat_mo_ta_2", "gold": ["baotangmythuat_mo_ta_2"]}
+{"id": "h035", "question": "Which market is this?", "outcome": "right", "source": "english_identity", "qa_id": null, "gold": ["chobinhtay_nhan_dien_1"]}
+{"id": "h036", "question": "What style is the architecture of Binh Tay Market?", "outcome": "right", "source": "english_semantic_qa", "qa_id": "chobinhtay_mo_ta_2", "gold": ["chobinhtay_mo_ta_2"]}
+{"id": "h037", "question": "Vinh Nghiem Pagoda was built in the pagoda style of which region?", "outcome": "right", "source": "english_semantic_qa", "qa_id": "chuavinhnghiem_mo_ta_2", "gold": ["chuavinhnghiem_mo_ta_2"]}
+{"id": "h038", "question": "What pagoda is this?", "outcome": "right", "source": "english_identity", "qa_id": null, "gold": ["chuavinhnghiem_nhan_dien_1"]}
+{"id": "h039", "question": "How are the buildings laid out in Giac Lam Pagoda?", "outcome": "abstain", "source": "english_unresolved", "qa_id": null, "gold": ["chuagiaclam_mo_ta_1"]}
+{"id": "h040", "question": "What was Giac Lam Pagoda's former name?", "outcome": "right", "source": "english_semantic_qa", "qa_id": "chuagiaclam_mo_ta_2", "gold": ["chuagiaclam_mo_ta_2"]}
+{"id": "h041", "question": "What does the name Xa Loi mean?", "outcome": "abstain", "source": "english_unresolved", "qa_id": null, "gold": ["chuaxaloi_mo_ta_2"]}
+{"id": "h042", "question": "How many meters tall is the bell tower of Xa Loi Pagoda?", "outcome": "right", "source": "english_semantic_qa", "qa_id": "chuaxaloi_mo_ta_1", "gold": ["chuaxaloi_mo_ta_1"]}
+{"id": "h043", "question": "Who designed the museum building?", "outcome": "right", "source": "english_semantic_qa", "qa_id": "baotangtphcm_mo_ta_1", "gold": ["baotangtphcm_mo_ta_1"]}
+{"id": "h044", "question": "When it was first built, what was the building meant to be used for?", "outcome": "abstain", "source": "english_unresolved", "qa_id": null, "gold": ["baotangtphcm_mo_ta_2"]}
+{"id": "h045", "question": "About how many artifacts does the museum have?", "outcome": "right", "source": "english_semantic_qa", "qa_id": "baotangtonducthang_mo_ta_2", "gold": ["baotangtonducthang_mo_ta_2"]}
+{"id": "h046", "question": "Who is this museum about?", "outcome": "wrong", "source": "english_semantic_qa", "qa_id": "baotangtonducthang_nhan_dien_1", "gold": ["baotangtonducthang_mo_ta_1"]}
+{"id": "h047", "question": "What is the name of this riverside wharf?", "outcome": "right", "source": "english_identity", "qa_id": null, "gold": ["benbachdang_nhan_dien_1"]}
+{"id": "h048", "question": "On what occasions do people usually come here?", "outcome": "right", "source": "english_semantic_qa", "qa_id": "benbachdang_mo_ta_2", "gold": ["benbachdang_mo_ta_2"]}
+{"id": "h049", "question": "About how tall is the Thu Ngu Flagpole?", "outcome": "right", "source": "english_semantic_qa", "qa_id": "cotcothungu_mo_ta_2", "gold": ["cotcothungu_mo_ta_2"]}
+{"id": "h050", "question": "What was this flagpole used for in the past?", "outcome": "wrong", "source": "english_semantic_qa", "qa_id": "cotcothungu_nhan_dien_1", "gold": ["cotcothungu_mo_ta_1"]}
+{"id": "h051", "question": "What is the street address of Vietnam Quoc Tu Pagoda?", "outcome": "right", "source": "english_semantic_qa", "qa_id": "vietnamquoctu_nhan_dien_2", "gold": ["vietnamquoctu_nhan_dien_2"]}
+{"id": "h052", "question": "What is the name of this pagoda?", "outcome": "right", "source": "english_identity", "qa_id": null, "gold": ["vietnamquoctu_nhan_dien_1"]}
+{"id": "h053", "question": "What style is the architecture of Nghia An Assembly Hall?", "outcome": "right", "source": "english_semantic_qa", "qa_id": "hoiquannghiaan_mo_ta_2", "gold": ["hoiquannghiaan_mo_ta_2"]}
+{"id": "h054", "question": "Who founded this assembly hall?", "outcome": "right", "source": "english_semantic_qa", "qa_id": "hoiquannghiaan_kien_thuc_nen_1", "gold": ["hoiquannghiaan_kien_thuc_nen_1"]}
+{"id": "h055", "question": "What is special on the roof of On Lang Assembly Hall?", "outcome": "right", "source": "english_semantic_qa", "qa_id": "hoiquanonlang_mo_ta_2", "gold": ["hoiquanonlang_mo_ta_2"]}
+{"id": "h056", "question": "Which assembly hall is this building?", "outcome": "right", "source": "english_identity", "qa_id": null, "gold": ["hoiquanonlang_nhan_dien_1"]}
+{"id": "h057", "question": "What is the name of this street that sells traditional herbal medicine?", "outcome": "right", "source": "english_identity", "qa_id": null, "gold": ["phodongy_nhan_dien_1"]}
+{"id": "h058", "question": "What was this street recognized as in 2010?", "outcome": "right", "source": "english_semantic_qa", "qa_id": "phodongy_kien_thuc_nen_2", "gold": ["phodongy_kien_thuc_nen_2"]}
+{"id": "h059", "question": "Why is it called Lantern Street?", "outcome": "right", "source": "english_semantic_qa", "qa_id": "pholongden_mo_ta_1", "gold": ["pholongden_mo_ta_1"]}
+{"id": "h060", "question": "When is Lantern Street at its busiest?", "outcome": "abstain", "source": "english_unresolved", "qa_id": null, "gold": ["pholongden_mo_ta_2"]}
+{"id": "h061", "question": "When was Cha Tam Church consecrated?", "outcome": "right", "source": "english_semantic_qa", "qa_id": "nhathochatam_kien_thuc_nen_1", "gold": ["nhathochatam_kien_thuc_nen_1"]}
+{"id": "h062", "question": "Which parishioners was this church built for?", "outcome": "right", "source": "english_semantic_qa", "qa_id": "nhathochatam_kien_thuc_nen_2", "gold": ["nhathochatam_kien_thuc_nen_2"]}
+{"id": "h063", "question": "Why was Mong Bridge once taken apart?", "outcome": "right", "source": "english_semantic_qa", "qa_id": "caumong_kien_thuc_nen_2", "gold": ["caumong_kien_thuc_nen_2"]}
+{"id": "h064", "question": "What is this iron bridge?", "outcome": "right", "source": "english_identity", "qa_id": null, "gold": ["caumong_nhan_dien_1"]}
+{"id": "h065", "question": "Is Ba Son Bridge a cable-stayed bridge or a suspension bridge?", "outcome": "right", "source": "english_semantic_qa", "qa_id": "caubason_mo_ta_1", "gold": ["caubason_mo_ta_1"]}
+{"id": "h066", "question": "What is the length of Ba Son Bridge?", "outcome": "abstain", "source": "english_unresolved", "qa_id": null, "gold": ["caubason_mo_ta_2"]}
+{"id": "h067", "question": "What is the address of Suoi Tien?", "outcome": "abstain", "source": "english_unresolved", "qa_id": null, "gold": ["suoitien_nhan_dien_2"]}
+{"id": "h068", "question": "About how many hectares is Suoi Tien?", "outcome": "right", "source": "english_semantic_qa", "qa_id": "suoitien_kien_thuc_nen_2", "gold": ["suoitien_kien_thuc_nen_2"]}
+{"id": "h069", "question": "Who founded Buu Long Pagoda, and in what year?", "outcome": "right", "source": "english_semantic_qa", "qa_id": "chuabuulong_kien_thuc_nen_1", "gold": ["chuabuulong_kien_thuc_nen_1"]}
+{"id": "h070", "question": "Which Zen monastery is this?", "outcome": "right", "source": "english_identity", "qa_id": null, "gold": ["chuabuulong_nhan_dien_1"]}
+{"id": "h071", "question": "Where does the name Starlight (Anh Sao) come from?", "outcome": "right", "source": "english_semantic_qa", "qa_id": "causanhsao_mo_ta_1", "gold": ["causanhsao_mo_ta_1"]}
+{"id": "h072", "question": "Which two areas does the Starlight Bridge connect?", "outcome": "right", "source": "english_semantic_qa", "qa_id": "causanhsao_kien_thuc_nen_1", "gold": ["causanhsao_kien_thuc_nen_1"]}
+{"id": "h073", "question": "How are the buildings around the lake arranged?", "outcome": "right", "source": "english_semantic_qa", "qa_id": "hobannguyet_mo_ta_2", "gold": ["hobannguyet_mo_ta_2"]}
+{"id": "h074", "question": "What is this lake called?", "outcome": "right", "source": "english_identity", "qa_id": null, "gold": ["hobannguyet_nhan_dien_1"]}
+{"id": "h075", "question": "How many hectares is Dam Sen?", "outcome": "right", "source": "english_semantic_qa", "qa_id": "damsen_mo_ta_1", "gold": ["damsen_mo_ta_1"]}
+{"id": "h076", "question": "What is interesting about the miniature mountain at Dam Sen?", "outcome": "right", "source": "english_semantic_qa", "qa_id": "damsen_mo_ta_2", "gold": ["damsen_mo_ta_2"]}
+{"id": "h077", "question": "Which streets border Gia Dinh Park?", "outcome": "wrong", "source": "english_semantic_qa", "qa_id": "congviengiadinh_nhan_dien_2", "gold": ["congviengiadinh_mo_ta_2"]}
+{"id": "h078", "question": "What was the park's land in the old days?", "outcome": "right", "source": "english_semantic_qa", "qa_id": "congviengiadinh_kien_thuc_nen_1", "gold": ["congviengiadinh_kien_thuc_nen_1"]}
+{"id": "h079", "question": "What agency is in the building at the end of the walking street?", "outcome": "wrong", "source": "english_semantic_qa", "qa_id": "trusoubndtphcm_nhan_dien_2", "gold": ["trusoubndtphcm_nhan_dien_1"]}
+{"id": "h080", "question": "Which building in France was this building modeled on?", "outcome": "right", "source": "english_semantic_qa", "qa_id": "trusoubndtphcm_mo_ta_1", "gold": ["trusoubndtphcm_mo_ta_1"]}
+{"id": "h081", "question": "At the intersection of which streets is Turtle Lake?", "outcome": "right", "source": "english_semantic_qa", "qa_id": "hoconrua_nhan_dien_2", "gold": ["hoconrua_nhan_dien_2"]}
+{"id": "h082", "question": "What was this place back in 1790?", "outcome": "wrong", "source": "english_semantic_qa", "qa_id": "hoconrua_nhan_dien_1", "gold": ["hoconrua_kien_thuc_nen_1"]}
+{"id": "h083", "question": "Which tomb is this?", "outcome": "right", "source": "english_identity", "qa_id": null, "gold": ["langongbachieu_nhan_dien_1"]}
+{"id": "h084", "question": "What year was the tomb recognized as a national monument?", "outcome": "right", "source": "english_semantic_qa", "qa_id": "langongbachieu_kien_thuc_nen_2", "gold": ["langongbachieu_kien_thuc_nen_2"]}
+{"id": "h085", "question": "What church is this?", "outcome": "right", "source": "english_identity", "qa_id": null, "gold": ["nhathohuyensi_nhan_dien_1"]}
+{"id": "h086", "question": "Where does the name Huyen Sy come from?", "outcome": "abstain", "source": "english_unresolved", "qa_id": null, "gold": ["nhathohuyensi_mo_ta_2"]}
+{"id": "h087", "question": "Which street is the Mariamman Temple on?", "outcome": "right", "source": "english_semantic_qa", "qa_id": "denmariamman_nhan_dien_2", "gold": ["denmariamman_nhan_dien_2"]}
+{"id": "h088", "question": "Who built the temple?", "outcome": "right", "source": "english_semantic_qa", "qa_id": "denmariamman_kien_thuc_nen_1", "gold": ["denmariamman_kien_thuc_nen_1"]}
+{"id": "h089", "question": "What market is this?", "outcome": "right", "source": "english_identity", "qa_id": null, "gold": ["chotandinh_nhan_dien_1"]}
+{"id": "h090", "question": "What is Tan Dinh Market famous for selling?", "outcome": "right", "source": "english_semantic_qa", "qa_id": "chotandinh_mo_ta_2", "gold": ["chotandinh_mo_ta_2"]}
+{"id": "h091", "question": "What does the Southern Women's Museum exhibit?", "outcome": "abstain", "source": "english_unresolved", "qa_id": null, "gold": ["baotangphununambo_mo_ta_1"]}
+{"id": "h092", "question": "Where is this museum, at what street number?", "outcome": "wrong", "source": "english_identity", "qa_id": null, "gold": ["baotangphununambo_nhan_dien_2"]}
+{"id": "h093", "question": "Which venerable monk built the pagoda?", "outcome": "right", "source": "english_semantic_qa", "qa_id": "namthiennhattru_kien_thuc_nen_1", "gold": ["namthiennhattru_kien_thuc_nen_1"]}
+{"id": "h094", "question": "What are the pagoda's pillars made of?", "outcome": "right", "source": "english_semantic_qa", "qa_id": "namthiennhattru_mo_ta_2", "gold": ["namthiennhattru_mo_ta_2"]}
+{"id": "h095", "question": "Seen from above, what shape is the church?", "outcome": "right", "source": "english_semantic_qa", "qa_id": "nhathothuduc_mo_ta_2", "gold": ["nhathothuduc_mo_ta_2"]}
+{"id": "h096", "question": "What style is the architecture of Thu Duc Church?", "outcome": "right", "source": "english_semantic_qa", "qa_id": "nhathothuduc_mo_ta_1", "gold": ["nhathothuduc_mo_ta_1"]}
+{"id": "h097", "question": "What museum is this?", "outcome": "right", "source": "english_identity", "qa_id": null, "gold": ["baotangaodai_nhan_dien_1"]}
+{"id": "h098", "question": "What inspired the architecture of the Ao Dai Museum?", "outcome": "right", "source": "english_semantic_qa", "qa_id": "baotangaodai_mo_ta_2", "gold": ["baotangaodai_mo_ta_2"]}
+{"id": "h099", "question": "When did Thu Thiem Riverside Park open?", "outcome": "right", "source": "english_semantic_qa", "qa_id": "congvienthuthiem_kien_thuc_nen_1", "gold": ["congvienthuthiem_kien_thuc_nen_1"]}
+{"id": "h100", "question": "What is the name of this riverside park?", "outcome": "right", "source": "english_identity", "qa_id": null, "gold": ["congvienthuthiem_nhan_dien_1"]}

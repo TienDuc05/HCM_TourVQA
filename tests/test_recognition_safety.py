@@ -218,6 +218,39 @@ class GroupSplitTests(unittest.TestCase):
             self.assertEqual(len([paths for paths in assigned.values() if paths]), 1)
 
 
+class ImageQADatasetTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from scripts import build_image_qa_dataset as image_qa
+        cls.image_qa = image_qa
+        cls.vi, cls.en, cls.problems = image_qa.build()
+
+    def test_build_has_no_problems_and_matches_saved_files(self):
+        self.assertEqual(self.problems, [])
+        for path, items in ((self.image_qa.OUT_VI, self.vi), (self.image_qa.OUT_EN, self.en)):
+            saved = json.loads(path.read_text(encoding="utf-8"))["items"]
+            self.assertEqual(saved, items, path.name)
+
+    def test_no_research_only_or_unsplit_images(self):
+        meta = Path(hcm_tourvqa.__file__).resolve().parents[1] / "vqa_dataset/data/metadata"
+        research_only = {r.get("local_file") for r in
+                         json.loads((meta / "research_only_excluded.json").read_text(encoding="utf-8"))["files"]}
+        split = json.loads((meta / "split_manifest.json").read_text(encoding="utf-8"))["classes"]
+        split_of = {f: s for c in split.values() for s in ("reference", "validation", "test") for f in c[s]}
+        for item in self.vi + self.en:
+            self.assertNotIn(item["image"], research_only)
+            self.assertEqual(split_of.get(item["image"]), item["split"], item["id"])
+
+    def test_english_items_are_parallel_to_vietnamese(self):
+        by_id = {i["id"]: i for i in self.vi}
+        for item in self.en:
+            source = by_id[item["parallel_id"]]
+            self.assertEqual((source["image"], source["type"], source["qa_id"]),
+                             (item["image"], item["type"], item["qa_id"]))
+            self.assertLessEqual(self.image_qa.digits(source["answer"]), self.image_qa.digits(item["answer"]))
+        self.assertTrue(900 <= len(self.vi) <= 1100 and 500 <= len(self.en) <= 650)
+
+
 if __name__ == "__main__":
     unittest.main()
 

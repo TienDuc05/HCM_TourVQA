@@ -9,7 +9,7 @@
   "classes": {
     "dinhdoclap": {
       "landmark": "Dinh Độc Lập",
-      "total": 30,
+      "total": 55,
       "reference": [
         "vqa_dataset/data/images/dinhdoclap/0001_wikimedi_f166a5fef0.jpg",
         "vqa_dataset/data/images/dinhdoclap/0002_wikimedi_76b676b737.jpg",
@@ -31,7 +31,32 @@
         "vqa_dataset/data/images/dinhdoclap/0033_commcat_4f297bfd68.jpg",
         "vqa_dataset/data/images/dinhdoclap/0035_commcat_38bb28c231.jpg",
         "vqa_dataset/data/images/dinhdoclap/0036_commcat_2eb52db140.jpg",
-        "vqa_dataset/data/images/dinhdoclap/0037_commcat_e570648f75.jpg"
+        "vqa_dataset/data/images/dinhdoclap/0037_commcat_e570648f75.jpg",
+        "vqa_dataset/data/images/dinhdoclap/0039_commcat_e6e4846348.jpg",
+        "vqa_dataset/data/images/dinhdoclap/0040_commcat_d9db104c46.jpg",
+        "vqa_dataset/data/images/dinhdoclap/0041_commcat_4164205d5e.jpg",
+        "vqa_dataset/data/images/dinhdoclap/0042_commcat_627ae89729.jpg",
+        "vqa_dataset/data/images/dinhdoclap/0043_commcat_83c56965d5.jpg",
+        "vqa_dataset/data/images/dinhdoclap/0044_commcat_f30b7ee681.jpg",
+        "vqa_dataset/data/images/dinhdoclap/0045_commcat_10f1d1264c.jpg",
+        "vqa_dataset/data/images/dinhdoclap/0046_commcat_98452adf59.jpg",
+        "vqa_dataset/data/images/dinhdoclap/0047_commcat_d2d514eb5f.jpg",
+        "vqa_dataset/data/images/dinhdoclap/0048_commcat_0e57c5cc0d.jpg",
+        "vqa_dataset/data/images/dinhdoclap/0049_commcat_49f2f3b03b.jpg",
+        "vqa_dataset/data/images/dinhdoclap/0050_commcat_939b138fa4.jpg",
+        "vqa_dataset/data/images/dinhdoclap/0051_commcat_46f55aee1f.jpg",
+        "vqa_dataset/data/images/dinhdoclap/0052_commcat_6f0a26dea4.jpg",
+        "vqa_dataset/data/images/dinhdoclap/0053_commcat_34f3afe4cc.jpg",
+        "vqa_dataset/data/images/dinhdoclap/0054_commcat_0f289ae22a.jpg",
+        "vqa_dataset/data/images/dinhdoclap/0055_commcat_06840facf6.jpg",
+        "vqa_dataset/data/images/dinhdoclap/0056_commcat_fdb7ec3cc1.jpg",
+        "vqa_dataset/data/images/dinhdoclap/0057_commcat_45aa08714b.jpg",
+        "vqa_dataset/data/images/dinhdoclap/0058_commcat_8e0d5638eb.jpg",
+        "vqa_dataset/data/images/dinhdoclap/0059_commcat_6e38a93002.jpg",
+        "vqa_dataset/data/images/dinhdoclap/0060_commcat_d578181a9c.jpg",
+        "vqa_dataset/data/images/dinhdoclap/0061_commcat_732b845128.jpg",
+        "vqa_dataset/data/images/dinhdoclap/0062_commcat_21b0baa9c8.jpg",
+        "vqa_dataset/data/images/dinhdoclap/0063_commcat_96f7a03dd8.jpg"
       ],
       "validation": [
         "vqa_dataset/data/images/dinhdoclap/0015_commcat_9bf42f2697.jpg",
@@ -49,7 +74,7 @@
     },
     "nhatho": {
       "landmark": "Nhà thờ Đức Bà Sài Gòn",
-      "total": 30,
+      "total": 53,
       "reference": [
         "vqa_dataset/data/images/nhatho/0004_wikimedi_fb3f15b5f6.jpg",
         "vqa_dataset/data/images/nhatho/0005_wikimedi_f3b9057fa9.jpg",
@@ -71,7 +96,30 @@
         "vqa_dataset/data/images/nhatho/0029_commcat_7c9964f5c1.jpg",
         "vqa_dataset/data/images/nhatho/0030_commcat_e77cdf738e.jpg",
         "vqa_dataset/data/images/nhatho/0032_commcat_c4fdae6914.jpg",
-        "vqa_dataset/data/images/nhatho/0033_commcat_d2eceedb73.jpg"
+        "vqa_dataset/data/images/nhatho/0033_commcat_d2eceedb73.jpg",
+        "vqa_dataset/data/images/nhatho/0034_commcat_6ff19a9f65.jpg",
+        "vqa_dataset/data/images/nhatho/0035_commcat_89a7322915.jpg",
+        "vqa_dataset/data/images/nhatho/0036_commcat_e767131e66.jpg",
+        "vqa_dataset/data/images/nhatho/0037_commcat_f317503f92.jpg",
+        "vqa_dataset/data/images/nhatho/0038_commcat_eea9794616.jpg",
+        "vqa_dataset/data/images/nhatho/0039_commcat_b6c29a0293.jpg",
+        "vqa_dataset/data/images/nhatho/0040_commcat_729c517144.jpg",
+        "vqa_dataset/data/images/nhatho/0041_commcat_bdaba940d2.jpg",
+        "vqa_dataset/data/images/nhatho/0042_commcat_d048bf1d6c.jpg",
+        "vqa_dataset/data/images/nhatho/0043_commcat_18d0d04d2c.jpg",
+        "vqa_dataset/data/images/nhatho/0044_commcat_d193c28c2d.jpg",
+        "vqa_dataset/data/images/nhatho/0045_commcat_1cb38852b6.jpg",
+        "vqa_dataset/data/images/nhatho/0046_commcat_6b536a815f.jpg",
+        "vqa_dataset/data/images/nhatho/0047_commcat_6df5e67a9f.jpg",
+        "vqa_dataset/data/images/nhatho/0048_commcat_16c18a9984.jpg",
+        "vqa_dataset/data/images/nhatho/0049_commcat_3f7fe8ef08.jpg",
+        "vqa_dataset/data/images/nhatho/0050_commcat_fa252075cd.jpg",
+        "vqa_dataset/data/images/nhatho/0051_commcat_2e83284616.jpg",
+        "vqa_dataset/data/images/nhatho/0052_commcat_c298a5be68.jpg",
+        "vqa_dataset/data/images/nhatho/0053_commcat_e9df64ab69.jpg",
+        "vqa_dataset/data/images/nhatho/0054_commcat_8430347f80.jpg",
+        "vqa_dataset/data/images/nhatho/0055_commcat_d5e641e4a6.jpg",
+        "vqa_dataset/data/images/nhatho/0056_commcat_84121e605d.jpg"
       ],
       "validation": [
         "vqa_dataset/data/images/nhatho/0003_wikimedi_97a2ba3212.jpg",
@@ -89,7 +137,7 @@
     },
     "buudien": {
       "landmark": "Bưu điện trung tâm Sài Gòn",
-      "total": 30,
+      "total": 55,
       "reference": [
         "vqa_dataset/data/images/buudien/0002_wikimedi_0859fbd045.jpg",
         "vqa_dataset/data/images/buudien/0007_wikimedi_2611320a39.jpg",
@@ -111,7 +159,32 @@
         "vqa_dataset/data/images/buudien/0031_commcat_8f50163b76.jpg",
         "vqa_dataset/data/images/buudien/0032_commcat_5bdb3b6ee2.jpg",
         "vqa_dataset/data/images/buudien/0033_commcat_49075d5c49.jpg",
-        "vqa_dataset/data/images/buudien/0034_commcat_3ddffc5dea.jpg"
+        "vqa_dataset/data/images/buudien/0034_commcat_3ddffc5dea.jpg",
+        "vqa_dataset/data/images/buudien/0036_commcat_da1d945b80.jpg",
+        "vqa_dataset/data/images/buudien/0037_commcat_aa3da0c29c.jpg",
+        "vqa_dataset/data/images/buudien/0038_commcat_a40112317e.jpg",
+        "vqa_dataset/data/images/buudien/0039_commcat_8129bc0115.jpg",
+        "vqa_dataset/data/images/buudien/0040_commcat_7597f71427.jpg",
+        "vqa_dataset/data/images/buudien/0041_commcat_574d3d54fb.jpg",
+        "vqa_dataset/data/images/buudien/0042_commcat_3298f10849.jpg",
+        "vqa_dataset/data/images/buudien/0043_commcat_67527bb2b3.jpg",
+        "vqa_dataset/data/images/buudien/0044_commcat_aad403e28d.jpg",
+        "vqa_dataset/data/images/buudien/0045_commcat_eaf1eb4e60.jpg",
+        "vqa_dataset/data/images/buudien/0046_commcat_bd1c7a6b4d.jpg",
+        "vqa_dataset/data/images/buudien/0047_commcat_3207807eb1.jpg",
+        "vqa_dataset/data/images/buudien/0048_commcat_5c15195dd0.jpg",
+        "vqa_dataset/data/images/buudien/0049_commcat_d04c84f2fc.jpg",
+        "vqa_dataset/data/images/buudien/0050_commcat_ff144d785a.jpg",
+        "vqa_dataset/data/images/buudien/0051_commcat_f3c5137d7f.jpg",
+        "vqa_dataset/data/images/buudien/0052_commcat_1f7c3338e1.jpg",
+        "vqa_dataset/data/images/buudien/0053_commcat_f37fed228a.jpg",
+        "vqa_dataset/data/images/buudien/0054_commcat_65d4f9272e.jpg",
+        "vqa_dataset/data/images/buudien/0055_commcat_db7c7f8858.jpg",
+        "vqa_dataset/data/images/buudien/0056_commcat_5d8e33b59d.jpg",
+        "vqa_dataset/data/images/buudien/0057_commcat_765d5fdc81.jpg",
+        "vqa_dataset/data/images/buudien/0058_commcat_71222c5c7c.jpg",
+        "vqa_dataset/data/images/buudien/0059_commcat_e15fa33d22.jpg",
+        "vqa_dataset/data/images/buudien/0060_commcat_c415ee04d8.jpg"
       ],
       "validation": [
         "vqa_dataset/data/images/buudien/0011_commcat_0bee978770.jpg",
@@ -129,7 +202,7 @@
     },
     "chobenthanh": {
       "landmark": "Chợ Bến Thành",
-      "total": 30,
+      "total": 53,
       "reference": [
         "vqa_dataset/data/images/chobenthanh/0001_wikimedi_19a7a0a54c.jpg",
         "vqa_dataset/data/images/chobenthanh/0002_wikimedi_04e1c78adb.jpg",
@@ -151,7 +224,30 @@
         "vqa_dataset/data/images/chobenthanh/0031_commcat_3bb29b7ada.jpg",
         "vqa_dataset/data/images/chobenthanh/0032_commcat_284170120b.jpg",
         "vqa_dataset/data/images/chobenthanh/0034_commcat_346aa30b10.jpg",
-        "vqa_dataset/data/images/chobenthanh/0035_commcat_be5f47be65.jpg"
+        "vqa_dataset/data/images/chobenthanh/0035_commcat_be5f47be65.jpg",
+        "vqa_dataset/data/images/chobenthanh/0037_commcat_5b50f6fded.jpg",
+        "vqa_dataset/data/images/chobenthanh/0038_commcat_d4000d4136.jpg",
+        "vqa_dataset/data/images/chobenthanh/0039_commcat_38a2b591db.jpg",
+        "vqa_dataset/data/images/chobenthanh/0040_commcat_ddc24d8917.jpg",
+        "vqa_dataset/data/images/chobenthanh/0041_commcat_f34799c9c9.jpg",
+        "vqa_dataset/data/images/chobenthanh/0042_commcat_aa309a2b13.jpg",
+        "vqa_dataset/data/images/chobenthanh/0043_commcat_abf1ee2e18.jpg",
+        "vqa_dataset/data/images/chobenthanh/0044_commcat_d05ae92e13.jpg",
+        "vqa_dataset/data/images/chobenthanh/0045_commcat_730fb04e60.jpg",
+        "vqa_dataset/data/images/chobenthanh/0046_commcat_0bb30f2d7c.jpg",
+        "vqa_dataset/data/images/chobenthanh/0047_commcat_3f536f6d5f.jpg",
+        "vqa_dataset/data/images/chobenthanh/0048_commcat_a8ce6845d0.jpg",
+        "vqa_dataset/data/images/chobenthanh/0049_commcat_7164d28e64.jpg",
+        "vqa_dataset/data/images/chobenthanh/0050_commcat_80fbfad891.jpg",
+        "vqa_dataset/data/images/chobenthanh/0051_commcat_3778370b04.jpg",
+        "vqa_dataset/data/images/chobenthanh/0052_commcat_02d77a6a34.jpg",
+        "vqa_dataset/data/images/chobenthanh/0053_commcat_d17873a3eb.jpg",
+        "vqa_dataset/data/images/chobenthanh/0054_commcat_87d2737335.jpg",
+        "vqa_dataset/data/images/chobenthanh/0055_commcat_59130be778.jpg",
+        "vqa_dataset/data/images/chobenthanh/0056_commcat_f935e529cf.jpg",
+        "vqa_dataset/data/images/chobenthanh/0057_commcat_61d0112a4e.jpg",
+        "vqa_dataset/data/images/chobenthanh/0058_commcat_3d771deba6.jpg",
+        "vqa_dataset/data/images/chobenthanh/0059_commcat_5b233d9b91.jpg"
       ],
       "validation": [
         "vqa_dataset/data/images/chobenthanh/0013_commcat_11990efa79.jpg",
@@ -169,7 +265,7 @@
     },
     "nguyenhue": {
       "landmark": "Phố đi bộ Nguyễn Huệ",
-      "total": 22,
+      "total": 43,
       "reference": [
         "vqa_dataset/data/images/nguyenhue/0001_wikimedi_328f0032bf.jpg",
         "vqa_dataset/data/images/nguyenhue/0002_wikimedi_f26bcfe512.jpg",
@@ -186,7 +282,28 @@
         "vqa_dataset/data/images/nguyenhue/0020_commcat_74b5d543f0.jpg",
         "vqa_dataset/data/images/nguyenhue/0021_commcat_1c83ee47f4.jpg",
         "vqa_dataset/data/images/nguyenhue/0022_commcat_f7017b825d.jpg",
-        "vqa_dataset/data/images/nguyenhue/0025_commcat_d844c0b532.jpg"
+        "vqa_dataset/data/images/nguyenhue/0025_commcat_d844c0b532.jpg",
+        "vqa_dataset/data/images/nguyenhue/0027_commcat_05db79fde3.jpg",
+        "vqa_dataset/data/images/nguyenhue/0028_commcat_2310e7f8ad.jpg",
+        "vqa_dataset/data/images/nguyenhue/0029_commcat_46b2becb53.jpg",
+        "vqa_dataset/data/images/nguyenhue/0030_commcat_0146a5d6da.jpg",
+        "vqa_dataset/data/images/nguyenhue/0031_commcat_f366a762b6.jpg",
+        "vqa_dataset/data/images/nguyenhue/0032_commcat_61ebd252e7.jpg",
+        "vqa_dataset/data/images/nguyenhue/0033_commcat_79919243dc.jpg",
+        "vqa_dataset/data/images/nguyenhue/0035_commcat_15b6f2aa3b.jpg",
+        "vqa_dataset/data/images/nguyenhue/0036_commcat_42a7831840.jpg",
+        "vqa_dataset/data/images/nguyenhue/0037_commcat_20bc1d9402.jpg",
+        "vqa_dataset/data/images/nguyenhue/0038_commcat_42d92786b2.jpg",
+        "vqa_dataset/data/images/nguyenhue/0039_commcat_495d061b23.jpg",
+        "vqa_dataset/data/images/nguyenhue/0040_commcat_546fe73c64.jpg",
+        "vqa_dataset/data/images/nguyenhue/0041_commcat_80ec154119.jpg",
+        "vqa_dataset/data/images/nguyenhue/0042_commcat_e2bc59896d.jpg",
+        "vqa_dataset/data/images/nguyenhue/0043_commcat_626a224375.jpg",
+        "vqa_dataset/data/images/nguyenhue/0044_commcat_d5d469a259.jpg",
+        "vqa_dataset/data/images/nguyenhue/0045_commcat_76977d3454.jpg",
+        "vqa_dataset/data/images/nguyenhue/0046_commcat_3e05135717.jpg",
+        "vqa_dataset/data/images/nguyenhue/0047_commcat_344e19fca6.jpg",
+        "vqa_dataset/data/images/nguyenhue/0048_commcat_80dc147b8a.jpg"
       ],
       "validation": [
         "vqa_dataset/data/images/nguyenhue/0018_commcat_e0efee18fd.jpg",
@@ -201,7 +318,7 @@
     },
     "nhahat": {
       "landmark": "Nhà hát Thành phố Hồ Chí Minh",
-      "total": 30,
+      "total": 52,
       "reference": [
         "vqa_dataset/data/images/nhahat/0001_wikimedi_e10f65de91.jpg",
         "vqa_dataset/data/images/nhahat/0002_wikimedi_1f08a35128.jpg",
@@ -223,12 +340,34 @@
         "vqa_dataset/data/images/nhahat/0027_commcat_0de254a90b.jpg",
         "vqa_dataset/data/images/nhahat/0028_commcat_378f45f8bc.jpg",
         "vqa_dataset/data/images/nhahat/0029_commcat_e65607c262.jpg",
-        "vqa_dataset/data/images/nhahat/0030_commcat_8ed2cd6430.jpg"
+        "vqa_dataset/data/images/nhahat/0030_commcat_8ed2cd6430.jpg",
+        "vqa_dataset/data/images/nhahat/0032_commcat_57cba49b25.jpg",
+        "vqa_dataset/data/images/nhahat/0034_commcat_93358c1c53.jpg",
+        "vqa_dataset/data/images/nhahat/0035_commcat_92c8aa7794.jpg",
+        "vqa_dataset/data/images/nhahat/0036_commcat_0f92f8fad1.jpg",
+        "vqa_dataset/data/images/nhahat/0037_commcat_d62e2812ef.jpg",
+        "vqa_dataset/data/images/nhahat/0038_commcat_cdccb1e821.jpg",
+        "vqa_dataset/data/images/nhahat/0039_commcat_7a0ac7070a.jpg",
+        "vqa_dataset/data/images/nhahat/0040_commcat_25ca87cb26.jpg",
+        "vqa_dataset/data/images/nhahat/0041_commcat_95031c7191.jpg",
+        "vqa_dataset/data/images/nhahat/0042_commcat_007554fd2f.jpg",
+        "vqa_dataset/data/images/nhahat/0043_commcat_5556d32d95.jpg",
+        "vqa_dataset/data/images/nhahat/0044_commcat_b56d2811d3.jpg",
+        "vqa_dataset/data/images/nhahat/0045_commcat_ba9993f7cd.jpg",
+        "vqa_dataset/data/images/nhahat/0046_commcat_859a7b7129.jpg",
+        "vqa_dataset/data/images/nhahat/0047_commcat_91e3bb0556.jpg",
+        "vqa_dataset/data/images/nhahat/0048_commcat_2a0ed9fd38.jpg",
+        "vqa_dataset/data/images/nhahat/0049_commcat_4fcdd0fe9e.jpg",
+        "vqa_dataset/data/images/nhahat/0050_commcat_7e4aa8c821.jpg",
+        "vqa_dataset/data/images/nhahat/0051_commcat_632466df71.jpg",
+        "vqa_dataset/data/images/nhahat/0052_commcat_12fd9a872b.jpg",
+        "vqa_dataset/data/images/nhahat/0053_commcat_c56b74bc33.jpg",
+        "vqa_dataset/data/images/nhahat/0054_commcat_94996d6f2e.jpg",
+        "vqa_dataset/data/images/nhahat/0055_commcat_8e51b333e4.jpg"
       ],
       "validation": [
         "vqa_dataset/data/images/nhahat/0009_wikimedi_a92fdf595c.jpg",
         "vqa_dataset/data/images/nhahat/0010_wikimedi_a93c6fe90b.jpg",
-        "vqa_dataset/data/images/nhahat/0019_commcat_0ac91d3c65.jpg",
         "vqa_dataset/data/images/nhahat/0023_commcat_372b2ef3ef.jpg",
         "vqa_dataset/data/images/nhahat/0031_commcat_84f436bbb2.jpg"
       ],
@@ -266,7 +405,7 @@
     },
     "baotangchungtich": {
       "landmark": "Bảo tàng Chứng tích Chiến tranh",
-      "total": 22,
+      "total": 43,
       "reference": [
         "vqa_dataset/data/images/baotangchungtich/0001_wikimedi_ba76da9c9c.jpg",
         "vqa_dataset/data/images/baotangchungtich/0002_wikimedi_529207c44b.jpg",
@@ -283,7 +422,28 @@
         "vqa_dataset/data/images/baotangchungtich/0022_commcat_44e9834bd0.jpg",
         "vqa_dataset/data/images/baotangchungtich/0023_commcat_a99eb36c58.jpg",
         "vqa_dataset/data/images/baotangchungtich/0024_commcat_563e43a829.jpg",
-        "vqa_dataset/data/images/baotangchungtich/0026_commcat_25b64c26e1.jpg"
+        "vqa_dataset/data/images/baotangchungtich/0026_commcat_25b64c26e1.jpg",
+        "vqa_dataset/data/images/baotangchungtich/0027_commcat_8768676178.jpg",
+        "vqa_dataset/data/images/baotangchungtich/0028_commcat_14c24d78a1.jpg",
+        "vqa_dataset/data/images/baotangchungtich/0029_commcat_94eb05824b.jpg",
+        "vqa_dataset/data/images/baotangchungtich/0030_commcat_6d34cf5b6c.jpg",
+        "vqa_dataset/data/images/baotangchungtich/0031_commcat_fb45c7dd2b.jpg",
+        "vqa_dataset/data/images/baotangchungtich/0032_commcat_2d1b939ca0.jpg",
+        "vqa_dataset/data/images/baotangchungtich/0033_commcat_1437455fee.jpg",
+        "vqa_dataset/data/images/baotangchungtich/0034_commcat_9286e47028.jpg",
+        "vqa_dataset/data/images/baotangchungtich/0035_commcat_9dea3d7241.jpg",
+        "vqa_dataset/data/images/baotangchungtich/0036_commcat_f29131f679.jpg",
+        "vqa_dataset/data/images/baotangchungtich/0037_commcat_c171e50733.jpg",
+        "vqa_dataset/data/images/baotangchungtich/0038_commcat_f768366cca.jpg",
+        "vqa_dataset/data/images/baotangchungtich/0039_commcat_3009ee2a96.jpg",
+        "vqa_dataset/data/images/baotangchungtich/0040_commcat_25d4f5447c.jpg",
+        "vqa_dataset/data/images/baotangchungtich/0041_commcat_d6e2f3fb04.jpg",
+        "vqa_dataset/data/images/baotangchungtich/0042_commcat_37245edecf.jpg",
+        "vqa_dataset/data/images/baotangchungtich/0043_commcat_c435c55da6.jpg",
+        "vqa_dataset/data/images/baotangchungtich/0044_commcat_fc25124a28.jpg",
+        "vqa_dataset/data/images/baotangchungtich/0045_commcat_fc4ccb04d8.jpg",
+        "vqa_dataset/data/images/baotangchungtich/0046_commcat_e06496d201.jpg",
+        "vqa_dataset/data/images/baotangchungtich/0047_commcat_d4bea8120d.jpg"
       ],
       "validation": [
         "vqa_dataset/data/images/baotangchungtich/0011_commcat_b92381ec26.jpg",
@@ -298,7 +458,7 @@
     },
     "landmark81": {
       "landmark": "Landmark 81",
-      "total": 25,
+      "total": 40,
       "reference": [
         "vqa_dataset/data/images/landmark81/0004_wikimedi_57f1955d29.jpg",
         "vqa_dataset/data/images/landmark81/0005_wikimedi_19e8942447.jpg",
@@ -318,7 +478,22 @@
         "vqa_dataset/data/images/landmark81/0024_commcat_d210987ccb.jpg",
         "vqa_dataset/data/images/landmark81/0025_commcat_ecd18e58ac.jpg",
         "vqa_dataset/data/images/landmark81/0026_commcat_71ef88e994.jpg",
-        "vqa_dataset/data/images/landmark81/0027_commcat_9d2677cd32.jpg"
+        "vqa_dataset/data/images/landmark81/0027_commcat_9d2677cd32.jpg",
+        "vqa_dataset/data/images/landmark81/0028_commcat_d6758b4e48.jpg",
+        "vqa_dataset/data/images/landmark81/0029_commcat_fe2be44a50.jpg",
+        "vqa_dataset/data/images/landmark81/0030_commcat_2072970f5b.jpg",
+        "vqa_dataset/data/images/landmark81/0031_commcat_c86f9f1566.jpg",
+        "vqa_dataset/data/images/landmark81/0032_commcat_ffc0c3054e.jpg",
+        "vqa_dataset/data/images/landmark81/0033_commcat_20b50a4936.jpg",
+        "vqa_dataset/data/images/landmark81/0034_commcat_32d90fd542.jpg",
+        "vqa_dataset/data/images/landmark81/0035_commcat_40e8a7126b.jpg",
+        "vqa_dataset/data/images/landmark81/0036_commcat_744a8ffd50.jpg",
+        "vqa_dataset/data/images/landmark81/0037_commcat_c790b7a880.jpg",
+        "vqa_dataset/data/images/landmark81/0038_commcat_25d5e3e428.jpg",
+        "vqa_dataset/data/images/landmark81/0039_commcat_001b4e9379.jpg",
+        "vqa_dataset/data/images/landmark81/0040_commcat_e64a689ae3.jpg",
+        "vqa_dataset/data/images/landmark81/0041_commcat_cf3760b7d2.jpg",
+        "vqa_dataset/data/images/landmark81/0042_commcat_42e76d6e9c.jpg"
       ],
       "validation": [
         "vqa_dataset/data/images/landmark81/0002_wikimedi_385b9735ec.jpg",
@@ -333,7 +508,7 @@
     },
     "bitexco": {
       "landmark": "Bitexco Financial Tower",
-      "total": 26,
+      "total": 51,
       "reference": [
         "vqa_dataset/data/images/bitexco/0003_wikimedi_77b27b8134.jpg",
         "vqa_dataset/data/images/bitexco/0004_wikimedi_35aad8b313.jpg",
@@ -354,7 +529,32 @@
         "vqa_dataset/data/images/bitexco/0027_commcat_5be11437d1.jpg",
         "vqa_dataset/data/images/bitexco/0028_commcat_b7463b441e.jpg",
         "vqa_dataset/data/images/bitexco/0029_commcat_c15d3681a6.jpg",
-        "vqa_dataset/data/images/bitexco/0030_commcat_57457c5cff.jpg"
+        "vqa_dataset/data/images/bitexco/0030_commcat_57457c5cff.jpg",
+        "vqa_dataset/data/images/bitexco/0031_commcat_e12109fc3b.jpg",
+        "vqa_dataset/data/images/bitexco/0033_commcat_7545ac0957.jpg",
+        "vqa_dataset/data/images/bitexco/0034_commcat_a04e8ef247.jpg",
+        "vqa_dataset/data/images/bitexco/0035_commcat_37bb43b45a.jpg",
+        "vqa_dataset/data/images/bitexco/0036_commcat_45ae774d58.jpg",
+        "vqa_dataset/data/images/bitexco/0037_commcat_306cd8593f.jpg",
+        "vqa_dataset/data/images/bitexco/0038_commcat_81f8d6a06d.jpg",
+        "vqa_dataset/data/images/bitexco/0039_commcat_ea4024730f.jpg",
+        "vqa_dataset/data/images/bitexco/0040_commcat_c443aa6843.jpg",
+        "vqa_dataset/data/images/bitexco/0041_commcat_fcabae3b72.jpg",
+        "vqa_dataset/data/images/bitexco/0042_commcat_97959e1021.jpg",
+        "vqa_dataset/data/images/bitexco/0043_commcat_34fba01f85.jpg",
+        "vqa_dataset/data/images/bitexco/0044_commcat_7074ce1c42.jpg",
+        "vqa_dataset/data/images/bitexco/0045_commcat_343375d634.jpg",
+        "vqa_dataset/data/images/bitexco/0046_commcat_51dba8f8d0.jpg",
+        "vqa_dataset/data/images/bitexco/0047_commcat_3d99ce87f7.jpg",
+        "vqa_dataset/data/images/bitexco/0048_commcat_74e8686f57.jpg",
+        "vqa_dataset/data/images/bitexco/0049_commcat_91f3a43b93.jpg",
+        "vqa_dataset/data/images/bitexco/0051_commcat_ab80c80cd2.jpg",
+        "vqa_dataset/data/images/bitexco/0052_commcat_d2c3246a70.jpg",
+        "vqa_dataset/data/images/bitexco/0053_commcat_1f04b600c2.jpg",
+        "vqa_dataset/data/images/bitexco/0054_commcat_aff49860dc.jpg",
+        "vqa_dataset/data/images/bitexco/0055_commcat_cc7538dea1.jpg",
+        "vqa_dataset/data/images/bitexco/0056_commcat_c819bd506f.jpg",
+        "vqa_dataset/data/images/bitexco/0057_commcat_65516ba909.jpg"
       ],
       "validation": [
         "vqa_dataset/data/images/bitexco/0005_wikimedi_14f64eed2e.jpg",
@@ -398,7 +598,7 @@
     },
     "chuabathienhau": {
       "landmark": "Chùa Bà Thiên Hậu",
-      "total": 22,
+      "total": 33,
       "reference": [
         "vqa_dataset/data/images/chuabathienhau/0001_wikimedi_0638e438e2.jpg",
         "vqa_dataset/data/images/chuabathienhau/0011_commcat_22d788ccd7.jpg",
@@ -416,7 +616,18 @@
         "vqa_dataset/data/images/chuabathienhau/0026_commcat_957ba639b6.jpg",
         "vqa_dataset/data/images/chuabathienhau/0027_commcat_b36a727697.jpg",
         "vqa_dataset/data/images/chuabathienhau/0028_commcat_713ceed46a.jpg",
-        "vqa_dataset/data/images/chuabathienhau/0029_commcat_9f174aec5a.jpg"
+        "vqa_dataset/data/images/chuabathienhau/0029_commcat_9f174aec5a.jpg",
+        "vqa_dataset/data/images/chuabathienhau/0030_commcat_51a595944d.jpg",
+        "vqa_dataset/data/images/chuabathienhau/0031_commcat_0bfc3af132.jpg",
+        "vqa_dataset/data/images/chuabathienhau/0032_commcat_2017070bfe.jpg",
+        "vqa_dataset/data/images/chuabathienhau/0033_commcat_a8ebfb5738.jpg",
+        "vqa_dataset/data/images/chuabathienhau/0034_commcat_a47cf785be.jpg",
+        "vqa_dataset/data/images/chuabathienhau/0035_commcat_0f79401121.jpg",
+        "vqa_dataset/data/images/chuabathienhau/0036_commcat_d9314e60b8.jpg",
+        "vqa_dataset/data/images/chuabathienhau/0037_commcat_8415e752f9.jpg",
+        "vqa_dataset/data/images/chuabathienhau/0038_commcat_f6f83f0f80.jpg",
+        "vqa_dataset/data/images/chuabathienhau/0040_commcat_25d9aee98a.jpg",
+        "vqa_dataset/data/images/chuabathienhau/0041_commcat_157d0c51dc.jpg"
       ],
       "validation": [
         "vqa_dataset/data/images/chuabathienhau/0007_wikimedi_bbd7648b37.jpg",
@@ -430,7 +641,7 @@
     },
     "thaocamvien": {
       "landmark": "Thảo Cầm Viên Sài Gòn",
-      "total": 20,
+      "total": 37,
       "reference": [
         "vqa_dataset/data/images/thaocamvien/0011_commcat_4ed336a1a3.jpg",
         "vqa_dataset/data/images/thaocamvien/0013_commcat_36254506bf.jpg",
@@ -446,7 +657,24 @@
         "vqa_dataset/data/images/thaocamvien/0027_commcat_bf738d3fcd.jpg",
         "vqa_dataset/data/images/thaocamvien/0028_commcat_0db8ac937b.jpg",
         "vqa_dataset/data/images/thaocamvien/0029_commcat_14d070a419.jpg",
-        "vqa_dataset/data/images/thaocamvien/0030_commcat_6c08f275f5.jpg"
+        "vqa_dataset/data/images/thaocamvien/0030_commcat_6c08f275f5.jpg",
+        "vqa_dataset/data/images/thaocamvien/0031_commcat_f0915ad766.jpg",
+        "vqa_dataset/data/images/thaocamvien/0032_commcat_25b810ce8e.jpg",
+        "vqa_dataset/data/images/thaocamvien/0033_commcat_0ec8acd0ed.jpg",
+        "vqa_dataset/data/images/thaocamvien/0034_commcat_b5027ee53a.jpg",
+        "vqa_dataset/data/images/thaocamvien/0035_commcat_4431551cf2.jpg",
+        "vqa_dataset/data/images/thaocamvien/0036_commcat_7eec893ab2.jpg",
+        "vqa_dataset/data/images/thaocamvien/0037_commcat_e352ae3bc7.jpg",
+        "vqa_dataset/data/images/thaocamvien/0038_commcat_3b70c6490f.jpg",
+        "vqa_dataset/data/images/thaocamvien/0039_commcat_43a565c126.jpg",
+        "vqa_dataset/data/images/thaocamvien/0040_commcat_b7515c33f5.jpg",
+        "vqa_dataset/data/images/thaocamvien/0041_commcat_ce3a9a2177.jpg",
+        "vqa_dataset/data/images/thaocamvien/0042_commcat_2607b82849.jpg",
+        "vqa_dataset/data/images/thaocamvien/0043_commcat_30f5a3e712.jpg",
+        "vqa_dataset/data/images/thaocamvien/0044_commcat_4bd4398ee0.jpg",
+        "vqa_dataset/data/images/thaocamvien/0045_commcat_3f718c2f9f.jpg",
+        "vqa_dataset/data/images/thaocamvien/0046_commcat_e93fbe945b.jpg",
+        "vqa_dataset/data/images/thaocamvien/0047_commcat_ada8f4ef1b.jpg"
       ],
       "validation": [
         "vqa_dataset/data/images/thaocamvien/0012_commcat_b47dc28442.jpg",
@@ -460,7 +688,7 @@
     },
     "diadaocuchi": {
       "landmark": "Địa đạo Củ Chi",
-      "total": 25,
+      "total": 53,
       "reference": [
         "vqa_dataset/data/images/diadaocuchi/0004_wikimedi_37fcc09680.jpg",
         "vqa_dataset/data/images/diadaocuchi/0005_wikimedi_024ea7f8c5.jpg",
@@ -481,7 +709,35 @@
         "vqa_dataset/data/images/diadaocuchi/0027_commcat_9aadd5ac10.jpg",
         "vqa_dataset/data/images/diadaocuchi/0028_commcat_4caa392a65.jpg",
         "vqa_dataset/data/images/diadaocuchi/0029_commcat_3494d822c5.jpg",
-        "vqa_dataset/data/images/diadaocuchi/0030_commcat_06aa48ed02.jpg"
+        "vqa_dataset/data/images/diadaocuchi/0030_commcat_06aa48ed02.jpg",
+        "vqa_dataset/data/images/diadaocuchi/0031_commcat_f9c9c8a4a5.jpg",
+        "vqa_dataset/data/images/diadaocuchi/0032_commcat_756876a38a.jpg",
+        "vqa_dataset/data/images/diadaocuchi/0033_commcat_11af677bfc.jpg",
+        "vqa_dataset/data/images/diadaocuchi/0034_commcat_fda031ce41.jpg",
+        "vqa_dataset/data/images/diadaocuchi/0035_commcat_294363ce49.jpg",
+        "vqa_dataset/data/images/diadaocuchi/0036_commcat_fb7f686f5b.jpg",
+        "vqa_dataset/data/images/diadaocuchi/0037_commcat_95eec83314.jpg",
+        "vqa_dataset/data/images/diadaocuchi/0038_commcat_15d3bb999a.jpg",
+        "vqa_dataset/data/images/diadaocuchi/0039_commcat_32daf31669.jpg",
+        "vqa_dataset/data/images/diadaocuchi/0040_commcat_34f7eb6d00.jpg",
+        "vqa_dataset/data/images/diadaocuchi/0041_commcat_56ee2e8086.jpg",
+        "vqa_dataset/data/images/diadaocuchi/0042_commcat_8e30cf81a6.jpg",
+        "vqa_dataset/data/images/diadaocuchi/0043_commcat_bff8625864.jpg",
+        "vqa_dataset/data/images/diadaocuchi/0044_commcat_5f601de867.jpg",
+        "vqa_dataset/data/images/diadaocuchi/0045_commcat_661224a457.jpg",
+        "vqa_dataset/data/images/diadaocuchi/0046_commcat_3fa7a242d6.jpg",
+        "vqa_dataset/data/images/diadaocuchi/0047_commcat_df2f63688e.jpg",
+        "vqa_dataset/data/images/diadaocuchi/0048_commcat_78f7e612b2.jpg",
+        "vqa_dataset/data/images/diadaocuchi/0049_commcat_773fd0ad23.jpg",
+        "vqa_dataset/data/images/diadaocuchi/0050_commcat_413a18f716.jpg",
+        "vqa_dataset/data/images/diadaocuchi/0051_commcat_647ed320a4.jpg",
+        "vqa_dataset/data/images/diadaocuchi/0052_commcat_b3a03bf9c9.jpg",
+        "vqa_dataset/data/images/diadaocuchi/0053_commcat_3baf55b9c6.jpg",
+        "vqa_dataset/data/images/diadaocuchi/0054_commcat_4c99df462a.jpg",
+        "vqa_dataset/data/images/diadaocuchi/0055_commcat_97c1e782aa.jpg",
+        "vqa_dataset/data/images/diadaocuchi/0056_commcat_2ea2fb97b5.jpg",
+        "vqa_dataset/data/images/diadaocuchi/0057_commcat_4db2f8ecd7.jpg",
+        "vqa_dataset/data/images/diadaocuchi/0058_commcat_2af0f17a6b.jpg"
       ],
       "validation": [
         "vqa_dataset/data/images/diadaocuchi/0012_commcat_38546c3c0b.jpg",
@@ -495,7 +751,7 @@
     },
     "baotanglichsu": {
       "landmark": "Bảo tàng Lịch sử Thành phố Hồ Chí Minh",
-      "total": 18,
+      "total": 27,
       "reference": [
         "vqa_dataset/data/images/baotanglichsu/0011_commcat_ea3f0af2af.jpg",
         "vqa_dataset/data/images/baotanglichsu/0012_commcat_2a56660a52.jpg",
@@ -509,7 +765,16 @@
         "vqa_dataset/data/images/baotanglichsu/0022_commcat_73bbbd7cce.jpg",
         "vqa_dataset/data/images/baotanglichsu/0023_commcat_ef1874cc72.jpg",
         "vqa_dataset/data/images/baotanglichsu/0027_commcat_f05c51aa96.jpg",
-        "vqa_dataset/data/images/baotanglichsu/0028_commcat_de1da1e34b.jpg"
+        "vqa_dataset/data/images/baotanglichsu/0028_commcat_de1da1e34b.jpg",
+        "vqa_dataset/data/images/baotanglichsu/0029_commcat_4121ce5514.jpg",
+        "vqa_dataset/data/images/baotanglichsu/0030_commcat_c2857e90f7.jpg",
+        "vqa_dataset/data/images/baotanglichsu/0031_commcat_ddb2805f08.jpg",
+        "vqa_dataset/data/images/baotanglichsu/0032_commcat_a06a78129b.jpg",
+        "vqa_dataset/data/images/baotanglichsu/0033_commcat_31afdaee34.jpg",
+        "vqa_dataset/data/images/baotanglichsu/0034_commcat_8e469eff02.jpg",
+        "vqa_dataset/data/images/baotanglichsu/0035_commcat_bb52d05d59.jpg",
+        "vqa_dataset/data/images/baotanglichsu/0036_commcat_32b4afb407.jpg",
+        "vqa_dataset/data/images/baotanglichsu/0037_commcat_f4902d0d80.jpg"
       ],
       "validation": [
         "vqa_dataset/data/images/baotanglichsu/0019_commcat_451d276b99.jpg",
@@ -523,7 +788,7 @@
     },
     "baotangtphcm": {
       "landmark": "Bảo tàng Thành phố Hồ Chí Minh",
-      "total": 23,
+      "total": 50,
       "reference": [
         "vqa_dataset/data/images/baotangtphcm/0009_wikimedi_acc416a677.jpg",
         "vqa_dataset/data/images/baotangtphcm/0010_wikimedi_6bc22d7bf8.jpg",
@@ -542,7 +807,34 @@
         "vqa_dataset/data/images/baotangtphcm/0028_commcat_d63d1a6a9b.jpg",
         "vqa_dataset/data/images/baotangtphcm/0029_commcat_9cfed2720a.jpg",
         "vqa_dataset/data/images/baotangtphcm/0030_commcat_b636a7ef14.jpg",
-        "vqa_dataset/data/images/baotangtphcm/0031_commcat_c0a0c52d10.jpg"
+        "vqa_dataset/data/images/baotangtphcm/0031_commcat_c0a0c52d10.jpg",
+        "vqa_dataset/data/images/baotangtphcm/0032_commcat_424c707401.jpg",
+        "vqa_dataset/data/images/baotangtphcm/0033_commcat_85e3fccbe4.jpg",
+        "vqa_dataset/data/images/baotangtphcm/0034_commcat_a795431b6f.jpg",
+        "vqa_dataset/data/images/baotangtphcm/0036_commcat_dc9a91b571.jpg",
+        "vqa_dataset/data/images/baotangtphcm/0037_commcat_1c4715e121.jpg",
+        "vqa_dataset/data/images/baotangtphcm/0038_commcat_ac9b7d22cf.jpg",
+        "vqa_dataset/data/images/baotangtphcm/0039_commcat_a18d986963.jpg",
+        "vqa_dataset/data/images/baotangtphcm/0040_commcat_afa1cf7f86.jpg",
+        "vqa_dataset/data/images/baotangtphcm/0041_commcat_934d04a160.jpg",
+        "vqa_dataset/data/images/baotangtphcm/0042_commcat_6d3cb82e5b.jpg",
+        "vqa_dataset/data/images/baotangtphcm/0043_commcat_912b8cd583.jpg",
+        "vqa_dataset/data/images/baotangtphcm/0044_commcat_f656f91105.jpg",
+        "vqa_dataset/data/images/baotangtphcm/0045_commcat_bf46738093.jpg",
+        "vqa_dataset/data/images/baotangtphcm/0046_commcat_5cabf29a43.jpg",
+        "vqa_dataset/data/images/baotangtphcm/0047_commcat_688f5d35e1.jpg",
+        "vqa_dataset/data/images/baotangtphcm/0048_commcat_105c643b82.jpg",
+        "vqa_dataset/data/images/baotangtphcm/0049_commcat_72f95c78ba.jpg",
+        "vqa_dataset/data/images/baotangtphcm/0050_commcat_be88eb310d.jpg",
+        "vqa_dataset/data/images/baotangtphcm/0051_commcat_73b1929c86.jpg",
+        "vqa_dataset/data/images/baotangtphcm/0052_commcat_e8e3eef864.jpg",
+        "vqa_dataset/data/images/baotangtphcm/0053_commcat_fd70257fdc.jpg",
+        "vqa_dataset/data/images/baotangtphcm/0054_commcat_85dd8ed631.jpg",
+        "vqa_dataset/data/images/baotangtphcm/0055_commcat_c6b8973132.jpg",
+        "vqa_dataset/data/images/baotangtphcm/0056_commcat_17697c3988.jpg",
+        "vqa_dataset/data/images/baotangtphcm/0057_commcat_32badbd286.jpg",
+        "vqa_dataset/data/images/baotangtphcm/0058_commcat_0dddd634c0.jpg",
+        "vqa_dataset/data/images/baotangtphcm/0059_commcat_81259433be.jpg"
       ],
       "validation": [
         "vqa_dataset/data/images/baotangtphcm/0011_commcat_945477475b.jpg",
@@ -556,7 +848,7 @@
     },
     "baotangmythuat": {
       "landmark": "Bảo tàng Mỹ thuật Thành phố Hồ Chí Minh",
-      "total": 26,
+      "total": 41,
       "reference": [
         "vqa_dataset/data/images/baotangmythuat/0001_wikimedi_ba88224e20.jpg",
         "vqa_dataset/data/images/baotangmythuat/0002_wikimedi_1bb54358ae.jpg",
@@ -577,7 +869,22 @@
         "vqa_dataset/data/images/baotangmythuat/0030_commcat_a03f025459.jpg",
         "vqa_dataset/data/images/baotangmythuat/0031_commcat_99427ca6bd.jpg",
         "vqa_dataset/data/images/baotangmythuat/0032_commcat_ed0ae7e54e.jpg",
-        "vqa_dataset/data/images/baotangmythuat/0033_commcat_4feaf0e6cc.jpg"
+        "vqa_dataset/data/images/baotangmythuat/0033_commcat_4feaf0e6cc.jpg",
+        "vqa_dataset/data/images/baotangmythuat/0034_commcat_46ed5fe760.jpg",
+        "vqa_dataset/data/images/baotangmythuat/0035_commcat_cc0ab8f224.jpg",
+        "vqa_dataset/data/images/baotangmythuat/0036_commcat_13b465e273.jpg",
+        "vqa_dataset/data/images/baotangmythuat/0037_commcat_4dd41933a1.jpg",
+        "vqa_dataset/data/images/baotangmythuat/0038_commcat_4e1c091d40.jpg",
+        "vqa_dataset/data/images/baotangmythuat/0039_commcat_eecc4c8a98.jpg",
+        "vqa_dataset/data/images/baotangmythuat/0040_commcat_08567ffb76.jpg",
+        "vqa_dataset/data/images/baotangmythuat/0041_commcat_d0890e0dfe.jpg",
+        "vqa_dataset/data/images/baotangmythuat/0042_commcat_eec588ba5d.jpg",
+        "vqa_dataset/data/images/baotangmythuat/0043_commcat_4a3ccc6429.jpg",
+        "vqa_dataset/data/images/baotangmythuat/0044_commcat_85ab8a13ca.jpg",
+        "vqa_dataset/data/images/baotangmythuat/0045_commcat_1344559db4.jpg",
+        "vqa_dataset/data/images/baotangmythuat/0046_commcat_65249b27b7.jpg",
+        "vqa_dataset/data/images/baotangmythuat/0047_commcat_8f1a19946c.jpg",
+        "vqa_dataset/data/images/baotangmythuat/0048_commcat_98f8c84ed8.jpg"
       ],
       "validation": [
         "vqa_dataset/data/images/baotangmythuat/0021_commcat_20436b2522.jpg",
@@ -610,7 +917,7 @@
     },
     "benbachdang": {
       "landmark": "Bến Bạch Đằng",
-      "total": 20,
+      "total": 25,
       "reference": [
         "vqa_dataset/data/images/benbachdang/0003_wikimedi_edb6535b56.jpg",
         "vqa_dataset/data/images/benbachdang/0004_wikimedi_c98e76f6e9.jpg",
@@ -625,7 +932,12 @@
         "vqa_dataset/data/images/benbachdang/0019_commcat_2c0e552d6f.jpg",
         "vqa_dataset/data/images/benbachdang/0021_commcat_b09cb888b1.jpg",
         "vqa_dataset/data/images/benbachdang/0022_commcat_9b3b260b53.jpg",
-        "vqa_dataset/data/images/benbachdang/0023_commcat_49b9df4008.jpg"
+        "vqa_dataset/data/images/benbachdang/0023_commcat_49b9df4008.jpg",
+        "vqa_dataset/data/images/benbachdang/0024_commcat_06b6ea5047.jpg",
+        "vqa_dataset/data/images/benbachdang/0025_commcat_65594fb860.jpg",
+        "vqa_dataset/data/images/benbachdang/0026_commcat_1431e2ecb2.jpg",
+        "vqa_dataset/data/images/benbachdang/0027_commcat_66f18c96f2.jpg",
+        "vqa_dataset/data/images/benbachdang/0028_commcat_81e7f1d24a.jpg"
       ],
       "validation": [
         "vqa_dataset/data/images/benbachdang/0009_wikimedi_3bcc53e448.jpg",
@@ -662,7 +974,7 @@
     },
     "nhathotandinh": {
       "landmark": "Nhà thờ Tân Định",
-      "total": 16,
+      "total": 15,
       "reference": [
         "vqa_dataset/data/images/nhathotandinh/0001_wikimedi_06c32d292d.jpg",
         "vqa_dataset/data/images/nhathotandinh/0002_wikimedi_5080f39ba8.jpg",
@@ -682,13 +994,12 @@
         "vqa_dataset/data/images/nhathotandinh/0017_commcat_2ff05194e4.jpg"
       ],
       "test": [
-        "vqa_dataset/data/images/nhathotandinh/0007_wikimedi_bc7e41024f.jpg",
-        "vqa_dataset/data/images/nhathotandinh/0019_commcat_35961d867a.jpg"
+        "vqa_dataset/data/images/nhathotandinh/0007_wikimedi_bc7e41024f.jpg"
       ]
     },
     "chuavinhnghiem": {
       "landmark": "Chùa Vĩnh Nghiêm",
-      "total": 26,
+      "total": 33,
       "reference": [
         "vqa_dataset/data/images/chuavinhnghiem/0001_wikimedi_5ea871b6c3.jpg",
         "vqa_dataset/data/images/chuavinhnghiem/0007_wikimedi_182f757dda.jpg",
@@ -708,7 +1019,14 @@
         "vqa_dataset/data/images/chuavinhnghiem/0026_commcat_78c477ae45.jpg",
         "vqa_dataset/data/images/chuavinhnghiem/0027_webimg_3ab9a3c5e5.jpg",
         "vqa_dataset/data/images/chuavinhnghiem/0028_webimg_776fc5f8ad.jpg",
-        "vqa_dataset/data/images/chuavinhnghiem/0029_webimg_8f8c2ec894.jpg"
+        "vqa_dataset/data/images/chuavinhnghiem/0029_webimg_8f8c2ec894.jpg",
+        "vqa_dataset/data/images/chuavinhnghiem/0030_commcat_b5656034d8.jpg",
+        "vqa_dataset/data/images/chuavinhnghiem/0031_commcat_99a098c93a.jpg",
+        "vqa_dataset/data/images/chuavinhnghiem/0032_commcat_276c8cac69.jpg",
+        "vqa_dataset/data/images/chuavinhnghiem/0033_commcat_90db324b86.jpg",
+        "vqa_dataset/data/images/chuavinhnghiem/0034_commcat_0c69bf011c.jpg",
+        "vqa_dataset/data/images/chuavinhnghiem/0035_commcat_416fbe68f9.jpg",
+        "vqa_dataset/data/images/chuavinhnghiem/0036_commcat_4365e189a2.jpg"
       ],
       "validation": [
         "vqa_dataset/data/images/chuavinhnghiem/0004_wikimedi_fa1ae4a205.jpg",
@@ -752,7 +1070,7 @@
     },
     "chuagiaclam": {
       "landmark": "Chùa Giác Lâm",
-      "total": 23,
+      "total": 43,
       "reference": [
         "vqa_dataset/data/images/chuagiaclam/0001_wikimedi_2b316bc5e9.jpg",
         "vqa_dataset/data/images/chuagiaclam/0002_wikimedi_6d6d03ef53.jpg",
@@ -770,7 +1088,27 @@
         "vqa_dataset/data/images/chuagiaclam/0020_commcat_0566473894.jpg",
         "vqa_dataset/data/images/chuagiaclam/0021_webimg_a5fd416fc9.jpg",
         "vqa_dataset/data/images/chuagiaclam/0022_commcat_e91aaa7b21.jpg",
-        "vqa_dataset/data/images/chuagiaclam/0023_commcat_7803448cc2.jpg"
+        "vqa_dataset/data/images/chuagiaclam/0023_commcat_7803448cc2.jpg",
+        "vqa_dataset/data/images/chuagiaclam/0024_commcat_65808769d9.jpg",
+        "vqa_dataset/data/images/chuagiaclam/0025_commcat_a34ccb9307.jpg",
+        "vqa_dataset/data/images/chuagiaclam/0026_commcat_6a880a7a18.jpg",
+        "vqa_dataset/data/images/chuagiaclam/0027_commcat_9186ac39fa.jpg",
+        "vqa_dataset/data/images/chuagiaclam/0028_commcat_8f3465f784.jpg",
+        "vqa_dataset/data/images/chuagiaclam/0029_commcat_0e1d57b2d9.jpg",
+        "vqa_dataset/data/images/chuagiaclam/0030_commcat_269e1683d5.jpg",
+        "vqa_dataset/data/images/chuagiaclam/0031_commcat_400daa7317.jpg",
+        "vqa_dataset/data/images/chuagiaclam/0032_commcat_547470db13.jpg",
+        "vqa_dataset/data/images/chuagiaclam/0033_commcat_12c0fa1ed5.jpg",
+        "vqa_dataset/data/images/chuagiaclam/0034_commcat_cb347bc97d.jpg",
+        "vqa_dataset/data/images/chuagiaclam/0035_commcat_5fcada53ef.jpg",
+        "vqa_dataset/data/images/chuagiaclam/0036_commcat_38937fed2b.jpg",
+        "vqa_dataset/data/images/chuagiaclam/0037_commcat_c1bc748e4a.jpg",
+        "vqa_dataset/data/images/chuagiaclam/0038_commcat_2443fa88c7.jpg",
+        "vqa_dataset/data/images/chuagiaclam/0039_commcat_a3f0229b41.jpg",
+        "vqa_dataset/data/images/chuagiaclam/0040_commcat_66ac17b078.jpg",
+        "vqa_dataset/data/images/chuagiaclam/0041_commcat_4f6473fe7c.jpg",
+        "vqa_dataset/data/images/chuagiaclam/0042_commcat_17e3e860bf.jpg",
+        "vqa_dataset/data/images/chuagiaclam/0043_commcat_37d3bf6fa1.jpg"
       ],
       "validation": [
         "vqa_dataset/data/images/chuagiaclam/0009_wikimedi_b102196ab8.jpg",
@@ -785,7 +1123,7 @@
     },
     "chobinhtay": {
       "landmark": "Chợ Bình Tây",
-      "total": 24,
+      "total": 33,
       "reference": [
         "vqa_dataset/data/images/chobinhtay/0003_wikimedi_3ce368ac56.jpg",
         "vqa_dataset/data/images/chobinhtay/0009_wikimedi_d6c165bd81.jpg",
@@ -805,7 +1143,16 @@
         "vqa_dataset/data/images/chobinhtay/0028_commcat_a028ea10ff.jpg",
         "vqa_dataset/data/images/chobinhtay/0029_commcat_47ed56bafc.jpg",
         "vqa_dataset/data/images/chobinhtay/0030_commcat_6f9bebd7cf.jpg",
-        "vqa_dataset/data/images/chobinhtay/0031_commcat_e45fb15df7.jpg"
+        "vqa_dataset/data/images/chobinhtay/0031_commcat_e45fb15df7.jpg",
+        "vqa_dataset/data/images/chobinhtay/0032_commcat_7d5e3afd8b.jpg",
+        "vqa_dataset/data/images/chobinhtay/0033_commcat_99cbbb8151.jpg",
+        "vqa_dataset/data/images/chobinhtay/0034_commcat_667339f761.jpg",
+        "vqa_dataset/data/images/chobinhtay/0035_commcat_bab6afd5ad.jpg",
+        "vqa_dataset/data/images/chobinhtay/0036_commcat_956fbd4c99.jpg",
+        "vqa_dataset/data/images/chobinhtay/0037_commcat_63a7aae671.jpg",
+        "vqa_dataset/data/images/chobinhtay/0038_commcat_e6216eebdf.jpg",
+        "vqa_dataset/data/images/chobinhtay/0039_commcat_222afa6604.jpg",
+        "vqa_dataset/data/images/chobinhtay/0040_commcat_fabf5472b4.jpg"
       ],
       "validation": [
         "vqa_dataset/data/images/chobinhtay/0010_wikimedi_589cb38d65.jpg",
@@ -840,7 +1187,7 @@
     },
     "hoiquanonlang": {
       "landmark": "Hội quán Ôn Lăng",
-      "total": 22,
+      "total": 23,
       "reference": [
         "vqa_dataset/data/images/hoiquanonlang/0006_wikimedi_84e67d384b.jpg",
         "vqa_dataset/data/images/hoiquanonlang/0007_wikimedi_f6dfaa30ca.jpg",
@@ -858,7 +1205,8 @@
         "vqa_dataset/data/images/hoiquanonlang/0024_commcat_03af4fdddf.jpg",
         "vqa_dataset/data/images/hoiquanonlang/0025_commcat_d0eef312db.jpg",
         "vqa_dataset/data/images/hoiquanonlang/0026_commcat_e5171f7ac1.jpg",
-        "vqa_dataset/data/images/hoiquanonlang/0027_commcat_c39f6a50da.jpg"
+        "vqa_dataset/data/images/hoiquanonlang/0027_commcat_c39f6a50da.jpg",
+        "vqa_dataset/data/images/hoiquanonlang/0030_commcat_f27cfa6172.jpg"
       ],
       "validation": [
         "vqa_dataset/data/images/hoiquanonlang/0010_wikimedi_42aa70e937.jpg",
@@ -916,7 +1264,7 @@
     },
     "nhathochatam": {
       "landmark": "Nhà thờ Cha Tam",
-      "total": 14,
+      "total": 13,
       "reference": [
         "vqa_dataset/data/images/nhathochatam/0001_wikimedi_af2962a162.jpg",
         "vqa_dataset/data/images/nhathochatam/0002_wikimedi_77208b0e62.jpg",
@@ -934,7 +1282,6 @@
         "vqa_dataset/data/images/nhathochatam/0016_commcat_a6769d27cb.jpg"
       ],
       "test": [
-        "vqa_dataset/data/images/nhathochatam/0009_wikimedi_cffe5da764.jpg",
         "vqa_dataset/data/images/nhathochatam/0014_commcat_273b4d15b8.jpg"
       ]
     },
@@ -1032,7 +1379,7 @@
     },
     "suoitien": {
       "landmark": "Khu du lịch Suối Tiên",
-      "total": 27,
+      "total": 51,
       "reference": [
         "vqa_dataset/data/images/suoitien/0001_wikimedi_d24261c5e4.jpg",
         "vqa_dataset/data/images/suoitien/0005_wikimedi_5c39e3c79c.jpg",
@@ -1055,7 +1402,31 @@
         "vqa_dataset/data/images/suoitien/0030_commcat_9c3443849c.jpg",
         "vqa_dataset/data/images/suoitien/0031_commcat_9585489292.jpg",
         "vqa_dataset/data/images/suoitien/0032_commcat_d92441000b.jpg",
-        "vqa_dataset/data/images/suoitien/0033_commcat_d620dd487b.jpg"
+        "vqa_dataset/data/images/suoitien/0033_commcat_d620dd487b.jpg",
+        "vqa_dataset/data/images/suoitien/0034_commcat_fa2b70eca4.jpg",
+        "vqa_dataset/data/images/suoitien/0035_commcat_95e7f307b7.jpg",
+        "vqa_dataset/data/images/suoitien/0036_commcat_aefd1665cd.jpg",
+        "vqa_dataset/data/images/suoitien/0037_commcat_c23b4721d9.jpg",
+        "vqa_dataset/data/images/suoitien/0038_commcat_cc428cc594.jpg",
+        "vqa_dataset/data/images/suoitien/0039_commcat_675eea6553.jpg",
+        "vqa_dataset/data/images/suoitien/0040_commcat_596f07643a.jpg",
+        "vqa_dataset/data/images/suoitien/0041_commcat_973be21ad6.jpg",
+        "vqa_dataset/data/images/suoitien/0042_commcat_f4aebda59f.jpg",
+        "vqa_dataset/data/images/suoitien/0043_commcat_b9543ad2bc.jpg",
+        "vqa_dataset/data/images/suoitien/0044_commcat_6c37f74410.jpg",
+        "vqa_dataset/data/images/suoitien/0045_commcat_99a97d8b64.jpg",
+        "vqa_dataset/data/images/suoitien/0046_commcat_e7fa782350.jpg",
+        "vqa_dataset/data/images/suoitien/0047_commcat_7f7aa85609.jpg",
+        "vqa_dataset/data/images/suoitien/0048_commcat_6f22f49fbd.jpg",
+        "vqa_dataset/data/images/suoitien/0049_commcat_112105cb44.jpg",
+        "vqa_dataset/data/images/suoitien/0050_commcat_2c7a143681.jpg",
+        "vqa_dataset/data/images/suoitien/0051_commcat_adda5ff9c5.jpg",
+        "vqa_dataset/data/images/suoitien/0052_commcat_693a00bd4b.jpg",
+        "vqa_dataset/data/images/suoitien/0053_commcat_b7a61a1227.jpg",
+        "vqa_dataset/data/images/suoitien/0054_commcat_7cf6c1c745.jpg",
+        "vqa_dataset/data/images/suoitien/0055_commcat_e734f83169.jpg",
+        "vqa_dataset/data/images/suoitien/0056_commcat_ba661812d2.jpg",
+        "vqa_dataset/data/images/suoitien/0057_commcat_ec0e2338ea.jpg"
       ],
       "validation": [
         "vqa_dataset/data/images/suoitien/0008_wikimedi_d4b02ffc80.jpg",
@@ -1125,7 +1496,7 @@
     },
     "damsen": {
       "landmark": "Công viên Văn hóa Đầm Sen",
-      "total": 23,
+      "total": 44,
       "reference": [
         "vqa_dataset/data/images/damsen/0004_wikimedi_4fce4b6432.jpg",
         "vqa_dataset/data/images/damsen/0005_wikimedi_4651e1852c.jpg",
@@ -1145,7 +1516,28 @@
         "vqa_dataset/data/images/damsen/0024_commcat_c9b0e80b68.jpg",
         "vqa_dataset/data/images/damsen/0025_commcat_0d59457ee7.jpg",
         "vqa_dataset/data/images/damsen/0026_commcat_93069b8e39.jpg",
-        "vqa_dataset/data/images/damsen/0027_commcat_e3cf0fb262.jpg"
+        "vqa_dataset/data/images/damsen/0027_commcat_e3cf0fb262.jpg",
+        "vqa_dataset/data/images/damsen/0028_commcat_a36571269a.jpg",
+        "vqa_dataset/data/images/damsen/0029_commcat_9765c20714.jpg",
+        "vqa_dataset/data/images/damsen/0030_commcat_5bd34a6bd0.jpg",
+        "vqa_dataset/data/images/damsen/0031_commcat_876cccaad8.jpg",
+        "vqa_dataset/data/images/damsen/0032_commcat_a78f22740a.jpg",
+        "vqa_dataset/data/images/damsen/0033_commcat_cfd26a0d88.jpg",
+        "vqa_dataset/data/images/damsen/0034_commcat_d54eeaadc4.jpg",
+        "vqa_dataset/data/images/damsen/0035_commcat_24537747ac.jpg",
+        "vqa_dataset/data/images/damsen/0036_commcat_b7cc05924a.jpg",
+        "vqa_dataset/data/images/damsen/0037_commcat_107565467e.jpg",
+        "vqa_dataset/data/images/damsen/0038_commcat_015b167770.jpg",
+        "vqa_dataset/data/images/damsen/0039_commcat_55d4986e74.jpg",
+        "vqa_dataset/data/images/damsen/0040_commcat_03508c4dd1.jpg",
+        "vqa_dataset/data/images/damsen/0041_commcat_cdea40f57e.jpg",
+        "vqa_dataset/data/images/damsen/0042_commcat_123c256ab2.jpg",
+        "vqa_dataset/data/images/damsen/0043_commcat_fa0f110926.jpg",
+        "vqa_dataset/data/images/damsen/0044_commcat_e88f4babae.jpg",
+        "vqa_dataset/data/images/damsen/0045_commcat_a12027d868.jpg",
+        "vqa_dataset/data/images/damsen/0046_commcat_17a683adce.jpg",
+        "vqa_dataset/data/images/damsen/0047_commcat_3213d41059.jpg",
+        "vqa_dataset/data/images/damsen/0048_commcat_8e6705bd7e.jpg"
       ],
       "validation": [
         "vqa_dataset/data/images/damsen/0003_wikimedi_33335a7366.jpg",
@@ -1183,7 +1575,7 @@
     },
     "trusoubndtphcm": {
       "landmark": "Trụ sở Ủy ban Nhân dân Thành phố Hồ Chí Minh",
-      "total": 26,
+      "total": 55,
       "reference": [
         "vqa_dataset/data/images/trusoubndtphcm/0001_wikimedi_ad2a4e7cf3.jpg",
         "vqa_dataset/data/images/trusoubndtphcm/0004_wikimedi_4563b8b03b.jpg",
@@ -1204,7 +1596,36 @@
         "vqa_dataset/data/images/trusoubndtphcm/0026_commcat_bc5ba86143.jpg",
         "vqa_dataset/data/images/trusoubndtphcm/0027_commcat_cbaf291168.jpg",
         "vqa_dataset/data/images/trusoubndtphcm/0028_commcat_5e812de736.jpg",
-        "vqa_dataset/data/images/trusoubndtphcm/0029_commcat_2a05d5a3d1.jpg"
+        "vqa_dataset/data/images/trusoubndtphcm/0029_commcat_2a05d5a3d1.jpg",
+        "vqa_dataset/data/images/trusoubndtphcm/0030_commcat_8c57002133.jpg",
+        "vqa_dataset/data/images/trusoubndtphcm/0031_commcat_ec0ccd304d.jpg",
+        "vqa_dataset/data/images/trusoubndtphcm/0032_commcat_da3d62bb32.jpg",
+        "vqa_dataset/data/images/trusoubndtphcm/0033_commcat_cd8e6155de.jpg",
+        "vqa_dataset/data/images/trusoubndtphcm/0034_commcat_772424a145.jpg",
+        "vqa_dataset/data/images/trusoubndtphcm/0035_commcat_b6ffc9fd18.jpg",
+        "vqa_dataset/data/images/trusoubndtphcm/0036_commcat_f26b66781b.jpg",
+        "vqa_dataset/data/images/trusoubndtphcm/0037_commcat_532c961b4e.jpg",
+        "vqa_dataset/data/images/trusoubndtphcm/0039_commcat_fc87a1c126.jpg",
+        "vqa_dataset/data/images/trusoubndtphcm/0040_commcat_a39ff406fa.jpg",
+        "vqa_dataset/data/images/trusoubndtphcm/0041_commcat_fdb4600dd8.jpg",
+        "vqa_dataset/data/images/trusoubndtphcm/0042_commcat_fbfefbff44.jpg",
+        "vqa_dataset/data/images/trusoubndtphcm/0043_commcat_96dd87232c.jpg",
+        "vqa_dataset/data/images/trusoubndtphcm/0044_commcat_3b31c99f5d.jpg",
+        "vqa_dataset/data/images/trusoubndtphcm/0045_commcat_da3226f9b9.jpg",
+        "vqa_dataset/data/images/trusoubndtphcm/0046_commcat_11087f1fa4.jpg",
+        "vqa_dataset/data/images/trusoubndtphcm/0047_commcat_6ecd4653d7.jpg",
+        "vqa_dataset/data/images/trusoubndtphcm/0048_commcat_ac1d0360fd.jpg",
+        "vqa_dataset/data/images/trusoubndtphcm/0049_commcat_e732a489a6.jpg",
+        "vqa_dataset/data/images/trusoubndtphcm/0050_commcat_25353800ab.jpg",
+        "vqa_dataset/data/images/trusoubndtphcm/0051_commcat_5c3b349ede.jpg",
+        "vqa_dataset/data/images/trusoubndtphcm/0052_commcat_b5640056c4.jpg",
+        "vqa_dataset/data/images/trusoubndtphcm/0053_commcat_6f9786afde.jpg",
+        "vqa_dataset/data/images/trusoubndtphcm/0054_commcat_efbcabe04a.jpg",
+        "vqa_dataset/data/images/trusoubndtphcm/0055_commcat_190e8395b9.jpg",
+        "vqa_dataset/data/images/trusoubndtphcm/0056_commcat_3cb9a4cdd4.jpg",
+        "vqa_dataset/data/images/trusoubndtphcm/0057_commcat_5c3427eda6.jpg",
+        "vqa_dataset/data/images/trusoubndtphcm/0058_commcat_8996db5a06.jpg",
+        "vqa_dataset/data/images/trusoubndtphcm/0059_commcat_81e1cfd572.jpg"
       ],
       "validation": [
         "vqa_dataset/data/images/trusoubndtphcm/0011_commcat_9dfe77074b.jpg",
@@ -1272,7 +1693,7 @@
     },
     "chuaxaloi": {
       "landmark": "Chùa Xá Lợi",
-      "total": 23,
+      "total": 28,
       "reference": [
         "vqa_dataset/data/images/chuaxaloi/0001_wikimedi_6a71ba0a28.jpg",
         "vqa_dataset/data/images/chuaxaloi/0004_wikimedi_98523b35d9.jpg",
@@ -1290,7 +1711,12 @@
         "vqa_dataset/data/images/chuaxaloi/0024_webimg_46d11069db.jpg",
         "vqa_dataset/data/images/chuaxaloi/0025_commcat_9b208b1b77.jpg",
         "vqa_dataset/data/images/chuaxaloi/0026_commcat_27ec323332.jpg",
-        "vqa_dataset/data/images/chuaxaloi/0027_commcat_d9adc21af6.jpg"
+        "vqa_dataset/data/images/chuaxaloi/0027_commcat_d9adc21af6.jpg",
+        "vqa_dataset/data/images/chuaxaloi/0029_commcat_ca87cb4745.jpg",
+        "vqa_dataset/data/images/chuaxaloi/0030_commcat_03ede435ac.jpg",
+        "vqa_dataset/data/images/chuaxaloi/0031_commcat_93e269ffa8.jpg",
+        "vqa_dataset/data/images/chuaxaloi/0032_commcat_d0d85c8bd2.jpg",
+        "vqa_dataset/data/images/chuaxaloi/0033_commcat_74c5ca1cbe.jpg"
       ],
       "validation": [
         "vqa_dataset/data/images/chuaxaloi/0003_wikimedi_e345bbe509.jpg",
@@ -1305,7 +1731,7 @@
     },
     "nhathohuyensi": {
       "landmark": "Nhà thờ Huyện Sỹ",
-      "total": 17,
+      "total": 18,
       "reference": [
         "vqa_dataset/data/images/nhathohuyensi/0001_wikimedi_a7ec453aad.jpg",
         "vqa_dataset/data/images/nhathohuyensi/0003_wikimedi_7a6b71734b.jpg",
@@ -1327,7 +1753,8 @@
       ],
       "test": [
         "vqa_dataset/data/images/nhathohuyensi/0015_commcat_19880e616e.jpg",
-        "vqa_dataset/data/images/nhathohuyensi/0020_commcat_0386602bc2.jpg"
+        "vqa_dataset/data/images/nhathohuyensi/0020_commcat_0386602bc2.jpg",
+        "vqa_dataset/data/images/nhathohuyensi/0022_wikimedi_cffe5da764.jpg"
       ]
     },
     "denmariamman": {
@@ -1398,9 +1825,8 @@
     },
     "nhathothuduc": {
       "landmark": "Nhà thờ Thủ Đức",
-      "total": 5,
+      "total": 4,
       "reference": [
-        "vqa_dataset/data/images/nhathothuduc/0001_wikimedi_b6395fcffd.jpg",
         "vqa_dataset/data/images/nhathothuduc/0002_webimg_76f42266a6.jpg",
         "vqa_dataset/data/images/nhathothuduc/0003_webimg_28682c4226.jpg",
         "vqa_dataset/data/images/nhathothuduc/0004_webimg_4f7f079eae.jpg",
@@ -1422,15 +1848,16 @@
         "vqa_dataset/data/images/namthiennhattru/0007_webimg_625e967606.jpg",
         "vqa_dataset/data/images/namthiennhattru/0008_webimg_9a1e86ea49.jpg",
         "vqa_dataset/data/images/namthiennhattru/0009_webimg_18ad20d547.jpg",
-        "vqa_dataset/data/images/namthiennhattru/0010_webimg_0a8a2637f7.jpg",
-        "vqa_dataset/data/images/namthiennhattru/0011_webimg_35e5ea9214.jpg"
+        "vqa_dataset/data/images/namthiennhattru/0010_webimg_0a8a2637f7.jpg"
       ],
       "validation": [],
-      "test": []
+      "test": [
+        "vqa_dataset/data/images/namthiennhattru/0011_webimg_35e5ea9214.jpg"
+      ]
     },
     "dentranhungdao": {
       "landmark": "Đền thờ Trần Hưng Đạo",
-      "total": 20,
+      "total": 45,
       "reference": [
         "vqa_dataset/data/images/dentranhungdao/0001_commcat_df214e2cef.jpg",
         "vqa_dataset/data/images/dentranhungdao/0002_commcat_1a4cc8d8ef.jpg",
@@ -1450,16 +1877,42 @@
         "vqa_dataset/data/images/dentranhungdao/0017_commcat_8a368dba3b.jpg",
         "vqa_dataset/data/images/dentranhungdao/0018_commcat_acffad897a.jpg",
         "vqa_dataset/data/images/dentranhungdao/0019_commcat_97fd309b45.jpg",
-        "vqa_dataset/data/images/dentranhungdao/0020_commcat_39493517c7.jpg"
+        "vqa_dataset/data/images/dentranhungdao/0020_commcat_39493517c7.jpg",
+        "vqa_dataset/data/images/dentranhungdao/0021_commcat_67ac92ae0f.jpg",
+        "vqa_dataset/data/images/dentranhungdao/0022_commcat_aadf9a5faa.jpg",
+        "vqa_dataset/data/images/dentranhungdao/0023_commcat_3d8d5aa220.jpg",
+        "vqa_dataset/data/images/dentranhungdao/0024_commcat_aed80289d4.jpg",
+        "vqa_dataset/data/images/dentranhungdao/0025_commcat_e85b77d2eb.jpg",
+        "vqa_dataset/data/images/dentranhungdao/0026_commcat_64d6ac88f3.jpg",
+        "vqa_dataset/data/images/dentranhungdao/0027_commcat_57e0001fb9.jpg",
+        "vqa_dataset/data/images/dentranhungdao/0029_commcat_3af89d7752.jpg",
+        "vqa_dataset/data/images/dentranhungdao/0030_commcat_f00c830eb7.jpg",
+        "vqa_dataset/data/images/dentranhungdao/0031_commcat_b15231f736.jpg",
+        "vqa_dataset/data/images/dentranhungdao/0033_commcat_d3bfe4d527.jpg",
+        "vqa_dataset/data/images/dentranhungdao/0034_commcat_a2ff08c3f7.jpg",
+        "vqa_dataset/data/images/dentranhungdao/0035_commcat_ebf3a85a09.jpg",
+        "vqa_dataset/data/images/dentranhungdao/0036_commcat_40999b42c4.jpg",
+        "vqa_dataset/data/images/dentranhungdao/0037_commcat_18db5b215c.jpg",
+        "vqa_dataset/data/images/dentranhungdao/0038_commcat_8e916febdc.jpg",
+        "vqa_dataset/data/images/dentranhungdao/0039_commcat_563bf00095.jpg",
+        "vqa_dataset/data/images/dentranhungdao/0040_commcat_83381ca0f7.jpg",
+        "vqa_dataset/data/images/dentranhungdao/0041_commcat_25ebcceebf.jpg",
+        "vqa_dataset/data/images/dentranhungdao/0042_commcat_54e6f0b7f8.jpg",
+        "vqa_dataset/data/images/dentranhungdao/0043_commcat_0a7345cb27.jpg",
+        "vqa_dataset/data/images/dentranhungdao/0044_commcat_e401e8e7be.jpg",
+        "vqa_dataset/data/images/dentranhungdao/0045_commcat_9b6771f6b9.jpg"
       ],
       "validation": [
         "vqa_dataset/data/images/dentranhungdao/0014_commcat_7a0f3394e7.jpg"
       ],
-      "test": []
+      "test": [
+        "vqa_dataset/data/images/dentranhungdao/0028_commcat_b3f4a0f09e.jpg",
+        "vqa_dataset/data/images/dentranhungdao/0032_commcat_dece4bcbbc.jpg"
+      ]
     },
     "congvientaodan": {
       "landmark": "Công viên Tao Đàn",
-      "total": 25,
+      "total": 55,
       "reference": [
         "vqa_dataset/data/images/congvientaodan/0001_commcat_79fde1c418.jpg",
         "vqa_dataset/data/images/congvientaodan/0002_commcat_6516194205.jpg",
@@ -1477,7 +1930,37 @@
         "vqa_dataset/data/images/congvientaodan/0021_commcat_02d741dfd8.jpg",
         "vqa_dataset/data/images/congvientaodan/0023_commcat_c2104abdec.jpg",
         "vqa_dataset/data/images/congvientaodan/0024_commcat_9fab84474b.jpg",
-        "vqa_dataset/data/images/congvientaodan/0025_commcat_96efe394bd.jpg"
+        "vqa_dataset/data/images/congvientaodan/0025_commcat_96efe394bd.jpg",
+        "vqa_dataset/data/images/congvientaodan/0026_commcat_7ef75f7def.jpg",
+        "vqa_dataset/data/images/congvientaodan/0027_commcat_0f13d6094a.jpg",
+        "vqa_dataset/data/images/congvientaodan/0028_commcat_935ed61399.jpg",
+        "vqa_dataset/data/images/congvientaodan/0029_commcat_49dfc5786d.jpg",
+        "vqa_dataset/data/images/congvientaodan/0030_commcat_ed2d4eac15.jpg",
+        "vqa_dataset/data/images/congvientaodan/0031_commcat_8422f82ac4.jpg",
+        "vqa_dataset/data/images/congvientaodan/0032_commcat_efe2f556b0.jpg",
+        "vqa_dataset/data/images/congvientaodan/0033_commcat_46f11d7178.jpg",
+        "vqa_dataset/data/images/congvientaodan/0034_commcat_04954a494b.jpg",
+        "vqa_dataset/data/images/congvientaodan/0035_commcat_68c7cde6b5.jpg",
+        "vqa_dataset/data/images/congvientaodan/0036_commcat_43746547b2.jpg",
+        "vqa_dataset/data/images/congvientaodan/0037_commcat_0f8ae57d5b.jpg",
+        "vqa_dataset/data/images/congvientaodan/0038_commcat_5273f474ff.jpg",
+        "vqa_dataset/data/images/congvientaodan/0039_commcat_ef7c0f83c7.jpg",
+        "vqa_dataset/data/images/congvientaodan/0040_commcat_6116f24bd8.jpg",
+        "vqa_dataset/data/images/congvientaodan/0041_commcat_7e2a15acc3.jpg",
+        "vqa_dataset/data/images/congvientaodan/0042_commcat_fc693b9496.jpg",
+        "vqa_dataset/data/images/congvientaodan/0043_commcat_3ab9a9c5af.jpg",
+        "vqa_dataset/data/images/congvientaodan/0044_commcat_f754616f2a.jpg",
+        "vqa_dataset/data/images/congvientaodan/0045_commcat_afdac0ac7e.jpg",
+        "vqa_dataset/data/images/congvientaodan/0046_commcat_897bf972fd.jpg",
+        "vqa_dataset/data/images/congvientaodan/0047_commcat_cee9ab5bb4.jpg",
+        "vqa_dataset/data/images/congvientaodan/0048_commcat_4a5c103417.jpg",
+        "vqa_dataset/data/images/congvientaodan/0049_commcat_c7b45d20f7.jpg",
+        "vqa_dataset/data/images/congvientaodan/0050_commcat_815a865bf4.jpg",
+        "vqa_dataset/data/images/congvientaodan/0051_commcat_7e12e24626.jpg",
+        "vqa_dataset/data/images/congvientaodan/0052_commcat_21bc0ad51a.jpg",
+        "vqa_dataset/data/images/congvientaodan/0053_commcat_bacf62ab8e.jpg",
+        "vqa_dataset/data/images/congvientaodan/0054_commcat_93626cbe33.jpg",
+        "vqa_dataset/data/images/congvientaodan/0055_commcat_2d93f85416.jpg"
       ],
       "validation": [
         "vqa_dataset/data/images/congvientaodan/0003_commcat_d7c497afc9.jpg",
@@ -1494,7 +1977,7 @@
     },
     "chuagiacvien": {
       "landmark": "Chùa Giác Viên",
-      "total": 22,
+      "total": 32,
       "reference": [
         "vqa_dataset/data/images/chuagiacvien/0004_commcat_c0aac6d596.jpg",
         "vqa_dataset/data/images/chuagiacvien/0006_commcat_42d7ba95fa.jpg",
@@ -1507,7 +1990,17 @@
         "vqa_dataset/data/images/chuagiacvien/0019_commcat_7ec19c92a2.jpg",
         "vqa_dataset/data/images/chuagiacvien/0020_commcat_587412e481.jpg",
         "vqa_dataset/data/images/chuagiacvien/0021_commcat_00fc217367.jpg",
-        "vqa_dataset/data/images/chuagiacvien/0022_commcat_875e4f5fd6.jpg"
+        "vqa_dataset/data/images/chuagiacvien/0022_commcat_875e4f5fd6.jpg",
+        "vqa_dataset/data/images/chuagiacvien/0023_commcat_c245471b63.jpg",
+        "vqa_dataset/data/images/chuagiacvien/0024_commcat_eaaf9d7c52.jpg",
+        "vqa_dataset/data/images/chuagiacvien/0025_commcat_52777b7603.jpg",
+        "vqa_dataset/data/images/chuagiacvien/0026_commcat_1b6e784bc2.jpg",
+        "vqa_dataset/data/images/chuagiacvien/0027_commcat_67808e095f.jpg",
+        "vqa_dataset/data/images/chuagiacvien/0028_commcat_90f3d24f31.jpg",
+        "vqa_dataset/data/images/chuagiacvien/0029_commcat_904c72a525.jpg",
+        "vqa_dataset/data/images/chuagiacvien/0030_commcat_5e39468630.jpg",
+        "vqa_dataset/data/images/chuagiacvien/0031_commcat_82b066d97a.jpg",
+        "vqa_dataset/data/images/chuagiacvien/0032_commcat_406cf15a9d.jpg"
       ],
       "validation": [
         "vqa_dataset/data/images/chuagiacvien/0014_commcat_6af263678f.jpg"
@@ -1526,7 +2019,7 @@
     },
     "congvienlethirieng": {
       "landmark": "Công viên Văn hóa Lê Thị Riêng",
-      "total": 20,
+      "total": 45,
       "reference": [
         "vqa_dataset/data/images/congvienlethirieng/0001_commcat_fb07dea030.jpg",
         "vqa_dataset/data/images/congvienlethirieng/0004_commcat_f8e57ad133.jpg",
@@ -1543,7 +2036,31 @@
         "vqa_dataset/data/images/congvienlethirieng/0017_commcat_d190aaf6bd.jpg",
         "vqa_dataset/data/images/congvienlethirieng/0018_commcat_6113c91640.jpg",
         "vqa_dataset/data/images/congvienlethirieng/0019_commcat_7f5c04e3bc.jpg",
-        "vqa_dataset/data/images/congvienlethirieng/0020_commcat_3223d21200.jpg"
+        "vqa_dataset/data/images/congvienlethirieng/0020_commcat_3223d21200.jpg",
+        "vqa_dataset/data/images/congvienlethirieng/0021_commcat_1b9ce47ad0.jpg",
+        "vqa_dataset/data/images/congvienlethirieng/0022_commcat_6b0784087a.jpg",
+        "vqa_dataset/data/images/congvienlethirieng/0023_commcat_401b188f8f.jpg",
+        "vqa_dataset/data/images/congvienlethirieng/0024_commcat_7e68b46c94.jpg",
+        "vqa_dataset/data/images/congvienlethirieng/0025_commcat_2a4ca7ef0a.jpg",
+        "vqa_dataset/data/images/congvienlethirieng/0026_commcat_8c59e9222a.jpg",
+        "vqa_dataset/data/images/congvienlethirieng/0027_commcat_e036a3d1ee.jpg",
+        "vqa_dataset/data/images/congvienlethirieng/0028_commcat_6c7fcc66bc.jpg",
+        "vqa_dataset/data/images/congvienlethirieng/0029_commcat_7d49560115.jpg",
+        "vqa_dataset/data/images/congvienlethirieng/0030_commcat_004178cc3e.jpg",
+        "vqa_dataset/data/images/congvienlethirieng/0031_commcat_0a8968d8d4.jpg",
+        "vqa_dataset/data/images/congvienlethirieng/0032_commcat_02451f2822.jpg",
+        "vqa_dataset/data/images/congvienlethirieng/0033_commcat_d885f4b512.jpg",
+        "vqa_dataset/data/images/congvienlethirieng/0034_commcat_5a909bb2ee.jpg",
+        "vqa_dataset/data/images/congvienlethirieng/0035_commcat_fd164910cd.jpg",
+        "vqa_dataset/data/images/congvienlethirieng/0037_commcat_54dc30e53d.jpg",
+        "vqa_dataset/data/images/congvienlethirieng/0038_commcat_a971ca8dcd.jpg",
+        "vqa_dataset/data/images/congvienlethirieng/0039_commcat_d74be26b3e.jpg",
+        "vqa_dataset/data/images/congvienlethirieng/0040_commcat_7e48e097f1.jpg",
+        "vqa_dataset/data/images/congvienlethirieng/0041_commcat_6679ce9b79.jpg",
+        "vqa_dataset/data/images/congvienlethirieng/0042_commcat_a1fac24865.jpg",
+        "vqa_dataset/data/images/congvienlethirieng/0043_commcat_ec9d9a4a58.jpg",
+        "vqa_dataset/data/images/congvienlethirieng/0044_commcat_a12657b22b.jpg",
+        "vqa_dataset/data/images/congvienlethirieng/0045_commcat_fa0bb22da4.jpg"
       ],
       "validation": [
         "vqa_dataset/data/images/congvienlethirieng/0002_commcat_3d9e264c67.jpg",
@@ -1551,7 +2068,9 @@
         "vqa_dataset/data/images/congvienlethirieng/0007_commcat_e051e7ae11.jpg",
         "vqa_dataset/data/images/congvienlethirieng/0015_commcat_feae6c9b42.jpg"
       ],
-      "test": []
+      "test": [
+        "vqa_dataset/data/images/congvienlethirieng/0036_commcat_5d36171dc6.jpg"
+      ]
     },
     "chuaphungson": {
       "landmark": "Chùa Phụng Sơn",
@@ -1585,7 +2104,7 @@
     },
     "khachsancontinental": {
       "landmark": "Khách sạn Continental",
-      "total": 25,
+      "total": 31,
       "reference": [
         "vqa_dataset/data/images/khachsancontinental/0001_commcat_7e27f61c9c.jpg",
         "vqa_dataset/data/images/khachsancontinental/0003_commcat_f25f4198de.jpg",
@@ -1603,7 +2122,13 @@
         "vqa_dataset/data/images/khachsancontinental/0021_commcat_b3e6a3fafb.jpg",
         "vqa_dataset/data/images/khachsancontinental/0022_commcat_a740428cdb.jpg",
         "vqa_dataset/data/images/khachsancontinental/0024_commcat_83c0e30a09.jpg",
-        "vqa_dataset/data/images/khachsancontinental/0025_commcat_e49b9fb3e1.jpg"
+        "vqa_dataset/data/images/khachsancontinental/0025_commcat_e49b9fb3e1.jpg",
+        "vqa_dataset/data/images/khachsancontinental/0026_commcat_afd3873d11.jpg",
+        "vqa_dataset/data/images/khachsancontinental/0027_commcat_f69474f70b.jpg",
+        "vqa_dataset/data/images/khachsancontinental/0028_commcat_6189c31d07.jpg",
+        "vqa_dataset/data/images/khachsancontinental/0029_commcat_ce45263d02.jpg",
+        "vqa_dataset/data/images/khachsancontinental/0030_commcat_1103c5b0d4.jpg",
+        "vqa_dataset/data/images/khachsancontinental/0031_commcat_80c2999ba5.jpg"
       ],
       "validation": [
         "vqa_dataset/data/images/khachsancontinental/0002_commcat_0ab629d89d.jpg",
@@ -1620,7 +2145,7 @@
     },
     "khachsanrex": {
       "landmark": "Khách sạn Rex",
-      "total": 25,
+      "total": 30,
       "reference": [
         "vqa_dataset/data/images/khachsanrex/0002_commcat_20af7ede16.jpg",
         "vqa_dataset/data/images/khachsanrex/0003_commcat_854a2bbaa5.jpg",
@@ -1638,7 +2163,12 @@
         "vqa_dataset/data/images/khachsanrex/0022_commcat_20a646e722.jpg",
         "vqa_dataset/data/images/khachsanrex/0023_commcat_f9cd7e2c42.jpg",
         "vqa_dataset/data/images/khachsanrex/0024_commcat_6e4eea4b31.jpg",
-        "vqa_dataset/data/images/khachsanrex/0025_commcat_68b335f59b.jpg"
+        "vqa_dataset/data/images/khachsanrex/0025_commcat_68b335f59b.jpg",
+        "vqa_dataset/data/images/khachsanrex/0026_commcat_b844f77659.jpg",
+        "vqa_dataset/data/images/khachsanrex/0027_commcat_af96c55f17.jpg",
+        "vqa_dataset/data/images/khachsanrex/0028_commcat_bf1dfa2252.jpg",
+        "vqa_dataset/data/images/khachsanrex/0029_commcat_7951765ace.jpg",
+        "vqa_dataset/data/images/khachsanrex/0030_commcat_7e9a7b9eb2.jpg"
       ],
       "validation": [
         "vqa_dataset/data/images/khachsanrex/0013_commcat_a010f49555.jpg",
@@ -1706,7 +2236,7 @@
     },
     "khachsancaravelle": {
       "landmark": "Khách sạn Caravelle",
-      "total": 7,
+      "total": 6,
       "reference": [
         "vqa_dataset/data/images/khachsancaravelle/0002_commcat_3399ab8034.jpg",
         "vqa_dataset/data/images/khachsancaravelle/0004_commcat_bb2a182ab3.jpg",
@@ -1714,16 +2244,14 @@
         "vqa_dataset/data/images/khachsancaravelle/0006_commcat_433555519a.jpg",
         "vqa_dataset/data/images/khachsancaravelle/0007_commcat_d258d7bda1.jpg"
       ],
-      "validation": [
-        "vqa_dataset/data/images/khachsancaravelle/0001_commcat_e46224f9a0.jpg"
-      ],
+      "validation": [],
       "test": [
         "vqa_dataset/data/images/khachsancaravelle/0003_commcat_154812d921.jpg"
       ]
     },
     "kenhnhieuloc": {
       "landmark": "Kênh Nhiêu Lộc – Thị Nghè",
-      "total": 25,
+      "total": 40,
       "reference": [
         "vqa_dataset/data/images/kenhnhieuloc/0003_commcat_36a2c810de.jpg",
         "vqa_dataset/data/images/kenhnhieuloc/0006_commcat_f0853c84d9.jpg",
@@ -1741,7 +2269,22 @@
         "vqa_dataset/data/images/kenhnhieuloc/0021_commcat_93a44da9fb.jpg",
         "vqa_dataset/data/images/kenhnhieuloc/0022_commcat_beb947638c.jpg",
         "vqa_dataset/data/images/kenhnhieuloc/0023_commcat_530d0d5677.jpg",
-        "vqa_dataset/data/images/kenhnhieuloc/0024_commcat_9078059123.jpg"
+        "vqa_dataset/data/images/kenhnhieuloc/0024_commcat_9078059123.jpg",
+        "vqa_dataset/data/images/kenhnhieuloc/0026_commcat_676c5761b5.jpg",
+        "vqa_dataset/data/images/kenhnhieuloc/0027_commcat_a5294fe4db.jpg",
+        "vqa_dataset/data/images/kenhnhieuloc/0028_commcat_30520b0cbe.jpg",
+        "vqa_dataset/data/images/kenhnhieuloc/0029_commcat_befcce301f.jpg",
+        "vqa_dataset/data/images/kenhnhieuloc/0030_commcat_d006596c4b.jpg",
+        "vqa_dataset/data/images/kenhnhieuloc/0031_commcat_45b1f632d2.jpg",
+        "vqa_dataset/data/images/kenhnhieuloc/0032_commcat_f8becabfcc.jpg",
+        "vqa_dataset/data/images/kenhnhieuloc/0033_commcat_723a4567d4.jpg",
+        "vqa_dataset/data/images/kenhnhieuloc/0034_commcat_cb15521f4a.jpg",
+        "vqa_dataset/data/images/kenhnhieuloc/0035_commcat_89a349adf0.jpg",
+        "vqa_dataset/data/images/kenhnhieuloc/0036_commcat_12dbd225f8.jpg",
+        "vqa_dataset/data/images/kenhnhieuloc/0037_commcat_3913392e6d.jpg",
+        "vqa_dataset/data/images/kenhnhieuloc/0038_commcat_93c5cb883d.jpg",
+        "vqa_dataset/data/images/kenhnhieuloc/0039_commcat_51d4e3e9b2.jpg",
+        "vqa_dataset/data/images/kenhnhieuloc/0040_commcat_93b3bd76a2.jpg"
       ],
       "validation": [
         "vqa_dataset/data/images/kenhnhieuloc/0001_commcat_e174d99703.jpg",
@@ -1786,14 +2329,236 @@
         "vqa_dataset/data/images/rungsaccangio/0014_commcat_0fcb21f1c2.jpg",
         "vqa_dataset/data/images/rungsaccangio/0015_commcat_f55576bab5.jpg"
       ]
+    },
+    "metroso1": {
+      "landmark": "Tuyến Metro số 1 (Bến Thành – Suối Tiên)",
+      "total": 53,
+      "reference": [
+        "vqa_dataset/data/images/metroso1/0001_commcat_9ed4457d1d.jpg",
+        "vqa_dataset/data/images/metroso1/0003_commcat_de3fb6e664.jpg",
+        "vqa_dataset/data/images/metroso1/0004_commcat_5d0188ed23.jpg",
+        "vqa_dataset/data/images/metroso1/0005_commcat_22392d530e.jpg",
+        "vqa_dataset/data/images/metroso1/0006_commcat_7d6a6bc95b.jpg",
+        "vqa_dataset/data/images/metroso1/0008_commcat_c6c95f3c34.jpg",
+        "vqa_dataset/data/images/metroso1/0009_commcat_7ba46f5817.jpg",
+        "vqa_dataset/data/images/metroso1/0010_commcat_9d7a140c56.jpg",
+        "vqa_dataset/data/images/metroso1/0011_commcat_3ec6120ed0.jpg",
+        "vqa_dataset/data/images/metroso1/0013_commcat_57b42ec00a.jpg",
+        "vqa_dataset/data/images/metroso1/0015_commcat_9721db3192.jpg",
+        "vqa_dataset/data/images/metroso1/0016_commcat_f1a9cc7904.jpg",
+        "vqa_dataset/data/images/metroso1/0018_commcat_369ed07fcd.jpg",
+        "vqa_dataset/data/images/metroso1/0021_commcat_52f352b47a.jpg",
+        "vqa_dataset/data/images/metroso1/0022_commcat_f4fb05d575.jpg",
+        "vqa_dataset/data/images/metroso1/0023_commcat_23dfd67909.jpg",
+        "vqa_dataset/data/images/metroso1/0025_commcat_aa1c3042b4.jpg",
+        "vqa_dataset/data/images/metroso1/0026_commcat_eca861d64d.jpg",
+        "vqa_dataset/data/images/metroso1/0027_commcat_56d5440500.jpg",
+        "vqa_dataset/data/images/metroso1/0028_commcat_cf0d21978c.jpg",
+        "vqa_dataset/data/images/metroso1/0029_commcat_dc6d2fa0c9.jpg",
+        "vqa_dataset/data/images/metroso1/0030_commcat_23d19df983.jpg",
+        "vqa_dataset/data/images/metroso1/0031_commcat_d46b830fce.jpg",
+        "vqa_dataset/data/images/metroso1/0032_commcat_b463677a8b.jpg",
+        "vqa_dataset/data/images/metroso1/0033_commcat_89c0264909.jpg",
+        "vqa_dataset/data/images/metroso1/0034_commcat_6fa6708add.jpg",
+        "vqa_dataset/data/images/metroso1/0035_commcat_9eea3cdc1c.jpg",
+        "vqa_dataset/data/images/metroso1/0036_commcat_5cf18141a4.jpg",
+        "vqa_dataset/data/images/metroso1/0037_commcat_be21630434.jpg",
+        "vqa_dataset/data/images/metroso1/0038_commcat_2206048013.jpg",
+        "vqa_dataset/data/images/metroso1/0039_commcat_d379cf8c0b.jpg",
+        "vqa_dataset/data/images/metroso1/0040_commcat_8b4eca0154.jpg",
+        "vqa_dataset/data/images/metroso1/0041_commcat_9fce1bd674.jpg",
+        "vqa_dataset/data/images/metroso1/0042_commcat_b950dc3a64.jpg",
+        "vqa_dataset/data/images/metroso1/0043_commcat_039bbb6e67.jpg",
+        "vqa_dataset/data/images/metroso1/0044_commcat_1b5a1fa922.jpg",
+        "vqa_dataset/data/images/metroso1/0045_commcat_9f04da1439.jpg",
+        "vqa_dataset/data/images/metroso1/0046_commcat_f97643c42b.jpg",
+        "vqa_dataset/data/images/metroso1/0047_commcat_65412804ea.jpg",
+        "vqa_dataset/data/images/metroso1/0048_commcat_66d819f02f.jpg",
+        "vqa_dataset/data/images/metroso1/0049_commcat_70db820991.jpg",
+        "vqa_dataset/data/images/metroso1/0050_commcat_27090455c6.jpg",
+        "vqa_dataset/data/images/metroso1/0051_commcat_4b983e21f1.jpg",
+        "vqa_dataset/data/images/metroso1/0052_commcat_7a28f3a9a1.jpg",
+        "vqa_dataset/data/images/metroso1/0053_commcat_cb8c71c3b9.jpg"
+      ],
+      "validation": [
+        "vqa_dataset/data/images/metroso1/0007_commcat_e56a407b3a.jpg",
+        "vqa_dataset/data/images/metroso1/0012_commcat_a69a988a43.jpg",
+        "vqa_dataset/data/images/metroso1/0017_commcat_0a4eb1f8be.jpg",
+        "vqa_dataset/data/images/metroso1/0024_commcat_6e45c0fa75.jpg"
+      ],
+      "test": [
+        "vqa_dataset/data/images/metroso1/0002_commcat_a58a862d8e.jpg",
+        "vqa_dataset/data/images/metroso1/0014_commcat_df233a3a38.jpg",
+        "vqa_dataset/data/images/metroso1/0019_commcat_9915c58e0d.jpg",
+        "vqa_dataset/data/images/metroso1/0020_commcat_19f1156e53.jpg"
+      ]
+    },
+    "phobuivien": {
+      "landmark": "Phố đi bộ Bùi Viện",
+      "total": 51,
+      "reference": [
+        "vqa_dataset/data/images/phobuivien/0001_commcat_9e85f051c2.jpg",
+        "vqa_dataset/data/images/phobuivien/0002_commcat_ed9e4d563d.jpg",
+        "vqa_dataset/data/images/phobuivien/0003_commcat_610e7acd97.jpg",
+        "vqa_dataset/data/images/phobuivien/0005_commcat_23f11c8a0d.jpg",
+        "vqa_dataset/data/images/phobuivien/0007_commcat_8403901031.jpg",
+        "vqa_dataset/data/images/phobuivien/0008_commcat_4ca1155601.jpg",
+        "vqa_dataset/data/images/phobuivien/0009_commcat_08196e0515.jpg",
+        "vqa_dataset/data/images/phobuivien/0011_commcat_b34b936b4c.jpg",
+        "vqa_dataset/data/images/phobuivien/0012_commcat_be844044d3.jpg",
+        "vqa_dataset/data/images/phobuivien/0013_commcat_acfc7e612d.jpg",
+        "vqa_dataset/data/images/phobuivien/0014_commcat_e9e33902af.jpg",
+        "vqa_dataset/data/images/phobuivien/0016_commcat_11d135db9d.jpg",
+        "vqa_dataset/data/images/phobuivien/0017_commcat_2e14167474.jpg",
+        "vqa_dataset/data/images/phobuivien/0020_commcat_d64034e2dd.jpg",
+        "vqa_dataset/data/images/phobuivien/0022_commcat_c8053825c4.jpg",
+        "vqa_dataset/data/images/phobuivien/0023_commcat_1ec6ea51a7.jpg",
+        "vqa_dataset/data/images/phobuivien/0025_commcat_cc2ae7236f.jpg",
+        "vqa_dataset/data/images/phobuivien/0026_commcat_995f67bfe7.jpg",
+        "vqa_dataset/data/images/phobuivien/0027_commcat_d10863bb93.jpg",
+        "vqa_dataset/data/images/phobuivien/0028_commcat_f50ad34102.jpg",
+        "vqa_dataset/data/images/phobuivien/0029_commcat_119a40aad8.jpg",
+        "vqa_dataset/data/images/phobuivien/0030_commcat_3b027c1de6.jpg",
+        "vqa_dataset/data/images/phobuivien/0031_commcat_1e2bb8cb19.jpg",
+        "vqa_dataset/data/images/phobuivien/0032_commcat_56be4f4dbc.jpg",
+        "vqa_dataset/data/images/phobuivien/0033_commcat_c836de7fca.jpg",
+        "vqa_dataset/data/images/phobuivien/0034_commcat_ade544d4db.jpg",
+        "vqa_dataset/data/images/phobuivien/0035_commcat_99af6b0a43.jpg",
+        "vqa_dataset/data/images/phobuivien/0036_commcat_b6bc158898.jpg",
+        "vqa_dataset/data/images/phobuivien/0037_commcat_95df4b1d4b.jpg",
+        "vqa_dataset/data/images/phobuivien/0038_commcat_9db6b3f013.jpg",
+        "vqa_dataset/data/images/phobuivien/0039_commcat_6c966782db.jpg",
+        "vqa_dataset/data/images/phobuivien/0040_commcat_52d2e98d1e.jpg",
+        "vqa_dataset/data/images/phobuivien/0041_commcat_deb2ec85f2.jpg",
+        "vqa_dataset/data/images/phobuivien/0042_commcat_5fd3a1f89b.jpg",
+        "vqa_dataset/data/images/phobuivien/0043_commcat_4b3a5dd7a6.jpg",
+        "vqa_dataset/data/images/phobuivien/0044_commcat_7f9b461fc0.jpg",
+        "vqa_dataset/data/images/phobuivien/0045_commcat_0effd25881.jpg",
+        "vqa_dataset/data/images/phobuivien/0046_commcat_834999c11f.jpg",
+        "vqa_dataset/data/images/phobuivien/0047_commcat_5ea91b8f89.jpg",
+        "vqa_dataset/data/images/phobuivien/0048_commcat_4a8d218e85.jpg",
+        "vqa_dataset/data/images/phobuivien/0049_commcat_55a045ff7a.jpg",
+        "vqa_dataset/data/images/phobuivien/0050_commcat_20b0452de2.jpg",
+        "vqa_dataset/data/images/phobuivien/0051_commcat_471588b36f.jpg"
+      ],
+      "validation": [
+        "vqa_dataset/data/images/phobuivien/0004_commcat_83a8f1dff2.jpg",
+        "vqa_dataset/data/images/phobuivien/0006_commcat_4543134a95.jpg",
+        "vqa_dataset/data/images/phobuivien/0018_commcat_0d743e6671.jpg",
+        "vqa_dataset/data/images/phobuivien/0019_commcat_2f8e211cd8.jpg"
+      ],
+      "test": [
+        "vqa_dataset/data/images/phobuivien/0010_commcat_64c8ddffe4.jpg",
+        "vqa_dataset/data/images/phobuivien/0015_commcat_583c43715c.jpg",
+        "vqa_dataset/data/images/phobuivien/0021_commcat_278e2616d0.jpg",
+        "vqa_dataset/data/images/phobuivien/0024_commcat_6978a95cd5.jpg"
+      ]
+    },
+    "baotangchiendich": {
+      "landmark": "Bảo tàng Chiến dịch Hồ Chí Minh",
+      "total": 21,
+      "reference": [
+        "vqa_dataset/data/images/baotangchiendich/0001_commcat_10eb69ecce.jpg",
+        "vqa_dataset/data/images/baotangchiendich/0002_commcat_4d9cc93789.jpg",
+        "vqa_dataset/data/images/baotangchiendich/0003_commcat_e2739daf5c.jpg",
+        "vqa_dataset/data/images/baotangchiendich/0004_commcat_e3b015c9fd.jpg",
+        "vqa_dataset/data/images/baotangchiendich/0005_commcat_f08d94c944.jpg",
+        "vqa_dataset/data/images/baotangchiendich/0006_commcat_4492fc52c1.jpg",
+        "vqa_dataset/data/images/baotangchiendich/0007_commcat_aae5c1ed0a.jpg",
+        "vqa_dataset/data/images/baotangchiendich/0008_commcat_6500db9440.jpg",
+        "vqa_dataset/data/images/baotangchiendich/0010_commcat_6f6bece242.jpg",
+        "vqa_dataset/data/images/baotangchiendich/0011_commcat_a4ca24d446.jpg",
+        "vqa_dataset/data/images/baotangchiendich/0012_commcat_1f1457c971.jpg",
+        "vqa_dataset/data/images/baotangchiendich/0013_commcat_eb5ed44440.jpg",
+        "vqa_dataset/data/images/baotangchiendich/0016_commcat_dc1e2b7408.jpg",
+        "vqa_dataset/data/images/baotangchiendich/0017_commcat_6224e1e184.jpg",
+        "vqa_dataset/data/images/baotangchiendich/0018_commcat_9a5b7ddb4d.jpg"
+      ],
+      "validation": [
+        "vqa_dataset/data/images/baotangchiendich/0009_commcat_f73302c69d.jpg",
+        "vqa_dataset/data/images/baotangchiendich/0020_webimg_6685c3c4c6.jpg",
+        "vqa_dataset/data/images/baotangchiendich/0021_webimg_6fb3da13a1.jpg"
+      ],
+      "test": [
+        "vqa_dataset/data/images/baotangchiendich/0014_commcat_c0b326be8b.jpg",
+        "vqa_dataset/data/images/baotangchiendich/0015_commcat_a5178ef8bf.jpg",
+        "vqa_dataset/data/images/baotangchiendich/0019_commcat_fd416a4829.jpg"
+      ]
+    },
+    "saigontimessquare": {
+      "landmark": "Tòa nhà Saigon Times Square",
+      "total": 12,
+      "reference": [
+        "vqa_dataset/data/images/saigontimessquare/0003_commcat_35e759b232.jpg",
+        "vqa_dataset/data/images/saigontimessquare/0004_commcat_28624be32f.jpg",
+        "vqa_dataset/data/images/saigontimessquare/0005_commcat_89e8c92a56.jpg",
+        "vqa_dataset/data/images/saigontimessquare/0006_commcat_60635fb663.jpg",
+        "vqa_dataset/data/images/saigontimessquare/0007_commcat_e17a183e83.jpg",
+        "vqa_dataset/data/images/saigontimessquare/0008_commcat_18b8bb8068.jpg",
+        "vqa_dataset/data/images/saigontimessquare/0010_commcat_4c59fc3a12.jpg",
+        "vqa_dataset/data/images/saigontimessquare/0012_commcat_9c1a870bdc.jpg"
+      ],
+      "validation": [
+        "vqa_dataset/data/images/saigontimessquare/0001_commcat_f715ed46d7.jpg",
+        "vqa_dataset/data/images/saigontimessquare/0002_commcat_a2fab9204e.jpg"
+      ],
+      "test": [
+        "vqa_dataset/data/images/saigontimessquare/0009_commcat_b25f7c894a.jpg",
+        "vqa_dataset/data/images/saigontimessquare/0011_commcat_6bc40fd6da.jpg"
+      ]
+    },
+    "truonglequydon": {
+      "landmark": "Trường THPT Lê Quý Đôn",
+      "total": 12,
+      "reference": [
+        "vqa_dataset/data/images/truonglequydon/0001_commcat_383eaba53f.jpg",
+        "vqa_dataset/data/images/truonglequydon/0002_commcat_4fe84aa418.jpg",
+        "vqa_dataset/data/images/truonglequydon/0003_commcat_d73c36b57c.jpg",
+        "vqa_dataset/data/images/truonglequydon/0007_commcat_3c0104b3b2.jpg",
+        "vqa_dataset/data/images/truonglequydon/0008_commcat_fab770ab04.jpg",
+        "vqa_dataset/data/images/truonglequydon/0010_commcat_7fcb11fb02.jpg",
+        "vqa_dataset/data/images/truonglequydon/0011_commcat_a5cd90e61b.jpg",
+        "vqa_dataset/data/images/truonglequydon/0012_commcat_38e13dab82.jpg"
+      ],
+      "validation": [
+        "vqa_dataset/data/images/truonglequydon/0004_commcat_2bbe7fd7e9.jpg",
+        "vqa_dataset/data/images/truonglequydon/0006_commcat_6a25e4a575.jpg"
+      ],
+      "test": [
+        "vqa_dataset/data/images/truonglequydon/0005_commcat_b6a5713f8a.jpg",
+        "vqa_dataset/data/images/truonglequydon/0009_commcat_87cb76af91.jpg"
+      ]
+    },
+    "khachsangrand": {
+      "landmark": "Khách sạn Grand Sài Gòn",
+      "total": 13,
+      "reference": [
+        "vqa_dataset/data/images/khachsangrand/0001_commcat_ef67fbbe79.jpg",
+        "vqa_dataset/data/images/khachsangrand/0004_commcat_e61e6cc424.jpg",
+        "vqa_dataset/data/images/khachsangrand/0005_commcat_a68340e814.jpg",
+        "vqa_dataset/data/images/khachsangrand/0006_commcat_2b31c89a41.jpg",
+        "vqa_dataset/data/images/khachsangrand/0007_commcat_100e810951.jpg",
+        "vqa_dataset/data/images/khachsangrand/0009_commcat_a820459ec3.jpg",
+        "vqa_dataset/data/images/khachsangrand/0011_webimg_b50b9a7fb5.jpg",
+        "vqa_dataset/data/images/khachsangrand/0013_webimg_4a6101630f.jpg",
+        "vqa_dataset/data/images/khachsangrand/0014_webimg_d528fc3789.jpg"
+      ],
+      "validation": [
+        "vqa_dataset/data/images/khachsangrand/0008_commcat_5c0c291275.jpg",
+        "vqa_dataset/data/images/khachsangrand/0010_commcat_1fdba57e1d.jpg"
+      ],
+      "test": [
+        "vqa_dataset/data/images/khachsangrand/0002_commcat_af466f353e.jpg",
+        "vqa_dataset/data/images/khachsangrand/0003_commcat_1678d2f821.jpg"
+      ]
     }
   },
   "summary": {
-    "total_images": 1171,
-    "reference_images": 862,
-    "validation_images": 168,
-    "test_images": 141,
-    "classes": 62,
+    "total_images": 1874,
+    "reference_images": 1530,
+    "validation_images": 183,
+    "test_images": 161,
+    "classes": 68,
     "warnings": [
       "causanhsao: chỉ có 2 ảnh"
     ],

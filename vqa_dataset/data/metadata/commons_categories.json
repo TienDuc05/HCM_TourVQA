@@ -537,6 +537,68 @@
    "files_upper_bound": null,
    "note": "V5.34: địa danh mới, chỉ danh mục chính",
    "include_subcats": []
+  },
+  {
+   "id": "metroso1",
+   "landmark": "Tuyến Metro số 1 (Bến Thành – Suối Tiên)",
+   "commons_category": "Ho Chi Minh City Metro Line 1",
+   "files_upper_bound": null,
+   "note": "V542: địa danh mới, chỉ danh mục chính; danh mục con: 11 nhà ga",
+   "include_subcats": [
+    "Bến Thành Station",
+    "Opera House station",
+    "Ba Son Station",
+    "Thảo Điền Station",
+    "Thủ Đức Station",
+    "National University Station",
+    "Tân Cảng Station",
+    "Rạch Chiếc Station",
+    "Suối Tiên Terminal station",
+    "Công viên Văn Thánh Station",
+    "Ga Khu Công nghệ cao"
+   ]
+  },
+  {
+   "id": "phobuivien",
+   "landmark": "Phố đi bộ Bùi Viện",
+   "commons_category": "Bui Vien Street, Ho Chi Minh City",
+   "files_upper_bound": null,
+   "note": "V542: địa danh mới, chỉ danh mục chính",
+   "include_subcats": []
+  },
+  {
+   "id": "baotangchiendich",
+   "landmark": "Bảo tàng Chiến dịch Hồ Chí Minh",
+   "commons_category": "Museum of Ho Chi Minh Campaign",
+   "files_upper_bound": null,
+   "note": "V544: địa danh mới; danh mục con: xe tăng T-54 số 848 trưng bày ở sân bảo tàng (bỏ 'No. 843', xe ở Hà Nội)",
+   "include_subcats": [
+    "The T-54 tank No.848"
+   ]
+  },
+  {
+   "id": "saigontimessquare",
+   "landmark": "Tòa nhà Saigon Times Square",
+   "commons_category": "Saigon Times Square",
+   "files_upper_bound": null,
+   "note": "V544: địa danh mới, chỉ danh mục chính",
+   "include_subcats": []
+  },
+  {
+   "id": "truonglequydon",
+   "landmark": "Trường THPT Lê Quý Đôn",
+   "commons_category": "Le Quy Don High School, Saigon",
+   "files_upper_bound": null,
+   "note": "V544: địa danh dự phòng (ảnh V5.35 lấy lại từ _quarantine/v535_dropped), chỉ danh mục chính",
+   "include_subcats": []
+  },
+  {
+   "id": "khachsangrand",
+   "landmark": "Khách sạn Grand Sài Gòn",
+   "commons_category": "Grand Hotel, Saigon",
+   "files_upper_bound": null,
+   "note": "V544: địa danh dự phòng (ảnh V5.35 lấy lại từ _quarantine/v535_dropped), chỉ danh mục chính",
+   "include_subcats": []
   }
  ]
 }
