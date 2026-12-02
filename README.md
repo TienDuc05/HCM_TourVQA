@@ -1,4 +1,26 @@
+# HCM TourVQA — hỏi đáp trực quan về địa danh du lịch TP. Hồ Chí Minh
 
+Gửi ảnh một địa danh kèm câu hỏi tiếng Việt (hoặc tiếng Anh): hệ thống nhận ra nơi đó trong 68 địa danh và trả lời
+về lịch sử, kiến trúc, giờ mở cửa, giá vé từ kho 829 cặp hỏi–đáp trích Wikipedia tiếng Việt. Ảnh không thuộc phạm vi
+thì hệ thống từ chối hoặc đưa 5 gợi ý thay vì đoán bừa. Đồ án môn Dự án Công nghệ thông tin, Khoa Công nghệ thông
+tin, Trường Đại học Tôn Đức Thắng (2026).
+
+- **Dùng thử:** https://hcm-tourvqa.koreacentral.cloudapp.azure.com (chỉ truy cập được khi máy chủ Azure đang bật).
+- **Phiên bản V5.50**, trên 161 ảnh Test: tự nhận đúng 76,4%, đúng hoặc nằm trong 5 gợi ý 97,5%, ảnh lạ bị nhận nhầm
+  11,8%; ảnh + câu hỏi tiếng Việt trả lời đúng 72,9% (BLIP-VQA fine-tune trên cùng 214 cặp, đo ở V5.17: 27,1%).
+  Mức ngưỡng được chọn sau khi đã xem số Test — chi tiết ở mục "Kết quả đã đo".
+
+## Cài đặt và chạy
+
+Mô hình DINOv2 đã fine-tune (`artifacts/dinov2_ft/model.safetensors`, 331 MB) lưu bằng Git LFS:
+
+```bash
+git lfs install
+git clone https://github.com/TienDuc05/HCM_TourVQA.git
+```
+
+Đã clone mà chưa có Git LFS thì chạy `git lfs pull`; nếu không, tệp mô hình chỉ là con trỏ khoảng 134 byte và web
+không nhận diện được ảnh. Repo không kèm ảnh dataset; web vẫn chạy vì image index đã chứa đặc trưng của ảnh mẫu.
 
 ```bash
 python -m venv .venv                                   # Python 3.12, Windows, không cần GPU
@@ -20,7 +42,31 @@ Cho điện thoại hoặc máy khác cùng Wi-Fi dùng: đặt `WEB_HOST=0.0.0.
 ## Chạy công khai trên mạng (link https cho người khác)
 
 Máy chủ AI cần Python + PyTorch (~2 GB RAM) nên không chạy được trên GitHub Pages; Hugging Face Spaces loại Docker
-từ 10/2026 cần gói PRO. Cách miễn phí đang dùng: chạy web trên máy này rồi mở đường hầm Cloudflare:
+từ 10/2026 cần gói PRO.
+
+**Đang dùng: máy ảo Azure** (từ 15/11, cập nhật V5.50 ngày 2/12; Azure for Students, Standard_B2ls_v2 2 vCPU / 4 GB,
+Ubuntu 24.04, vùng koreacentral). Máy ảo build `Dockerfile` của repo và chạy container `hcm-web`
+(`docker run -d --name hcm-web --restart unless-stopped --network host -e WEB_HOST=127.0.0.1 hcm-tourvqa`); phía
+trước là Caddy cấp HTTPS tự động và chuyển IP người dùng qua header `CF-Connecting-IP` để giới hạn tần suất theo
+từng người:
+
+```
+hcm-tourvqa.koreacentral.cloudapp.azure.com {
+	encode gzip
+	request_body {
+		max_size 25MB
+	}
+	reverse_proxy 127.0.0.1:7860 {
+		header_up CF-Connecting-IP {remote_host}
+	}
+}
+```
+
+Cập nhật bản mới: đưa mã lên máy ảo, `docker build -t hcm-tourvqa .`, chạy lại container `hcm-web`; bản trước giữ ở
+một tag riêng để quay lui. Máy ảo tốn khoảng 1,3 USD/ngày khi bật nên chỉ bật khi cần
+(`az vm start` / `az vm deallocate -g hcm-tourvqa-rg -n hcm-tourvqa`).
+
+**Cách miễn phí:** chạy web trên máy này rồi mở đường hầm Cloudflare:
 
 ```powershell
 $env:ALLOW_FILE_ORIGIN = "0"; python start_ai.py            # cửa sổ 1: máy chủ (công khai: tắt quyền cho trang mở từ file)
@@ -45,8 +91,10 @@ thì dùng `Dockerfile` (cổng 7860, không cần ảnh dataset): `docker build
 
 ## Chạy từ bản nộp (ZIP)
 
-ZIP tạo bằng `scripts/make_submission.py` (`../project_WEB_50_LANDMARKS_V5_6_FIXED.zip`, phiên bản ở file `VERSION` và
-`/api/health`); giải nén ra thư mục `HCM_TourVQA_<VERSION>/`. Cài và chạy như mục trên, khác ở mấy điểm:
+ZIP tạo bằng `scripts/make_submission.py`: bản nộp khoa `../52300187_52300236.zip` (`--khoa 52300187_52300236`:
+`baocao.docx`, `baocao.pdf`, `readme.txt` và mã ở `source_code/Source/`), hoặc mặc định
+`../project_WEB_50_LANDMARKS_V5_6_FIXED.zip` giải nén ra thư mục `HCM_TourVQA_<VERSION>/`. Phiên bản ghi ở file
+`VERSION` và `/api/health`. Cài và chạy như mục trên, khác ở mấy điểm:
 
 - Không kèm `.hf_home`: lần chạy đầu cần mạng để tải CLIP ViT-B/32, MiniLM đa ngôn ngữ (và SmolVLM-500M khi
   mô tả ảnh lạ), khoảng 1–2 GB; các lần sau chạy offline. DINOv2 đã fine-tune có sẵn ở `artifacts/dinov2_ft/`.
@@ -117,7 +165,7 @@ bằng `python scripts/build_image_qa_dataset.py` (25/11/2026, dựng lại 27/1
 - Câu hỏi tri thức có sẵn trong kho của hệ thống chính, nên đây là bộ dữ liệu (huấn luyện hoặc đánh giá mô hình khác),
   không phải tập đánh giá độc lập cho hệ thống này.
 
-## Kết quả đã đo (V5.40)
+## Kết quả đã đo
 
 **V5.50 (28/11/2026) — DINOv2-base fine-tune, FPR Validation ≤ 0,10.** DINOv2-base (86M tham số, fine-tune trên GPU
 cùng công thức với bản small) qua cổng Validation đặt trước (nhận đúng 0,710 → 0,765) nhưng ở ngưỡng FPR ≤ 0,20 thì
@@ -581,7 +629,8 @@ hcm_tourvqa/                   mã nguồn chính (gói Python)
 ├── image_recognition.py       nạp CLIP / DINOv2, trích đặc trưng, tra image index, bộ đệm đặc trưng
 ├── local_qa.py                hỏi đáp trên kho cục bộ: tìm kiếm ngữ nghĩa (MiniLM), ngày tháng, số đo
 ├── recognition_core.py        luật quyết định nhận diện tập mở, hiệu chỉnh ngưỡng
-├── fast_qa_engine.py          hỏi đáp theo ý định câu hỏi
+├── fast_qa_engine.py          hỏi đáp theo ý định câu hỏi; câu "Đây là đâu?" dùng câu mở đầu vi.wikipedia (wiki_lead)
+├── english_qa.py              hỏi đáp tiếng Anh trên kho đã dịch (V5.47)
 ├── general_knowledge_engine.py  thông tin tham quan, Wikipedia
 ├── open_world_engine.py       mô hình thị giác–ngôn ngữ cho ảnh chưa nhận ra
 └── visual_qa.py               câu hỏi về chi tiết nhìn thấy trong ảnh
@@ -589,9 +638,9 @@ web/                           giao diện: index.html, style.css, app.js, sampl
 scripts/                       dữ liệu, nhận diện, đánh giá, đóng gói (bảng bên dưới)
 tests/                         kiểm thử Python (python -m unittest discover -s tests) và giao diện (node tests/test_frontend.cjs)
 vqa_dataset/data/              ảnh (images/, unknown_*/, background/) + metadata/ (địa danh, hỏi đáp, split)
-artifacts/                     image index, ngưỡng, DINOv2 fine-tune, kết quả đo, cache; log người dùng (không lên Git, không vào ZIP)
+artifacts/                     image index, ngưỡng, DINOv2 fine-tune (Git LFS), kết quả đo, cache; log người dùng (không lên Git, không vào ZIP)
 baseline_blip/                 mô hình đối chứng BLIP-VQA (giai đoạn 1)
-docs/                          báo cáo đồ án (.docx, Chương 1–6), nhật ký phát triển V5.7 → V5.40, ghi chú tối ưu
+docs/                          báo cáo đồ án (.docx / .pdf, Chương 1–6), nhật ký phát triển V5.7 → V5.50, ghi chú tối ưu
 archive/                       tài liệu, script cũ (chỉ trong thư mục dự án, KHÔNG kèm ZIP; không cần để chạy)
 requirements.txt               thư viện tối thiểu · requirements-lock.txt: đúng phiên bản đã đo · requirements-ocr.txt: tuỳ chọn OCR
 Dockerfile, VERSION            đóng gói Docker (cổng 7860) · số phiên bản (hiện ở /api/health)
